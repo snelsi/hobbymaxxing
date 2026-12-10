@@ -1,0 +1,371 @@
+{
+  "order": 1,
+  "related": ["acoustic-guitar", "watercolor"],
+  "cover": "cover.jpg",
+  "locales": {
+    "en": {
+      "title": "Where does your interest in a new hobby go?",
+      "description": "Tell apart a difficult start, a practice step that is too hard, and an activity that leaves you cold.",
+      "category": "Motivation",
+      "tags": ["Learning", "Losing interest"],
+      "imageAlt": "A brush and an unfinished watercolor sketch on a wooden table",
+      "explanation": {
+        "title": "When do you lose interest?",
+        "paragraphs": [
+          "Think back to the last time you tried the hobby. Did you put it off before you started, get stuck during one step, or find yourself bored even when it was going well? Each moment gives you something different to try.",
+          "Make the setup easier, shrink the hard step, or try a different part of the activity. You might use a shorter route, practice one movement, or change what you’re making. See if there’s a part you’d choose to do again."
+        ]
+      },
+      "situations": {
+        "title": "Notice the moment you want to stop",
+        "items": [
+          {
+            "title": "Before you begin",
+            "example": "Getting out the paper, clearing the table, and setting up water takes up the time you meant to spend painting.",
+            "action": "Leave the brush, paper, and paints on one tray. See if you want to paint when you can make a mark straight away."
+          },
+          {
+            "title": "At the same difficult point",
+            "example": "You try the whole song but always get stuck at the same chord change. That makes a small improvement hard to see.",
+            "action": "Play just that change slowly. Notice whether moving your fingers feels a little easier by the end."
+          },
+          {
+            "title": "While doing the thing itself",
+            "example": "The setup is ready and you know what to do, but the activity still feels dull.",
+            "action": "Name what drew you to it. If you wanted company on a long walk, try a short walk with a friend. If you liked spotting landmarks, try mapping a few close to home."
+          }
+        ]
+      },
+      "practice": {
+        "title": "Two tries with one change",
+        "intro": "Choose one activity and give each try about ten minutes. Adjust the length if you need to.",
+        "steps": [
+          {
+            "title": "Notice where interest drops",
+            "text": "After the first try, record when you wanted to stop and what you were doing at that moment."
+          },
+          {
+            "title": "Change one thing",
+            "text": "On the second try, simplify the setup, narrow the difficult step, or change the format. Keep the rest roughly the same."
+          },
+          {
+            "title": "Decide from experience",
+            "text": "After the second try, note again when you wanted to stop and what you were doing. Compare your notes and pick any part you’d like to repeat. If the process still holds little interest, set the activity aside."
+          }
+        ]
+      }
+    },
+    "ru": {
+      "title": "Куда уходит интерес к новому хобби?",
+      "description": "Как понять, что отбивает интерес: долгая подготовка, слишком трудный шаг или само занятие.",
+      "category": "Мотивация",
+      "tags": ["Интерес к хобби", "Освоение навыков"],
+      "imageAlt": "Кисть и незаконченный акварельный набросок на деревянном столе",
+      "explanation": {
+        "title": "В какой момент пропадает интерес?",
+        "paragraphs": [
+          "Вспомни последнее занятие. Трудно было начать, разобраться с одним шагом или сохранить интерес, даже когда всё получалось? От ответа зависит, что попробовать в следующий раз.",
+          "Упрости подготовку, разбей трудный шаг на части или попробуй другую сторону занятия. Можно выбрать маршрут покороче, потренировать одно движение или сменить тему работы. Посмотри, что из этого захочется повторить."
+        ]
+      },
+      "situations": {
+        "title": "В какой момент хочется бросить",
+        "items": [
+          {
+            "title": "Ещё до начала",
+            "example": "До первого мазка нужно достать бумагу, освободить стол и налить воду. На сам рисунок уже может не хватить времени.",
+            "action": "Оставь кисть, лист и краски на одном подносе. Проверь, захочется ли рисовать, когда можно сразу сделать мазок."
+          },
+          {
+            "title": "На одном и том же трудном месте",
+            "example": "При попытке сыграть всю песню один и тот же переход между двумя аккордами каждый раз сбивает темп. За всей песней трудно заметить, получается ли этот переход чуть лучше.",
+            "action": "Поиграй только этот переход в медленном темпе. В конце занятия проверь, стало ли чуть проще менять положение пальцев."
+          },
+          {
+            "title": "Во время самого занятия",
+            "example": "Всё готово, ты знаешь, что делать, но занятие всё равно кажется скучным.",
+            "action": "Вспомни, что тебя привлекло. Если в долгой прогулке не хватило компании, попробуй короткий маршрут с другом. Если понравилось замечать интересные места, отметь несколько на карте рядом с домом."
+          }
+        ]
+      },
+      "practice": {
+        "title": "Две пробы с одним изменением",
+        "intro": "Выбери одно занятие и выдели на каждую пробу по десять минут. При необходимости время можно сократить или увеличить.",
+        "steps": [
+          {
+            "title": "Найти трудный момент",
+            "text": "После первой пробы запиши, когда пропало желание продолжать и на каком шаге это произошло."
+          },
+          {
+            "title": "Изменить одну вещь",
+            "text": "На второй пробе упрости подготовку, выдели часть трудного шага или поменяй формат. Остальные условия оставь примерно такими же."
+          },
+          {
+            "title": "Сравнить две пробы",
+            "text": "После второй пробы снова запиши, на каком шаге пропало желание продолжать. Сравни записи и отметь, какую часть хочется повторить. Если процесс так и не заинтересовал, занятие можно отложить."
+          }
+        ]
+      }
+    },
+    "zh": {
+      "title": "为什么对新爱好的兴趣会慢慢变淡？",
+      "description": "分辨是准备太麻烦、练习步骤太难，还是活动本身没那么吸引你。",
+      "category": "兴趣与动力",
+      "tags": ["学习新技能", "兴趣减退"],
+      "imageAlt": "木桌上的画笔和未完成的水彩画",
+      "explanation": {
+        "title": "兴趣是从哪一步开始消失的？",
+        "paragraphs": [
+          "回想上一次做这件事。是还没开始就一直拖，做到一半卡在某一步，还是进展顺利却觉得无聊？看清是在哪个时候，才知道下回可以试着改什么。",
+          "可以省掉一点准备，把难的一步拆小，或者试试活动的另一个部分。比如换条短一点的路线、只练一个动作，或者换个作品题材。看看其中有没有一部分是你愿意再做的。"
+        ]
+      },
+      "situations": {
+        "title": "找出你想停下来的时刻",
+        "items": [
+          {
+            "title": "还没开始",
+            "example": "找纸、清桌子、装水，一通准备就占了原本想画画的时间。",
+            "action": "把画笔、纸和颜料放在同一个托盘里。下次能直接画第一笔时，再看看自己想不想画。"
+          },
+          {
+            "title": "总卡在同一个难点",
+            "example": "每次都试着弹整首歌，却总卡在两个和弦的转换，细小的进步也很难察觉。",
+            "action": "放慢速度，只练这一次转换。到最后留意一下，手指是不是更容易找到位置了。"
+          },
+          {
+            "title": "做起来还是觉得无聊",
+            "example": "东西都准备好了，也知道该怎么做，但活动本身还是有点乏味。",
+            "action": "想想当初是什么吸引了你。如果长距离散步时想有人作伴，试试和朋友走一小段。如果喜欢找地标，就把家附近的几个标在地图上。"
+          }
+        ]
+      },
+      "practice": {
+        "title": "两次尝试，只改一件事",
+        "intro": "选一个活动，每次花大约十分钟；可以按自己的情况调整。",
+        "steps": [
+          {
+            "title": "留意兴趣什么时候下降",
+            "text": "第一次结束后写下何时想停，以及当时正在做什么。"
+          },
+          {
+            "title": "只改一件事",
+            "text": "第二次可以简化准备、缩小难点或换一种做法。其余条件尽量相近。"
+          },
+          {
+            "title": "按真实感受决定",
+            "text": "第二次结束后，也写下何时想停，以及当时正在做什么。比较两次的记录，挑出还想重复的一部分。如果过程本身仍然不吸引你，可以先把活动放下。"
+          }
+        ]
+      }
+    },
+    "ja": {
+      "title": "新しい趣味への興味はなぜ薄れる？",
+      "description": "準備の手間、難しすぎる手順、活動そのものへの興味を分けて考えます。",
+      "category": "モチベーション",
+      "tags": ["興味の変化", "上達"],
+      "imageAlt": "木のテーブルに置かれた筆と描きかけの水彩画",
+      "explanation": {
+        "title": "どの時点で興味が薄れますか？",
+        "paragraphs": [
+          "前回を思い出してみましょう。始める前から後回しにしていましたか。途中の一つの手順でつまずきましたか。それとも順調なのに退屈でしたか。どの時点かによって、次に試せることが変わります。",
+          "準備を減らす、難しいところを小さく分ける、別の部分を試すなど、一つ変えてみましょう。短いコースを選ぶ、動きを一つ練習する、作るものを変えるのも手です。またやりたい部分があるか確かめます。"
+        ]
+      },
+      "situations": {
+        "title": "やめたくなる時点を観察する",
+        "items": [
+          {
+            "title": "取りかかる前",
+            "example": "紙を探し、机を空け、水を用意するあいだに、絵を描く時間がなくなってしまいます。",
+            "action": "紙と絵の具、筆を一つのトレーに置きます。すぐに一筆描けるとき、やってみたい気持ちになるか確かめましょう。"
+          },
+          {
+            "title": "いつも同じ難所で",
+            "example": "曲全体を試すたびに、同じコードの切り替えで止まり、小さな上達に気づきにくくなります。",
+            "action": "その切り替えだけをゆっくり練習します。終わる頃に指が少し動きやすくなったかを見ます。"
+          },
+          {
+            "title": "活動そのものが退屈",
+            "example": "道具はそろい、何をするかも分かっているのに、やってみると退屈です。",
+            "action": "最初に何にひかれたか考えてみましょう。長い散歩で話し相手がほしかったなら、友だちと短い散歩に出かけます。目印を見つけるのが好きだったら、家の近くで見つけたものを地図に書いてみましょう。"
+          }
+        ]
+      },
+      "practice": {
+        "title": "二回試し、一つだけ変える",
+        "intro": "一つの活動を選び、一回につき約10分を取ります。時間は自分に合わせてください。",
+        "steps": [
+          {
+            "title": "興味が薄れた時点を記録する",
+            "text": "一回目のあと、やめたくなった時点と、そのとき取っていた行動をメモします。"
+          },
+          {
+            "title": "条件を一つ変える",
+            "text": "二回目は準備を簡単にするか、難しい箇所を短くするか、やり方だけを変えます。ほかの条件はできるだけそろえます。"
+          },
+          {
+            "title": "体験から選ぶ",
+            "text": "二回目のあとも、やめたくなった時点と、そのとき取っていた行動をメモします。二回の記録を比べて、繰り返したい部分があるか考えます。過程に興味が向かないままなら、いったん脇に置きます。"
+          }
+        ]
+      }
+    },
+    "es": {
+      "title": "¿Por qué pierdes el interés por una afición nueva?",
+      "description": "Distingue si te cuesta empezar, si el ejercicio es demasiado difícil o si la actividad en sí te deja indiferente.",
+      "category": "Motivación",
+      "tags": ["Aprender", "Pérdida de interés"],
+      "imageAlt": "Un pincel y un boceto de acuarela sin terminar sobre una mesa de madera",
+      "explanation": {
+        "title": "¿En qué momento pierdes el interés?",
+        "paragraphs": [
+          "Recuerda la última vez que practicaste. ¿Lo pospusiste antes de empezar, te atascaste en un paso o te aburriste aunque todo iba bien? Cada caso te da una pista distinta para la próxima vez.",
+          "Simplifica la preparación, divide el paso más difícil o prueba otra parte de la actividad. Puedes elegir un recorrido más corto, practicar un solo movimiento o cambiar lo que estás haciendo. Fíjate si hay algo que te apetezca repetir."
+        ]
+      },
+      "situations": {
+        "title": "Fíjate en cuándo te entran ganas de parar",
+        "items": [
+          {
+            "title": "Antes de empezar",
+            "example": "Entre buscar papel, despejar la mesa y preparar agua, se acaba el rato reservado para pintar.",
+            "action": "Deja juntos papel, pincel y colores en una bandeja. Comprueba si te apetece pintar cuando puedes dar la primera pincelada enseguida."
+          },
+          {
+            "title": "Siempre en el mismo punto difícil",
+            "example": "Pruebas una canción entera y te atascas en el mismo cambio de acorde. Así cuesta notar un avance pequeño.",
+            "action": "Practica solo ese cambio, despacio. Fíjate en si al final te resulta algo más fácil mover los dedos."
+          },
+          {
+            "title": "Mientras haces la actividad",
+            "example": "Todo está preparado y sabes qué hacer, pero la actividad sigue pareciéndote aburrida.",
+            "action": "Piensa qué te atrajo. Si echaste de menos compañía durante un paseo largo, prueba con un paseo corto con alguien. Si te gustó fijarte en los lugares del camino, sitúa algunos cerca de casa en un mapa."
+          }
+        ]
+      },
+      "practice": {
+        "title": "Dos pruebas con un solo cambio",
+        "intro": "Elige una actividad y reserva unos diez minutos para cada prueba. Ajusta la duración a tus necesidades.",
+        "steps": [
+          {
+            "title": "Fíjate en cuándo cae el interés",
+            "text": "Después de la primera prueba, anota cuándo te apeteció parar y qué estabas haciendo."
+          },
+          {
+            "title": "Cambia una cosa",
+            "text": "En la segunda, simplifica la preparación, acorta el paso difícil o prueba otro formato. Deja el resto más o menos igual."
+          },
+          {
+            "title": "Decide a partir de lo que hiciste",
+            "text": "Después de la segunda prueba, anota otra vez cuándo te apeteció parar y qué estabas haciendo. Compara tus notas y elige qué parte repetirías. Si el proceso sigue interesándote poco, deja reposar la actividad."
+          }
+        ]
+      }
+    },
+    "fr": {
+      "title": "Pourquoi l’intérêt pour un nouveau loisir retombe-t-il ?",
+      "description": "Repérez si le démarrage demande trop d’efforts, si un exercice est trop difficile ou si l’activité vous laisse indifférent.",
+      "category": "Motivation",
+      "tags": ["Apprentissage", "Perte d’intérêt"],
+      "imageAlt": "Un pinceau et une esquisse à l’aquarelle inachevée sur une table en bois",
+      "explanation": {
+        "title": "À quel moment l’envie retombe-t-elle ?",
+        "paragraphs": [
+          "Repensez au dernier essai. Avez-vous repoussé le moment de commencer, buté sur une étape ou trouvé le temps long alors que tout se passait bien ? Le moment où l’envie baisse vous donne une piste pour la suite.",
+          "Allégez la préparation, simplifiez l’étape difficile ou essayez une autre partie de l’activité. Raccourcissez un parcours ou travaillez un seul geste. Voyez ce que vous aimeriez refaire."
+        ]
+      },
+      "situations": {
+        "title": "Repérez le moment où vous avez envie d’arrêter",
+        "items": [
+          {
+            "title": "Avant de commencer",
+            "example": "Le temps de sortir le papier, de dégager la table et de préparer l’eau, le créneau de peinture est déjà passé.",
+            "action": "Réunissez papier, pinceau et couleurs sur un plateau. Voyez si vous avez envie de peindre quand vous pouvez poser la première touche tout de suite."
+          },
+          {
+            "title": "Toujours au même endroit difficile",
+            "example": "Vous essayez le morceau entier et bloquez au même changement d’accord. Difficile de voir un petit progrès dans ces conditions.",
+            "action": "Jouez seulement ce changement au ralenti. À la fin, voyez si le mouvement des doigts devient un peu plus facile."
+          },
+          {
+            "title": "Pendant l’activité elle-même",
+            "example": "Tout est prêt et vous savez quoi faire, mais l’activité vous ennuie quand même.",
+            "action": "Repensez à ce qui vous attirait. Si la compagnie vous a manqué pendant une longue marche, proposez une courte balade à quelqu’un. Si vous avez aimé repérer des lieux intéressants, essayez d’en placer quelques-uns sur une carte de votre quartier."
+          }
+        ]
+      },
+      "practice": {
+        "title": "Deux essais, un seul changement",
+        "intro": "Choisissez une activité et comptez environ dix minutes par essai. Adaptez la durée si besoin.",
+        "steps": [
+          {
+            "title": "Repérez quand l’intérêt baisse",
+            "text": "Après le premier essai, notez quand vous avez eu envie d’arrêter et ce que vous faisiez à ce moment-là."
+          },
+          {
+            "title": "Changez une chose",
+            "text": "Pour le deuxième essai, simplifiez l’installation, réduisez le passage difficile ou changez de format. Gardez le reste à peu près identique."
+          },
+          {
+            "title": "Décidez après avoir essayé",
+            "text": "Après le second essai, notez à nouveau quand vous avez eu envie d’arrêter et ce que vous faisiez. Comparez vos notes et choisissez la partie à refaire. Si le processus vous intéresse toujours peu, mettez le loisir de côté."
+          }
+        ]
+      }
+    },
+    "de": {
+      "title": "Wohin verschwindet das Interesse an einem neuen Hobby?",
+      "description": "Erkenne, ob dir der Einstieg schwerfällt, ob die Übung zu schwer ist oder ob dich die Tätigkeit selbst kaltlässt.",
+      "category": "Motivation",
+      "tags": ["Lernen", "Nachlassendes Interesse"],
+      "imageAlt": "Ein Pinsel und eine unfertige Aquarellskizze auf einem Holztisch",
+      "explanation": {
+        "title": "Wann lässt das Interesse nach?",
+        "paragraphs": [
+          "Denk an deinen letzten Versuch. Hast du schon den Anfang vor dir hergeschoben, bist du an einem Schritt hängen geblieben oder war dir langweilig, obwohl alles gut lief? Je nachdem, wann die Lust nachlässt, kannst du etwas anderes ausprobieren.",
+          "Mach die Vorbereitung einfacher, teile einen schwierigen Schritt auf oder probiere einen anderen Teil der Aktivität. Wähle eine kürzere Strecke, übe eine einzelne Bewegung oder ändere, was du machst. Schau, welchen Teil du gern wiederholen würdest."
+        ]
+      },
+      "situations": {
+        "title": "Achte darauf, wann du aufhören möchtest",
+        "items": [
+          {
+            "title": "Schon vor dem Start",
+            "example": "Bis du Papier gefunden, den Tisch freigeräumt und Wasser geholt hast, ist die Zeit fürs Malen vorbei.",
+            "action": "Leg Papier, Farben und Pinsel auf ein Tablett. Schau, ob dir nach Malen ist, wenn du sofort den ersten Strich setzen kannst."
+          },
+          {
+            "title": "An derselben schwierigen Stelle",
+            "example": "Beim ganzen Stück bleibst du jedes Mal am selben Akkordwechsel hängen. Kleine Fortschritte fallen dabei kaum auf.",
+            "action": "Übe nur diesen Wechsel und spiel langsam. Achte darauf, ob dir die Fingerbewegung am Ende etwas leichter fällt."
+          },
+          {
+            "title": "Während der Aktivität selbst",
+            "example": "Alles liegt bereit und du weißt, was zu tun ist, aber die Aktivität langweilt dich trotzdem.",
+            "action": "Überleg, was dich daran gereizt hat. Wenn dir auf einem langen Spaziergang Gesellschaft gefehlt hat, probiere einen kurzen Weg mit jemandem zusammen. Wenn du gern auffällige Orte entdeckt hast, trag ein paar davon in deiner Nähe auf einer Karte ein."
+          }
+        ]
+      },
+      "practice": {
+        "title": "Zwei Versuche, eine Änderung",
+        "intro": "Wähle eine Tätigkeit und nimm dir jeweils etwa zehn Minuten. Pass die Dauer an, wenn du möchtest.",
+        "steps": [
+          {
+            "title": "Merk dir den Moment",
+            "text": "Schreib nach dem ersten Versuch auf, wann du aufhören wolltest und was du gerade gemacht hast."
+          },
+          {
+            "title": "Ändere eine Sache",
+            "text": "Mach beim zweiten Anlauf die Vorbereitung einfacher, verkleinere den schwierigen Schritt oder ändere das Format. Lass den Rest möglichst gleich."
+          },
+          {
+            "title": "Entscheide nach der Erfahrung",
+            "text": "Notiere auch nach dem zweiten Versuch, wann du aufhören wolltest und was du gerade gemacht hast. Vergleiche die Notizen und wähle, was du gern wiederholen würdest. Wenn dich die Tätigkeit weiterhin wenig interessiert, leg sie zur Seite."
+          }
+        ]
+      }
+    }
+  }
+}

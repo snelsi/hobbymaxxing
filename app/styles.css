@@ -1,0 +1,265 @@
+@import "tailwindcss" source(none) theme(static);
+@source "./";
+@source "../components";
+
+@theme {
+  --breakpoint-sm: 35rem;
+  --breakpoint-md: 47.5rem;
+  --breakpoint-lg: 61.25rem;
+  --breakpoint-xl: 75rem;
+  --aspect-hobby: 1.55;
+  --aspect-hobby-mobile: 1.25;
+
+  --font-sans: "Manrope Variable", "Segoe UI", sans-serif;
+  --font-japanese: "Noto Sans JP Variable", "Yu Gothic", sans-serif;
+  --font-chinese: "Noto Sans SC Variable", "Microsoft YaHei", sans-serif;
+
+  --color-canvas: #fafaf6;
+  --color-ink: #202b23;
+  --color-muted: #59645a;
+  --color-line: #d7dcd3;
+  --color-line-hover: #a4b09f;
+  --color-soft: #edf0e9;
+  --color-forest: #284f38;
+  --color-forest-hover: #193e2a;
+  --color-leaf: #d5efaa;
+  --color-leaf-hover: #e4f6c7;
+  --color-focus: #55854b;
+  --color-hero: #233226;
+  --color-shade: #19241b;
+
+  --color-rating-interested-ink: #bd205b;
+  --color-rating-interested-selected: rgb(255 231 240 / 95%);
+
+  --color-interest-all: #e5e9e1;
+  --color-interest-craft: #ecf0d7;
+  --color-interest-nature: #dfeee0;
+  --color-interest-move: #deefeb;
+  --color-interest-sports: #dceef4;
+  --color-interest-food: #f8e9d8;
+  --color-interest-art: #f3e4ef;
+  --color-interest-photo: #eee2f6;
+  --color-interest-music: #e9e5f7;
+  --color-interest-games: #f5edcd;
+  --color-interest-tech: #dfeaf9;
+  --color-interest-collect: #efdfd7;
+  --color-interest-social: #f9dfe6;
+
+  --text-caption: 0.8125rem;
+  --text-body: 0.9375rem;
+  --text-section: 1.375rem;
+  --text-heading: clamp(var(--text-2xl), 2.2vw, 2rem);
+  --text-card: clamp(var(--text-lg), 1.5vw, var(--text-2xl));
+  --text-hero: clamp(2.75rem, 4.65vw, var(--text-7xl));
+  --text-hero-tablet: clamp(var(--text-4xl), 6vw, var(--text-5xl));
+  --text-hero-mobile: clamp(var(--text-3xl), 7.7vw, 2.625rem);
+  --text-page: clamp(2.125rem, 4vw, 3.5rem);
+  --text-feature: clamp(var(--text-3xl), 3.2vw, var(--text-5xl));
+
+  --leading-display: 1.02;
+  --leading-heading: 1.15;
+  --tracking-heading: -0.035em;
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+  }
+  html:lang(ja) {
+    @apply font-japanese;
+  }
+  html:lang(zh) {
+    @apply font-chinese;
+  }
+  html:is(:lang(ja), :lang(zh)) {
+    line-break: strict;
+  }
+  html:is(:lang(ja), :lang(zh)) :is(h1, h2, h3) {
+    --tracking-tighter: var(--tracking-normal);
+    --leading-display: 1.2;
+    --leading-heading: var(--leading-snug);
+    @apply tracking-normal;
+  }
+  body {
+    @apply flex min-h-dvh flex-col;
+    @apply bg-canvas text-body text-pretty leading-relaxed text-ink antialiased;
+  }
+  button:enabled {
+    @apply cursor-pointer;
+  }
+  button:disabled {
+    @apply cursor-default opacity-50;
+  }
+  :focus:not(:focus-visible) {
+    outline: none;
+  }
+  :is(a, button, select, input):focus-visible {
+    @apply outline-3 outline-offset-3 outline-focus;
+  }
+  svg {
+    @apply shrink-0;
+    stroke-width: 1.7;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply text-balance font-semibold tracking-heading leading-heading;
+  }
+  h1 {
+    @apply leading-display;
+  }
+  h2 {
+    font-size: var(--text-heading);
+  }
+  h4,
+  strong {
+    @apply font-semibold;
+  }
+  @media (width < theme(--breakpoint-md)) {
+    html {
+      --mobile-nav-clearance: calc(--spacing(18) + env(safe-area-inset-bottom));
+      scroll-padding-bottom: var(--mobile-nav-clearance);
+    }
+    body {
+      padding-bottom: var(--mobile-nav-clearance);
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* Shared page layout, actions and empty states. */
+@layer components {
+  .page-wrap {
+    @apply mx-auto;
+    width: min(--spacing(384), calc(100% - --spacing(12)));
+  }
+
+  .page-inner {
+    padding-block: --spacing(10) --spacing(14);
+  }
+
+  .action-button {
+    @apply min-h-11 inline-flex items-center justify-center gap-2 py-2 px-4 border border-transparent rounded-lg font-semibold leading-snug;
+    font-size: var(--text-sm);
+    @apply transition-[background-color,border-color,scale] ease-out;
+  }
+
+  .action-button:where(:any-link, :enabled):active {
+    @apply motion-safe:scale-98;
+  }
+
+  .action-button svg {
+    @apply size-4.5;
+  }
+
+  .action-button[data-variant="primary"] {
+    @apply bg-leaf text-ink;
+  }
+
+  .action-button[data-variant="primary"]:hover {
+    @apply bg-leaf-hover;
+  }
+
+  .action-button[data-variant="outline"] {
+    @apply text-white border-white/44 bg-shade/40;
+  }
+
+  .action-button[data-variant="outline"]:hover {
+    @apply bg-shade/67;
+  }
+
+  .action-button[data-variant="dark"] {
+    @apply bg-forest text-white;
+  }
+
+  .action-button[data-variant="dark"]:hover {
+    @apply bg-forest-hover;
+  }
+
+  .action-button[data-variant="light"] {
+    @apply text-forest border-line bg-white;
+  }
+
+  .action-button[data-variant="light"]:hover {
+    @apply bg-soft;
+  }
+
+  .section-heading {
+    @apply flex items-baseline justify-between gap-4 mb-4;
+  }
+
+  .activity-grid {
+    @apply grid grid-cols-4 gap-y-0 gap-x-5;
+  }
+
+  .page-heading {
+    @apply mb-7;
+  }
+
+  .page-heading h1 {
+    font-size: var(--text-page);
+  }
+
+  .page-heading p {
+    @apply mt-2 text-muted;
+    max-width: 55ch;
+    font-size: var(--text-base);
+  }
+
+  .empty-state {
+    @apply py-10 px-0 max-w-135;
+  }
+
+  .empty-state > svg {
+    @apply size-6 text-forest;
+  }
+
+  .empty-state h2 {
+    font-size: var(--text-2xl);
+    margin-block: --spacing(3) --spacing(2);
+  }
+
+  .empty-state p {
+    @apply text-muted mb-5;
+  }
+
+  @media (theme(--breakpoint-md) <= width < theme(--breakpoint-lg)) {
+    .activity-grid {
+      @apply grid-cols-3;
+    }
+  }
+
+  @media (width < theme(--breakpoint-md)) {
+    .page-wrap {
+      width: calc(100% - --spacing(8));
+    }
+
+    .page-inner {
+      padding-block: --spacing(6) --spacing(8);
+    }
+
+    .activity-grid {
+      @apply grid-cols-2 gap-x-3;
+    }
+
+    .section-heading {
+      @apply mb-3;
+    }
+
+    .page-heading {
+      @apply mb-5;
+    }
+
+    .page-heading p {
+      font-size: var(--text-body);
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "order": 430,
+  "kind": "hobby",
+  "formats": ["guided"],
+  "tags": ["assemblage", "cutting", "tiledPatterns"],
+  "categories": ["craft", "art"],
+  "fit": "texture",
+  "difficulty": "guided",
+  "competition": false,
+  "budget": 80,
+  "usual": 180,
+  "ongoing": 25,
+  "energy": "focused",
+  "places": ["studio"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Studio session and glass",
+      "name": "Stained glass",
+      "description": "Join pieces of coloured glass into a small window ornament.",
+      "step": "Cut three shapes from coloured paper. Arrange them into a pattern and mark the seams where the pieces meet. For a glass version, you’ll need materials, tools and instruction in working with glass.",
+      "kit": "Paper and scissors for the sketch. Glass, stained-glass tools and a safe workspace for the finished piece."
+    },
+    "ru": {
+      "sessionCostNote": "Занятие в мастерской и стекло",
+      "name": "Витраж",
+      "description": "Сборка узоров и подвесок из кусочков цветного стекла.",
+      "step": "Вырежи три фигуры из цветной или закрашенной бумаги. Собери из них узор и отметь стыки, где будут соединяться кусочки. Для стеклянной версии нужны материалы, инструменты и обучение работе со стеклом.",
+      "kit": "Для эскиза хватит бумаги и ножниц. Для витража нужны стекло, витражные инструменты и безопасное рабочее место."
+    },
+    "zh": {
+      "sessionCostNote": "工作室课程和玻璃",
+      "name": "彩色玻璃",
+      "description": "将彩色玻璃片连接成小窗户装饰品。",
+      "step": "用彩纸剪出三个形状，拼成图案，标记各片之间的接缝。做玻璃版本时需要材料、工具和玻璃操作培训。",
+      "kit": "草图需要纸和剪刀。做彩绘玻璃需要玻璃、专用工具和安全的工作场所。"
+    },
+    "ja": {
+      "sessionCostNote": "工房での作業料とガラス",
+      "name": "ステンドグラス",
+      "description": "色ガラスを組み合わせて小さな窓飾りを作ります。",
+      "step": "色紙から三つの形を切り抜き、模様に並べて継ぎ目を記します。ガラスで作るには材料と道具をそろえ、扱い方を学びます。",
+      "kit": "下絵には紙とはさみ。ステンドグラスにはガラス、専用工具、安全な作業場所が必要です。"
+    },
+    "es": {
+      "sessionCostNote": "Sesión en el taller y vidrio",
+      "name": "Vidrieras",
+      "description": "Une trozos de vidrio de colores para formar un pequeño adorno de ventana.",
+      "step": "Recorta tres formas de papel de color. Forma un dibujo y marca las uniones. Para hacerlo en vidrio necesitarás materiales, herramientas y aprender a trabajar con el vidrio.",
+      "kit": "Papel y tijeras para el boceto. Vidrio, herramientas para vidrieras y un espacio seguro para la pieza."
+    },
+    "fr": {
+      "sessionCostNote": "Séance en atelier et verre",
+      "name": "Vitrail",
+      "description": "Joignez des morceaux de verre coloré dans un petit ornement de fenêtre.",
+      "step": "Découpez trois formes dans du papier coloré. Composez un motif et marquez les jointures. Pour la version en verre, il faut des matériaux, des outils et apprendre à travailler le verre.",
+      "kit": "Papier et ciseaux pour l’esquisse. Verre, outils de vitrail et espace de travail sûr pour la pièce."
+    },
+    "de": {
+      "sessionCostNote": "Werkstatttermin und Glas",
+      "name": "Buntglas",
+      "description": "Füge farbige Glasstücke zu einem kleinen Fensterornament zusammen.",
+      "step": "Schneide drei Formen aus farbigem Papier aus. Lege sie zu einem Muster und markiere die Stoßkanten. Für die Glasversion brauchst du Material, Werkzeug und eine Einweisung in die Glasarbeit.",
+      "kit": "Papier und Schere für die Skizze. Glas, Werkzeug und ein sicherer Arbeitsplatz für das fertige Stück."
+    }
+  }
+}

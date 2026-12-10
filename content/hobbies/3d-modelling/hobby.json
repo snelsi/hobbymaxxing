@@ -1,0 +1,68 @@
+{
+  "order": 1660,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["digitalModels", "modelAssembly"],
+  "categories": ["tech", "art"],
+  "fit": "puzzle",
+  "difficulty": "careful",
+  "competition": false,
+  "budget": 0,
+  "usual": 90,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "3D modelling",
+      "description": "Join simple solids on screen into a recognisable three-dimensional object.",
+      "step": "Open a beginner 3D editor. Combine a box, roof and cylinder into a tiny house and rotate it to check the shape.",
+      "kit": "Computer, free 3D editor"
+    },
+    "ru": {
+      "name": "3D-моделирование",
+      "description": "Создание объёмных моделей на компьютере.",
+      "step": "В 3D-редакторе добавь куб и конус. Перемести конус на куб. Поверни модель, чтобы посмотреть на неё сбоку.",
+      "kit": "Компьютер, бесплатный 3D-редактор."
+    },
+    "zh": {
+      "name": "三维建模",
+      "description": "在屏幕上把立方体、圆柱等基本形状拼成一个立体物件。",
+      "step": "打开一个适合新手的3D编辑器，把圆锥放在立方体上。转动模型，从侧面看看它的形状。",
+      "kit": "电脑、免费三维建模软件。"
+    },
+    "ja": {
+      "name": "3Dモデリング",
+      "description": "画面上で立方体や円柱などを組み合わせ、立体を作ります。",
+      "step": "初心者向けの3Dエディターで、立方体の上に円すいをのせます。できた模型を回して、横から形を見てみましょう。",
+      "kit": "パソコン、無料の3Dエディター"
+    },
+    "es": {
+      "name": "Modelado 3D",
+      "description": "Combina formas básicas en la pantalla para crear un objeto en 3D.",
+      "step": "Abre un editor 3D para principiantes. Pon un cono sobre un cubo y gira el modelo para ver cómo queda de lado.",
+      "kit": "Computadora, editor 3D gratuito"
+    },
+    "fr": {
+      "name": "Modélisation 3D",
+      "description": "Assemblez des formes simples à l’écran pour créer un objet en 3D.",
+      "step": "Ouvrez un logiciel de modélisation 3D pour débutants. Posez un cône sur un cube, puis faites pivoter le modèle pour le voir de côté.",
+      "kit": "Ordinateur, éditeur 3D gratuit"
+    },
+    "de": {
+      "name": "3D-Modellierung",
+      "description": "Setze einfache Formen am Bildschirm zu einem 3D-Objekt zusammen.",
+      "step": "Öffne einen 3D-Editor für Einsteiger. Setze einen Kegel auf einen Würfel. Drehe das Modell, um es von der Seite anzusehen.",
+      "kit": "Computer, kostenloser 3D-Editor"
+    }
+  }
+}

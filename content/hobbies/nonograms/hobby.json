@@ -1,0 +1,68 @@
+{
+  "order": 1460,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["deduction", "grids"],
+  "categories": ["games"],
+  "fit": "puzzle",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 45,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Nonograms",
+      "description": "Reveal a pixel picture by counting filled runs in a grid.",
+      "step": "Try a five-by-five puzzle. Fill any complete rows, mark empty cells and use the column numbers to finish.",
+      "kit": "Small nonogram, pencil"
+    },
+    "ru": {
+      "name": "Японские кроссворды",
+      "description": "Головоломки, в которых рисунок появляется после закрашивания клеток по числовым подсказкам.",
+      "step": "Возьми задачу на сетке 5 × 5 со строкой, где указано число 5. Закрась её целиком. Затем проверь, какие подсказки в столбцах можно использовать.",
+      "kit": "Маленькая нонограмма, карандаш."
+    },
+    "zh": {
+      "name": "数织谜题",
+      "description": "根据每行和每列的数字提示，把连续的格子涂黑，慢慢拼出一幅图。",
+      "step": "找一道5×5的数织题，先挑一行提示数字是5的，把这一行全部涂黑。再看哪些列的提示现在能用上。",
+      "kit": "一道小数织题和一支铅笔。"
+    },
+    "ja": {
+      "name": "お絵かきロジック",
+      "description": "行と列のヒントに合わせて、連続するマスを塗ると絵が現れます。",
+      "step": "5×5マスで、行のヒントに「5」がある問題を選びます。その行をすべて塗り、次に使えそうな列のヒントを探します。",
+      "kit": "小さなお絵かきロジックと鉛筆。"
+    },
+    "es": {
+      "name": "Nonogramas",
+      "description": "Colorea grupos de casillas seguidas según las pistas de cada fila y columna hasta que aparezca una imagen.",
+      "step": "Busca un nonograma de 5 × 5 que tenga una fila con la pista 5. Pinta toda esa fila y mira qué pistas de las columnas puedes usar ahora.",
+      "kit": "Nonograma pequeño, lápiz"
+    },
+    "fr": {
+      "name": "Nonogrammes",
+      "description": "Coloriez des groupes de cases d’après les indices de chaque ligne et colonne pour faire apparaître une image.",
+      "step": "Choisissez un nonogramme de 5 × 5 qui comporte une ligne avec l’indice 5. Coloriez toute cette ligne, puis regardez quels indices de colonne vous pouvez utiliser.",
+      "kit": "Petit nonogramme, crayon"
+    },
+    "de": {
+      "name": "Nonogramme",
+      "description": "Färbe nach den Zahlen am Rand zusammenhängende Kästchen ein, bis ein Bild sichtbar wird.",
+      "step": "Such ein Nonogramm mit 5 × 5 Kästchen und einer Zeile mit dem Hinweis 5. Färbe diese Zeile ganz ein und schau, welche Hinweise in den Spalten dir jetzt weiterhelfen.",
+      "kit": "Ein kleines Nonogramm und ein Bleistift."
+    }
+  }
+}

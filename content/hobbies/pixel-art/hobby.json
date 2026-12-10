@@ -1,0 +1,68 @@
+{
+  "order": 600,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["grids", "digitalDrawing"],
+  "categories": ["art", "tech"],
+  "fit": "colour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Pixel art",
+      "description": "Build a picture one coloured square at a time.",
+      "step": "Open a 16 by 16 pixel canvas, limit yourself to four colours and draw a tiny mushroom with a shadow.",
+      "kit": "Computer or phone, pixel editor"
+    },
+    "ru": {
+      "name": "Пиксель-арт",
+      "description": "Рисование по клеткам на небольшой цифровой сетке.",
+      "step": "В редакторе создай холст 16 × 16 клеток. Нарисуй сердце в двух цветах и добавь тень третьим.",
+      "kit": "Редактор для рисования по пикселям на телефоне или компьютере."
+    },
+    "zh": {
+      "name": "像素艺术",
+      "description": "一次绘制一个彩色方块的图片。",
+      "step": "打开 16 x 16 像素的画布，将自己限制为四种颜色，然后画一个带有阴影的小蘑菇。",
+      "kit": "电脑或手机、像素编辑器"
+    },
+    "ja": {
+      "name": "ピクセルアート",
+      "description": "一度に 1 つの色の四角形で絵を作成します。",
+      "step": "16 x 16 ピクセルのキャンバスを開き、色を 4 色に制限して、影付きの小さなキノコを描きます。",
+      "kit": "コンピューターまたは携帯電話、ピクセル エディター"
+    },
+    "es": {
+      "name": "Arte de píxeles",
+      "description": "Construye un cuadro de color a la vez.",
+      "step": "Abre un lienzo de 16 × 16 píxeles. Dibuja una seta con su sombra usando un máximo de cuatro colores.",
+      "kit": "Computadora o teléfono, editor de píxeles"
+    },
+    "fr": {
+      "name": "Pixel art",
+      "description": "Construisez une image, un carré de couleur à la fois.",
+      "step": "Ouvrez une toile de 16 x 16 pixels, limitez-vous à quatre couleurs et dessinez un petit champignon avec une ombre.",
+      "kit": "Ordinateur ou téléphone, éditeur de pixels"
+    },
+    "de": {
+      "name": "Pixelkunst",
+      "description": "Baue ein Bild mit jeweils einem farbigen Quadrat auf.",
+      "step": "Öffne eine 16 x 16 Pixel große Leinwand, beschränke dich auf vier Farben und zeichne einen kleinen Pilz mit einem Schatten.",
+      "kit": "Computer oder Telefon, Pixeleditor"
+    }
+  }
+}

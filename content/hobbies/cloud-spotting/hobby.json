@@ -1,0 +1,68 @@
+{
+  "order": 690,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["skyWatching", "natureObservation", "weather"],
+  "categories": ["nature"],
+  "fit": "observe",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 30,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Cloud spotting",
+      "description": "Watch clouds change shape and compare them with a basic cloud chart.",
+      "step": "Sketch one patch of sky twice, ten minutes apart. Compare the edges and identify one cloud type.",
+      "kit": "Cloud chart, paper, pencil"
+    },
+    "ru": {
+      "name": "Наблюдение за облаками",
+      "description": "Наблюдение за формой облаков и тем, как она меняется.",
+      "step": "Нарисуй контур одного облака. Через несколько минут посмотри на него снова и отметь, изменилась ли форма.",
+      "kit": "Вид на небо, бумага и карандаш."
+    },
+    "zh": {
+      "name": "观察云朵",
+      "description": "看云的形状怎么变，再对照图鉴找找是哪一种云。",
+      "step": "给同一片天空画两次速写，中间隔十分钟。比比云的轮廓，再翻图鉴找一种相似的云。",
+      "kit": "云图、纸、铅笔"
+    },
+    "ja": {
+      "name": "雲の観察",
+      "description": "雲が形を変えていく様子を観察し、雲の図鑑と見比べます。",
+      "step": "空の同じ場所を10分おいて2回スケッチします。雲の輪郭を見比べ、図鑑で似ている雲を一つ探します。",
+      "kit": "雲図、紙、鉛筆"
+    },
+    "es": {
+      "name": "Observación de nubes",
+      "description": "Observa cómo cambian de forma las nubes y compáralas con las de una guía sencilla.",
+      "step": "Dibuja un trozo de cielo dos veces, con diez minutos de diferencia. Compara los bordes e identifica un tipo de nube.",
+      "kit": "Gráfico de nubes, papel, lápiz."
+    },
+    "fr": {
+      "name": "Observation des nuages",
+      "description": "Regardez les nuages changer de forme et comparez-les aux dessins d’un guide.",
+      "step": "Esquissez une partie du ciel deux fois, à dix minutes d’intervalle. Comparez les bords et identifiez un type de nuage.",
+      "kit": "Tableau nuageux, papier, crayon"
+    },
+    "de": {
+      "name": "Wolken beobachten",
+      "description": "Beobachte, wie Wolken ihre Form verändern, und vergleiche sie mit einer Wolkentafel.",
+      "step": "Zeichne denselben Himmelsausschnitt zweimal im Abstand von zehn Minuten. Vergleiche die Wolkenränder und versuche mithilfe einer Wolkentafel, eine Wolkenart zu bestimmen.",
+      "kit": "Wolkentafel, Papier, Bleistift"
+    }
+  }
+}

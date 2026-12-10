@@ -1,0 +1,68 @@
+{
+  "order": 1920,
+  "kind": "hobby",
+  "formats": ["group"],
+  "tags": ["growing", "plantCare", "volunteering"],
+  "categories": ["social", "nature"],
+  "fit": "people",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 120,
+  "ongoing": 0,
+  "energy": "activePace",
+  "places": ["outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Community gardening",
+      "description": "Share seasonal planting and small maintenance jobs in a common garden.",
+      "step": "Sow a few radish seeds in a container at home according to the packet. Note the date and watch for the first seedlings.",
+      "kit": "A container, water and seeds for practice. Access to a community garden to work on a shared plot."
+    },
+    "ru": {
+      "name": "Общественный огород",
+      "description": "Выращивание овощей и зелени на участке, за которым ухаживают вместе.",
+      "step": "Посей дома немного семян редиса в контейнере по инструкции на пакете. Подпиши дату посева и проследи, когда появятся всходы.",
+      "kit": "Для пробы нужны контейнер, вода и семена. Для работы на общей грядке нужен доступ к общественному огороду."
+    },
+    "zh": {
+      "name": "社区园艺",
+      "description": "在公共花园中分享季节性种植和小型维护工作。",
+      "step": "在家按包装说明把几粒萝卜种子播在容器里。记下播种日期，观察什么时候发芽。",
+      "kit": "练习需要容器、水和种子。照料公共菜地需要能进入社区菜园。"
+    },
+    "ja": {
+      "name": "コミュニティガーデニング",
+      "description": "共通の庭で季節の植栽や簡単なメンテナンス作業を共有します。",
+      "step": "家の容器にラディッシュの種を袋の説明に沿ってまきます。まいた日を書いて、芽が出るまで観察します。",
+      "kit": "練習には容器、水、種。共同の畑で作業するには市民菜園を利用できることが必要です。"
+    },
+    "es": {
+      "name": "Jardinería comunitaria",
+      "description": "Comparte plantaciones estacionales y pequeños trabajos de mantenimiento en un jardín común.",
+      "step": "Siembra en casa unas semillas de rábano en un recipiente según las instrucciones del paquete. Apunta la fecha y observa cuándo brotan.",
+      "kit": "Recipiente, agua y semillas para practicar. Para trabajar en una parcela común hace falta acceso al huerto comunitario."
+    },
+    "fr": {
+      "name": "Jardinage communautaire",
+      "description": "Partagez les plantations saisonnières et les petits travaux d’entretien dans un jardin commun.",
+      "step": "Semez quelques graines de radis chez vous dans un récipient selon les indications du sachet. Notez la date et observez la germination.",
+      "kit": "Un récipient, de l’eau et des graines pour l’essai. Pour travailler sur une parcelle partagée, il faut avoir accès au jardin collectif."
+    },
+    "de": {
+      "name": "Gemeinschaftsgärtnern",
+      "description": "Teile saisonale Pflanz- und kleine Wartungsarbeiten in einem gemeinsamen Garten.",
+      "step": "Säe zu Hause etwas Radieschen in einem Gefäß nach Packungsanleitung. Notiere das Datum und beobachte, wann die Keimlinge erscheinen.",
+      "kit": "Gefäß, Wasser und Samen zum Ausprobieren. Für die Arbeit am gemeinsamen Beet brauchst du Zugang zu einem Gemeinschaftsgarten."
+    }
+  }
+}

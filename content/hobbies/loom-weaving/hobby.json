@@ -1,0 +1,75 @@
+{
+  "order": 210,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["weaving", "yarn", "textilePatterns"],
+  "categories": ["craft"],
+  "fit": "texture",
+  "difficulty": "careful",
+  "competition": false,
+  "budget": 7,
+  "usual": 90,
+  "ongoing": 2,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Yarn for a small piece",
+      "name": "Loom weaving",
+      "description": "Weave a strand over and under a row of taut threads.",
+      "step": "Cut notches in cardboard, stretch eight warp threads and weave a striped patch with two yarns.",
+      "kit": "Cardboard, yarn, scissors, blunt needle"
+    },
+    "ru": {
+      "sessionCostNote": "Пряжа на небольшое изделие",
+      "name": "Ткачество",
+      "description": "Переплетение нитей на станке или картонной рамке.",
+      "step": "Сделай по восемь надрезов на двух противоположных краях картона. Натяни нить между надрезами. Пропусти пряжу поперёк, чередуя проход над и под нитями. В следующем ряду поменяй порядок.",
+      "kit": "Картон, пряжа, ножницы, тупая игла."
+    },
+    "zh": {
+      "sessionCostNote": "一件小作品所需的毛线",
+      "name": "织布机织造",
+      "description": "在一排拉紧的线的上方和下方编织一根线。",
+      "step": "在纸板上切出凹口，拉伸八根经线，并用两根纱线编织一个条纹补丁。",
+      "kit": "纸板、纱线、剪刀、钝针"
+    },
+    "ja": {
+      "sessionCostNote": "小物1点分の毛糸",
+      "name": "織機織り",
+      "description": "ピンと張った糸の列の上と下にストランドを織ります。",
+      "step": "厚紙に切り込みを入れ、縦糸を8本伸ばし、2本の糸でストライプのパッチを織ります。",
+      "kit": "ボール紙、毛糸、はさみ、先の尖っていない針"
+    },
+    "es": {
+      "sessionCostNote": "Lana para una pieza pequeña",
+      "name": "Tejido en telar",
+      "description": "Teje un hilo por encima y por debajo de una hilera de hilos tensos.",
+      "step": "Corta muescas en el cartón, estira ocho hilos de urdimbre y teje un parche rayado con dos hilos.",
+      "kit": "Cartón, hilo, tijeras, aguja roma."
+    },
+    "fr": {
+      "sessionCostNote": "Fil pour un petit ouvrage",
+      "name": "Tissage sur métier à tisser",
+      "description": "Tissez un fil sur et sous une rangée de fils tendus.",
+      "step": "Découpez des encoches dans le carton, étirez huit fils de chaîne et tissez un patch rayé avec deux fils.",
+      "kit": "Carton, fil, ciseaux, aiguille émoussée"
+    },
+    "de": {
+      "sessionCostNote": "Garn für ein kleines Stück",
+      "name": "Webstuhlweberei",
+      "description": "Webe einen Faden über und unter eine Reihe gespannter Fäden.",
+      "step": "Schneide Kerben in den Karton, spanne acht Kettfäden und webe mit zwei Garnen einen gestreiften Flicken.",
+      "kit": "Pappe, Garn, Schere, stumpfe Nadel"
+    }
+  }
+}

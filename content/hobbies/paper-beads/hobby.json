@@ -1,0 +1,68 @@
+{
+  "order": 330,
+  "kind": "oneOff",
+  "formats": ["solo"],
+  "tags": ["beads", "jewellery", "paperCraft"],
+  "categories": ["craft"],
+  "fit": "texture",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 3,
+  "usual": 45,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Paper beads",
+      "description": "Roll patterned paper triangles into surprisingly sturdy beads.",
+      "step": "Cut six long triangles from a magazine. Roll each around a toothpick, glue the end and string the dry beads.",
+      "kit": "Magazine page, glue, toothpicks, cord"
+    },
+    "ru": {
+      "name": "Бумажные бусины",
+      "description": "Изготовление бусин из свёрнутых полос бумаги.",
+      "step": "Вырежи длинный треугольник из журнальной страницы. Накрути на зубочистку от широкого края, приклей кончик и сними бусину. После высыхания продень шнур.",
+      "kit": "Журнальная страница, клей, зубочистки, шнур."
+    },
+    "zh": {
+      "name": "纸珠",
+      "description": "将有图案的三角形纸卷成极其坚固的珠子。",
+      "step": "从杂志上剪下六个长三角形。将每个珠子绕在牙签上，粘在末端并将干燥的珠子串起来。",
+      "kit": "杂志页、胶水、牙签、绳子"
+    },
+    "ja": {
+      "name": "ペーパービーズ",
+      "description": "模様のある三角形の紙を丸めて、驚くほど頑丈なビーズを作ります。",
+      "step": "雑誌から長い三角形を 6 つ切り取ります。それぞれをつまようじの周りに巻き、端を接着して乾いたビーズを結びます。",
+      "kit": "雑誌のページ、接着剤、爪楊枝、紐"
+    },
+    "es": {
+      "name": "Cuentas de papel",
+      "description": "Enrolla triángulos de papel estampado para hacer cuentas.",
+      "step": "Corta seis triángulos largos de una revista. Enrolla cada uno en un palillo y pega el extremo. Espera a que se seque el pegamento antes de ensartar las cuentas.",
+      "kit": "Página de revista, pegamento, palillos de dientes, cordón."
+    },
+    "fr": {
+      "name": "Perles de papier",
+      "description": "Roulez des triangles de papier à motifs en perles étonnamment robustes.",
+      "step": "Découpez six longs triangles dans un magazine. Enroulez chacun autour d'un cure-dent, collez l'extrémité et enfilez les perles sèches.",
+      "kit": "Page de magazine, colle, cure-dents, cordon"
+    },
+    "de": {
+      "name": "Papierperlen",
+      "description": "Rolle gemusterte Papierdreiecke zu überraschend stabilen Perlen.",
+      "step": "Schneide sechs lange Dreiecke aus einer Zeitschrift. Rolle sie jeweils um einen Zahnstocher, klebe das Ende fest und fädle die trockenen Perlen auf.",
+      "kit": "Zeitschriftenseite, Kleber, Zahnstocher, Kordel"
+    }
+  }
+}

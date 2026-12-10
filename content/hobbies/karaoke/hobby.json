@@ -1,0 +1,68 @@
+{
+  "order": 1210,
+  "kind": "hobby",
+  "formats": ["solo", "group"],
+  "tags": ["vocalMusic", "melody"],
+  "categories": ["music", "social"],
+  "fit": "people",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 10,
+  "usual": 90,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home", "studio"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Karaoke",
+      "description": "Sing a familiar tune over an instrumental backing track.",
+      "step": "Choose a song in a comfortable key and practise its chorus once. Sing it with a friend or at an open session.",
+      "kit": "Backing track, lyrics, optional microphone"
+    },
+    "ru": {
+      "name": "Караоке",
+      "description": "Пение под запись сопровождения с текстом песни.",
+      "step": "Выбери знакомую песню и включи версию для караоке. Начни с одного припева, следя за текстом на экране.",
+      "kit": "Запись сопровождения и текст песни. Микрофон по желанию."
+    },
+    "zh": {
+      "name": "卡拉OK",
+      "description": "在器乐伴奏下唱一首熟悉的曲调。",
+      "step": "选择一首舒适调的歌曲并练习一次副歌。与朋友或在公开场合演唱。",
+      "kit": "背景音乐、歌词、可选麦克风"
+    },
+    "ja": {
+      "name": "カラオケ",
+      "description": "インストゥルメンタルのバッキング トラックに合わせて、おなじみの曲を歌います。",
+      "step": "弾きやすいキーの曲を選んで、サビを一度練習してみましょう。友達と一緒に、またはオープンセッションで歌ってください。",
+      "kit": "バッキングトラック、歌詞、オプションのマイク"
+    },
+    "es": {
+      "name": "Karaoke",
+      "description": "Canta una canción que conozcas sobre una pista instrumental.",
+      "step": "Elige una canción en un tono cómodo y practica su estribillo una vez. Cantalo con un amigo o en una sesión abierta.",
+      "kit": "Pista de acompañamiento, letras, micrófono opcional."
+    },
+    "fr": {
+      "name": "Karaoké",
+      "description": "Chantez un air familier sur une piste d'accompagnement instrumentale.",
+      "step": "Choisissez une chanson dans une tonalité confortable et répétez son refrain une fois. Chantez-le avec un ami ou lors d'une séance ouverte.",
+      "kit": "Piste d'accompagnement, paroles, microphone en option"
+    },
+    "de": {
+      "name": "Karaoke",
+      "description": "Singe eine bekannte Melodie zu einem instrumentalen Begleitstück.",
+      "step": "Wähle ein Lied in einer angenehmen Tonart und übe den Refrain einmal. Singe es mit einem Freund oder bei einer öffentlichen Sitzung.",
+      "kit": "Playback, Text, optionales Mikrofon"
+    }
+  }
+}

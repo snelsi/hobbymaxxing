@@ -1,0 +1,68 @@
+{
+  "order": 2160,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["skyWatching", "observationDrawing", "fieldNotes"],
+  "categories": ["nature", "art"],
+  "fit": "observe",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 25,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home", "outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Moon sketching",
+      "description": "Draw the Moon as it looks on different nights and keep a dated record of its changing shape.",
+      "step": "Look for the Moon after sunset. Sketch its lit edge and the line between light and dark. Add the date and compare it with a sketch from a few nights later.",
+      "kit": "Pencil, paper and a clear view of the Moon"
+    },
+    "ru": {
+      "name": "Зарисовки Луны",
+      "description": "Наблюдения за Луной и серия рисунков, по которым видно, как меняется её освещённая часть.",
+      "step": "Найди Луну после заката. Зарисуй её освещённый край и границу между светом и тенью. Подпиши дату и через несколько вечеров сравни с новым рисунком.",
+      "kit": "Карандаш, бумага и место, откуда видно Луну."
+    },
+    "zh": {
+      "name": "月相速写",
+      "description": "画下不同夜晚看到的月亮，记下日期，观察形状怎样变化。",
+      "step": "日落后找找月亮。画出亮面外沿和明暗交界线，标上日期。过几个晚上再画一次，比较两张图。",
+      "kit": "铅笔、纸和看得见月亮的地方"
+    },
+    "ja": {
+      "name": "月のスケッチ",
+      "description": "夜ごとに月を描き、日付を添えて形の変化を記録する。",
+      "step": "日没後に月を探す。明るい側の輪郭と明暗の境目を描き、日付を書く。数日後にもう一度描いて比べてみる。",
+      "kit": "鉛筆、紙、月が見える場所"
+    },
+    "es": {
+      "name": "Dibujo de la Luna",
+      "description": "Dibuja la Luna en distintas noches y pon fecha a los bocetos para ver cómo cambia.",
+      "step": "Busca la Luna después de la puesta de sol. Dibuja el borde iluminado y la línea entre luz y sombra. Anota la fecha y compara el dibujo con el de unas noches después.",
+      "kit": "Lápiz, papel y un lugar desde el que se vea la Luna"
+    },
+    "fr": {
+      "name": "Croquis de la Lune",
+      "description": "Dessinez la Lune à différentes dates et observez comment sa partie éclairée change de forme.",
+      "step": "Repérez la Lune après le coucher du soleil. Dessinez le bord éclairé et la limite entre lumière et ombre. Notez la date et comparez votre croquis à celui d’un autre soir.",
+      "kit": "Crayon, papier et un endroit d’où la Lune est visible"
+    },
+    "de": {
+      "name": "Mondskizzen",
+      "description": "Zeichne den Mond an mehreren Abenden und halte seine wechselnde Form mit Datum fest.",
+      "step": "Suche den Mond nach Sonnenuntergang. Zeichne den hellen Rand und die Grenze zwischen Licht und Schatten. Notiere das Datum und vergleiche die Zeichnung einige Abende später mit einer neuen.",
+      "kit": "Bleistift, Papier und freie Sicht auf den Mond"
+    }
+  }
+}

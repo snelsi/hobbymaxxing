@@ -1,0 +1,68 @@
+{
+  "order": 1190,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["musicalEar", "melody"],
+  "categories": ["music"],
+  "fit": "rhythm",
+  "difficulty": "careful",
+  "competition": false,
+  "budget": 0,
+  "usual": 30,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Ear training",
+      "description": "Hear and sing small distances between notes.",
+      "step": "Play two neighbouring piano keys in sequence. Sing them back, then record and compare the pitch.",
+      "kit": "Virtual keyboard, voice recorder"
+    },
+    "ru": {
+      "name": "Музыкальный слух",
+      "description": "Упражнения на распознавание и повторение нот на слух.",
+      "step": "Сыграй две соседние белые клавиши на виртуальном пианино. Напой эти звуки по порядку, запиши себя и сравни с клавишами.",
+      "kit": "Виртуальное пианино, диктофон."
+    },
+    "zh": {
+      "name": "练耳",
+      "description": "听两个连续的音，再试着唱出同样的音程。",
+      "step": "在虚拟钢琴上依次按两个相邻的白键。照着唱一遍录下来，再和琴声比比音高。",
+      "kit": "虚拟钢琴和录音工具。"
+    },
+    "ja": {
+      "name": "耳のトレーニング",
+      "description": "二つの音を続けて聴き、その音程を声でまねします。",
+      "step": "バーチャルピアノで隣り合う白鍵を二つ鳴らします。同じ順番で歌って録音し、鍵盤の音と高さを比べます。",
+      "kit": "バーチャルピアノと録音アプリ。"
+    },
+    "es": {
+      "name": "Entrenamiento del oído",
+      "description": "Escucha dos notas seguidas e intenta cantar el mismo intervalo.",
+      "step": "Toca dos teclas blancas contiguas en un piano virtual. Canta las notas en el mismo orden, grábate y compara la afinación.",
+      "kit": "Teclado virtual, grabadora de voz."
+    },
+    "fr": {
+      "name": "Entraînement de l'oreille",
+      "description": "Écoutez deux notes à la suite et essayez de chanter le même intervalle.",
+      "step": "Jouez deux touches blanches voisines sur un piano virtuel. Chantez les notes dans le même ordre, enregistrez-vous et comparez la hauteur des sons.",
+      "kit": "Clavier virtuel, enregistreur vocal"
+    },
+    "de": {
+      "name": "Gehörbildung",
+      "description": "Hör dir zwei Töne nacheinander an und versuche, denselben Tonabstand nachzusingen.",
+      "step": "Spiele auf einem virtuellen Klavier zwei benachbarte weiße Tasten. Singe die Töne in derselben Reihenfolge, nimm dich dabei auf und vergleiche die Tonhöhen.",
+      "kit": "Virtuelles Klavier und Diktiergerät."
+    }
+  }
+}

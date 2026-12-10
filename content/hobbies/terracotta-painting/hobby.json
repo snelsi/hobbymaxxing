@@ -1,0 +1,68 @@
+{
+  "order": 310,
+  "kind": "oneOff",
+  "formats": ["solo"],
+  "tags": ["painting", "surfaceDecoration"],
+  "categories": ["craft", "art"],
+  "fit": "texture",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 10,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Terracotta painting",
+      "description": "Use the curved side of a clay pot as a small painted canvas.",
+      "step": "Wipe a plain pot, pencil in a band of leaves and paint the band in two colours.",
+      "kit": "Plain pot, acrylic paint, brush, pencil"
+    },
+    "ru": {
+      "name": "Роспись кашпо",
+      "description": "Роспись глиняных горшков краской.",
+      "step": "Очисти и высуши горшок. Наметь карандашом несколько листьев и закрась их двумя цветами. Дай краске высохнуть.",
+      "kit": "Глиняный горшок, акриловые краски, кисть, карандаш."
+    },
+    "zh": {
+      "name": "手绘陶盆",
+      "description": "在素烧花盆弯弯的侧面画一个图案。",
+      "step": "把一个素面的陶土花盆擦干净。用铅笔沿盆身画一圈叶子，再用两种颜色给叶子上色。",
+      "kit": "素面陶土花盆、丙烯颜料、画笔、铅笔"
+    },
+    "ja": {
+      "name": "植木鉢の絵付け",
+      "description": "素焼きの植木鉢の丸みに沿って絵を描きます。",
+      "step": "無地の素焼き鉢を拭きます。鉛筆で鉢をぐるりと囲む葉模様を下描きし、2色の絵の具で塗ります。",
+      "kit": "無地鉢、アクリル絵の具、筆、鉛筆"
+    },
+    "es": {
+      "name": "Pintura de macetas",
+      "description": "Pinta un dibujo sobre la superficie curva de una maceta de barro.",
+      "step": "Limpia una maceta sencilla, dibuja con lápiz una banda de hojas y pinta la banda de dos colores.",
+      "kit": "Maceta sencilla, pintura acrílica, pincel, lápiz."
+    },
+    "fr": {
+      "name": "Peinture sur pots en terre cuite",
+      "description": "Peignez un motif sur la surface arrondie d’un pot en terre cuite.",
+      "step": "Essuyez un pot ordinaire, dessinez au crayon une bande de feuilles et peignez la bande en deux couleurs.",
+      "kit": "Pot uni, peinture acrylique, pinceau, crayon"
+    },
+    "de": {
+      "name": "Tontöpfe bemalen",
+      "description": "Male ein Motiv auf die gewölbte Seite eines Tontopfs.",
+      "step": "Wische einen einfachen Topf ab, male mit dem Bleistift ein Blattband und bemale das Band in zwei Farben.",
+      "kit": "Einfacher Topf, Acrylfarbe, Pinsel, Bleistift"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "order": 1530,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["storytelling", "creativeWriting", "roleplay"],
+  "categories": ["games", "art"],
+  "fit": "puzzle",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Solo journaling games",
+      "description": "Let a die or a prompt guide a story written one scene at a time.",
+      "step": "Choose a free one-page journaling game. Roll once and write the opening scene in five sentences.",
+      "kit": "One-page rules, die, notebook"
+    },
+    "ru": {
+      "name": "Дневниковые игры",
+      "description": "Игры для одного человека, в которых сюжет записывают по подсказкам из правил.",
+      "step": "Выбери короткую дневниковую игру. Посмотри, с чего начинается история. Если правила предлагают бросить кубик, используй результат как подсказку и запиши три предложения о первой сцене.",
+      "kit": "Лист с правилами, игральный кубик, блокнот."
+    },
+    "zh": {
+      "name": "单人日记角色扮演",
+      "description": "掷骰子或抽一道提示，决定故事接下来会发生什么，一幕一幕写下去。",
+      "step": "选择一个免费的单页日记游戏。滚动一次，用五句话写出开场场景。",
+      "kit": "一页规则、骰子、笔记本"
+    },
+    "ja": {
+      "name": "ひとり日記型ゲーム",
+      "description": "さいころやお題を使い、次の場面で何が起こるかを決めながら物語を書きます。",
+      "step": "無料の 1 ページ日記ゲームを選択してください。 1 回ロールして、冒頭のシーンを 5 つの文で書きます。",
+      "kit": "1枚のルール、サイコロ、ノート"
+    },
+    "es": {
+      "name": "Juegos narrativos de diario",
+      "description": "Usa un dado o una consigna para decidir qué ocurre en la siguiente escena de tu historia.",
+      "step": "Busca un juego narrativo gratuito con reglas de una página. Tira el dado una vez y escribe la primera escena en cinco frases.",
+      "kit": "Reglas de una página, un dado y un cuaderno"
+    },
+    "fr": {
+      "name": "Jeux de rôle en journal solo",
+      "description": "Lancez un dé ou tirez une consigne pour décider de la suite de votre histoire, scène après scène.",
+      "step": "Choisissez un jeu de journalisation gratuit d’une page. Lancez une fois et écrivez la scène d’ouverture en cinq phrases.",
+      "kit": "Règles sur une page, dé, carnet"
+    },
+    "de": {
+      "name": "Solo-Tagebuchrollenspiele",
+      "description": "Lass einen Würfel oder eine Schreibanregung entscheiden, was in der nächsten Szene passiert.",
+      "step": "Such dir ein kostenloses Schreibrollenspiel mit Regeln auf einer Seite. Würfle einmal und schreibe die erste Szene in fünf Sätzen.",
+      "kit": "Spielregeln auf einer Seite, Würfel, Notizbuch"
+    }
+  }
+}

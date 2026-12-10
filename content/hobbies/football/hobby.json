@@ -1,0 +1,68 @@
+{
+  "order": 2400,
+  "kind": "hobby",
+  "formats": ["solo", "group"],
+  "tags": ["ballGames", "teamPlay", "footwork"],
+  "categories": ["sports"],
+  "fit": "movement",
+  "difficulty": "easy",
+  "competition": true,
+  "budget": 15,
+  "usual": 45,
+  "ongoing": 0,
+  "energy": "activePace",
+  "places": ["outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Football",
+      "description": "Pass, dribble and find space for teammates in a game of football (soccer).",
+      "step": "Roll a pair of socks through a gap between two shoes. Try stopping it with the sole before your next pass. Take a ball outside to try the same exercise, then join a small-sided game.",
+      "kit": "Socks and two shoes to start. Bring a football, suitable shoes and teammates for a game."
+    },
+    "ru": {
+      "name": "Футбол",
+      "description": "Веди мяч, отдавай передачи и открывайся, чтобы партнёрам было кому пасовать.",
+      "step": "Сверни пару носков в мяч и прокати его между двумя кроссовками. Перед следующим пасом попробуй остановить его подошвой. На улице повтори с футбольным мячом, а затем присоединись к игре небольшими командами.",
+      "kit": "Для начала хватит носков и двух кроссовок. Для игры нужны футбольный мяч, подходящая обувь и другие игроки."
+    },
+    "zh": {
+      "name": "足球",
+      "description": "练习传球和带球，和队友跑出接球空间。",
+      "step": "把一双袜子卷成球，用脚把它从两只鞋之间踢过去。下一次传球前，试着用脚底把它停住。到室外用足球再练一遍，然后参加一场小场比赛。",
+      "kit": "入门用一双袜子和两只鞋。比赛需要足球、合适的球鞋和队友。"
+    },
+    "ja": {
+      "name": "サッカー",
+      "description": "パスやドリブルを練習し、味方からパスを受けられる場所に動きます。",
+      "step": "靴下を丸め、靴二つの間に足で転がします。次のパスの前に足の裏で止めてみましょう。外でサッカーボールを使って同じ練習をしたら、少人数のゲームに参加してみましょう。",
+      "kit": "はじめは靴下と靴二つ。試合にはサッカーボール、場所に合った靴、一緒にプレーする人が必要です。"
+    },
+    "es": {
+      "name": "Fútbol",
+      "description": "Practica pases y regates, y busca espacios para recibir el balón de tus compañeros.",
+      "step": "Enrolla un par de calcetines y pásalo con el pie entre dos zapatillas. Intenta pararlo con la suela antes del siguiente pase. Repite al aire libre con un balón y apúntate a un partido con equipos pequeños.",
+      "kit": "Calcetines y dos zapatillas para empezar. Para el partido, balón, calzado adecuado y otros jugadores."
+    },
+    "fr": {
+      "name": "Football",
+      "description": "Travaillez les passes et le dribble, et démarquez-vous pour recevoir le ballon.",
+      "step": "Roulez une paire de chaussettes en boule et faites-la passer du pied entre deux chaussures. Avant la passe suivante, essayez de l’arrêter avec la semelle. Recommencez dehors avec un ballon, puis rejoignez un match à effectif réduit.",
+      "kit": "Des chaussettes et deux chaussures pour commencer. Pour jouer, un ballon, des chaussures adaptées et d’autres joueurs."
+    },
+    "de": {
+      "name": "Fußball",
+      "description": "Übe Pässe und Dribblings und lauf dich frei, damit dein Team dich anspielen kann.",
+      "step": "Rolle ein Paar Socken zusammen und passe es mit dem Fuß durch zwei Schuhe. Stoppe es vor dem nächsten Pass mit der Sohle. Wiederhole die Übung draußen mit einem Fußball und probiere danach ein Spiel mit kleinen Teams.",
+      "kit": "Zum Einstieg reichen Socken und zwei Schuhe. Für ein Spiel brauchst du einen Fußball, passendes Schuhwerk und Mitspieler."
+    }
+  }
+}

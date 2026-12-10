@@ -1,0 +1,68 @@
+{
+  "order": 2190,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["composition", "framing", "lightImages"],
+  "categories": ["photo", "art"],
+  "fit": "colour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 35,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Still life photography",
+      "description": "Arrange everyday objects and use light and shadows to shape the picture.",
+      "step": "Put a mug and a piece of fruit by a window. Photograph them, then move them to turn the light across the scene from one side. Compare where the shadows fall in the two photos.",
+      "kit": "Phone or camera, a window and two household objects"
+    },
+    "ru": {
+      "name": "Фотосъёмка натюрмортов",
+      "description": "Съёмка обычных предметов с разным светом, фоном и расположением в кадре.",
+      "step": "Поставь кружку и фрукт у окна и сделай снимок. Переставь предметы так, чтобы свет падал сбоку, и сними снова. Сравни, куда направлены тени на двух кадрах.",
+      "kit": "Телефон или камера, окно и два предмета из дома."
+    },
+    "zh": {
+      "name": "静物摄影",
+      "description": "摆放日常物品，借助光线和影子构成画面。",
+      "step": "把杯子和一个水果放在窗边，拍一张。再挪动它们，让光线从侧面照过来，再拍一张。比较两张照片里影子落在哪儿。",
+      "kit": "手机或相机、窗户和两件家中物品"
+    },
+    "ja": {
+      "name": "静物写真",
+      "description": "身近な物を並べ、光と影を使って写真の構図を作る。",
+      "step": "窓辺にマグカップと果物を置いて撮る。置き場所を変えて横から光が当たるようにし、もう一度撮る。影がどちらに伸びるか比べてみよう。",
+      "kit": "スマートフォンかカメラ、窓、身近な物2つ"
+    },
+    "es": {
+      "name": "Fotografía de bodegones",
+      "description": "Compón escenas con objetos cotidianos y juega con la luz y las sombras.",
+      "step": "Pon una taza y una fruta junto a una ventana y haz una foto. Luego muévelas para que la luz entre de lado y haz otra. Compara dónde caen las sombras.",
+      "kit": "Móvil o cámara, una ventana y dos objetos de casa"
+    },
+    "fr": {
+      "name": "Photographie de nature morte",
+      "description": "Disposez des objets du quotidien et composez votre image avec la lumière et les ombres.",
+      "step": "Posez une tasse et un fruit près d’une fenêtre et photographiez-les. Déplacez-les pour que la lumière arrive de côté et reprenez une photo. Comparez la direction des ombres.",
+      "kit": "Téléphone ou appareil photo, fenêtre et deux objets du quotidien"
+    },
+    "de": {
+      "name": "Stillleben fotografieren",
+      "description": "Ordne Alltagsgegenstände an und gestalte das Bild mit Licht und Schatten.",
+      "step": "Stell eine Tasse und ein Stück Obst ans Fenster und fotografiere beides. Verschiebe sie so, dass das Licht von der Seite kommt, und mach noch ein Foto. Vergleiche, wohin die Schatten fallen.",
+      "kit": "Handy oder Kamera, Fenster und zwei Haushaltsgegenstände"
+    }
+  }
+}

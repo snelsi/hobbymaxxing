@@ -1,0 +1,68 @@
+{
+  "order": 2000,
+  "kind": "hobby",
+  "formats": ["group"],
+  "tags": ["poetry", "reading", "performance"],
+  "categories": ["social", "art"],
+  "fit": "people",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 75,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home", "community"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Poetry reading",
+      "description": "Give written lines a voice by exploring pace, emphasis and silence.",
+      "step": "Choose a short poem you may read aloud. Mark three pauses, rehearse and share it with a listener.",
+      "kit": "Poem, listener, quiet space"
+    },
+    "ru": {
+      "name": "Поэтические чтения",
+      "description": "Чтение стихотворений вслух с работой над паузами и интонацией.",
+      "step": "Выбери короткое стихотворение. Отметь места для пауз, запиши чтение и послушай, где торопишься или проглатываешь слова.",
+      "kit": "Текст стихотворения, диктофон или слушатель."
+    },
+    "zh": {
+      "name": "诗歌朗诵",
+      "description": "把诗读出声，试着改变速度、重音和停顿。",
+      "step": "选择一首你可以大声朗读的短诗。标记三个停顿，排练并与听众分享。",
+      "kit": "诗，听者，静谧的空间"
+    },
+    "ja": {
+      "name": "詩の朗読",
+      "description": "詩を声に出し、読む速さや強調する語、間の取り方を変えてみます。",
+      "step": "声に出して読んでもよい短い詩を選んでください。 3 回の一時停止をマークし、リハーサルしてリスナーと共有します。",
+      "kit": "詩、聞き手、静かな空間"
+    },
+    "es": {
+      "name": "Lectura de poesía",
+      "description": "Dale voz a las líneas escritas explorando el ritmo, el énfasis y el silencio.",
+      "step": "Elige un poema breve para leer en voz alta. Marca tres pausas y ensaya la lectura. Cuando te apetezca, léeselo a alguien.",
+      "kit": "Poema, oyente, espacio tranquilo."
+    },
+    "fr": {
+      "name": "Lecture de poésie",
+      "description": "Lisez un poème à voix haute en faisant varier le rythme, les accents et les pauses.",
+      "step": "Choisissez un court poème que vous pourrez lire à haute voix. Marquez trois pauses, répétez et partagez-les avec un auditeur.",
+      "kit": "Poème, auditeur, espace calme"
+    },
+    "de": {
+      "name": "Gedichtlesung",
+      "description": "Lies ein Gedicht laut und probiere aus, wie sich Tempo, Betonung und Pausen auf den Klang auswirken.",
+      "step": "Such ein kurzes Gedicht zum Vorlesen aus. Markiere drei Pausen und übe den Vortrag. Lies es jemandem vor, wenn du so weit bist.",
+      "kit": "Gedicht, Zuhörer, stiller Raum"
+    }
+  }
+}

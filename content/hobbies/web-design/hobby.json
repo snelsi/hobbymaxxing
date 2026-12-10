@@ -1,0 +1,68 @@
+{
+  "order": 1730,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["pageDesign", "digitalLayout"],
+  "categories": ["tech", "art"],
+  "fit": "puzzle",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 90,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Web design",
+      "description": "Arrange type, colour and spacing into a page someone can navigate.",
+      "step": "Make a one-page digital postcard in a local HTML editor. Add a heading, image and caption and view it in a browser.",
+      "kit": "Computer, text editor, own image"
+    },
+    "ru": {
+      "name": "Веб-дизайн",
+      "description": "Создание и оформление веб-страниц.",
+      "step": "Открой онлайн-редактор HTML с предпросмотром. В готовом примере поменяй заголовок и текст под ним. Проверь, как они выглядят на странице.",
+      "kit": "Компьютер, браузер, HTML-редактор с предпросмотром."
+    },
+    "zh": {
+      "name": "网页设计",
+      "description": "调整字体、颜色和留白，让读者一眼就能找到想看的内容。",
+      "step": "在本地 HTML 编辑器中制作一页数字明信片。添加标题、图像和说明文字并在浏览器中查看。",
+      "kit": "计算机、文本编辑器、自己的图像"
+    },
+    "ja": {
+      "name": "ウェブデザイン",
+      "description": "文字の大きさや色、余白を整え、欲しい情報を見つけやすいページを作ります。",
+      "step": "ローカルの HTML エディターで 1 ページのデジタル ポストカードを作成します。見出し、画像、キャプションを追加し、ブラウザで表示します。",
+      "kit": "コンピュータ、テキストエディタ、独自の画像"
+    },
+    "es": {
+      "name": "Diseño web",
+      "description": "Combina tipografía, color y espacios en una página donde sea fácil encontrar lo que buscas.",
+      "step": "Abre un editor de HTML con vista previa y cambia el encabezado y el texto de un ejemplo. Mira cómo se ven los cambios en la página.",
+      "kit": "Computadora, editor de texto, imagen propia."
+    },
+    "fr": {
+      "name": "Conception de sites Web",
+      "description": "Choisissez les polices, les couleurs et les espacements pour qu’on se repère facilement dans la page.",
+      "step": "Créez une carte postale numérique d'une page dans un éditeur HTML local. Ajoutez un titre, une image et une légende et affichez-les dans un navigateur.",
+      "kit": "Ordinateur, éditeur de texte, propre image"
+    },
+    "de": {
+      "name": "Webdesign",
+      "description": "Ordne Schrift, Farben und Abstände so an, dass man sich auf der Seite gut zurechtfindet.",
+      "step": "Erstelle eine einseitige digitale Postkarte in einem lokalen HTML-Editor. Füge eine Überschrift, ein Bild und eine Beschriftung hinzu und zeige sie in einem Browser an.",
+      "kit": "Computer, Texteditor, eigenes Bild"
+    }
+  }
+}

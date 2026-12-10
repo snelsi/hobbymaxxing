@@ -1,0 +1,69 @@
+{
+  "order": 2200,
+  "kind": "hobby",
+  "family": "handmade-books",
+  "formats": ["solo"],
+  "tags": ["paperCraft", "paperFolding", "cutting"],
+  "categories": ["craft", "art"],
+  "fit": "texture",
+  "difficulty": "careful",
+  "competition": false,
+  "budget": 0,
+  "usual": 40,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Pop-up paper craft",
+      "description": "Cut and fold paper so shapes rise when a card or page opens.",
+      "step": "Fold a sheet in half. Make two short parallel cuts from the fold, then push the strip between them inward. Open the sheet and watch the paper step rise.",
+      "kit": "Paper and scissors"
+    },
+    "ru": {
+      "name": "Бумажные поп-ап конструкции",
+      "description": "Создание открыток и страниц, из которых при раскрытии поднимаются объёмные детали.",
+      "step": "Сложи лист пополам и сделай на сгибе два коротких параллельных надреза. Продави полоску между ними внутрь. При раскрытии листа поднимется бумажная ступенька.",
+      "kit": "Бумага и ножницы."
+    },
+    "zh": {
+      "name": "立体纸艺",
+      "description": "通过剪纸和折纸，让卡片或书页打开时弹出立体形状。",
+      "step": "把一张纸对折，从折痕剪出两道短的平行切口。将中间的纸条向里推，再打开纸张，看一个小台阶立起来。",
+      "kit": "纸和剪刀"
+    },
+    "ja": {
+      "name": "ポップアップペーパークラフト",
+      "description": "紙を切って折り、カードやページを開くと形が立ち上がる仕掛けを作る。",
+      "step": "紙を半分に折る。折り目から短い平行な切り込みを2本入れ、その間の帯を内側に押す。紙を開くと段が立ち上がる。",
+      "kit": "紙とはさみ"
+    },
+    "es": {
+      "name": "Figuras de papel desplegables",
+      "description": "Corta y pliega papel para que aparezcan figuras en relieve al abrir una tarjeta o página.",
+      "step": "Dobla una hoja por la mitad. Haz dos cortes cortos y paralelos desde el doblez y empuja hacia dentro la tira entre ambos. Abre la hoja y verás cómo se levanta un escalón de papel.",
+      "kit": "Papel y tijeras"
+    },
+    "fr": {
+      "name": "Papier pop-up",
+      "description": "Découpez et pliez du papier pour faire surgir des formes à l’ouverture d’une carte ou d’une page.",
+      "step": "Pliez une feuille en deux. Faites deux courtes entailles parallèles à partir du pli et poussez la bande entre elles vers l’intérieur. En ouvrant la feuille, vous verrez une marche de papier se dresser.",
+      "kit": "Papier et ciseaux"
+    },
+    "de": {
+      "name": "Pop-up-Papierbasteln",
+      "description": "Schneide und falte Papier so, dass sich beim Öffnen einer Karte oder Buchseite Formen aufrichten.",
+      "step": "Falte ein Blatt in der Mitte. Mach vom Falz aus zwei kurze parallele Schnitte und drück den Streifen dazwischen nach innen. Beim Aufklappen richtet sich eine Papierstufe auf.",
+      "kit": "Papier und Schere"
+    }
+  }
+}

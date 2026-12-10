@@ -1,0 +1,68 @@
+{
+  "order": 1750,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["electronics", "modelAssembly"],
+  "categories": ["tech", "craft"],
+  "fit": "puzzle",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 15,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Mechanical keyboards",
+      "description": "Compare key switches by their travel, sound and tactile response.",
+      "step": "Compare recordings of linear, tactile and clicky switches. Note which sound you prefer. With samples, you can also compare how much force the keys need.",
+      "kit": "A phone or computer with audio for the first try. Switch samples to compare the feel."
+    },
+    "ru": {
+      "name": "Механические клавиатуры",
+      "description": "Знакомство с механическими клавиатурами и подбор переключателей по нажатию и звуку.",
+      "step": "Сравни три записи нажатий: линейных, с ощутимым упором и щёлкающих переключателей. Отметь, какой звук тебе подходит. Если есть образцы, сравни ещё и усилие нажатия.",
+      "kit": "Для первой пробы хватит телефона или компьютера со звуком. Для сравнения на ощупь нужны образцы."
+    },
+    "zh": {
+      "name": "机械键盘",
+      "description": "比较机械键盘轴体的按键行程、声音和手感。",
+      "step": "比较线性轴、段落轴和有声段落轴的按键录音，记下你喜欢哪种声音。如果手头有样轴，再比较按下去需要多大力气。",
+      "kit": "第一次只需要能播放声音的手机或电脑。比较手感需要样轴。"
+    },
+    "ja": {
+      "name": "メカニカルキーボード",
+      "description": "メカニカルキーボードのスイッチを、押し込みの深さや音、指に伝わる感触で比べます。",
+      "step": "リニア、タクタイル、クリッキーの三種類の打鍵音を聴き比べます。好みの音をメモします。サンプルがあれば、押すときに必要な力も比べます。",
+      "kit": "最初は音を再生できるスマートフォンかパソコン。押し心地を比べるにはサンプルが必要です。"
+    },
+    "es": {
+      "name": "Teclados mecánicos",
+      "description": "Compara cómo suenan los interruptores de un teclado mecánico y qué notas al pulsarlos.",
+      "step": "Compara grabaciones de interruptores lineales, táctiles y con clic. Apunta qué sonido prefieres. Si tienes muestras, compara también la fuerza necesaria para pulsarlos.",
+      "kit": "Teléfono u ordenador con sonido para la primera prueba. Muestras para comparar el tacto."
+    },
+    "fr": {
+      "name": "Claviers mécaniques",
+      "description": "Comparez les commutateurs de clavier mécanique par leur course, leur bruit et la sensation sous le doigt.",
+      "step": "Comparez le son de trois types de commutateurs, linéaires, tactiles et à clic. Notez votre préférence. Avec des échantillons, comparez aussi la force nécessaire pour appuyer.",
+      "kit": "Un téléphone ou un ordinateur avec du son pour commencer. Des échantillons pour comparer la sensation."
+    },
+    "de": {
+      "name": "Mechanische Tastaturen",
+      "description": "Vergleiche Tastaturschalter danach, wie weit sie sich drücken lassen, wie sie klingen und wie sie sich anfühlen.",
+      "step": "Vergleiche Aufnahmen von linearen, taktilen und klickenden Schaltern. Notiere, welches Geräusch du magst. Mit Mustern kannst du auch den Kraftaufwand beim Drücken vergleichen.",
+      "kit": "Ein Handy oder Computer mit Ton für den Einstieg. Schaltermuster zum Vergleich des Tastgefühls."
+    }
+  }
+}

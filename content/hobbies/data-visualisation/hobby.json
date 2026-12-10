@@ -1,0 +1,68 @@
+{
+  "order": 1740,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["visualData", "digitalLayout"],
+  "categories": ["tech", "art"],
+  "fit": "puzzle",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 75,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Data visualisation",
+      "description": "Turn a small collection of numbers into a picture you can read at a glance.",
+      "step": "List the lengths of five favourite tracks in a spreadsheet. Make a bar chart with labelled axes.",
+      "kit": "Spreadsheet app, five numbers"
+    },
+    "ru": {
+      "name": "Визуализация данных",
+      "description": "Представление чисел и сравнений с помощью графиков.",
+      "step": "Внеси в таблицу названия и длительность пяти песен. Сделай столбчатую диаграмму и подпиши единицы времени.",
+      "kit": "Табличный редактор, данные о пяти песнях."
+    },
+    "zh": {
+      "name": "数据可视化",
+      "description": "将一小部分数字转化为一目了然的图片。",
+      "step": "在电子表格中列出五个最喜欢的曲目的长度。制作带有标签轴的条形图。",
+      "kit": "电子表格应用程序，五个数字"
+    },
+    "ja": {
+      "name": "データの視覚化",
+      "description": "小さな数字の集合を一目で読める絵に変換します。",
+      "step": "お気に入りの 5 つのトラックの長さをスプレッドシートにリストします。ラベル付きの軸を持つ棒グラフを作成します。",
+      "kit": "表計算アプリ、5 つの数字"
+    },
+    "es": {
+      "name": "Visualización de datos",
+      "description": "Convierte una pequeña colección de números en una imagen que puedas leer de un vistazo.",
+      "step": "Enumere la duración de cinco pistas favoritas en una hoja de cálculo. Haz un gráfico de barras con ejes etiquetados.",
+      "kit": "Aplicación de hoja de cálculo, cinco números."
+    },
+    "fr": {
+      "name": "Visualisation des données",
+      "description": "Transformez une petite collection de chiffres en une image que vous pouvez lire d’un seul coup d’œil.",
+      "step": "Répertoriez les durées de cinq morceaux préférés dans une feuille de calcul. Créez un graphique à barres avec des axes étiquetés.",
+      "kit": "Application de feuille de calcul, cinq chiffres"
+    },
+    "de": {
+      "name": "Datenvisualisierung",
+      "description": "Mach aus ein paar Zahlen ein Diagramm, das du auf einen Blick verstehst.",
+      "step": "Liste die Längen von fünf Lieblingstiteln in einer Tabelle auf. Erstelle ein Balkendiagramm mit beschrifteten Achsen.",
+      "kit": "Tabellenkalkulations-App, fünf Zahlen"
+    }
+  }
+}

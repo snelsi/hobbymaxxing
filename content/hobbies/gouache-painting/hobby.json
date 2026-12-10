@@ -1,0 +1,75 @@
+{
+  "order": 480,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["painting", "brushwork", "colourLayering"],
+  "categories": ["art"],
+  "fit": "colour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 14,
+  "usual": 75,
+  "ongoing": 3,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Gouache and heavyweight paper",
+      "name": "Gouache painting",
+      "description": "Layer opaque blocks of colour to make bold flat shapes.",
+      "step": "Paint a lemon using only three shapes for the fruit, shadow and background.",
+      "kit": "Gouache, brush, water, heavy paper"
+    },
+    "ru": {
+      "sessionCostNote": "Гуашь и плотная бумага",
+      "name": "Гуашь",
+      "description": "Живопись гуашью, плотной краской на водной основе.",
+      "step": "Положи лимон на стол. Нарисуй фон, жёлтый силуэт и тень, давая каждому пятну немного подсохнуть.",
+      "kit": "Гуашь, кисть, вода, плотная бумага, лимон."
+    },
+    "zh": {
+      "sessionCostNote": "水粉颜料和厚纸",
+      "name": "水粉画",
+      "description": "将不透明色块分层，形成大胆的平面形状。",
+      "step": "仅使用水果、阴影和背景的三种形状来绘制柠檬。",
+      "kit": "水粉、画笔、水、重纸"
+    },
+    "ja": {
+      "sessionCostNote": "ガッシュ絵の具と厚紙",
+      "name": "ガッシュ画",
+      "description": "不透明な色のブロックを重ねて、大胆な平面形状を作成します。",
+      "step": "果物、影、背景の 3 つの図形だけを使用してレモンをペイントします。",
+      "kit": "ガッシュ、筆、水、厚紙"
+    },
+    "es": {
+      "sessionCostNote": "Gouache y papel grueso",
+      "name": "Pintura con gouache",
+      "description": "Superpón colores opacos para pintar formas de bordes definidos.",
+      "step": "Pinta un limón usando solo tres formas para la fruta, la sombra y el fondo.",
+      "kit": "Gouache, pincel, agua, papel grueso."
+    },
+    "fr": {
+      "sessionCostNote": "Gouache et papier épais",
+      "name": "Peinture à la gouache",
+      "description": "Superposez des blocs de couleur opaques pour créer des formes plates audacieuses.",
+      "step": "Peignez un citron en utilisant seulement trois formes pour le fruit, l'ombre et l'arrière-plan.",
+      "kit": "Gouache, pinceau, eau, papier épais"
+    },
+    "de": {
+      "sessionCostNote": "Gouache und festes Papier",
+      "name": "Gouachemalerei",
+      "description": "Überlagere undurchsichtige Farbblöcke, um kräftige, flache Formen zu schaffen.",
+      "step": "Male eine Zitrone mit nur drei Formen für Frucht, Schatten und Hintergrund.",
+      "kit": "Gouache, Pinsel, Wasser, schweres Papier"
+    }
+  }
+}

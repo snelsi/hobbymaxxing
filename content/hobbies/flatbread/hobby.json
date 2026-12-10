@@ -1,0 +1,68 @@
+{
+  "order": 1290,
+  "kind": "oneOff",
+  "formats": ["solo"],
+  "tags": ["breadDough", "doughShaping"],
+  "categories": ["food"],
+  "fit": "flavour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 4,
+  "usual": 45,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Flatbread",
+      "description": "Roll small pieces of dough and watch them puff on a hot pan.",
+      "step": "Mix a simple flour, salt and water dough. Rest briefly, divide into four, roll thin and cook both sides.",
+      "kit": "Flour, salt, water, bowl, pan"
+    },
+    "ru": {
+      "name": "Лепёшки на сковороде",
+      "description": "Приготовление лепёшек на сковороде из муки, воды и соли.",
+      "step": "Возьми простой рецепт и замеси маленькую порцию. После отдыха теста тонко раскатай первую лепёшку и подрумянь с обеих сторон.",
+      "kit": "Мука, соль, вода, миска, скалка, сковорода."
+    },
+    "zh": {
+      "name": "大饼",
+      "description": "将小块面团擀成小块，然后观察它们在热锅上膨胀。",
+      "step": "将简单的面粉、盐和水混合成面团。稍事休息，分成四份，擀薄，两面煎。",
+      "kit": "面粉、盐、水、碗、锅"
+    },
+    "ja": {
+      "name": "フラットブレッド",
+      "description": "小さな生地を丸めて、熱いフライパンの上で膨らむ様子を観察します。",
+      "step": "シンプルな小麦粉、塩、水の生地を混ぜます。少し休ませて4等分にし、薄く巻いて両面焼きます。",
+      "kit": "小麦粉、塩、水、ボウル、鍋"
+    },
+    "es": {
+      "name": "Pan plano",
+      "description": "Estira porciones pequeñas de masa y observa cómo se hinchan en una sartén caliente.",
+      "step": "Mezclar una masa sencilla de harina, sal y agua. Reposar brevemente, dividir en cuatro, enrollar y cocinar por ambos lados.",
+      "kit": "Harina, sal, agua, cuenco, sartén."
+    },
+    "fr": {
+      "name": "Pain plat",
+      "description": "Roulez des petits morceaux de pâte et regardez-les gonfler sur une poêle chaude.",
+      "step": "Mélangez une simple pâte à base de farine, de sel et d'eau. Reposez brièvement, divisez en quatre, étalez finement et faites cuire des deux côtés.",
+      "kit": "Farine, sel, eau, bol, poêle"
+    },
+    "de": {
+      "name": "Fladenbrot",
+      "description": "Rolle kleine Teigstücke aus und beobachte, wie sie in einer heißen Pfanne aufgehen.",
+      "step": "Mische nach einem Rezept einen Teig aus Mehl, Salz und Wasser. Lass ihn kurz ruhen, teile ihn in vier Stücke und rolle sie dünn aus. Backe die Fladen in der Pfanne von beiden Seiten.",
+      "kit": "Mehl, Salz, Wasser, Schüssel, Pfanne"
+    }
+  }
+}

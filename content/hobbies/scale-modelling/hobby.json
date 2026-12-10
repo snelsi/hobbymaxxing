@@ -1,0 +1,68 @@
+{
+  "order": 50,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["miniatures", "modelAssembly"],
+  "categories": ["craft"],
+  "fit": "texture",
+  "difficulty": "careful",
+  "competition": false,
+  "budget": 25,
+  "usual": 120,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Scale modelling",
+      "description": "Turn a tray of numbered pieces into a small three-dimensional vehicle.",
+      "step": "Choose a snap-fit kit and assemble the chassis following the first diagram. Test the wheel alignment on a flat table.",
+      "kit": "Snap-fit model kit, sprue cutters and a tray. You can work on the same kit over several sessions. Each new model needs another kit."
+    },
+    "ru": {
+      "name": "Сборка моделей",
+      "description": "Сборка уменьшенных моделей машин, зданий и других предметов.",
+      "step": "Выбери модель на защёлках для начинающих. Отдели детали, показанные на первом рисунке инструкции, и соедини их по схеме.",
+      "kit": "Сборная модель на защёлках, кусачки для пластика и лоток. Один набор можно собирать несколько раз понемногу. Для следующей модели понадобится новый набор."
+    },
+    "zh": {
+      "name": "比例模型制作",
+      "description": "将一盘编号的零件变成一辆小型三维车辆。",
+      "step": "选择卡扣套件并按照第一张图组装底盘。在平坦的桌子上测试车轮定位。",
+      "kit": "卡扣拼装模型、模型剪钳和托盘。一套模型可以分几次拼完，做下一个模型时才需要新套件。"
+    },
+    "ja": {
+      "name": "プラモデル作り",
+      "description": "番号が付けられたピースが入ったトレイを小さな立体的な乗り物に変えます。",
+      "step": "スナップフィット キットを選択し、最初の図に従ってシャーシを組み立てます。平らなテーブル上でホイールのアライメントをテストします。",
+      "kit": "接着剤不要の組み立てキット、模型用ニッパー、トレー。一つのキットを何回かに分けて組み立てられます。次の模型には別のキットが必要です。"
+    },
+    "es": {
+      "name": "Maquetismo",
+      "description": "Convierte una bandeja de piezas numeradas en un pequeño vehículo tridimensional.",
+      "step": "Elige un kit de piezas que encajen a presión. Monta el chasis siguiendo el primer dibujo de la guía y comprueba sobre una mesa si las ruedas quedan alineadas.",
+      "kit": "Maqueta de piezas a presión, alicates de corte y bandeja. Puedes dedicar varias sesiones a una maqueta. Para el siguiente modelo necesitarás otro kit."
+    },
+    "fr": {
+      "name": "Maquettisme",
+      "description": "Transformez un plateau de pièces numérotées en un petit véhicule tridimensionnel.",
+      "step": "Choisissez un kit d'encliquetage et assemblez le châssis en suivant le premier schéma. Testez l'alignement des roues sur une table plate.",
+      "kit": "Maquette à emboîter, pince coupante pour détacher les pièces et plateau. Un kit peut durer plusieurs séances. Prévoyez un autre kit pour la maquette suivante."
+    },
+    "de": {
+      "name": "Modellbau",
+      "description": "Verwandle ein Tablett mit nummerierten Teilen in ein kleines dreidimensionales Fahrzeug.",
+      "step": "Such dir einen Steckbausatz aus. Setze die ersten Teile nach der Abbildung in der Anleitung zusammen und prüfe auf einem Tisch, ob das Modell gerade steht.",
+      "kit": "Steckbausatz, Modellbau-Seitenschneider und Ablageschale. Ein Bausatz reicht für mehrere Sitzungen. Für das nächste Modell brauchst du einen neuen Bausatz."
+    }
+  }
+}

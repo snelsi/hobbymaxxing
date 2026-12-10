@@ -1,0 +1,68 @@
+{
+  "order": 780,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["weather", "fieldNotes", "skyWatching"],
+  "categories": ["nature"],
+  "fit": "observe",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 15,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Weather journaling",
+      "description": "Build a local weather record from repeated observations.",
+      "step": "Record the time, sky cover, wind direction and temperature. Repeat from the same spot tomorrow.",
+      "kit": "Notebook, thermometer or weather station reading"
+    },
+    "ru": {
+      "name": "Дневник погоды",
+      "description": "Запись наблюдений за погодой и сравнение их по дням.",
+      "step": "Запиши время, температуру и облачность. На следующий день сделай запись в то же время и сравни показания.",
+      "kit": "Блокнот, термометр или показания местной метеостанции."
+    },
+    "zh": {
+      "name": "天气日记",
+      "description": "通过反复观察建立当地的天气记录。",
+      "step": "记下时间、气温和云遮住了多少天空。第二天在同一时间回到同一个地方，再记一次，对比两天的记录。",
+      "kit": "笔记本，再准备温度计或查看附近气象站的数据。"
+    },
+    "ja": {
+      "name": "天気日記",
+      "description": "繰り返しの観測から地域の気象記録を作成します。",
+      "step": "時刻、気温、雲が空をどれくらい覆っているかを記録します。翌日、同じ時刻に同じ場所で観察し、記録を見比べます。",
+      "kit": "ノートと、温度計か近くの気象観測所のデータ。"
+    },
+    "es": {
+      "name": "Diario del tiempo",
+      "description": "Anota el tiempo que hace en tu zona y compara lo que observas en días distintos.",
+      "step": "Anota la hora, la temperatura y cuánto cielo cubren las nubes. Vuelve al mismo sitio a la misma hora al día siguiente y compara las dos observaciones.",
+      "kit": "Un cuaderno y un termómetro o los datos de una estación cercana."
+    },
+    "fr": {
+      "name": "Journal météo",
+      "description": "Construisez un enregistrement météorologique local à partir d’observations répétées.",
+      "step": "Notez l’heure, la température et la part du ciel couverte de nuages. Revenez au même endroit à la même heure le lendemain et comparez vos notes.",
+      "kit": "Un carnet et un thermomètre, ou le relevé d’une station météo locale."
+    },
+    "de": {
+      "name": "Wettertagebuch",
+      "description": "Erstelle aus wiederholten Beobachtungen eine lokale Wetteraufzeichnung.",
+      "step": "Notiere Uhrzeit, Temperatur und Bewölkung. Beobachte das Wetter morgen zur gleichen Zeit am selben Ort und vergleiche deine Notizen.",
+      "kit": "Notizbuch, Thermometer oder Messwert einer Wetterstation"
+    }
+  }
+}

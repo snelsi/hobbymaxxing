@@ -1,0 +1,86 @@
+@reference "../../../../styles.css";
+
+.group {
+  @apply relative flex min-w-0 flex-wrap justify-center select-none;
+}
+
+.choice {
+  @apply sr-only;
+}
+
+.slide {
+  @apply relative hidden order-first basis-full;
+}
+
+.slide::after {
+  content: "";
+  @apply pointer-events-none absolute inset-x-0 bottom-0 h-16 max-h-1/3 bg-linear-to-t from-black/40 to-transparent;
+}
+
+.slide:has(video)::after {
+  @apply bottom-14;
+}
+
+.choice:checked + .slide {
+  @apply block;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .choice:checked + .slide :is(img, video) {
+    animation: reveal var(--default-transition-duration) var(--ease-out);
+  }
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0.45;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.edge {
+  @apply absolute inset-y-0 flex w-1/5 min-w-11 cursor-pointer items-center p-3;
+}
+
+.edge[data-direction="previous"] {
+  @apply left-0 justify-start;
+}
+
+.edge[data-direction="next"] {
+  @apply right-0 justify-end;
+}
+
+.slide:has(video) .edge {
+  @apply bottom-14;
+}
+
+.edge svg {
+  @apply pointer-events-none size-7 rounded-full bg-shade/65 p-1 text-white transition-colors;
+}
+
+.edge:hover svg {
+  @apply bg-shade/90;
+}
+
+.dot {
+  @apply relative -mt-8 grid size-8 cursor-pointer place-items-center rounded-full;
+}
+
+.group:has(.choice:checked + .slide video) .dot {
+  @apply -translate-y-14;
+}
+
+.dot::before {
+  content: "";
+  @apply h-2 w-2 rounded-full bg-white/50 motion-safe:transition-[width,background-color];
+}
+
+.choice:checked + .slide + .dot::before {
+  @apply w-4 bg-white;
+}
+
+.choice:focus-visible + .slide + .dot {
+  @apply outline-2 -outline-offset-2 outline-white;
+}

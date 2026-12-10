@@ -1,0 +1,83 @@
+@reference "../styles.css";
+
+.topics ul {
+  @apply mb-8 flex flex-wrap gap-2;
+}
+
+.topics a {
+  @apply inline-flex min-h-10 items-center rounded-full border border-line px-3 py-1 font-medium text-forest hover:bg-soft;
+}
+
+.layout {
+  @apply grid items-start gap-8;
+}
+
+.layout :is(section, aside) {
+  @apply min-w-0 scroll-mt-5;
+}
+
+.accordion {
+  @apply mt-3 overflow-hidden rounded-xl border border-line bg-white;
+}
+
+.accordion details + details {
+  @apply border-t border-line;
+}
+
+.accordion summary {
+  @apply flex min-h-12 cursor-pointer list-none items-center justify-between gap-3 px-4 py-3 font-semibold;
+}
+
+.accordion summary::-webkit-details-marker {
+  display: none;
+}
+
+.accordion summary:hover {
+  @apply bg-soft;
+}
+
+.accordion summary:focus-visible {
+  @apply outline-3 -outline-offset-3 outline-focus;
+}
+
+.accordion summary svg {
+  @apply text-forest motion-safe:transition-transform;
+}
+
+.accordion details[open] summary svg {
+  @apply rotate-180;
+}
+
+.answer {
+  @apply px-4 pb-4 text-muted;
+}
+
+.answer ul {
+  @apply mt-2 flex flex-wrap gap-x-4 gap-y-1 text-caption;
+}
+
+.answer a {
+  @apply text-forest underline underline-offset-3 hover:text-forest-hover;
+}
+
+.tips {
+  @apply rounded-xl border border-line bg-soft p-5;
+}
+
+.tips ul {
+  @apply mt-4 grid gap-4;
+}
+
+.tips h3 {
+  @apply font-semibold;
+}
+
+.tips p {
+  @apply mt-1 text-muted;
+}
+
+@media (width >= theme(--breakpoint-md)) {
+  .layout {
+    grid-template-columns: minmax(0, 1fr) minmax(--spacing(60), 30%);
+  }
+}

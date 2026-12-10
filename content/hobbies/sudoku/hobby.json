@@ -1,0 +1,68 @@
+{
+  "order": 1440,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["deduction", "grids"],
+  "categories": ["games"],
+  "fit": "puzzle",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 40,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Sudoku",
+      "description": "Fill a number grid by eliminating possibilities in rows, columns and boxes.",
+      "step": "Choose an easy grid. Mark the missing digits in one nearly complete box and fill the forced cells.",
+      "kit": "Sudoku grid, pencil, eraser"
+    },
+    "ru": {
+      "name": "Судоку",
+      "description": "Числовая головоломка. Цифры не должны повторяться в строках, столбцах и блоках.",
+      "step": "Выбери простой судоку и найди почти заполненный блок. Возьми одну недостающую цифру. Вычеркни клетки в тех строках и столбцах, где она уже стоит. Впиши цифру, если в блоке осталась одна подходящая клетка.",
+      "kit": "Сетка судоку, карандаш, ластик."
+    },
+    "zh": {
+      "name": "数独",
+      "description": "排除每行、每列和每个宫格里已经出现的数字，把剩下能用的数字填进格子。",
+      "step": "找一道简单的数独，选一个快填满的宫格，再挑一个缺少的数字。划掉所在行或列已经有这个数字的格子。如果这个宫格只剩一个位置，就把数字填进去。",
+      "kit": "数独网格、铅笔、橡皮"
+    },
+    "ja": {
+      "name": "数独",
+      "description": "行、列、ブロックにすでにある数字を除き、残った候補からマスを埋めていきます。",
+      "step": "やさしい数独で、ほぼ埋まったブロックを一つ探します。足りない数字を一つ選び、その数字がすでにある行や列のマスを除きます。ブロックに入れられるマスが一つだけ残ったら、そこに数字を書きます。",
+      "kit": "数独グリッド、鉛筆、消しゴム"
+    },
+    "es": {
+      "name": "Sudokus",
+      "description": "Rellena la cuadrícula descartando números que ya aparecen en cada fila, columna o bloque.",
+      "step": "Elige un sudoku fácil y busca un bloque casi completo. Escoge un número que falte. Descarta las casillas de las filas y columnas donde ya aparezca ese número. Si queda una sola casilla posible en el bloque, escríbelo ahí.",
+      "kit": "Cuadrícula de Sudoku, lápiz, borrador."
+    },
+    "fr": {
+      "name": "Sudoku",
+      "description": "Remplissez la grille en écartant les chiffres déjà présents dans chaque ligne, colonne ou bloc.",
+      "step": "Choisissez un sudoku facile et repérez un bloc presque rempli. Prenez un chiffre manquant. Écartez les cases des lignes et colonnes où ce chiffre figure déjà. S’il ne reste qu’une case possible dans le bloc, inscrivez-y le chiffre.",
+      "kit": "Grille de Sudoku, crayon, gomme"
+    },
+    "de": {
+      "name": "Sudoku",
+      "description": "Fülle das Raster, indem du unmögliche Zahlen in Zeilen, Spalten und Blöcken ausschließt.",
+      "step": "Wähle ein leichtes Sudoku und suche einen fast ausgefüllten Block. Nimm eine fehlende Zahl. Schließe die Felder in Zeilen und Spalten aus, in denen diese Zahl schon steht. Ist im Block nur ein Feld übrig, trage die Zahl dort ein.",
+      "kit": "Sudoku-Raster, Bleistift, Radiergummi"
+    }
+  }
+}

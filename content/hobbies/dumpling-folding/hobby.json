@@ -1,0 +1,75 @@
+{
+  "order": 1240,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["doughShaping", "fillings", "sharedCooking"],
+  "categories": ["food"],
+  "fit": "flavour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 8,
+  "usual": 90,
+  "ongoing": 4,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Dough and filling",
+      "name": "Dumpling folding",
+      "description": "Pinch a wrapper closed around a spoonful of filling and see how a pleat changes its shape. With a friend, one person can portion out the filling while the other folds.",
+      "step": "Put a spoon of cooled cooked vegetable filling in each of six wrappers. Fold, seal and cook them according to the packet.",
+      "kit": "Dumpling wrappers, cooked vegetable filling, water, pot"
+    },
+    "ru": {
+      "sessionCostNote": "Тесто и начинка",
+      "name": "Лепка пельменей",
+      "description": "Лепка пельменей из кружков теста с начинкой.",
+      "step": "Положи немного готовой овощной начинки в центр кружка теста. Сложи его пополам, плотно защипни края и свари по инструкции к тесту.",
+      "kit": "Кружки теста, готовая овощная начинка, вода, кастрюля."
+    },
+    "zh": {
+      "sessionCostNote": "面皮和馅料",
+      "name": "包饺子",
+      "description": "把一勺馅放上面皮，试试不同的捏褶方式。两个人一起包时，可以一个分馅，一个收口。",
+      "step": "在六张饺子皮中央各放一小勺放凉的熟蔬菜馅。将面皮对折，捏紧边缘，再按饺子皮包装上的说明煮熟。",
+      "kit": "饺子皮、熟菜馅、水、锅"
+    },
+    "ja": {
+      "sessionCostNote": "皮と具材",
+      "name": "餃子包み",
+      "description": "皮にひとさじの具を入れ、ひだの寄せ方で形が変わるのを試します。二人なら、一人が具を分け、もう一人が包むやり方もあります。",
+      "step": "餃子の皮を6枚並べ、中央に加熱して冷ました野菜の餡をひとさじずつのせます。半分に折って縁をつまみ、皮の袋に書かれた方法で火を通します。",
+      "kit": "餃子の皮、野菜の餡、水、鍋"
+    },
+    "es": {
+      "sessionCostNote": "Masa y relleno",
+      "name": "Plegado de empanadillas",
+      "description": "Cierra la masa alrededor de una cucharada de relleno y prueba distintos pliegues. En pareja, una persona puede repartir el relleno mientras la otra cierra las piezas.",
+      "step": "Pon una cucharada de relleno de verduras cocidas y frías en cada una de seis obleas. Dóblalas, sella los bordes y cocínalas como indique el paquete.",
+      "kit": "Obleas para empanadillas, relleno de verduras cocidas, agua y una olla"
+    },
+    "fr": {
+      "sessionCostNote": "Pâte et farce",
+      "name": "Pliage de raviolis",
+      "description": "Refermez la pâte sur une cuillerée de farce et essayez plusieurs plis. À deux, l’un peut répartir la farce pendant que l’autre façonne les raviolis.",
+      "step": "Déposez une cuillerée de farce aux légumes cuits et refroidis au centre de chacun des six disques de pâte. Repliez la pâte, pincez les bords et faites cuire les raviolis selon les indications du paquet.",
+      "kit": "Disques de pâte à raviolis, farce aux légumes cuits, eau, casserole"
+    },
+    "de": {
+      "sessionCostNote": "Teig und Füllung",
+      "name": "Teigtaschen falten",
+      "description": "Drücke den Teig um einen Löffel Füllung zusammen und probiere verschiedene Falten aus. Zu zweit kann eine Person die Füllung verteilen, während die andere die Taschen schließt.",
+      "step": "Gib auf sechs Teigblätter jeweils einen Löffel gegarte, abgekühlte Gemüsefüllung. Klappe sie zusammen, drücke die Ränder fest und gare die Teigtaschen nach Packungsangabe.",
+      "kit": "Teigblätter für Teigtaschen, gegarte Gemüsefüllung, Wasser, Topf"
+    }
+  }
+}

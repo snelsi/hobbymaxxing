@@ -1,0 +1,68 @@
+{
+  "order": 1380,
+  "kind": "oneOff",
+  "formats": ["solo"],
+  "tags": ["sweets", "flavourPairing"],
+  "categories": ["food"],
+  "fit": "flavour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 8,
+  "usual": 45,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Ice cream mixing",
+      "description": "Fold a flavour into a rich base and watch the texture change as it freezes.",
+      "step": "Make a small no-churn base with whipped cream and condensed milk. Swirl in berry puree and freeze until firm.",
+      "kit": "Cream, condensed milk, berry puree, lidded container, freezer"
+    },
+    "ru": {
+      "name": "Домашнее мороженое",
+      "description": "Приготовление мороженого дома, в том числе без мороженицы.",
+      "step": "Смешай взбитые сливки со сгущённым молоком по рецепту без мороженицы. Добавь ягодное пюре и поставь в морозилку на время, указанное в рецепте.",
+      "kit": "Сливки, сгущённое молоко, ягодное пюре, контейнер с крышкой, морозилка."
+    },
+    "zh": {
+      "name": "自制冰淇淋",
+      "description": "给冰淇淋底料加一种喜欢的味道，看看冷冻后口感会怎么变。",
+      "step": "用生奶油和炼乳制作一个小的免搅拌底料。加入浆果泥并冷冻直至变硬。",
+      "kit": "奶油、炼乳、浆果泥、带盖容器、冰箱"
+    },
+    "ja": {
+      "name": "手作りアイス",
+      "description": "アイスの生地に好きな味を加え、冷やし固めると食感がどう変わるか見てみます。",
+      "step": "ホイップクリームとコンデンスミルクを使って小さなかき混ぜないベースを作ります。ベリーピューレを加えて混ぜ、固まるまで凍らせます。",
+      "kit": "クリーム、コンデンスミルク、ベリーピューレ、蓋付き容器、冷凍庫"
+    },
+    "es": {
+      "name": "Helado casero",
+      "description": "Añade el ingrediente que dará sabor al helado y observa cómo cambia la textura al congelarse.",
+      "step": "Sigue una receta de helado sin heladera. Mezcla nata montada y leche condensada, añade un poco de puré de frutos rojos y congela la mezcla el tiempo que indique la receta.",
+      "kit": "Nata, leche condensada, puré de frutos rojos, recipiente con tapa, congelador"
+    },
+    "fr": {
+      "name": "Glace maison",
+      "description": "Parfumez la préparation et observez comment sa texture change en congelant.",
+      "step": "Préparez une petite base sans baratte avec de la crème fouettée et du lait concentré. Incorporer la purée de baies et congeler jusqu'à consistance ferme.",
+      "kit": "Crème, lait concentré, purée de baies, récipient à couvercle, congélateur"
+    },
+    "de": {
+      "name": "Eis selber machen",
+      "description": "Mische eine Geschmackszutat unter die Eismasse und beobachte, wie sich die Konsistenz beim Gefrieren verändert.",
+      "step": "Mische geschlagene Sahne und Kondensmilch nach einem Rezept für Eis ohne Eismaschine. Ziehe etwas Beerenpüree durch die Masse und lass sie nach Rezept gefrieren.",
+      "kit": "Sahne, Kondensmilch, Beerenpüree, Behälter mit Deckel, Gefrierschrank"
+    }
+  }
+}

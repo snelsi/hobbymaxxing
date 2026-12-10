@@ -1,0 +1,110 @@
+{
+  "order": 800,
+  "kind": "hobby",
+  "family": "shore-finds",
+  "formats": ["solo"],
+  "tags": ["shore", "specimens", "collecting"],
+  "categories": ["nature", "collect"],
+  "fit": "observe",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["outdoors", "home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    },
+    {
+      "id": "sea-glass-sorting",
+      "type": "image",
+      "file": "sea-glass-sorting.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Beachcombing",
+      "description": "Read the shoreline through rounded glass, shells and weathered stones.",
+      "step": "Walk a permitted stretch and photograph five contrasting finds where they lie. Arrange the photos into a colour series. At home, try sea glass sorting with pieces you already have. Group them by colour and compare how light shines through each group.",
+      "kit": "Camera, shoes, tide information. Alternatively, sea glass you already have and a tray.",
+      "media": {
+        "sea-glass-sorting": {
+          "alt": "Pieces of sea glass sorted by colour in a wooden tray."
+        }
+      }
+    },
+    "ru": {
+      "name": "Поиск находок на берегу",
+      "description": "Поиск раковин, камней и других находок на берегу.",
+      "step": "Выбери доступный участок берега. Если там бывают приливы, проверь их время. Сфотографируй три разные находки там, где они лежат. Дома попробуй разобрать коллекцию морского стекла. Разложи кусочки по цветам и посмотри, как они пропускают свет.",
+      "kit": "Камера, удобная обувь, сведения о приливах. Для дома подойдут уже собранное морское стекло и поднос.",
+      "media": {
+        "sea-glass-sorting": {
+          "alt": "Кусочки морского стекла разложены по цветам в деревянном лотке."
+        }
+      }
+    },
+    "zh": {
+      "name": "海滩拾趣",
+      "description": "沿海边走一走，找找贝壳、圆石子和被海浪磨圆的玻璃碎片。",
+      "step": "选一段可以进入的海岸。有潮汐的话，先查涨落潮时间。找三样不同的东西，在原地拍下来。在家可以用已有的碎片做海玻璃分类。按颜色分组，对比每组透光的样子。",
+      "kit": "相机、鞋子、潮汐资讯。在家可以用已有的海玻璃和托盘。",
+      "media": {
+        "sea-glass-sorting": {
+          "alt": "海玻璃按颜色分放在木托盘里。"
+        }
+      }
+    },
+    "ja": {
+      "name": "ビーチコーミング",
+      "description": "浜辺を歩きながら、貝殻や丸い石、波に磨かれたガラス片を探します。",
+      "step": "立ち入れる海岸を選び、潮の満ち引きがある場所では時刻を確認します。見つけたものを3つ、その場で撮影しましょう。家では、手持ちのシーグラスの選別を試せます。色で分け、光にかざして透け方を見比べます。",
+      "kit": "カメラ、シューズ、潮汐情報。家で試すなら、手持ちのシーグラスとトレー。",
+      "media": {
+        "sea-glass-sorting": {
+          "alt": "木のトレーの中で色別に分けられたシーグラス。"
+        }
+      }
+    },
+    "es": {
+      "name": "Búsqueda de tesoros en la playa",
+      "description": "Pasea por la orilla y fíjate en las conchas, los cantos rodados y los trozos de vidrio pulidos por el mar.",
+      "step": "Elige un tramo de costa al que se pueda acceder. Si hay mareas, consulta los horarios. Fotografía tres hallazgos distintos donde los encuentres. En casa, prueba la clasificación de vidrio marino con piezas que ya tengas. Agrúpalas por color y mira cómo pasa la luz por cada grupo.",
+      "kit": "Cámara, zapatos, información de mareas. Para probar en casa, usa vidrio marino que ya tengas y una bandeja.",
+      "media": {
+        "sea-glass-sorting": {
+          "alt": "Trozos de vidrio marino ordenados por color en una bandeja de madera."
+        }
+      }
+    },
+    "fr": {
+      "name": "Collecte de trésors sur la plage",
+      "description": "Longez le rivage et repérez des coquillages, des galets ou des morceaux de verre polis par la mer.",
+      "step": "Choisissez une portion de côte accessible. S’il y a des marées, vérifiez les horaires. Photographiez trois trouvailles différentes à l’endroit où vous les voyez. Chez vous, essayez le tri du verre de mer avec des morceaux que vous avez déjà. Classez-les par couleur et regardez comment la lumière les traverse.",
+      "kit": "Appareil photo, chaussures, informations sur les marées. Pour essayer chez vous, prenez du verre de mer que vous avez déjà et un plateau.",
+      "media": {
+        "sea-glass-sorting": {
+          "alt": "Des morceaux de verre de mer triés par couleur dans un plateau en bois."
+        }
+      }
+    },
+    "de": {
+      "name": "Strandfunde erkunden",
+      "description": "Geh am Ufer entlang und halte Ausschau nach Muscheln, Kieseln und rund geschliffenem Glas.",
+      "step": "Suche dir ein zugängliches Stück Ufer. Prüfe gegebenenfalls die Gezeiten. Fotografiere drei unterschiedliche Funde so, wie sie daliegen. Zu Hause kannst du vorhandenes Strandglas sortieren. Ordne die Stücke nach Farbe und vergleiche, wie das Licht hindurchscheint.",
+      "kit": "Kamera, feste Schuhe, Gezeitenkalender. Für zu Hause genügen vorhandenes Strandglas und ein Tablett.",
+      "media": {
+        "sea-glass-sorting": {
+          "alt": "Nach Farben sortiertes Strandglas in einem Holztablett."
+        }
+      }
+    }
+  }
+}

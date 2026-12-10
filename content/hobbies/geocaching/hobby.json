@@ -1,0 +1,68 @@
+{
+  "order": 710,
+  "kind": "hobby",
+  "formats": ["solo", "group"],
+  "tags": ["trailRoutes", "maps"],
+  "categories": ["nature", "move"],
+  "fit": "observe",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 90,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Geocaching",
+      "description": "Follow coordinates and clues to find a hidden community cache.",
+      "step": "Pick a beginner cache on a public path. Read its clue, find the container, sign the log and replace it exactly.",
+      "kit": "GPS phone, geocaching map, pen"
+    },
+    "ru": {
+      "name": "Геокэшинг",
+      "description": "Поиск тайников по координатам и подсказкам.",
+      "step": "Выбери на общедоступном маршруте тайник с отметкой для начинающих. Возьми карту или открой её на телефоне. Если найдёшь контейнер, отметься в журнале и положи его на прежнее место.",
+      "kit": "Телефон с GPS, карта тайников, ручка."
+    },
+    "zh": {
+      "name": "地理寻宝",
+      "description": "跟着坐标和线索，寻找别人藏好的小容器。",
+      "step": "选一个公共步道旁适合新手的藏宝点，先读提示。找到容器后，在签到本上留名，再把容器放回原处。",
+      "kit": "能定位的手机、地理寻宝地图和笔。"
+    },
+    "ja": {
+      "name": "ジオキャッシング",
+      "description": "座標とヒントを頼りに、誰かが隠した小さな容器を探します。",
+      "step": "誰でも通れる道のそばにある初心者向けのキャッシュを選び、ヒントを読みます。容器を見つけたら記録帳に名前を書き、元の場所に戻します。",
+      "kit": "GPSが使えるスマホ、ジオキャッシングの地図、ペン。"
+    },
+    "es": {
+      "name": "Geocaching",
+      "description": "Sigue coordenadas y pistas para encontrar un caché comunitario oculto.",
+      "step": "Elige un escondite para principiantes en una ruta pública. Lee la pista y, si encuentras el recipiente, firma el registro y deja el recipiente donde estaba.",
+      "kit": "Teléfono GPS, mapa de geocaching, bolígrafo."
+    },
+    "fr": {
+      "name": "Géocaching",
+      "description": "Suivez des coordonnées et des indices pour trouver une cache laissée par un autre joueur.",
+      "step": "Choisissez une cache pour débutants sur un chemin ouvert au public. Lisez l’indice. Si vous trouvez le contenant, signez le carnet et remettez le tout à sa place.",
+      "kit": "Téléphone GPS, carte de géocaching, stylo"
+    },
+    "de": {
+      "name": "Geocaching",
+      "description": "Folge Koordinaten und Hinweisen, um einen versteckten Community-Cache zu finden.",
+      "step": "Wähle einen Einsteiger-Cache an einem öffentlichen Weg und lies den Hinweis. Wenn du den Behälter findest, trag dich ins Logbuch ein und lege ihn an dieselbe Stelle zurück.",
+      "kit": "GPS-fähiges Handy, Geocaching-Karte, Stift"
+    }
+  }
+}

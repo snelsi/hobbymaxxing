@@ -1,0 +1,68 @@
+{
+  "order": 1550,
+  "kind": "hobby",
+  "formats": ["solo", "group"],
+  "tags": ["strategy", "boardTactics", "grids"],
+  "categories": ["games"],
+  "fit": "puzzle",
+  "difficulty": "easy",
+  "competition": true,
+  "budget": 0,
+  "usual": 75,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home", "community"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Go",
+      "description": "Place black and white stones to surround space and capture groups.",
+      "step": "Start on a nine-by-nine board and play a first-capture game before counting territory.",
+      "kit": "A Go set or an app with a 9×9 board and a computer opponent."
+    },
+    "ru": {
+      "name": "Го",
+      "description": "Настольная игра, где игроки по очереди ставят камни и стараются окружить больше территории.",
+      "step": "Открой обучающую партию на поле 9 × 9. Попробуй окружить первый камень соперника, закрыв соседние свободные точки.",
+      "kit": "Набор го или приложение с доской 9 × 9 и компьютерным соперником."
+    },
+    "zh": {
+      "name": "围棋",
+      "description": "放置黑色和白色的石头来包围空间并捕获群体。",
+      "step": "打开一局九路棋盘的练习。试着占住对手一颗棋子上下左右的空点，先提掉这颗棋子。",
+      "kit": "围棋套装，或支持九路棋盘和电脑对弈的应用。"
+    },
+    "ja": {
+      "name": "囲碁",
+      "description": "黒と白の石を配置して空間を囲み、グループを捕らえます。",
+      "step": "9路盤の練習対局を開きます。相手の石に隣接する空いている交点をふさぎ、まず一つ取ってみましょう。",
+      "kit": "囲碁セット、または九路盤でコンピューターと対局できるアプリ。"
+    },
+    "es": {
+      "name": "Go",
+      "description": "Coloca piedras blancas y negras para rodear el espacio y capturar grupos.",
+      "step": "Abre una partida de práctica en un tablero de 9 × 9. Intenta capturar una piedra rival ocupando los puntos libres a su alrededor.",
+      "kit": "Un juego de go o una aplicación con tablero de 9 × 9 y rival virtual."
+    },
+    "fr": {
+      "name": "Jeu de go",
+      "description": "Placez des pierres noires et blanches pour entourer l'espace et capturer des groupes.",
+      "step": "Ouvrez une partie d’initiation sur un goban de 9 × 9. Essayez de capturer une pierre adverse en occupant les intersections libres juste à côté.",
+      "kit": "Un jeu de go ou une application avec un plateau de 9 × 9 et un adversaire virtuel."
+    },
+    "de": {
+      "name": "Go spielen",
+      "description": "Platziere schwarze und weiße Steine, um den Raum zu umgeben und Gruppen zu erobern.",
+      "step": "Öffne eine Übungspartie auf einem Brett mit 9 × 9 Linien. Übe zuerst, gegnerische Steine zu fangen, indem du ihre freien Nachbarpunkte besetzt.",
+      "kit": "Ein Go-Set oder eine App mit 9×9-Brett und Computergegner."
+    }
+  }
+}

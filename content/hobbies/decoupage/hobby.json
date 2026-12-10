@@ -1,0 +1,76 @@
+{
+  "order": 180,
+  "kind": "hobby",
+  "family": "collage",
+  "formats": ["solo"],
+  "tags": ["collage", "surfaceDecoration"],
+  "categories": ["craft"],
+  "fit": "texture",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 10,
+  "usual": 60,
+  "ongoing": 2,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Decorative napkins and glue",
+      "name": "Decoupage",
+      "description": "Layer thin printed paper over an everyday object and seal the surface.",
+      "step": "Tear three paper motifs, place them on a box lid and brush on a thin layer of decoupage glue.",
+      "kit": "Paper napkin, box, brush, decoupage glue"
+    },
+    "ru": {
+      "sessionCostNote": "Декоративные салфетки и клей",
+      "name": "Декупаж",
+      "description": "Украшение предметов рисунками, вырезанными из тонкой бумаги.",
+      "step": "Сними с салфетки верхний слой с рисунком. Приложи его к крышке коробки и нанеси клей мягкой кистью от центра к краям. Дай высохнуть.",
+      "kit": "Бумажная салфетка, коробка, мягкая кисть, клей для декупажа."
+    },
+    "zh": {
+      "sessionCostNote": "装饰餐巾纸和胶水",
+      "name": "蝶古巴特拼贴",
+      "description": "把薄薄的花纸贴在日用品上，再涂一层保护它的表面。",
+      "step": "撕下三个纸图案，将它们放在盒盖上，并刷上一层薄薄的剪纸胶。",
+      "kit": "餐巾纸、盒子、刷子、剪纸胶"
+    },
+    "ja": {
+      "sessionCostNote": "柄付きの紙ナプキンと接着剤",
+      "name": "デコパージュ",
+      "description": "薄い柄紙を身近な物に貼り、仕上げに表面を保護します。",
+      "step": "3 つの紙のモチーフを切り取り、箱の蓋の上に置き、デコパージュ接着剤の薄い層を刷毛で塗ります。",
+      "kit": "紙ナプキン、箱、ブラシ、デコパージュ用接着剤"
+    },
+    "es": {
+      "sessionCostNote": "Servilletas decorativas y pegamento",
+      "name": "Decoupage",
+      "description": "Decora un objeto cotidiano con papel estampado fino y protege la superficie con una capa de acabado.",
+      "step": "Rasgue tres motivos de papel, colóquelos sobre la tapa de una caja y aplique con una brocha una fina capa de pegamento para decoupage.",
+      "kit": "Servilleta de papel, caja, pincel, pegamento para decoupage."
+    },
+    "fr": {
+      "sessionCostNote": "Serviettes décoratives et colle",
+      "name": "Collage de serviettes",
+      "description": "Collez du papier imprimé fin sur un objet du quotidien et protégez la surface avec une couche de finition.",
+      "step": "Déchirez trois motifs en papier, placez-les sur un couvercle de boîte et appliquez une fine couche de colle de découpage.",
+      "kit": "Serviette en papier, boîte, pinceau, colle de découpage"
+    },
+    "de": {
+      "sessionCostNote": "Dekoservietten und Kleber",
+      "name": "Serviettentechnik",
+      "description": "Lege dünnes bedrucktes Papier über einen Alltagsgegenstand und versiegele die Oberfläche.",
+      "step": "Drei Papiermotive zerreißen, auf einen Schachteldeckel legen und eine dünne Schicht Decoupage-Kleber auftragen.",
+      "kit": "Papierserviette, Schachtel, Pinsel, Decoupage-Kleber"
+    }
+  }
+}

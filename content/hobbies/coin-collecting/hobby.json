@@ -1,0 +1,69 @@
+{
+  "order": 1790,
+  "kind": "hobby",
+  "family": "coin-collections",
+  "formats": ["solo"],
+  "tags": ["collecting", "cataloguing", "coins"],
+  "categories": ["collect"],
+  "fit": "observe",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 50,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Coin collecting",
+      "description": "Read everyday coins as small records of places and dates.",
+      "step": "Inspect five coins from your change. Make a catalogue with their year, denomination and a sketch of one reverse.",
+      "kit": "Coins, notebook, magnifier"
+    },
+    "ru": {
+      "name": "Нумизматика",
+      "description": "Сбор монет и изучение их происхождения.",
+      "step": "Выбери три монеты. Запиши год выпуска и номинал каждой. Подпиши страну, если её удалось определить.",
+      "kit": "Три монеты, бумага и карандаш."
+    },
+    "zh": {
+      "name": "钱币收藏",
+      "description": "将日常硬币视为地点和日期的小记录。",
+      "step": "检查找零的五枚硬币。制作一份目录，标明年份、面额和一张背面的草图。",
+      "kit": "硬币、笔记本、放大镜"
+    },
+    "ja": {
+      "name": "コイン収集",
+      "description": "日常のコインを場所や日付の小さな記録として読み取ってください。",
+      "step": "お釣りから5枚のコインを調べます。発行年、額面、裏面のスケッチを記載したカタログを作成します。",
+      "kit": "コイン、ノート、拡大鏡"
+    },
+    "es": {
+      "name": "Coleccionismo de monedas",
+      "description": "Fíjate en lo que cuentan las fechas, los nombres y los dibujos de las monedas que usas a diario.",
+      "step": "Inspecciona cinco monedas de tu cambio. Realizar un catálogo con su año, denominación y boceto de un reverso.",
+      "kit": "Monedas, cuaderno, lupa."
+    },
+    "fr": {
+      "name": "Collection de pièces de monnaie",
+      "description": "Lisez les pièces de monnaie de tous les jours sous forme de petits enregistrements de lieux et de dates.",
+      "step": "Inspectez cinq pièces de votre monnaie. Faites un catalogue avec leur année, leur dénomination et un croquis d'un revers.",
+      "kit": "Pièces de monnaie, carnet, loupe"
+    },
+    "de": {
+      "name": "Münzen sammeln",
+      "description": "Lies Alltagsmünzen als kleine Aufzeichnungen von Orten und Daten.",
+      "step": "Untersuche fünf Münzen aus deinem Wechselgeld. Erstelle einen Katalog mit Jahr, Nennwert und einer Skizze einer Rückseite.",
+      "kit": "Münzen, Notizbuch, Lupe"
+    }
+  }
+}

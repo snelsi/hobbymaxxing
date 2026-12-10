@@ -1,0 +1,68 @@
+{
+  "order": 1680,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["soundEditing", "audioRecording"],
+  "categories": ["tech"],
+  "fit": "puzzle",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 75,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Audio editing",
+      "description": "Trim and layer recordings to give a short clip a clear beginning and end.",
+      "step": "Record two everyday sounds. Cut the silence, crossfade them and export a ten-second sound scene.",
+      "kit": "Microphone or phone, free audio editor"
+    },
+    "ru": {
+      "name": "Звуковой монтаж",
+      "description": "Обрезка и соединение звуковых записей.",
+      "step": "Запиши на телефон два звука, например щелчок выключателя и шум воды. Добавь записи в аудиоредактор, убери паузы и сохрани их как один файл.",
+      "kit": "Телефон или микрофон, бесплатный аудиоредактор."
+    },
+    "zh": {
+      "name": "音频剪辑",
+      "description": "剪掉录音里多余的部分，再把几段声音叠起来，做成一段有头有尾的音频。",
+      "step": "记录两个日常声音。消除静音、交叉淡入淡出并导出十秒的声音场景。",
+      "kit": "麦克风或手机，以及免费的音频编辑软件。"
+    },
+    "ja": {
+      "name": "音声編集",
+      "description": "録音を切ったり重ねたりして、始まりと終わりのはっきりした短い音声を作ります。",
+      "step": "2 つの日常の音を録音します。無音部分をカットしてクロスフェードし、10 秒間のサウンド シーンをエクスポートします。",
+      "kit": "マイクかスマホと、無料の音声編集アプリ。"
+    },
+    "es": {
+      "name": "Edición de audio",
+      "description": "Recorta y combina grabaciones para crear un fragmento con un comienzo y un final claros.",
+      "step": "Graba dos sonidos cotidianos. Corta el silencio, fusionalos y exporta una escena sonora de diez segundos.",
+      "kit": "Micrófono o teléfono, editor de audio gratuito"
+    },
+    "fr": {
+      "name": "Montage audio",
+      "description": "Coupez et superposez des sons pour obtenir un extrait avec un début et une fin bien marqués.",
+      "step": "Enregistrez deux sons du quotidien. Coupez les silences, effectuez un fondu enchaîné et exportez une scène sonore de dix secondes.",
+      "kit": "Microphone ou téléphone, éditeur audio gratuit"
+    },
+    "de": {
+      "name": "Audioschnitt",
+      "description": "Kürze und überlagere Aufnahmen, bis dein Ausschnitt einen klaren Anfang und ein klares Ende hat.",
+      "step": "Nimm zwei Alltagsgeräusche auf. Schneide die stillen Stellen weg, lass das erste Geräusch ins zweite übergehen und exportiere einen etwa zehn Sekunden langen Ausschnitt.",
+      "kit": "Mikrofon oder Telefon, kostenloser Audio-Editor"
+    }
+  }
+}

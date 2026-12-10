@@ -1,0 +1,75 @@
+{
+  "order": 150,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["printmaking", "graphicInk", "colourLayering"],
+  "categories": ["craft", "art"],
+  "fit": "texture",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 18,
+  "usual": 60,
+  "ongoing": 3,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Marbling paint and paper",
+      "name": "Paper marbling",
+      "description": "Float coloured ink on water and lift its ripples onto paper.",
+      "step": "Use a starter marbling kit to float two colours in a tray. Swirl once and lay a sheet on top for a single print.",
+      "kit": "Marbling kit, shallow tray, paper"
+    },
+    "ru": {
+      "sessionCostNote": "Краска для мраморирования и бумага",
+      "name": "Мраморирование бумаги",
+      "description": "Перенос узора из плавающей краски на бумагу.",
+      "step": "Подготовь лоток по инструкции к набору. Капни два цвета, проведи по поверхности палочкой и приложи бумагу.",
+      "kit": "Набор для мраморирования, неглубокий лоток, бумага, палочка."
+    },
+    "zh": {
+      "sessionCostNote": "水拓颜料和纸",
+      "name": "纸张水拓",
+      "description": "让彩色墨水浮在水面上，再把水面的花纹印到纸上。",
+      "step": "使用入门大理石花纹套件将两种颜色漂浮在托盘中。旋转一次，然后在上面放一张纸以进行单次打印。",
+      "kit": "大理石花纹套件、浅托盘、纸张"
+    },
+    "ja": {
+      "sessionCostNote": "マーブリング用の絵の具と紙",
+      "name": "マーブリング",
+      "description": "水の上に色のついたインクを浮かべ、できた模様を紙に写します。",
+      "step": "スターターマーブリングキットを使用して、トレイに2色を浮かべます。 1回回して、その上にシートを置き、1枚のプリントを行います。",
+      "kit": "マーブリングキット、浅いトレイ、紙"
+    },
+    "es": {
+      "sessionCostNote": "Pintura para marmoleado y papel",
+      "name": "Papel marmoleado",
+      "description": "Deja flotar tintas de colores y transfiere el dibujo de la superficie a una hoja de papel.",
+      "step": "Sigue las instrucciones de un kit de marmoleado para hacer flotar dos colores en una bandeja. Traza un dibujo en la superficie y pon una hoja de papel encima para transferirlo.",
+      "kit": "Kit de marmoleado, bandeja poco profunda, papel"
+    },
+    "fr": {
+      "sessionCostNote": "Peinture de marbrure et papier",
+      "name": "Marbrure sur papier",
+      "description": "Faites flotter de l’encre colorée et transférez le motif de la surface sur du papier.",
+      "step": "Utilisez un kit de marbrure de démarrage pour faire flotter deux couleurs dans un plateau. Tournez une fois et posez une feuille dessus pour une seule impression.",
+      "kit": "Kit de marbrure, plateau peu profond, papier"
+    },
+    "de": {
+      "sessionCostNote": "Marmorierfarbe und Papier",
+      "name": "Papier marmorieren",
+      "description": "Lass farbige Tinte auf dem Wasser schwimmen und übertrage das Muster auf Papier.",
+      "step": "Lass nach Anleitung eines Marmorier-Sets zwei Farben auf der Oberfläche schwimmen. Ziehe ein Muster hinein und lege ein Blatt auf, um es zu übertragen.",
+      "kit": "Marmorierungsset, flaches Tablett, Papier"
+    }
+  }
+}

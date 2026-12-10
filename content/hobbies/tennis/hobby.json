@@ -1,0 +1,75 @@
+{
+  "order": 2420,
+  "kind": "hobby",
+  "formats": ["solo", "group", "guided"],
+  "tags": ["racketSports", "footwork", "ballGames"],
+  "categories": ["sports"],
+  "fit": "movement",
+  "difficulty": "careful",
+  "competition": true,
+  "budget": 25,
+  "usual": 60,
+  "ongoing": 10,
+  "energy": "activePace",
+  "places": ["outdoors", "studio"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Tennis",
+      "description": "Read the bounce and build a rally across the net with a partner.",
+      "step": "Drop a soft ball and catch it after one bounce, first in front of you and then a step to either side. On court, borrow a racket and try short rallies with a partner from inside the service boxes.",
+      "kit": "A soft ball for the exercise. Rackets, tennis balls, a court and a partner for rallies.",
+      "sessionCostNote": "Share of court hire where charged"
+    },
+    "ru": {
+      "name": "Теннис",
+      "description": "Следи за отскоком мяча и попробуй подольше обмениваться ударами через сетку.",
+      "step": "Отпусти мягкий мяч и поймай после одного отскока. Сначала бросай перед собой, затем на шаг в сторону. На корте одолжи ракетку и попробуй с партнёром короткие розыгрыши внутри квадратов подачи.",
+      "kit": "Мягкий мяч для упражнения. Для игры нужны ракетки, теннисные мячи, корт и партнёр.",
+      "sessionCostNote": "Доля аренды корта, если он платный"
+    },
+    "zh": {
+      "name": "网球",
+      "description": "判断球的反弹，在球网两侧和搭档连续对打。",
+      "step": "松开一个软球，让它弹一下再接住。先在正前方练，再向左右各挪一步接球。到球场后借一把球拍，和搭档站在发球区内练短距离对打。",
+      "kit": "练习用软球。对打需要网球拍、网球、球场和搭档。",
+      "sessionCostNote": "收费球场的分摊费用"
+    },
+    "ja": {
+      "name": "テニス",
+      "description": "ボールの弾み方を見て、相手とネット越しにラリーを続けます。",
+      "step": "柔らかいボールを落とし、一度弾んでからキャッチします。正面で慣れたら、左右に一歩動いて試しましょう。コートではラケットを借り、相手とサービスボックスの中から短いラリーをします。",
+      "kit": "練習には柔らかいボール。ラリーにはラケット、テニスボール、コート、相手が必要です。",
+      "sessionCostNote": "有料コートを使う場合の利用料の分担"
+    },
+    "es": {
+      "name": "Tenis",
+      "description": "Lee el bote de la pelota y mantén un intercambio por encima de la red con otra persona.",
+      "step": "Suelta una pelota blanda y recógela tras un bote. Empieza delante de ti y luego da un paso a cada lado. En pista, pide una raqueta prestada y ensaya intercambios cortos desde los cuadros de saque.",
+      "kit": "Una pelota blanda para el ejercicio. Para pelotear, raquetas, pelotas de tenis, pista y otra persona.",
+      "sessionCostNote": "Parte del alquiler si la pista es de pago"
+    },
+    "fr": {
+      "name": "Tennis",
+      "description": "Lisez le rebond de la balle et prolongez l’échange de part et d’autre du filet.",
+      "step": "Lâchez une balle souple et rattrapez-la après un rebond. Essayez devant vous, puis en faisant un pas à gauche ou à droite. Sur le court, empruntez une raquette et faites des échanges courts depuis les carrés de service.",
+      "kit": "Une balle souple pour l’exercice. Des raquettes, des balles de tennis, un court et un partenaire pour échanger.",
+      "sessionCostNote": "Part de la location si le court est payant"
+    },
+    "de": {
+      "name": "Tennis",
+      "description": "Achte auf den Absprung des Balls und halte den Ballwechsel über das Netz am Laufen.",
+      "step": "Lass einen weichen Ball fallen und fang ihn nach einem Bodenkontakt. Übe erst vor dir, dann mit einem Schritt nach links oder rechts. Leih dir auf dem Platz einen Schläger und probiere mit einem Gegenüber kurze Ballwechsel aus den Aufschlagfeldern.",
+      "kit": "Ein weicher Ball für die Übung. Für Ballwechsel brauchst du Schläger, Tennisbälle, einen Platz und ein Gegenüber.",
+      "sessionCostNote": "Anteil an der Platzmiete, falls der Platz etwas kostet"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "order": 1080,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["windInstrument", "melody"],
+  "categories": ["music"],
+  "fit": "rhythm",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 15,
+  "usual": 40,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Recorder",
+      "description": "Cover finger holes and use light breath to shape clear notes.",
+      "step": "Learn the fingerings for B, A and G. Play them slowly down and up, with a pause between notes.",
+      "kit": "Soprano recorder, fingering chart"
+    },
+    "ru": {
+      "name": "Блокфлейта",
+      "description": "Разучивание нот и мелодий на блокфлейте.",
+      "step": "Найди в схеме для своей блокфлейты ноты си, ля и соль. По очереди закрывай отверстия по схеме и играй каждую ноту с короткой паузой.",
+      "kit": "Блокфлейта-сопрано, схема постановки пальцев."
+    },
+    "zh": {
+      "name": "竖笛",
+      "description": "用指腹盖住竖笛的音孔，轻轻吹气，让音吹得清楚。",
+      "step": "对照指法表练习高音竖笛的 B、A、G 三个音。慢慢向下再向上吹一遍，音与音之间稍作停顿。",
+      "kit": "高音竖笛、指法表"
+    },
+    "ja": {
+      "name": "リコーダー",
+      "description": "指で穴をふさぎ、息をやさしく吹いて、リコーダーではっきりした音を出します。",
+      "step": "B、A、G の運指を学びましょう。音の間に一時停止を入れて、ゆっくりと上下に演奏してください。",
+      "kit": "ソプラノリコーダー、運指表"
+    },
+    "es": {
+      "name": "Flauta dulce",
+      "description": "Cubre los orificios y sopla con suavidad para sacar notas claras en la flauta dulce.",
+      "step": "Aprende dónde poner los dedos para tocar si, la y sol. Toca las tres notas despacio en los dos sentidos, dejando una pausa entre ellas.",
+      "kit": "Flauta dulce soprano, tabla de digitación"
+    },
+    "fr": {
+      "name": "Flûte à bec",
+      "description": "Bouchez les trous du bout des doigts et soufflez doucement pour obtenir des notes claires.",
+      "step": "Apprenez les doigtés de B, A et G. Jouez-les lentement de haut en bas, avec une pause entre les notes.",
+      "kit": "Flûte à bec soprano, tableau des doigtés"
+    },
+    "de": {
+      "name": "Blockflöte spielen",
+      "description": "Decke die Löcher der Blockflöte mit den Fingern ab und blase sanft für einen klaren Ton.",
+      "step": "Lerne die Fingersätze für H, A und G. Spiele sie langsam nach unten und oben, mit einer Pause zwischen den Noten.",
+      "kit": "Sopranblockflöte, Grifftabelle"
+    }
+  }
+}

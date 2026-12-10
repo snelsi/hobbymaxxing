@@ -1,0 +1,68 @@
+{
+  "order": 1470,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["shapePuzzles", "silhouettes"],
+  "categories": ["games"],
+  "fit": "puzzle",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 3,
+  "usual": 40,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Tangrams",
+      "description": "Rotate seven flat shapes to make recognisable silhouettes.",
+      "step": "Cut a printed tangram square along its seven pieces. Rebuild the square and then try a seated cat silhouette.",
+      "kit": "Tangram template, scissors, card"
+    },
+    "ru": {
+      "name": "Танграм",
+      "description": "Головоломка из семи плоских фигур, из которых собирают силуэты.",
+      "step": "Вырежи детали по шаблону и собери квадрат. Затем попробуй сложить фигуру по одному из силуэтов на схеме.",
+      "kit": "Шаблон танграма, картон, ножницы."
+    },
+    "zh": {
+      "name": "七巧板",
+      "description": "旋转七个平面形状以形成可识别的轮廓。",
+      "step": "沿模板上的线把正方形剪成七块。先用七块拼回正方形，再试着拼出一只坐着的猫。",
+      "kit": "七巧板模板、剪刀、卡纸"
+    },
+    "ja": {
+      "name": "タングラム",
+      "description": "7 つの平面形状を回転させて、認識可能なシルエットを作成します。",
+      "step": "厚紙に写したタングラムの型を線に沿って7枚に切り分けます。まず7枚で元の正方形に戻し、次に座った猫の形を作ってみましょう。",
+      "kit": "タングラムの型紙、はさみ、厚紙"
+    },
+    "es": {
+      "name": "Tangramas",
+      "description": "Gira siete formas planas para crear siluetas reconocibles.",
+      "step": "Corta un cuadrado tangram impreso a lo largo de sus siete piezas. Reconstruye el cuadrado y luego prueba con una silueta de gato sentado.",
+      "kit": "Plantilla de Tangram, tijeras, tarjeta."
+    },
+    "fr": {
+      "name": "Tangrams",
+      "description": "Faites pivoter sept formes plates pour créer des silhouettes reconnaissables.",
+      "step": "Découpez un carré de tangram imprimé le long de ses sept morceaux. Reconstruisez le carré puis essayez une silhouette de chat assis.",
+      "kit": "Modèle de tangram, ciseaux, papier cartonné"
+    },
+    "de": {
+      "name": "Tangrams",
+      "description": "Drehe sieben flache Formen, um erkennbare Silhouetten zu erstellen.",
+      "step": "Schneide ein bedrucktes Tangram-Quadrat entlang seiner sieben Teile. Baue das Quadrat neu auf und versuche es dann mit einer sitzenden Katzensilhouette.",
+      "kit": "Tangram-Vorlage, Schere, Karte"
+    }
+  }
+}

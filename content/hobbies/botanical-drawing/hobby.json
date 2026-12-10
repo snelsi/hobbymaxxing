@@ -1,0 +1,68 @@
+{
+  "order": 490,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["observationDrawing", "botany", "drawing"],
+  "categories": ["art", "nature"],
+  "fit": "colour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 5,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Botanical drawing",
+      "description": "Study how veins, stems and edges give each plant its shape.",
+      "step": "Place a fallen leaf on paper. Draw its outline, central vein and five smaller branches from observation.",
+      "kit": "Leaf, paper, sharp pencil"
+    },
+    "ru": {
+      "name": "Ботанический рисунок",
+      "description": "Рисунок растения с натуры, с его формой и деталями.",
+      "step": "Положи опавший лист рядом с бумагой. Нарисуй его контур, среднюю жилку и пару её ответвлений.",
+      "kit": "Опавший лист, бумага и карандаш."
+    },
+    "zh": {
+      "name": "植物画",
+      "description": "研究叶脉、茎和边缘如何赋予每种植物形状。",
+      "step": "将一片落叶放在纸上。根据观察画出其轮廓、中央静脉和五个较小的分支。",
+      "kit": "叶子、纸、锋利的铅笔"
+    },
+    "ja": {
+      "name": "植物画",
+      "description": "葉脈、茎、縁がそれぞれの植物にどのような形を与えているかを研究します。",
+      "step": "落ち葉を紙の上に置きます。観察からその輪郭、中心静脈、および 5 つの小さな枝を描きます。",
+      "kit": "葉っぱ、紙、シャープペンシル"
+    },
+    "es": {
+      "name": "Dibujo botánico",
+      "description": "Estudia cómo las venas, los tallos y los bordes dan forma a cada planta.",
+      "step": "Coloca una hoja caída sobre papel. Dibuja su contorno, vena central y cinco ramas más pequeñas a partir de la observación.",
+      "kit": "Hoja, papel, lápiz afilado."
+    },
+    "fr": {
+      "name": "Dessin botanique",
+      "description": "Étudiez comment les nervures, les tiges et les bords donnent sa forme à chaque plante.",
+      "step": "Placez une feuille tombée sur du papier. Dessinez son contour, sa nervure centrale et ses cinq branches plus petites à partir de l'observation.",
+      "kit": "Feuille, papier, crayon pointu"
+    },
+    "de": {
+      "name": "Botanische Zeichnung",
+      "description": "Studiere, wie Adern, Stängel und Ränder jeder Pflanze ihre Form verleihen.",
+      "step": "Lege ein abgefallenes Blatt auf Papier. Zeichne zuerst den Umriss und die Mittelrippe. Ergänze dann einige Blattadern, die von der Mitte abzweigen.",
+      "kit": "Blatt, Papier, spitzer Bleistift"
+    }
+  }
+}

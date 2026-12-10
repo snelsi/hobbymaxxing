@@ -1,0 +1,103 @@
+{
+  "order": 2350,
+  "kind": "oneOff",
+  "formats": ["solo"],
+  "tags": ["cards", "assemblage", "coordination"],
+  "categories": ["games"],
+  "fit": "puzzle",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 3,
+  "usual": 15,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Building houses of cards",
+      "description": "Balance playing cards against each other to see how tall a structure you can build.",
+      "step": "On a table with a little grip, lean two cards together like a tent. Make a second pair beside it and bridge the two peaks with a flat card. Try balancing one more pair on the flat card.",
+      "kit": "Seven playing cards or more and a table. Use a cloth placemat if the cards slide.",
+      "media": {
+        "cover": {
+          "alt": "A two-storey house of playing cards on a table."
+        }
+      }
+    },
+    "ru": {
+      "name": "Карточный домик",
+      "description": "Ставь карты так, чтобы они опирались друг на друга, и посмотри, сколько этажей выдержит домик.",
+      "step": "На нескользком столе поставь две карты шалашиком. Рядом поставь вторую пару, а сверху положи карту плашмя так, чтобы она лежала на обеих парах. Попробуй поставить на неё ещё две карты шалашиком.",
+      "kit": "Семь игральных карт или больше и стол. Если карты скользят, постели тканевую салфетку.",
+      "media": {
+        "cover": {
+          "alt": "Двухэтажный домик из игральных карт на столе."
+        }
+      }
+    },
+    "zh": {
+      "name": "搭纸牌屋",
+      "description": "让纸牌彼此倚靠，看看能搭出多高的纸牌屋。",
+      "step": "找一张不太滑的桌子，把两张牌支成帐篷的样子。旁边再支一对，在两个顶部之间平放一张牌。试着在这张平放的牌上再支起一对。",
+      "kit": "至少七张扑克牌和一张桌子。如果牌容易滑动，可以垫一张布餐垫。",
+      "media": {
+        "cover": {
+          "alt": "桌上的两层纸牌屋。"
+        }
+      }
+    },
+    "ja": {
+      "name": "トランプタワー",
+      "description": "トランプを立てかけて、何段まで積めるか試してみましょう。",
+      "step": "すべりにくい台の上で、カード2枚をテントの形に立てかけます。隣にもう1組作り、2つの頂点にカード1枚を水平に渡します。その上にもう1組立ててみましょう。",
+      "kit": "トランプ7枚以上と机。カードがすべる場合は布のランチョンマット。",
+      "media": {
+        "cover": {
+          "alt": "机の上に立つ2段のトランプタワー。"
+        }
+      }
+    },
+    "es": {
+      "name": "Construir castillos de naipes",
+      "description": "Apoya unas cartas contra otras para ver hasta dónde puedes levantar la estructura sin que se caiga.",
+      "step": "En una mesa poco resbaladiza, apoya dos cartas entre sí como una tienda de campaña. Haz otra pareja al lado y coloca una carta en horizontal sobre los dos picos. Intenta colocar otra pareja de pie encima.",
+      "kit": "Siete naipes o más y una mesa. Si las cartas resbalan, usa un mantel individual de tela.",
+      "media": {
+        "cover": {
+          "alt": "Un castillo de naipes de dos pisos sobre una mesa."
+        }
+      }
+    },
+    "fr": {
+      "name": "Construire des châteaux de cartes",
+      "description": "Appuyez les cartes les unes contre les autres et voyez jusqu’où vous pouvez monter.",
+      "step": "Sur une table où les cartes glissent peu, appuyez deux cartes l’une contre l’autre comme une tente. Formez une autre paire à côté, puis posez une carte à plat sur les deux sommets. Essayez de monter une troisième paire sur cette carte.",
+      "kit": "Au moins sept cartes à jouer et une table. Si les cartes glissent, utilisez un set de table en tissu.",
+      "media": {
+        "cover": {
+          "alt": "Un château de cartes à deux étages sur une table."
+        }
+      }
+    },
+    "de": {
+      "name": "Kartenhäuser bauen",
+      "description": "Lehne Spielkarten aneinander und finde heraus, wie hoch dein Haus stehen bleibt.",
+      "step": "Lehne auf einem rutschfesten Tisch zwei Karten wie ein Zelt aneinander. Stelle ein zweites Paar daneben und lege eine Karte flach über beide Spitzen. Versuche, darauf ein weiteres Paar aufzustellen.",
+      "kit": "Mindestens sieben Spielkarten und ein Tisch. Wenn die Karten rutschen, leg ein Stoffplatzset darunter.",
+      "media": {
+        "cover": {
+          "alt": "Ein zweistöckiges Kartenhaus auf einem Tisch."
+        }
+      }
+    }
+  }
+}

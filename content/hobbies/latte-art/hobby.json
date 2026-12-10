@@ -1,0 +1,75 @@
+{
+  "order": 1390,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["brewing", "foodDecoration"],
+  "categories": ["food"],
+  "fit": "flavour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 12,
+  "usual": 35,
+  "ongoing": 1,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Coffee and milk",
+      "name": "Latte art",
+      "description": "Pour a stream of milk foam to draw a white shape on coffee.",
+      "step": "Froth warm milk finely, swirl it and practise pouring one centred white circle into a strong coffee.",
+      "kit": "Coffee, milk, frother, small jug, cup"
+    },
+    "ru": {
+      "sessionCostNote": "Кофе и молоко",
+      "name": "Латте-арт",
+      "description": "Рисование молочной пеной на поверхности кофе.",
+      "step": "Вспень тёплое молоко до мелкой пены. Наклони чашку с кофе, поднеси носик кувшинчика к поверхности и попробуй налить молоко так, чтобы появился белый круг.",
+      "kit": "Крепкий кофе, молоко, вспениватель, чашка, кувшинчик с носиком."
+    },
+    "zh": {
+      "sessionCostNote": "咖啡和牛奶",
+      "name": "拿铁艺术",
+      "description": "倒入一股奶泡，在咖啡上画出白色的形状。",
+      "step": "将温牛奶打出细腻的泡沫，旋转它，然后练习将一个中心白色圆圈倒入浓咖啡中。",
+      "kit": "咖啡、牛奶、起泡器、小壶、杯子"
+    },
+    "ja": {
+      "sessionCostNote": "コーヒーと牛乳",
+      "name": "ラテアート",
+      "description": "コーヒーの上に白い形を描くようにミルクフォームを注ぎます。",
+      "step": "温めたミルクを細かく泡立てて回し、中心にある白い円を濃いめのコーヒーに注ぐ練習をします。",
+      "kit": "コーヒー、ミルク、泡立て器、小さな水差し、カップ"
+    },
+    "es": {
+      "sessionCostNote": "Café y leche",
+      "name": "Arte latte",
+      "description": "Vierte un chorro de espuma de leche para dibujar una forma blanca sobre el café.",
+      "step": "Espuma finamente la leche tibia, revuélvala y practique vertiendo un círculo blanco centrado en un café fuerte.",
+      "kit": "Café, leche, espumador, jarra pequeña, taza"
+    },
+    "fr": {
+      "sessionCostNote": "Café et lait",
+      "name": "Art du latté",
+      "description": "Versez un filet de mousse de lait pour dessiner une forme blanche sur le café.",
+      "step": "Faites mousser finement le lait chaud, remuez-le et entraînez-vous à verser un cercle blanc centré dans un café fort.",
+      "kit": "Café, lait, mousseur, petite cruche, tasse"
+    },
+    "de": {
+      "sessionCostNote": "Kaffee und Milch",
+      "name": "Latte-Art",
+      "description": "Gieße einen Strahl Milchschaum hinein, um eine weiße Form auf den Kaffee zu zeichnen.",
+      "step": "Warme Milch fein aufschäumen, schwenken und üben, einen weißen Kreis in der Mitte in einen starken Kaffee zu gießen.",
+      "kit": "Kaffee, Milch, Milchaufschäumer, kleiner Krug, Tasse"
+    }
+  }
+}

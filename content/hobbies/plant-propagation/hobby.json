@@ -1,0 +1,68 @@
+{
+  "order": 830,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["growing", "plantCare"],
+  "categories": ["nature"],
+  "fit": "observe",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 3,
+  "usual": 20,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Plant propagation",
+      "description": "Watch a cutting grow roots before moving it into soil.",
+      "step": "Cut a healthy pothos stem below a node, remove the lowest leaf and place the node in water. Record its length weekly.",
+      "kit": "Pothos cutting, clean scissors, jar"
+    },
+    "ru": {
+      "name": "Черенкование растений",
+      "description": "Выращивание нового растения из части стебля.",
+      "step": "На побеге эпипремнума найди место, где лист соединяется со стеблем, и срежь стебель чуть ниже него. Сними нижний лист и опусти этот участок стебля в воду. Проверь через неделю, появились ли корни.",
+      "kit": "Эпипремнум для черенка, чистые ножницы, банка с водой."
+    },
+    "zh": {
+      "name": "植物扦插",
+      "description": "在将插条移入土壤之前，观察插条的生根情况。",
+      "step": "在绿萝茎上找到叶子长出来的地方，从稍下方剪断。摘掉最下面的叶子，把长叶子的那个节浸在水里。一周后看看有没有生根。",
+      "kit": "一盆绿萝、干净的剪刀和一个装水的玻璃罐。"
+    },
+    "ja": {
+      "name": "挿し木で増やす",
+      "description": "挿し木を土に植える前に、根が成長するのを観察してください。",
+      "step": "ポトスの茎で葉がつくところを見つけ、その少し下を切ります。一番下の葉を外し、その部分を水につけます。1週間後に根が出たか見てみましょう。",
+      "kit": "ポトス、清潔なはさみ、水を入れた瓶。"
+    },
+    "es": {
+      "name": "Propagación por esquejes",
+      "description": "Observa cómo echa raíces un esqueje antes de plantarlo en tierra.",
+      "step": "Busca en un tallo de poto el punto donde sale una hoja y corta justo por debajo. Quita la hoja inferior y sumerge ese punto del tallo en agua. Mira al cabo de una semana si han salido raíces.",
+      "kit": "Una planta de poto, tijeras limpias y un tarro con agua."
+    },
+    "fr": {
+      "name": "Bouturage",
+      "description": "Regardez une bouture pousser des racines avant de la déplacer dans le sol.",
+      "step": "Repérez le point où une feuille rejoint une tige de pothos. Coupez juste en dessous, retirez la feuille du bas et plongez cette partie de la tige dans l’eau. Vérifiez au bout d’une semaine si des racines sont apparues.",
+      "kit": "Un pothos, des ciseaux propres et un bocal d’eau."
+    },
+    "de": {
+      "name": "Pflanzen aus Stecklingen ziehen",
+      "description": "Schau zu, wie ein Steckling Wurzeln bildet, und pflanze ihn anschließend in Erde.",
+      "step": "Suche an einer Efeutute die Stelle, an der ein Blatt aus dem Stängel wächst. Schneide knapp darunter ab, entferne das unterste Blatt und stelle diesen Teil des Stängels ins Wasser. Schau nach einer Woche, ob sich Wurzeln zeigen.",
+      "kit": "Eine Efeutute, eine saubere Schere und ein Glas mit Wasser."
+    }
+  }
+}

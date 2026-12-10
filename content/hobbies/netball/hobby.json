@@ -1,0 +1,68 @@
+{
+  "order": 2540,
+  "kind": "hobby",
+  "formats": ["group"],
+  "tags": ["teamPlay", "ballGames", "footwork"],
+  "categories": ["sports"],
+  "fit": "movement",
+  "difficulty": "careful",
+  "competition": true,
+  "budget": 18,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "activePace",
+  "places": ["outdoors", "studio"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Netball",
+      "description": "Pass to move the ball up the court and shoot through a hoop without a backboard.",
+      "step": "Toss a soft ball up, catch it and pause with one foot planted. On court, try short passes in a beginner group and notice how your teammates get free to receive.",
+      "kit": "A soft ball to start. A netball, court with posts, sports shoes and other players for a game."
+    },
+    "ru": {
+      "name": "Нетбол",
+      "description": "Продвигай мяч передачами и бросай в кольцо без щита.",
+      "step": "Подбрось мягкий мяч, поймай его и замри, оставив одну стопу на месте. На площадке попробуй короткие передачи в группе новичков и посмотри, как партнёры открываются под пас.",
+      "kit": "Для начала хватит мягкого мяча. Для игры нужны мяч для нетбола, площадка со стойками, спортивная обувь и другие игроки."
+    },
+    "zh": {
+      "name": "篮网球",
+      "description": "靠传球把球推进前场，再投进没有篮板的球圈。",
+      "step": "把软球抛起来接住，停顿时让一只脚留在原地。到了球场和初学者小组练短传，看看队友怎么摆脱防守去接球。",
+      "kit": "入门用软球。比赛需要篮网球、有球柱的场地、运动鞋和其他球员。"
+    },
+    "ja": {
+      "name": "ネットボール",
+      "description": "パスでボールを前に運び、バックボードのないゴールリングにシュートします。",
+      "step": "柔らかいボールを上に投げて受け、片足を床につけたまま一度止まります。コートでは初心者グループで短いパスを試し、味方がパスを受けるためにどこへ動くか見ます。",
+      "kit": "はじめは柔らかいボール。試合には専用ボール、ゴールのあるコート、運動靴、仲間が必要です。"
+    },
+    "es": {
+      "name": "Netball",
+      "description": "Avanza pasando el balón y tira a un aro sin tablero.",
+      "step": "Lanza una pelota blanda hacia arriba, atrápala y haz una pausa con un pie fijo. En pista, prueba pases cortos en un grupo de iniciación y fíjate en cómo se desmarcan tus compañeros.",
+      "kit": "Una pelota blanda para empezar. Para jugar, balón de netball, pista con postes, zapatillas y otros jugadores."
+    },
+    "fr": {
+      "name": "Netball",
+      "description": "Faites avancer le ballon par des passes et tirez dans un anneau sans panneau.",
+      "step": "Lancez une balle souple en l’air, rattrapez-la et marquez un arrêt en gardant un pied au sol. Sur le terrain, essayez les passes courtes dans un groupe débutant et observez comment les autres se démarquent.",
+      "kit": "Une balle souple pour commencer. Pour jouer, un ballon de netball, un terrain avec des poteaux, des chaussures de sport et des partenaires."
+    },
+    "de": {
+      "name": "Netball",
+      "description": "Bring den Ball mit Pässen nach vorne und wirf durch einen Korb ohne Brett.",
+      "step": "Wirf einen weichen Ball hoch, fang ihn und halte kurz an, während ein Fuß am Boden bleibt. Übe auf dem Platz kurze Pässe in einer Anfängergruppe und beobachte, wie sich Mitspieler freilaufen.",
+      "kit": "Ein weicher Ball zum Einstieg. Für ein Spiel einen Netball, einen Platz mit Korbstangen, Sportschuhe und Mitspieler."
+    }
+  }
+}

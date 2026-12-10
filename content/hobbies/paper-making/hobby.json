@@ -1,0 +1,68 @@
+{
+  "order": 160,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["fibres", "paperCraft"],
+  "categories": ["craft"],
+  "fit": "texture",
+  "difficulty": "careful",
+  "competition": false,
+  "budget": 12,
+  "usual": 90,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Paper making",
+      "description": "Lift a thin layer of paper pulp onto a screen and press out a new sheet.",
+      "step": "Soak torn scrap paper until soft, pulp it and scoop one postcard-sized sheet. Press between towels and air-dry.",
+      "kit": "Scrap paper, basin, paper screen, towels"
+    },
+    "ru": {
+      "name": "Бумага ручной работы",
+      "description": "Изготовление новых листов из размоченной бумаги.",
+      "step": "Порви бумагу на мелкие кусочки, замочи их и разомни до однородной массы. Зачерпни сеткой тонкий слой, промокни полотенцем и оставь сохнуть.",
+      "kit": "Бумажные обрезки, вода, таз, рамка с сеткой, полотенце."
+    },
+    "zh": {
+      "name": "造纸",
+      "description": "用抄纸网捞起一层薄薄的纸浆，压去水分，做成一张新纸。",
+      "step": "把废纸撕碎泡软，再打成纸浆。用抄纸网捞出明信片大小的一层，移到布上，压去水分后晾干。",
+      "kit": "废纸、水盆、抄纸网、毛巾"
+    },
+    "ja": {
+      "name": "紙すき",
+      "description": "紙の原料を網ですくって薄く広げ、水気を押し出して一枚の紙にします。",
+      "step": "古紙をちぎって水につけ、やわらかくなったら細かくほぐします。網で薄くすくい、布に移して水気を押し出してから乾かします。",
+      "kit": "古紙、たらい、紙すき用の網、タオル"
+    },
+    "es": {
+      "name": "Fabricación de papel",
+      "description": "Recoge una capa fina de pulpa con un tamiz y prénsala para formar una hoja nueva.",
+      "step": "Deja en remojo papel usado hasta que esté blando. Tritúralo y recoge con el tamiz una capa de pulpa del tamaño de una postal. Prénsala entre toallas para quitar agua y déjala secar al aire.",
+      "kit": "Papel usado, barreño, tamiz para hacer papel y toallas"
+    },
+    "fr": {
+      "name": "Fabrication du papier",
+      "description": "Prélevez une fine couche de pâte à papier avec un tamis et pressez-la pour obtenir une feuille.",
+      "step": "Déchirez le papier et laissez-le tremper jusqu’à ce qu’il ramollisse. Réduisez-le en pâte. Avec le tamis, prélevez une couche de la taille d’une carte postale. Pressez-la entre deux serviettes et laissez-la sécher à l’air.",
+      "kit": "Vieux papier, bassine, tamis de papetier et serviettes"
+    },
+    "de": {
+      "name": "Papierherstellung",
+      "description": "Schöpfe mit einem Sieb eine dünne Schicht Papierbrei ab und presse sie zu einem neuen Blatt.",
+      "step": "Weiche zerrissenes Altpapier ein, bis es weich ist. Zerkleinere es zu Papierbrei und schöpfe mit dem Sieb ein Blatt in Postkartengröße. Presse Wasser heraus und lass das Blatt an der Luft trocknen.",
+      "kit": "Altpapier, Waschbecken, Papiersieb, Handtücher"
+    }
+  }
+}

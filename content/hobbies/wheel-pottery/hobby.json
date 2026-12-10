@@ -1,0 +1,75 @@
+{
+  "order": 410,
+  "kind": "hobby",
+  "formats": ["guided"],
+  "tags": ["clay", "sculpting"],
+  "categories": ["craft"],
+  "fit": "texture",
+  "difficulty": "guided",
+  "competition": false,
+  "budget": 65,
+  "usual": 120,
+  "ongoing": 35,
+  "energy": "focused",
+  "places": ["studio"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "wheel-throwing.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Pottery studio session, clay and firing",
+      "name": "Wheel pottery",
+      "description": "Guide spinning clay between your hands until a bowl takes shape.",
+      "step": "Without a wheel, try shaping a small bowl by hand. Roll a ball of modelling clay or air-dry clay, press the centre with your thumb and pinch the walls a little at a time. Wheel work needs a wheel and suitable clay.",
+      "kit": "Modelling clay or air-dry clay and a washable mat to practise. Wheel-thrown pottery uses pottery clay and is fired."
+    },
+    "ru": {
+      "sessionCostNote": "Занятие в мастерской, глина и обжиг",
+      "name": "Гончарное дело",
+      "description": "Лепка посуды из глины на гончарном круге.",
+      "step": "Если круга нет, попробуй сделать небольшую чашу вручную. Скатай шар из пластилина или самозатвердевающей глины, продави середину большим пальцем и понемногу разомни стенки. Для работы на круге понадобятся круг и подходящая глина.",
+      "kit": "Пластилин или самозатвердевающая глина и моющаяся подложка для пробы. Для гончарного круга нужны гончарная глина и обжиг готового изделия."
+    },
+    "zh": {
+      "sessionCostNote": "陶艺工作室课程、黏土和烧制",
+      "name": "陶轮拉坯",
+      "description": "用双手托住转动的陶泥，慢慢拉出一只碗的轮廓。",
+      "step": "没有陶轮时，先试着手捏一个小碗。把橡皮泥或免烧黏土搓成球，用拇指压出凹槽，再一点点捏薄碗壁。拉坯需要陶轮和合适的陶土。",
+      "kit": "练习需要橡皮泥或免烧黏土和可清洗的垫子。拉坯需要陶土，成品需要烧制。"
+    },
+    "ja": {
+      "sessionCostNote": "陶芸工房での作業料、粘土、焼成",
+      "name": "ろくろ陶芸",
+      "description": "ボウルの形ができるまで、手の間で粘土を回転させます。",
+      "step": "ろくろがなければ小さな器を手で作ります。油粘土か自然乾燥する粘土を丸め、親指で中央を押し、少しずつつまんで壁を作ります。ろくろで作るにはろくろと適した粘土が必要です。",
+      "kit": "練習には油粘土か自然乾燥粘土と洗える敷物。ろくろで成形した器には陶芸用粘土と焼成が必要です。"
+    },
+    "es": {
+      "sessionCostNote": "Sesión en el taller, arcilla y cocción",
+      "name": "Alfarería al torno",
+      "description": "Guía la arcilla girando entre tus manos hasta que tome forma un cuenco.",
+      "step": "Si no tienes torno, prueba a hacer un cuenco pequeño a mano. Haz una bola de plastilina o arcilla de secado al aire, hunde el centro con el pulgar y pellizca las paredes poco a poco. Para tornear necesitarás un torno y arcilla adecuada.",
+      "kit": "Plastilina o arcilla de secado al aire y base lavable para el ejercicio. La cerámica hecha en torno requiere arcilla de alfarería y cocción."
+    },
+    "fr": {
+      "sessionCostNote": "Séance en atelier, argile et cuisson",
+      "name": "Poterie au tour",
+      "description": "Guidez l'argile en rotation entre vos mains jusqu'à ce qu'un bol prenne forme.",
+      "step": "Sans tour, façonnez un petit bol à la main. Formez une boule de pâte à modeler ou d’argile autodurcissante, creusez-la du pouce et pincez les parois petit à petit. Le tournage demande un tour et une argile adaptée.",
+      "kit": "De la pâte à modeler ou de l’argile autodurcissante et un support lavable pour l’essai. Pour un bol tourné, utilisez de l’argile de poterie et faites cuire la pièce."
+    },
+    "de": {
+      "sessionCostNote": "Werkstatttermin, Ton und Brennen",
+      "name": "Töpfern an der Scheibe",
+      "description": "Führe den rotierenden Ton zwischen deinen Händen, bis eine Schüssel Form annimmt.",
+      "step": "Forme ohne Scheibe eine kleine Schale von Hand. Rolle Knetmasse oder lufttrocknenden Ton zur Kugel, drücke mit dem Daumen die Mitte ein und forme die Wände nach und nach. Zum Drehen brauchst du eine Scheibe und geeigneten Ton.",
+      "kit": "Knetmasse oder lufttrocknender Ton und eine abwaschbare Unterlage zum Üben. Für gedrehte Keramik brauchst du Töpferton und einen Brand."
+    }
+  }
+}

@@ -1,0 +1,371 @@
+{
+  "order": 7,
+  "related": ["cooperative-board-games", "book-club"],
+  "cover": "cover.jpg",
+  "locales": {
+    "en": {
+      "title": "Going to your first hobby meetup",
+      "description": "Find a session that welcomes beginners and have something to say when you walk in.",
+      "category": "Meeting people",
+      "tags": ["Groups", "First visits"],
+      "imageAlt": "An empty chair at a board game table with two people sitting across from it",
+      "explanation": {
+        "title": "Find out how the group works",
+        "paragraphs": [
+          "Look for a beginner session or an open table. Check whether you need to book, what it costs, and whether to bring anything. At a board game night, it helps to know if someone teaches the games or if you need to learn the rules ahead of time.",
+          "Ask the organizer one specific question if the listing leaves you guessing. “Hi, it’s my first time. Is there a short game I could join, and who should I look for when I arrive?”"
+        ]
+      },
+      "situations": {
+        "title": "What to do when you get there",
+        "items": [
+          {
+            "title": "Everyone seems to know each other",
+            "example": "You walk in and people are already talking in small groups.",
+            "action": "Find the host and ask where a newcomer can join. If you’re meeting outside, ask who you should look for when you arrive."
+          },
+          {
+            "title": "The activity has already started",
+            "example": "You arrive during a demonstration or in the middle of a game.",
+            "action": "Ask when there’s a good moment to join and whether you can watch until then."
+          },
+          {
+            "title": "You’d like to try a different group",
+            "example": "You enjoyed the activity but had trouble hearing people in the room.",
+            "action": "Look for the same activity in a quieter venue or a smaller group."
+          }
+        ]
+      },
+      "practice": {
+        "title": "Plan one visit",
+        "intro": "Pick any meetup you’re curious about and spend five minutes planning how you’ll join in.",
+        "steps": [
+          {
+            "title": "Save the details",
+            "text": "Note the time, the address or meeting link, and anything you need to bring or do beforehand."
+          },
+          {
+            "title": "Choose how to join in",
+            "text": "Decide what you’d be comfortable doing first. You could introduce yourself to the host, listen during the first discussion, or ask someone to show you one step."
+          },
+          {
+            "title": "Pick a stopping point",
+            "text": "Find a natural break, like the end of one round or the break between activities. After the visit, think about whether you’d come back for the activity, the company, or both."
+          }
+        ]
+      }
+    },
+    "ru": {
+      "title": "Как впервые пойти на встречу по интересам",
+      "description": "Выбери встречу, где ждут новичков, и придумай, что сказать, когда придёшь.",
+      "category": "Знакомства",
+      "tags": ["Занятия в группе", "Первый визит"],
+      "imageAlt": "Пустой стул у стола с настольной игрой, напротив сидят двое",
+      "explanation": {
+        "title": "Узнай, как проходит встреча",
+        "paragraphs": [
+          "Поищи встречу для новичков или игру со свободными местами. Уточни, нужно ли записываться, сколько стоит участие и что взять с собой. Для вечера настольных игр полезно узнать, объяснит ли кто-то правила или их нужно прочитать заранее.",
+          "Если в объявлении чего-то не хватает, задай организатору конкретный вопрос. Например, «Привет! Я приду впервые. Можно ли присоединиться к короткой игре и к кому подойти на месте?»"
+        ]
+      },
+      "situations": {
+        "title": "Что делать, когда придёшь",
+        "items": [
+          {
+            "title": "Кажется, все уже знакомы",
+            "example": "Ты заходишь, а люди уже разговаривают небольшими компаниями.",
+            "action": "Найди ведущего и спроси, к кому можно присоединиться. Если встреча на улице, уточни, кого искать на месте."
+          },
+          {
+            "title": "Занятие уже началось",
+            "example": "Ты приходишь посреди показа или в разгар игры.",
+            "action": "Спроси, когда лучше присоединиться и можно ли до этого понаблюдать."
+          },
+          {
+            "title": "Хочется попробовать другую компанию",
+            "example": "Занятие понравилось, но в комнате было трудно расслышать других.",
+            "action": "Поищи такое же занятие в более тихом месте или в группе поменьше."
+          }
+        ]
+      },
+      "practice": {
+        "title": "План на одну встречу",
+        "intro": "Выбери встречу, которая тебе интересна. За пять минут продумай, как присоединишься к группе.",
+        "steps": [
+          {
+            "title": "Сохрани детали",
+            "text": "Запиши время, адрес или ссылку, а также что взять с собой или сделать заранее."
+          },
+          {
+            "title": "Реши, с чего начнёшь",
+            "text": "Выбери то, что тебе комфортно. Можно представиться ведущему, для начала послушать разговор или попросить показать одно действие."
+          },
+          {
+            "title": "Наметь момент для ухода",
+            "text": "Выбери удобный момент, например конец раунда или перерыв. После встречи подумай, ради чего хотелось бы вернуться — занятия, компании или и того и другого."
+          }
+        ]
+      }
+    },
+    "zh": {
+      "title": "第一次参加兴趣聚会",
+      "description": "找一场欢迎新手的活动，提前想好到场后怎么开口。",
+      "category": "认识新朋友",
+      "tags": ["团体活动", "第一次参加"],
+      "imageAlt": "桌游桌旁有一把空椅子，对面坐着两个人",
+      "explanation": {
+        "title": "先了解活动怎么进行",
+        "paragraphs": [
+          "找找新手场，或者看看有没有可以加入的桌。确认是否要报名、要花多少钱、需要带什么。去玩桌游前，可以问问现场有没有人教规则，还是需要提前学。",
+          "如果活动介绍没写清楚，可以问组织者一个具体的问题。“你好，我第一次来。有时间短一点的游戏可以参加吗？到场后该找谁？”"
+        ]
+      },
+      "situations": {
+        "title": "到了现场可以怎么做",
+        "items": [
+          {
+            "title": "大家好像已经认识了",
+            "example": "你走进去时，大家已经三三两两地聊起来了。",
+            "action": "找到组织者，问问新来的可以加入哪一组。如果是在户外集合，提前问问到了该找谁。"
+          },
+          {
+            "title": "活动已经开始了",
+            "example": "你到时正在做示范，或游戏已经玩到一半。",
+            "action": "问问什么时候方便加入，在那之前能不能先看看。"
+          },
+          {
+            "title": "你想换个小组试试",
+            "example": "你喜欢这个活动，但在房间里听不清别人说话。",
+            "action": "找找有没有在安静一点的场地举行的同类活动，或试试人少一点的组。"
+          }
+        ]
+      },
+      "practice": {
+        "title": "为一次聚会做准备",
+        "intro": "挑一场你感兴趣的聚会，花五分钟想想怎么参与。",
+        "steps": [
+          {
+            "title": "存好活动信息",
+            "text": "记下时间、地址或会议链接，还有要带的东西或要提前做的事。"
+          },
+          {
+            "title": "想好怎么参与",
+            "text": "选一个自己觉得自在的开头。可以先跟组织者打招呼、听一会儿讨论，或者请别人示范一个步骤。"
+          },
+          {
+            "title": "想好待到什么时候",
+            "text": "找个方便离开的时机，比如一轮结束或活动中间的休息时间。回来后想想，让你想再来的是活动、一起玩的人，还是两者都有？"
+          }
+        ]
+      }
+    },
+    "ja": {
+      "title": "趣味の集まりに初めて行くとき",
+      "description": "初心者を歓迎している会を探して、着いたら最初に何と言うか考えておきましょう。",
+      "category": "人とつながる",
+      "tags": ["グループ活動", "初参加"],
+      "imageAlt": "ボードゲームが置かれたテーブル。手前に空いた椅子があり、向こう側に２人が座っている",
+      "explanation": {
+        "title": "どんな集まりか確かめる",
+        "paragraphs": [
+          "初心者向けの回や、途中から参加できる卓を探しましょう。予約は必要か、参加費はいくらか、持ち物はあるかを確認します。ボードゲーム会なら、当日ルールを教えてもらえるか、予習が必要かも聞いておくと安心です。",
+          "案内を読んでも分からないことがあれば、主催者に具体的に聞いてみましょう。「初めて参加します。短めのゲームに入れますか？着いたらどなたに声をかければいいですか？」"
+        ]
+      },
+      "situations": {
+        "title": "会場に着いたら",
+        "items": [
+          {
+            "title": "みんな顔見知りに見える",
+            "example": "会場に入ると、すでに何人かずつ集まって話しています。",
+            "action": "主催者を見つけて、初参加ならどこに加わればいいか聞きます。屋外に集合するなら、着いたら誰を探せばいいか聞いておきましょう。"
+          },
+          {
+            "title": "もう活動が始まっている",
+            "example": "着いたときには実演やゲームの途中です。",
+            "action": "いつなら加われそうか、それまでは見学してもいいか聞いてみましょう。"
+          },
+          {
+            "title": "別のグループにも行ってみたい",
+            "example": "活動は楽しかったけれど、会場では人の声が聞き取りにくかった。",
+            "action": "同じ活動を、より静かな会場や少人数で開いているところを探してみましょう。"
+          }
+        ]
+      },
+      "practice": {
+        "title": "一回分の予定を立てる",
+        "intro": "気になる集まりを一つ選び、５分ほど使って当日の動きを考えましょう。",
+        "steps": [
+          {
+            "title": "必要な情報を控える",
+            "text": "時間、住所や参加リンク、持ち物や事前にすることを書き留めます。"
+          },
+          {
+            "title": "参加の仕方を決める",
+            "text": "最初に何なら気楽にできそうか考えます。主催者にあいさつする、最初の話し合いは聞いてみる、手順を一つ教えてもらう、などです。"
+          },
+          {
+            "title": "帰る目安を決める",
+            "text": "一回分の活動が終わったところや休憩など、区切りのよいところを見つけます。帰ってから、活動と人との交流のどちらに、あるいは両方にまた来たいと思ったか振り返りましょう。"
+          }
+        ]
+      }
+    },
+    "es": {
+      "title": "Tu primer encuentro con un grupo que comparte tu afición",
+      "description": "Busca una sesión que dé la bienvenida a principiantes y piensa qué decir al llegar.",
+      "category": "Conocer gente",
+      "tags": ["Grupos", "Primera visita"],
+      "imageAlt": "Una silla vacía junto a una mesa de juego con dos personas sentadas enfrente",
+      "explanation": {
+        "title": "Averigua cómo funciona el grupo",
+        "paragraphs": [
+          "Busca una sesión para principiantes o una mesa abierta. Comprueba si hay que reservar, cuánto cuesta y qué debes llevar. Si es una noche de juegos de mesa, pregunta si alguien enseña las reglas o si tienes que aprenderlas antes.",
+          "Si en el anuncio falta algún dato, hazle una pregunta concreta a quien organiza. «Hola, es mi primera vez. ¿Hay algún juego corto al que pueda sumarme? ¿A quién busco al llegar?»"
+        ]
+      },
+      "situations": {
+        "title": "Qué hacer al llegar",
+        "items": [
+          {
+            "title": "Parece que todo el mundo se conoce",
+            "example": "Entras y la gente ya está charlando en grupitos.",
+            "action": "Busca a quien organiza y pregunta a qué grupo puedes sumarte. Si la cita es al aire libre, pregunta de antemano a quién debes buscar al llegar."
+          },
+          {
+            "title": "La actividad ya ha empezado",
+            "example": "Llegas en mitad de una demostración o una partida.",
+            "action": "Pregunta cuándo puedes sumarte y si puedes observar hasta entonces."
+          },
+          {
+            "title": "Te apetece probar con otro grupo",
+            "example": "Te gustó la actividad, pero en la sala te costaba oír a los demás.",
+            "action": "Busca la misma actividad en un sitio más tranquilo o con un grupo más pequeño."
+          }
+        ]
+      },
+      "practice": {
+        "title": "Prepara una visita",
+        "intro": "Elige un encuentro que te dé curiosidad y dedica cinco minutos a pensar cómo participar.",
+        "steps": [
+          {
+            "title": "Guarda los datos",
+            "text": "Anota la hora, la dirección o el enlace y lo que tengas que llevar o hacer antes."
+          },
+          {
+            "title": "Decide cómo participar",
+            "text": "Elige algo con lo que te sientas a gusto para empezar. Puedes presentarte a quien organiza, escuchar al principio o pedir a alguien que te enseñe un paso."
+          },
+          {
+            "title": "Elige cuándo irte",
+            "text": "Busca una pausa natural, como el final de una ronda o el descanso entre actividades. Después, piensa si volverías por la actividad, por la compañía o por las dos cosas."
+          }
+        ]
+      }
+    },
+    "fr": {
+      "title": "Comment participer à une première rencontre de groupe",
+      "description": "Choisissez une séance ouverte aux débutants et préparez une phrase pour vous présenter en arrivant.",
+      "category": "Rencontrer du monde",
+      "tags": ["Groupes", "Première visite"],
+      "imageAlt": "Une chaise vide devant une table de jeu où deux personnes sont assises en face",
+      "explanation": {
+        "title": "Renseignez-vous sur le groupe",
+        "paragraphs": [
+          "Cherchez une séance pour débutants ou une table ouverte. Vérifiez le prix, les réservations et le matériel à apporter. Pour une soirée jeux de société, demandez si quelqu’un explique les règles sur place.",
+          "Si un détail manque dans l’annonce, posez une question à la personne qui organise. « Bonjour, ce sera ma première fois. Puis-je me joindre à une partie courte ? À qui dois-je m’adresser en arrivant ? »"
+        ]
+      },
+      "situations": {
+        "title": "Que faire en arrivant ?",
+        "items": [
+          {
+            "title": "Tout le monde semble se connaître",
+            "example": "À votre arrivée, les gens discutent déjà par petits groupes.",
+            "action": "Repérez la personne chargée de l’accueil et demandez quel groupe rejoindre. Si le rendez-vous est dehors, demandez à l’avance qui chercher en arrivant."
+          },
+          {
+            "title": "L’activité a déjà commencé",
+            "example": "Vous arrivez au milieu d’une démonstration ou d’une partie.",
+            "action": "Demandez à quel moment vous pourrez participer et si vous pouvez regarder en attendant."
+          },
+          {
+            "title": "Vous aimeriez essayer un autre groupe",
+            "example": "L’activité vous a plu, mais vous aviez du mal à entendre les gens dans la salle.",
+            "action": "Cherchez la même activité dans un lieu plus calme ou avec un groupe plus petit."
+          }
+        ]
+      },
+      "practice": {
+        "title": "Préparez une première visite",
+        "intro": "Choisissez une rencontre qui vous intrigue et prenez cinq minutes pour décider comment y prendre part.",
+        "steps": [
+          {
+            "title": "Gardez les renseignements sous la main",
+            "text": "Notez l’heure, l’adresse ou le lien ainsi que le matériel à apporter."
+          },
+          {
+            "title": "Choisissez comment participer",
+            "text": "Commencez par ce qui vous met à l’aise. Vous pouvez vous présenter à la personne qui accueille, écouter la première discussion ou demander qu’on vous montre une étape."
+          },
+          {
+            "title": "Choisissez quand partir",
+            "text": "Repérez une pause naturelle, comme la fin d’une manche. Après la rencontre, demandez-vous si vous reviendriez pour l’activité, pour la compagnie ou pour les deux."
+          }
+        ]
+      }
+    },
+    "de": {
+      "title": "Dein erstes Treffen mit einer Hobbygruppe",
+      "description": "Such ein Treffen, bei dem Neulinge willkommen sind, und überleg dir, was du bei der Ankunft sagen möchtest.",
+      "category": "Leute kennenlernen",
+      "tags": ["Gruppen", "Erster Besuch"],
+      "imageAlt": "Ein leerer Stuhl am Brettspieltisch, gegenüber sitzen zwei Personen",
+      "explanation": {
+        "title": "Finde heraus, wie das Treffen abläuft",
+        "paragraphs": [
+          "Such nach einem Treffen für Anfänger oder nach einer offenen Spielrunde. Prüfe, ob du dich anmelden musst, was es kostet und ob du etwas mitbringen sollst. Bei einem Brettspielabend hilft es zu wissen, ob jemand die Regeln erklärt oder ob du sie vorher lernen sollst.",
+          "Wenn in der Ankündigung etwas offenbleibt, frag gezielt bei der Person nach, die das Treffen organisiert. „Hallo, ich bin zum ersten Mal dabei. Kann ich bei einem kurzen Spiel mitmachen? An wen wende ich mich, wenn ich ankomme?“"
+        ]
+      },
+      "situations": {
+        "title": "Was du vor Ort tun kannst",
+        "items": [
+          {
+            "title": "Alle scheinen sich zu kennen",
+            "example": "Du kommst rein und die anderen unterhalten sich schon in kleinen Gruppen.",
+            "action": "Frag die Person, die das Treffen leitet, wo du dazukommen kannst. Wenn ihr euch draußen trefft, frag vorher, nach wem du bei der Ankunft Ausschau halten sollst."
+          },
+          {
+            "title": "Die Aktivität hat schon angefangen",
+            "example": "Du kommst mitten in einer Vorführung oder einem Spiel an.",
+            "action": "Frag, wann du gut einsteigen kannst und ob du bis dahin zuschauen darfst."
+          },
+          {
+            "title": "Du möchtest eine andere Gruppe ausprobieren",
+            "example": "Die Aktivität hat dir gefallen, aber du konntest die Leute im Raum schlecht verstehen.",
+            "action": "Such dieselbe Aktivität an einem ruhigeren Ort oder in einer kleineren Gruppe."
+          }
+        ]
+      },
+      "practice": {
+        "title": "Plane einen Besuch",
+        "intro": "Such ein Treffen aus, das dich neugierig macht. Nimm dir fünf Minuten, um deinen Einstieg zu planen.",
+        "steps": [
+          {
+            "title": "Speichere die Angaben",
+            "text": "Schreib dir die Uhrzeit, die Adresse oder den Link auf und was du mitbringen oder vorher erledigen sollst."
+          },
+          {
+            "title": "Überleg dir, wie du anfangen willst",
+            "text": "Wähle etwas, womit du dich wohlfühlst. Du kannst dich vorstellen, beim ersten Gespräch zuhören oder dir einen Schritt zeigen lassen."
+          },
+          {
+            "title": "Such dir einen guten Zeitpunkt zum Gehen",
+            "text": "Achte auf eine natürliche Pause, etwa am Ende einer Runde oder zwischen zwei Programmpunkten. Überleg dir danach, ob du wegen der Aktivität, der Leute oder aus beiden Gründen wiederkommen würdest."
+          }
+        ]
+      }
+    }
+  }
+}

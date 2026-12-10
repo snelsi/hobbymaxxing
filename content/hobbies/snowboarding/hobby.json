@@ -1,0 +1,75 @@
+{
+  "order": 2610,
+  "kind": "hobby",
+  "formats": ["guided"],
+  "tags": ["balance", "coordination", "footwork"],
+  "categories": ["sports"],
+  "fit": "movement",
+  "difficulty": "guided",
+  "competition": true,
+  "budget": 90,
+  "usual": 120,
+  "ongoing": 75,
+  "energy": "activePace",
+  "places": ["outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Snowboarding",
+      "description": "Learn to use the edges of one board to control your speed on a gentle slope.",
+      "step": "Watch a beginner lesson clip and notice how small the first glides are. Ask a snowboard school about a first group class and check whether helmet, wrist guards and beginner-area access are included.",
+      "kit": "A clip to get familiar. For class, a board, boots, helmet, wrist guards, warm layers and an instructor.",
+      "sessionCostNote": "Group lesson, rentals and beginner-area access"
+    },
+    "ru": {
+      "name": "Сноубординг",
+      "description": "Учись регулировать скорость кантами доски на пологом склоне.",
+      "step": "Посмотри фрагмент урока для новичков и заметь, какие короткие первые скольжения. Найди групповой урок и уточни, входят ли шлем, защита запястий и доступ на учебный склон в стоимость.",
+      "kit": "Для знакомства хватит видео. Для урока нужны доска, ботинки, шлем, защита запястий, тёплая одежда и инструктор.",
+      "sessionCostNote": "Групповой урок, прокат и доступ на учебный склон"
+    },
+    "zh": {
+      "name": "单板滑雪",
+      "description": "在缓坡上学用雪板的板刃控制速度。",
+      "step": "看一段入门课视频，留意第一次滑行的距离有多短。向单板滑雪学校咨询集体入门课，问清是否包含头盔、护腕和新手区通行。",
+      "kit": "入门先看视频。上课需要单板、雪靴、头盔、护腕、保暖衣物和教练。",
+      "sessionCostNote": "集体课、装备租赁和新手区通行费"
+    },
+    "ja": {
+      "name": "スノーボード",
+      "description": "緩い斜面で板のエッジを使い、スピードを調整する練習をします。",
+      "step": "入門クラスの動画を見て、最初に滑る距離の短さを確認します。スクールに初心者向けのグループ教室を聞き、ヘルメット、手首のプロテクター、初心者エリアの利用が含まれるか確かめましょう。",
+      "kit": "予習には動画。教室ではボード、ブーツ、ヘルメット、手首のプロテクター、防寒着、インストラクターが必要です。",
+      "sessionCostNote": "グループレッスン、用具レンタル、初心者エリア利用料"
+    },
+    "es": {
+      "name": "Snowboard",
+      "description": "Aprende a controlar la velocidad con los cantos de una tabla en una pendiente suave.",
+      "step": "Mira un vídeo de iniciación y fíjate en lo cortos que son los primeros deslizamientos. Pregunta en una escuela por una clase de grupo y comprueba si incluye casco, muñequeras y acceso a la zona de debutantes.",
+      "kit": "Un vídeo para familiarizarte. Para la clase, tabla, botas, casco, muñequeras, ropa de abrigo e instructor.",
+      "sessionCostNote": "Clase en grupo, alquiler y acceso a la zona de iniciación"
+    },
+    "fr": {
+      "name": "Snowboard",
+      "description": "Apprenez à doser votre vitesse sur une pente douce avec les carres de la planche.",
+      "step": "Regardez un extrait de cours débutant et observez la courte distance des premières glissades. Renseignez-vous sur un cours collectif et vérifiez si le casque, les protège-poignets et l’accès à l’espace débutant sont inclus.",
+      "kit": "Une vidéo pour commencer. Pour le cours, une planche, des boots, un casque, des protège-poignets, des vêtements chauds et un moniteur.",
+      "sessionCostNote": "Cours collectif, location et accès à l’espace débutant"
+    },
+    "de": {
+      "name": "Snowboarden",
+      "description": "Lerne auf einem sanften Hang, dein Tempo mit den Kanten des Boards zu steuern.",
+      "step": "Schau in ein Einsteigervideo und achte darauf, wie kurz die ersten Gleitstrecken sind. Frag eine Snowboardschule nach einem Gruppenkurs und ob Helm, Handgelenkschoner und Zugang zum Anfängerbereich enthalten sind.",
+      "kit": "Ein Video zum Einstieg. Für den Kurs Board, Boots, Helm, Handgelenkschoner, warme Kleidung und einen Lehrer.",
+      "sessionCostNote": "Gruppenkurs, Leihausrüstung und Zugang zum Anfängerbereich"
+    }
+  }
+}

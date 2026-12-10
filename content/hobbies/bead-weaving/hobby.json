@@ -1,0 +1,75 @@
+{
+  "order": 190,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["beads", "weaving", "jewellery"],
+  "categories": ["craft"],
+  "fit": "texture",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 12,
+  "usual": 75,
+  "ongoing": 3,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Beads and beading thread",
+      "name": "Bead weaving",
+      "description": "Thread tiny beads into flat bands with a repeating pattern.",
+      "step": "Thread a row of six beads. Add a second row with ladder stitch to make a two-colour sample.",
+      "kit": "Seed beads, beading needle, thread"
+    },
+    "ru": {
+      "sessionCostNote": "Бисер и нить для плетения",
+      "name": "Бисероплетение",
+      "description": "Плетение украшений и узоров из мелких бусин.",
+      "step": "Возьми бисер двух цветов и схему плетения лесенкой. По схеме соедини несколько бисерин в первый ряд и добавь к нему бисерины другого цвета.",
+      "kit": "Бисер двух цветов, бисерная игла, тонкая прочная нить, схема плетения лесенкой."
+    },
+    "zh": {
+      "sessionCostNote": "串珠和串珠线",
+      "name": "串珠编织",
+      "description": "把小珠子编成扁平的带子，让同一个花纹重复出现。",
+      "step": "将六颗珠子串成一排。添加带有梯形针迹的第二行以制作双色样本。",
+      "kit": "种子珠、串珠针、线"
+    },
+    "ja": {
+      "sessionCostNote": "ビーズとビーズ用の糸",
+      "name": "ビーズ織り",
+      "description": "小さなビーズを編んで、同じ模様が繰り返される平たい帯を作ります。",
+      "step": "6つのビーズを一列に通します。ラダーステッチで2段目を追加して2色のサンプルを作成します。",
+      "kit": "シードビーズ、ビーズ針、糸"
+    },
+    "es": {
+      "sessionCostNote": "Cuentas e hilo para ensartar",
+      "name": "Tejido de cuentas",
+      "description": "Ensarta cuentas pequeñas hasta formar una cinta plana con un motivo que se repite.",
+      "step": "Ensarta seis cuentas en una fila. Usa el punto escalera para añadir una segunda fila de otro color.",
+      "kit": "Cuentas de semillas, aguja para abalorios, hilo"
+    },
+    "fr": {
+      "sessionCostNote": "Perles et fil de tissage",
+      "name": "Tissage de perles",
+      "description": "Tissez de petites perles en une bande plate où le même motif se répète.",
+      "step": "Enfilez une rangée de six perles. Ajoutez un deuxième rang au point échelle pour réaliser un échantillon bicolore.",
+      "kit": "Perles de rocaille, aiguille à perler, fil"
+    },
+    "de": {
+      "sessionCostNote": "Perlen und Perlenfaden",
+      "name": "Perlenweben",
+      "description": "Fädle kleine Perlen zu einem flachen Band mit wiederkehrendem Muster.",
+      "step": "Fädle eine Reihe von sechs Perlen auf. Füge eine zweite Reihe mit Leiterstich hinzu, um ein zweifarbiges Muster zu erhalten.",
+      "kit": "Rocailles, Perlennadel, Faden"
+    }
+  }
+}

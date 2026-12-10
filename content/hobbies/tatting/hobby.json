@@ -1,0 +1,75 @@
+{
+  "order": 280,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["knotting", "loops", "cords"],
+  "categories": ["craft"],
+  "fit": "texture",
+  "difficulty": "careful",
+  "competition": false,
+  "budget": 8,
+  "usual": 90,
+  "ongoing": 2,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Cotton thread for the lace",
+      "name": "Tatting",
+      "description": "Build delicate lace from small knots worked onto loops of thread.",
+      "step": "Wind a shuttle, practise a flipped double stitch and close a ring of twelve stitches.",
+      "kit": "Tatting shuttle, smooth cotton thread"
+    },
+    "ru": {
+      "sessionCostNote": "Хлопковая нить для кружева",
+      "name": "Фриволите",
+      "description": "Плетение кружева из нитей с помощью челнока.",
+      "step": "Намотай хлопковую нить на челнок. По схеме для начинающих попробуй сделать несколько двойных узлов.",
+      "kit": "Челнок для фриволите, гладкая хлопковая нить, схема двойного узла."
+    },
+    "zh": {
+      "sessionCostNote": "做梭编蕾丝用的棉线",
+      "name": "梭子蕾丝",
+      "description": "用线环上的小结制作精致的蕾丝。",
+      "step": "缠绕梭子，练习翻转双针并闭合十二针环。",
+      "kit": "梭子、光滑棉线"
+    },
+    "ja": {
+      "sessionCostNote": "レースを編むための綿糸",
+      "name": "タティングレース",
+      "description": "糸の輪に小さな結び目を作り、繊細なレースを作ります。",
+      "step": "シャトルを巻き、裏返しダブルステッチを練習し、12 針の輪を閉じます。",
+      "kit": "タティングシャトル、滑らかな綿糸"
+    },
+    "es": {
+      "sessionCostNote": "Hilo de algodón para el encaje",
+      "name": "Encaje de frivolité",
+      "description": "Repite pequeños nudos en lazadas de hilo para formar un encaje.",
+      "step": "Enrolla una lanzadera, practica un punto doble invertido y cierra un anillo de doce puntos.",
+      "kit": "Lanzadera de frivolité, hilo de algodón liso"
+    },
+    "fr": {
+      "sessionCostNote": "Fil de coton pour la dentelle",
+      "name": "Dentelle en frivolité",
+      "description": "Construisez une dentelle délicate à partir de petits nœuds travaillés sur des boucles de fil.",
+      "step": "Enroulez une navette, pratiquez un point double inversé et fermez un anneau de douze points.",
+      "kit": "Navette de frivolité, fil de coton lisse"
+    },
+    "de": {
+      "sessionCostNote": "Baumwollgarn für die Spitze",
+      "name": "Occhi-Spitze",
+      "description": "Mache zarte Spitze aus kleinen Knoten, die in Fadenschlaufen eingearbeitet sind.",
+      "step": "Wickle ein Schiffchen auf, übe einen umgedrehten Doppelstich und schließe einen Ring aus zwölf Maschen.",
+      "kit": "Occhischiffchen, glatter Baumwollfaden"
+    }
+  }
+}

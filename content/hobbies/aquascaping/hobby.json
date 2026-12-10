@@ -1,0 +1,68 @@
+{
+  "order": 2180,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["plantCare", "composition", "growing"],
+  "categories": ["nature", "art"],
+  "fit": "colour",
+  "difficulty": "careful",
+  "competition": false,
+  "budget": 60,
+  "usual": 45,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Aquascaping",
+      "description": "Arrange rocks, wood and aquatic plants to make a landscape inside a freshwater tank.",
+      "step": "Mark the outline of a small tank on paper. Set three stones inside it and photograph two layouts from the front. Try moving the largest stone away from the centre in one layout.",
+      "kit": "Paper and stones to plan, with a tank, lighting, substrate and aquatic plants for the aquarium"
+    },
+    "ru": {
+      "name": "Акваскейпинг",
+      "description": "Создание подводных композиций из камней, коряг и растений в пресноводном аквариуме.",
+      "step": "Нарисуй на листе контур дна небольшого аквариума и разложи внутри три камня. Сделай две композиции и сними их спереди. В одной из них сдвинь самый большой камень от центра.",
+      "kit": "Бумага и камни для эскиза. Для композиции нужны аквариум, свет, грунт и водные растения."
+    },
+    "zh": {
+      "name": "水草造景",
+      "description": "用石头、沉木和水草在淡水缸里布置一处水下景观。",
+      "step": "在纸上描出小鱼缸底面的轮廓，摆进三块石头。试两种摆法，从正面各拍一张，其中一次把最大的石头移到偏离中心的位置。",
+      "kit": "纸和石头用来打草稿；造景还需水缸、照明、底砂和水草"
+    },
+    "ja": {
+      "name": "アクアスケーピング",
+      "description": "淡水水槽に石や流木、水草を配置し、水中の景色を作る。",
+      "step": "紙に小さな水槽の底の輪郭を描き、中に石を3つ置く。並べ方を2通り試し、正面から写真を撮る。片方では一番大きな石を中央からずらしてみる。",
+      "kit": "下絵用の紙と石、水槽、照明、底床材、水草"
+    },
+    "es": {
+      "name": "Paisajismo acuático",
+      "description": "Combina rocas, madera y plantas acuáticas para crear un paisaje en un acuario de agua dulce.",
+      "step": "Dibuja en papel el contorno de la base de un acuario pequeño. Coloca tres piedras y fotografía de frente dos disposiciones. En una, desplaza la piedra mayor fuera del centro.",
+      "kit": "Papel y piedras para diseñar; acuario, luz, sustrato y plantas acuáticas para montarlo"
+    },
+    "fr": {
+      "name": "Aquascaping",
+      "description": "Composez un paysage sous l’eau avec des pierres, du bois et des plantes dans un aquarium d’eau douce.",
+      "step": "Tracez sur du papier le contour du fond d’un petit aquarium. Disposez-y trois pierres et photographiez deux compositions de face. Dans l’une, décalez la plus grosse pierre du centre.",
+      "kit": "Papier et pierres pour l’essai, aquarium, éclairage, substrat et plantes aquatiques pour le montage"
+    },
+    "de": {
+      "name": "Aquascaping",
+      "description": "Gestalte aus Steinen, Holz und Wasserpflanzen eine Landschaft im Süßwasseraquarium.",
+      "step": "Zeichne den Grundriss eines kleinen Beckens auf Papier. Lege drei Steine hinein und fotografiere zwei Anordnungen von vorn. Rücke den größten Stein bei einer davon aus der Mitte.",
+      "kit": "Papier und Steine für den Entwurf, Aquarium, Beleuchtung, Bodengrund und Wasserpflanzen für den Aufbau"
+    }
+  }
+}

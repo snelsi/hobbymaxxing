@@ -1,0 +1,68 @@
+{
+  "order": 1650,
+  "kind": "hobby",
+  "formats": ["solo", "group"],
+  "tags": ["ruleDesign", "dice", "strategy"],
+  "categories": ["tech", "games"],
+  "fit": "puzzle",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 90,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Game design",
+      "description": "Invent a rule, try it and see what choices it creates.",
+      "step": "Draw a ten-space board and add two shortcuts. Play a round with a die and change one rule that feels unfair.",
+      "kit": "Paper, coins, die, pencil"
+    },
+    "ru": {
+      "name": "Разработка игр",
+      "description": "Придумывание и проверка правил игр.",
+      "step": "Нарисуй дорожку из десяти клеток. На одной клетке добавь правило «перейди на две клетки вперёд». Пройди дорожку с кубиком и монетой вместо фишки.",
+      "kit": "Бумага, монеты вместо фишек, игральный кубик, карандаш."
+    },
+    "zh": {
+      "name": "游戏设计",
+      "description": "发明一个规则，尝试一下，看看它会产生什么选择。",
+      "step": "绘制一个十格空间的板并添加两个快捷方式。用骰子玩一轮并改变一条感觉不公平的规则。",
+      "kit": "纸、当棋子用的硬币、骰子、铅笔"
+    },
+    "ja": {
+      "name": "ゲームデザイン",
+      "description": "ルールを考え出し、試してみて、それによってどのような選択肢が生まれるかを確認してください。",
+      "step": "10 マスのボードを描き、ショートカットを 2 つ追加します。サイコロを使ってラウンドをプレイし、不公平だと感じるルールを 1 つ変更します。",
+      "kit": "紙、コマ用の硬貨、サイコロ、鉛筆"
+    },
+    "es": {
+      "name": "Diseño de juegos",
+      "description": "Inventa una regla, pruébala y observa qué opciones crea.",
+      "step": "Dibuja un tablero de diez espacios y agrega dos atajos. Juega una ronda con un dado y cambia una regla que parezca injusta.",
+      "kit": "Papel, monedas como fichas, un dado y lápiz"
+    },
+    "fr": {
+      "name": "Conception de jeux",
+      "description": "Inventez une règle, essayez-la et voyez quels choix elle crée.",
+      "step": "Dessinez un tableau de dix espaces et ajoutez deux raccourcis. Jouez un tour avec un dé et changez une règle qui vous semble injuste.",
+      "kit": "Papier, pièces pour les pions, dé, crayon"
+    },
+    "de": {
+      "name": "Spieldesign",
+      "description": "Erfinde eine Regel, probiere sie aus und sieh, welche Möglichkeiten sie bietet.",
+      "step": "Zeichne eine Tafel mit zehn Feldern und füge zwei Verknüpfungen hinzu. Spiele eine Runde mit einem Würfel und ändere eine Regel, die sich unfair anfühlt.",
+      "kit": "Papier, Münzen als Spielfiguren, Spielwürfel, Bleistift"
+    }
+  }
+}

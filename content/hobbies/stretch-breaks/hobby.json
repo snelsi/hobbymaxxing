@@ -1,0 +1,68 @@
+{
+  "order": 1020,
+  "kind": "oneOff",
+  "formats": ["solo"],
+  "tags": ["mobility", "movementSequences"],
+  "categories": ["move"],
+  "fit": "movement",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 20,
+  "ongoing": 0,
+  "energy": "activePace",
+  "places": ["home", "outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Stretch breaks",
+      "description": "Move through easy stretches and notice which positions feel comfortable.",
+      "step": "Clear a space, roll your shoulders and try two gentle seated stretches within your comfortable range.",
+      "kit": "Sturdy chair, comfortable clothes"
+    },
+    "ru": {
+      "name": "Мягкая растяжка",
+      "description": "Короткие перерывы с мягкими движениями после сидения.",
+      "step": "Сядь на устойчивый стул. Медленно подними плечи, отведи назад и опусти. Повтори несколько раз в удобном темпе.",
+      "kit": "Устойчивый стул и место рядом с ним."
+    },
+    "zh": {
+      "name": "拉伸休息",
+      "description": "进行轻松的伸展运动，注意哪些姿势感觉舒适。",
+      "step": "腾出一点地方，活动一下肩膀，再坐着做两个轻柔的拉伸动作。伸到觉得舒服的位置就停。",
+      "kit": "坚固的椅子，舒适的衣服"
+    },
+    "ja": {
+      "name": "ストレッチブレイク",
+      "description": "簡単なストレッチを行って、どの位置が快適であるかを確認してください。",
+      "step": "スペースを空け、肩を回し、快適な範囲で座ったままの穏やかなストレッチを 2 回試してください。",
+      "kit": "丈夫な椅子、動きやすい服装"
+    },
+    "es": {
+      "name": "Pausas para estirar",
+      "description": "Haz estiramientos suaves y fíjate en qué posiciones te resultan cómodas.",
+      "step": "Haz un poco de espacio y mueve los hombros en círculos. Prueba dos estiramientos suaves sentado y llega solo hasta donde estés a gusto.",
+      "kit": "Silla resistente, ropa cómoda."
+    },
+    "fr": {
+      "name": "Pauses étirements",
+      "description": "Parcourez des étirements faciles et remarquez quelles positions vous semblent confortables.",
+      "step": "Libérez un espace, roulez vos épaules et essayez deux étirements doux en position assise dans votre plage de confort.",
+      "kit": "Chaise robuste, vêtements confortables"
+    },
+    "de": {
+      "name": "Dehnungspausen",
+      "description": "Mache leichte Dehnübungen und achte darauf, welche Positionen sich angenehm anfühlen.",
+      "step": "Mach etwas Platz. Kreise mit den Schultern und probiere zwei sanfte Dehnübungen im Sitzen. Geh bei jeder Bewegung nur so weit, wie es sich angenehm anfühlt.",
+      "kit": "Stabiler Stuhl, bequeme Kleidung"
+    }
+  }
+}

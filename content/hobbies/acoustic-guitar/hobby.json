@@ -1,0 +1,68 @@
+{
+  "order": 1100,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["strings", "chords", "pluckedNotes"],
+  "categories": ["music"],
+  "fit": "rhythm",
+  "difficulty": "careful",
+  "competition": false,
+  "budget": 15,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Acoustic guitar",
+      "description": "Keep a steady strum while your fretting hand changes chord shapes. Once a change feels comfortable, pick the strings one by one to hear which notes the two chords share.",
+      "step": "Borrow or rent a guitar. Tune it and practise moving between E minor and A minor for four bars.",
+      "kit": "Acoustic guitar, tuner, chord diagrams"
+    },
+    "ru": {
+      "name": "Акустическая гитара",
+      "description": "Игра аккордов и мелодий на акустической гитаре.",
+      "step": "Настрой гитару по тюнеру. Найди схему аккорда ми минор, поставь пальцы по схеме и проведи по всем струнам.",
+      "kit": "Гитара, тюнер или приложение для настройки, схема аккорда. Гитару можно взять напрокат."
+    },
+    "zh": {
+      "name": "原声吉他",
+      "description": "保持均匀的扫弦节奏，同时变换按弦指形。等换和弦熟练后，逐根拨弦，听听两个和弦有哪些共同音。",
+      "step": "借或租一把吉他。对其进行调音并练习在 E 小调和 A 小调之间移动四个小节。",
+      "kit": "原声吉他、调音器、和弦图"
+    },
+    "ja": {
+      "name": "アコースティックギター",
+      "description": "一定のリズムで弦を鳴らしながらコードを切り替えます。慣れたら一本ずつ弾いて、二つのコードに共通する音を探してみましょう。",
+      "step": "ギターを借りるかレンタルします。チューニングして、ホ短調とイ短調の間を4小節間移動する練習をしてください。",
+      "kit": "アコースティックギター、チューナー、コードダイアグラム"
+    },
+    "es": {
+      "name": "Guitarra acústica",
+      "description": "Mantén un rasgueo regular mientras cambias de acorde. Cuando el cambio resulte cómodo, pulsa las cuerdas por separado y escucha qué notas comparten ambos acordes.",
+      "step": "Pide prestada o alquila una guitarra. Sintonízalo y practica el movimiento entre Mi menor y La menor durante cuatro compases.",
+      "kit": "Guitarra acústica, afinador, diagramas de acordes."
+    },
+    "fr": {
+      "name": "Guitare acoustique",
+      "description": "Gardez un rythme régulier en passant d’un accord à l’autre. Une fois le changement fluide, pincez les cordes une à une pour repérer les notes communes.",
+      "step": "Empruntez ou louez une guitare. Accordez-le et entraînez-vous à vous déplacer entre mi mineur et la mineur pendant quatre mesures.",
+      "kit": "Guitare acoustique, accordeur, diagrammes d'accords"
+    },
+    "de": {
+      "name": "Akustische Gitarre",
+      "description": "Halte beim Akkordwechsel den Anschlag gleichmäßig. Wenn der Wechsel sitzt, zupfe die Saiten einzeln und höre, welche Töne in beiden Akkorden vorkommen.",
+      "step": "Leih dir eine Gitarre und stimme sie. Übe langsam den Wechsel zwischen e-Moll und a-Moll und lass beide Akkorde ausklingen.",
+      "kit": "Akustische Gitarre, Stimmgerät, Akkorddiagramme"
+    }
+  }
+}

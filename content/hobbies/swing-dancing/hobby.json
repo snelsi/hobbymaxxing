@@ -1,0 +1,69 @@
+{
+  "order": 980,
+  "kind": "hobby",
+  "family": "dance",
+  "formats": ["solo", "group", "guided"],
+  "tags": ["partnerDance", "footwork", "rhythmicMovement", "dance"],
+  "categories": ["move", "social"],
+  "fit": "movement",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 90,
+  "ongoing": 0,
+  "energy": "activePace",
+  "places": ["home", "studio"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Swing dancing",
+      "description": "Bounce to swing music and trade weight with a partner.",
+      "step": "At home, play a beginner video on the lindy hop basic step. Clear some space and repeat one cycle on your own, first to the count and then to slow music.",
+      "kit": "A video, clear space and comfortable shoes. Another dancer for partner practice."
+    },
+    "ru": {
+      "name": "Свинг",
+      "description": "Парные танцы под свинговую музыку.",
+      "step": "Дома включи видео базового шага линди-хопа для начинающих. Освободи место и повтори один цикл без партнёра сначала под счёт, затем под медленную музыку.",
+      "kit": "Видео, свободное место и удобная обувь. Для парного танца нужен партнёр."
+    },
+    "zh": {
+      "name": "摇摆舞",
+      "description": "跟着摇摆乐的节拍和舞伴一起跳，练习在两脚之间换重心。",
+      "step": "在家播放一段林迪舞基本步的入门视频。腾出空间，自己跟着数拍走一遍，再配慢速音乐试一遍。",
+      "kit": "视频、空地和舒适的鞋。双人跳舞需要舞伴。"
+    },
+    "ja": {
+      "name": "スイングダンス",
+      "description": "スウィングのリズムに合わせ、ペアで踊りながら足の重心を移す練習をします。",
+      "step": "家でリンディホップの基本ステップの入門動画をかけます。周りを片付け、一回分のステップを一人でカウントに合わせて踏み、次はゆっくりした曲で試します。",
+      "kit": "動画、動ける場所、履きやすい靴。ペアで踊るには相手が必要です。"
+    },
+    "es": {
+      "name": "Baile swing",
+      "description": "Sigue el pulso del swing y practica los cambios de peso al bailar en pareja.",
+      "step": "Pon en casa un vídeo para principiantes del paso básico de lindy hop. Despeja un espacio y repite un ciclo a solas, primero siguiendo la cuenta y luego con música lenta.",
+      "kit": "Vídeo, espacio libre y calzado cómodo. Para bailar en pareja hace falta otra persona."
+    },
+    "fr": {
+      "name": "Danse swing",
+      "description": "Suivez le rythme du swing et entraînez-vous à passer d’un appui à l’autre en dansant à deux.",
+      "step": "Lancez chez vous une vidéo d’initiation au pas de base du lindy hop. Dégagez de la place et répétez seul un cycle, d’abord en comptant, puis sur une musique lente.",
+      "kit": "Une vidéo, de la place et des chaussures confortables. Un partenaire pour danser à deux."
+    },
+    "de": {
+      "name": "Swingtanzen",
+      "description": "Bewege dich zum Swing und übe beim Tanzen zu zweit, das Gewicht von einem Fuß auf den anderen zu verlagern.",
+      "step": "Starte zu Hause ein Einsteigervideo zum Lindy-Hop-Grundschritt. Schaffe Platz und tanze die Schrittfolge allein, erst nach Zählzeit, dann zu langsamer Musik.",
+      "kit": "Ein Video, freie Fläche und bequeme Schuhe. Eine weitere Person für den Paartanz."
+    }
+  }
+}

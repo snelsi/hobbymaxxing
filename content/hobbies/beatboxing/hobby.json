@@ -1,0 +1,68 @@
+{
+  "order": 1110,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["percussion", "vocalMusic"],
+  "categories": ["music"],
+  "fit": "rhythm",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 30,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Beatboxing",
+      "description": "Make drum sounds with your lips and breath.",
+      "step": "Make a short “p” sound with your lips for the bass drum, then a crisp “ts” for the hi-hat. Alternate them for eight beats. Record a loop if you like.",
+      "kit": "Voice, optional phone recorder"
+    },
+    "ru": {
+      "name": "Битбокс",
+      "description": "Имитация ударных и других звуков голосом.",
+      "step": "Произнеси резкое «п», потом короткое «тс». Чередуй звуки в ровном темпе и послушай запись.",
+      "kit": "Для записи подойдёт диктофон в телефоне."
+    },
+    "zh": {
+      "name": "节奏口技",
+      "description": "用嘴唇和呼吸发出鼓声。",
+      "step": "用嘴唇发一个短促的“噗”声模仿底鼓，再发一个轻快的“呲”声模仿踩镲。两个声音交替做八拍，想回听的话可以用手机录下来。",
+      "kit": "用嘴和呼吸就能开始。想录下来，可以用手机。"
+    },
+    "ja": {
+      "name": "ボイスパーカッション",
+      "description": "唇と息でドラムの音を出します。",
+      "step": "唇ではじくように「プッ」と鳴らしてバスドラムの音を、次に「ツッ」と鳴らしてハイハットの音をまねします。二つの音を交互に8拍続け、録音して聴いてみましょう。",
+      "kit": "声だけで始められます。録音するならスマホも用意します。"
+    },
+    "es": {
+      "name": "Beatbox",
+      "description": "Haz sonidos de tambor con los labios y la respiración.",
+      "step": "Imita el bombo con una «p» corta y el charles con un «ts». Alterna los dos sonidos durante ocho tiempos. Si quieres escucharte, graba la secuencia.",
+      "kit": "Voz, grabadora de teléfono opcional"
+    },
+    "fr": {
+      "name": "Beatbox",
+      "description": "Faites des sons de tambour avec vos lèvres et votre respiration.",
+      "step": "Faites un « p » bref avec les lèvres pour imiter la grosse caisse, puis un « ts » pour le charleston. Alternez ces deux sons sur huit temps. Vous pouvez vous enregistrer pour réécouter le rythme.",
+      "kit": "Voix, enregistreur téléphonique en option"
+    },
+    "de": {
+      "name": "Beatboxen",
+      "description": "Mache mit deinen Lippen und deinem Atem Trommelklänge.",
+      "step": "Mach mit den Lippen ein kurzes „p“ für die Bassdrum und ein „ts“ für die Hi-Hat. Wechsle acht Schläge lang zwischen beiden Lauten. Wenn du magst, nimm den Rhythmus auf.",
+      "kit": "Stimme, optionaler Telefonrekorder"
+    }
+  }
+}

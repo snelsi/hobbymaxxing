@@ -1,0 +1,75 @@
+{
+  "order": 2500,
+  "kind": "hobby",
+  "formats": ["solo", "group", "guided"],
+  "tags": ["aiming", "coordination"],
+  "categories": ["sports"],
+  "fit": "movement",
+  "difficulty": "careful",
+  "competition": true,
+  "budget": 20,
+  "usual": 45,
+  "ongoing": 15,
+  "energy": "focused",
+  "places": ["outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Golf",
+      "description": "Judge distance and roll a putt towards a hole before playing a full course.",
+      "step": "Roll a sock ball towards a coaster from three different distances. See how often it stops by the target. At a practice green, borrow a putter and try the same exercise with a golf ball.",
+      "kit": "Socks and a coaster to start. A practice green, putter and golf ball for putting.",
+      "sessionCostNote": "Practice green fee and club hire where charged"
+    },
+    "ru": {
+      "name": "Гольф",
+      "description": "Оценивай расстояние и подкатывай мяч к лунке, прежде чем выходить на полный маршрут.",
+      "step": "Прокати свёрнутые носки к подставке под кружку с трёх разных расстояний. Смотри, как часто они останавливаются у цели. На тренировочном грине одолжи паттер и повтори с мячом для гольфа.",
+      "kit": "Для начала носки и подставка. Для паттинга нужны тренировочный грин, паттер и мяч.",
+      "sessionCostNote": "Плата за тренировочный грин и прокат клюшки, если они платные"
+    },
+    "zh": {
+      "name": "高尔夫",
+      "description": "先在果岭上判断距离，把球推向洞口，再尝试下场打球。",
+      "step": "从三个不同的距离把袜子卷滚向杯垫，看看有几次停在目标旁。到练习果岭借一支推杆，用高尔夫球重做一次。",
+      "kit": "入门用袜子和杯垫。推杆练习需要练习果岭、推杆和高尔夫球。",
+      "sessionCostNote": "练习果岭和球杆的使用费（如收费）"
+    },
+    "ja": {
+      "name": "ゴルフ",
+      "description": "コースに出る前に、距離を見てボールをカップへ転がすパットを練習します。",
+      "step": "丸めた靴下を三つの距離からコースターに向けて転がし、そばで止まった回数を数えます。練習グリーンではパターを借り、ゴルフボールで同じ練習をします。",
+      "kit": "はじめは靴下とコースター。パットには練習グリーン、パター、ゴルフボールが必要です。",
+      "sessionCostNote": "有料の場合は練習グリーン代とクラブのレンタル代"
+    },
+    "es": {
+      "name": "Golf",
+      "description": "Calcula la distancia y rueda la bola hacia el hoyo antes de jugar un recorrido completo.",
+      "step": "Rueda unos calcetines enrollados hacia un posavasos desde tres distancias. Mira cuántas veces se paran cerca. En un green de prácticas, pide un putter prestado y repite con una bola de golf.",
+      "kit": "Calcetines y posavasos para empezar. Para el putt, green de prácticas, putter y bola.",
+      "sessionCostNote": "Tarifa del green de prácticas y alquiler del palo, si se cobran"
+    },
+    "fr": {
+      "name": "Golf",
+      "description": "Estimez la distance et faites rouler la balle vers le trou avant de jouer un parcours complet.",
+      "step": "Faites rouler des chaussettes en boule vers un dessous de verre depuis trois distances. Comptez combien de fois elles s’arrêtent près de la cible. Sur un green d’entraînement, empruntez un putter et recommencez avec une balle.",
+      "kit": "Des chaussettes et un dessous de verre pour commencer. Pour le putting, un green d’entraînement, un putter et une balle.",
+      "sessionCostNote": "Accès au green d’entraînement et location du club s’ils sont payants"
+    },
+    "de": {
+      "name": "Golf",
+      "description": "Schätze Entfernungen ab und putte den Ball Richtung Loch, bevor du eine ganze Runde spielst.",
+      "step": "Rolle ein Sockenknäuel aus drei unterschiedlichen Entfernungen zu einem Untersetzer. Zähle, wie oft es am Ziel liegen bleibt. Leih dir auf einem Übungsgrün einen Putter und wiederhole die Übung mit einem Golfball.",
+      "kit": "Socken und ein Untersetzer zum Einstieg. Zum Putten ein Übungsgrün, Putter und Golfball.",
+      "sessionCostNote": "Gebühr fürs Übungsgrün und Leihschläger, falls kostenpflichtig"
+    }
+  }
+}

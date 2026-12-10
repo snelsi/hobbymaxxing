@@ -1,0 +1,68 @@
+{
+  "order": 1030,
+  "kind": "hobby",
+  "formats": ["solo", "group"],
+  "tags": ["percussion", "rhythmicMovement"],
+  "categories": ["move", "music"],
+  "fit": "movement",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 35,
+  "ongoing": 0,
+  "energy": "activePace",
+  "places": ["home", "studio"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Body percussion",
+      "description": "Turn claps, taps and footsteps into a short drum pattern.",
+      "step": "Count four beats. Clap, tap your thighs twice and stamp once, then repeat evenly four times.",
+      "kit": "Clear floor, optional metronome"
+    },
+    "ru": {
+      "name": "Перкуссия тела",
+      "description": "Исполнение ритмов хлопками, щелчками и ударами ладоней по телу.",
+      "step": "Хлопни, дважды стукни ладонями по бёдрам и притопни. Повтори эту последовательность ещё три раза.",
+      "kit": "Место, где можно хлопать и топать."
+    },
+    "zh": {
+      "name": "身体打击乐",
+      "description": "将拍手声、敲击声和脚步声变成短鼓模式。",
+      "step": "数四拍。拍手，拍打大腿两次，跺一次，然后均匀地重复四次。",
+      "kit": "能活动开的空地，也可准备节拍器"
+    },
+    "ja": {
+      "name": "ボディパーカッション",
+      "description": "手拍子、タップ、足音を短いドラムパターンに変換します。",
+      "step": "4拍数えます。手をたたき、太ももを2回たたき、1回踏み鳴らし、均等に4回繰り返します。",
+      "kit": "動きやすい場所。必要ならメトロノーム"
+    },
+    "es": {
+      "name": "Percusión corporal",
+      "description": "Convierte aplausos, golpecitos y pasos en un patrón de batería corto.",
+      "step": "Cuenta cuatro tiempos. Da una palmada en el primero, golpea tus muslos en el segundo y el tercero, y da un pisotón en el cuarto. Repite la secuencia cuatro veces sin cambiar el ritmo.",
+      "kit": "Piso despejado, metrónomo opcional."
+    },
+    "fr": {
+      "name": "Percussions corporelles",
+      "description": "Transformez les applaudissements, les tapotements et les pas en un court motif de batterie.",
+      "step": "Comptez quatre temps. Frappez dans vos mains au premier, tapotez vos cuisses au deuxième et au troisième, puis tapez du pied au quatrième. Reprenez quatre fois au même rythme.",
+      "kit": "Un peu de place pour bouger et, si vous le souhaitez, un métronome"
+    },
+    "de": {
+      "name": "Bodypercussion",
+      "description": "Verwandle Klatschen, Klopfen und Schritte in ein kurzes Trommelmuster.",
+      "step": "Zähle bis vier. Klatsche beim ersten Schlag, klopfe beim zweiten und dritten auf deine Oberschenkel und stampfe beim vierten. Wiederhole die Folge viermal im gleichen Tempo.",
+      "kit": "Freier Boden, optionales Metronom"
+    }
+  }
+}

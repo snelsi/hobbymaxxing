@@ -1,0 +1,68 @@
+{
+  "order": 2480,
+  "kind": "hobby",
+  "formats": ["solo", "group", "guided"],
+  "tags": ["ballGames", "teamPlay", "aiming"],
+  "categories": ["sports"],
+  "fit": "movement",
+  "difficulty": "careful",
+  "competition": true,
+  "budget": 15,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "activePace",
+  "places": ["outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Cricket",
+      "description": "Bat, bowl and field, and score runs while defending your wicket.",
+      "step": "From a few steps away, roll a pair of socks towards a small cardboard box to practise aiming at the wicket. In a park, join a soft-ball cricket session to try batting and fielding with a group.",
+      "kit": "Socks and a box to start. Use a soft ball, bat and stumps at practice. Ask the club about protective gear before playing with a hard ball."
+    },
+    "ru": {
+      "name": "Крикет",
+      "description": "Отбивай и подавай мяч, играй в поле и набирай очки, защищая калитку.",
+      "step": "Прокати свёрнутые носки с нескольких шагов к небольшой коробке, чтобы потренироваться попадать в калитку. В парке попробуй отбивать и ловить мягкий мяч на групповой тренировке по крикету.",
+      "kit": "Для начала нужны носки и коробка. На тренировке пригодятся мягкий мяч, бита и стойки. Перед игрой твёрдым мячом уточни в клубе, какая нужна защита."
+    },
+    "zh": {
+      "name": "板球",
+      "description": "轮流击球、投球和守备，保护三柱门的同时跑动得分。",
+      "step": "在几步之外把卷好的袜子滚向一个小纸盒，练习瞄准三柱门。然后去公园参加软球板球活动，和大家一起试试击球和守备。",
+      "kit": "入门用袜子和纸盒。练习用软球、球板和三柱门。打硬球前向俱乐部确认所需护具。"
+    },
+    "ja": {
+      "name": "クリケット",
+      "description": "打つ、投げる、守る役割を交代し、ウィケットを守りながら得点を狙います。",
+      "step": "小さな段ボール箱をウィケットに見立て、数歩離れた所から丸めた靴下を転がして狙います。公園で柔らかいボールを使う体験会に参加し、打つ動きや守備を試します。",
+      "kit": "はじめは靴下と箱。練習には柔らかいボール、バット、スタンプ。硬球でプレーする前にクラブに防具を確認します。"
+    },
+    "es": {
+      "name": "Críquet",
+      "description": "Batea, lanza y defiende, y anota carreras mientras proteges tu wicket.",
+      "step": "Desde unos pasos de distancia, rueda un par de calcetines hacia una caja pequeña para practicar la puntería. En un parque, únete a una sesión de críquet con pelota blanda para probar el bateo y la defensa en grupo.",
+      "kit": "Calcetines y caja para empezar. Para entrenar, pelota blanda, bate y postes. Consulta al club sobre las protecciones antes de jugar con pelota dura."
+    },
+    "fr": {
+      "name": "Cricket",
+      "description": "Battez, lancez et défendez, et marquez des points en protégeant votre guichet.",
+      "step": "À quelques pas d’une petite boîte, faites rouler une paire de chaussettes vers elle pour vous entraîner à viser le guichet. Au parc, rejoignez une séance de cricket à balle souple pour essayer la batte et la défense en groupe.",
+      "kit": "Des chaussettes et une boîte pour commencer. Pour l’entraînement, une balle souple, une batte et des piquets. Demandez au club quelles protections porter avec une balle dure."
+    },
+    "de": {
+      "name": "Cricket",
+      "description": "Schlage, wirf und verteidige im Feld und sammle Runs, während du dein Wicket schützt.",
+      "step": "Rolle aus wenigen Schritten ein Paar Socken auf einen kleinen Karton zu. So übst du, das Wicket anzuvisieren. Probier danach bei einem Crickettraining im Park mit weichem Ball das Schlagen und Feldspiel aus.",
+      "kit": "Socken und ein Karton zum Einstieg. Zum Üben ein weicher Ball, ein Schläger und Stäbe. Frag vor dem Spiel mit einem harten Ball beim Verein nach Schutzausrüstung."
+    }
+  }
+}

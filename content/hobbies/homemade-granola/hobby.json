@@ -1,0 +1,103 @@
+{
+  "order": 2340,
+  "kind": "oneOff",
+  "formats": ["solo"],
+  "tags": ["baking", "flavourPairing"],
+  "categories": ["food"],
+  "fit": "flavour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 4,
+  "usual": 40,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Homemade granola",
+      "description": "Toast rolled oats into crunchy clusters. Once you have a batch you like, try adding cinnamon before baking or dried fruit after cooling.",
+      "step": "Mix 100 g rolled oats with 2 tablespoons of maple syrup, 1 tablespoon of neutral oil and a pinch of salt. Press into a thin layer on a parchment-lined tray. Bake at 160°C until golden, checking after 15 minutes. Let it cool completely on the tray before breaking it into clusters.",
+      "kit": "Rolled oats, maple syrup, neutral oil, salt, a bowl, a baking tray, parchment paper and an oven.",
+      "media": {
+        "cover": {
+          "alt": "Golden oat clusters on a baking tray lined with parchment, with a bowl of granola beside it."
+        }
+      }
+    },
+    "ru": {
+      "name": "Домашняя гранола",
+      "description": "Запеки овсяные хлопья, чтобы получились хрустящие кусочки. Если первая порция понравится, в следующий раз добавь корицу перед выпечкой или сухофрукты после остывания.",
+      "step": "Смешай 100 г овсяных хлопьев с 2 столовыми ложками кленового сиропа, 1 столовой ложкой растительного масла без запаха и щепоткой соли. Распредели смесь тонким слоем по противню с пергаментом и слегка прижми. Запекай при 160 °C до золотистого цвета, первый раз загляни в духовку через 15 минут. Дай граноле полностью остыть на противне, затем разломи её на кусочки.",
+      "kit": "Овсяные хлопья, кленовый сироп, растительное масло без запаха, соль, миска, противень, пергамент и духовка.",
+      "media": {
+        "cover": {
+          "alt": "Золотистые кусочки гранолы на противне с пергаментом, рядом миска гранолы."
+        }
+      }
+    },
+    "zh": {
+      "name": "自制烤燕麦（格兰诺拉）",
+      "description": "把燕麦片烤成香脆的小块。第一次烤出喜欢的口感后，下次可以在烤之前加肉桂粉，或在放凉后拌入果干。",
+      "step": "把 100 克燕麦片、2 汤匙枫糖浆、1 汤匙味道清淡的植物油和一小撮盐拌匀。在铺了烘焙纸的烤盘上压成薄薄一层。用 160℃ 烤到金黄色，烤了 15 分钟后先看一下。留在烤盘上彻底放凉，再掰成小块。",
+      "kit": "燕麦片、枫糖浆、味道清淡的植物油、盐、碗、烤盘、烘焙纸和烤箱。",
+      "media": {
+        "cover": {
+          "alt": "铺着烘焙纸的烤盘上有金黄色的燕麦脆块，旁边放着一小碗烤燕麦。"
+        }
+      }
+    },
+    "ja": {
+      "name": "手作りグラノーラ",
+      "description": "オートミールを焼いて、カリッとしたかたまりにします。好みの焼き上がりが分かったら、焼く前にシナモンを加えたり、冷めてからドライフルーツを混ぜたりしてみましょう。",
+      "step": "ロールドオーツ100 gにメープルシロップ大さじ2、くせのない植物油大さじ1、塩ひとつまみを混ぜます。オーブンシートを敷いた天板の上で薄く広げ、軽く押さえます。160℃でこんがりするまで焼き、15分たったら一度様子を見ます。天板の上で完全に冷ましてから、食べやすい大きさに割ります。",
+      "kit": "ロールドオーツ、メープルシロップ、くせのない植物油、塩、ボウル、天板、オーブンシート、オーブン。",
+      "media": {
+        "cover": {
+          "alt": "オーブンシートを敷いた天板にこんがり焼けたグラノーラがあり、横にも器に入ったグラノーラがある。"
+        }
+      }
+    },
+    "es": {
+      "name": "Granola casera",
+      "description": "Tuesta copos de avena hasta formar trozos crujientes. Cuando te guste el resultado, prueba a añadir canela antes de hornear o fruta deshidratada después de enfriar.",
+      "step": "Mezcla 100 g de copos de avena con 2 cucharadas de sirope de arce, 1 cucharada de aceite de sabor neutro y una pizca de sal. Extiende la mezcla en una capa fina sobre una bandeja con papel de horno y presiónala un poco. Hornea a 160 °C hasta que se dore y comprueba cómo va a los 15 minutos. Deja que se enfríe del todo en la bandeja antes de partirla en trozos.",
+      "kit": "Copos de avena, sirope de arce, aceite de sabor neutro, sal, un bol, una bandeja, papel de horno y un horno.",
+      "media": {
+        "cover": {
+          "alt": "Trozos dorados de avena en una bandeja con papel de horno junto a un cuenco de granola."
+        }
+      }
+    },
+    "fr": {
+      "name": "Granola maison",
+      "description": "Faites griller des flocons d’avoine pour obtenir des morceaux croustillants. Une fois le résultat à votre goût, essayez d’ajouter de la cannelle avant la cuisson ou des fruits séchés après le refroidissement.",
+      "step": "Mélangez 100 g de flocons d’avoine avec 2 cuillères à soupe de sirop d’érable, 1 cuillère à soupe d’huile neutre et une pincée de sel. Étalez en couche fine sur une plaque recouverte de papier cuisson et tassez légèrement. Faites dorer au four à 160 °C et vérifiez la cuisson au bout de 15 minutes. Laissez refroidir complètement sur la plaque avant de casser le granola en morceaux.",
+      "kit": "Flocons d’avoine, sirop d’érable, huile neutre, sel, saladier, plaque, papier cuisson et four.",
+      "media": {
+        "cover": {
+          "alt": "Du granola doré sur une plaque de cuisson recouverte de papier, à côté d’un bol de granola."
+        }
+      }
+    },
+    "de": {
+      "name": "Selbstgemachtes Granola",
+      "description": "Röste Haferflocken zu knusprigen Stücken. Wenn dir die erste Portion schmeckt, probiere beim nächsten Mal Zimt vor dem Backen oder Trockenfrüchte nach dem Abkühlen.",
+      "step": "Mische 100 g Haferflocken mit 2 Esslöffeln Ahornsirup, 1 Esslöffel neutralem Pflanzenöl und einer Prise Salz. Verteile die Mischung dünn auf einem mit Backpapier belegten Blech und drücke sie leicht an. Backe sie bei 160 °C, bis sie goldbraun ist, und schau nach 15 Minuten zum ersten Mal nach. Lass das Granola auf dem Blech vollständig abkühlen und brich es dann in Stücke.",
+      "kit": "Haferflocken, Ahornsirup, neutrales Pflanzenöl, Salz, Schüssel, Backblech, Backpapier und Backofen.",
+      "media": {
+        "cover": {
+          "alt": "Goldbraune Haferstücke auf einem mit Backpapier belegten Blech neben einer Schale Granola."
+        }
+      }
+    }
+  }
+}

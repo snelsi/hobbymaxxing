@@ -1,0 +1,68 @@
+{
+  "order": 1300,
+  "kind": "oneOff",
+  "formats": ["solo"],
+  "tags": ["herbs", "flavourPairing"],
+  "categories": ["food"],
+  "fit": "flavour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 8,
+  "usual": 30,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Pesto making",
+      "description": "Crush leaves, nuts and cheese into a fragrant green sauce.",
+      "step": "Make a small batch using basil, olive oil and nuts. Taste it on plain pasta and adjust the seasoning.",
+      "kit": "Basil, olive oil, nuts, hard cheese, mortar or blender"
+    },
+    "ru": {
+      "name": "Домашний песто",
+      "description": "Приготовление соуса из базилика, орехов, сыра и масла.",
+      "step": "Измельчи небольшую порцию ингредиентов по рецепту. Попробуй соус с кусочком хлеба или ложкой готовой пасты.",
+      "kit": "Базилик, оливковое масло, орехи, твёрдый сыр, ступка или блендер."
+    },
+    "zh": {
+      "name": "香蒜酱制作",
+      "description": "将树叶、坚果和奶酪碾碎成芳香的绿色酱汁。",
+      "step": "使用罗勒、橄榄油和坚果制作一小批。将其放在原味意大利面上品尝并调整调味料。",
+      "kit": "罗勒、橄榄油、坚果、硬奶酪、研钵或搅拌机"
+    },
+    "ja": {
+      "name": "ペスト作り",
+      "description": "葉、ナッツ、チーズを砕いて香り豊かな緑色のソースにします。",
+      "step": "バジル、オリーブオイル、ナッツを使って少量ずつ作ります。プレーンパスタで味見をして、味を調整してください。",
+      "kit": "バジル、オリーブオイル、ナッツ、ハードチーズ、乳鉢またはブレンダー"
+    },
+    "es": {
+      "name": "Hacer pesto",
+      "description": "Triture las hojas, las nueces y el queso hasta obtener una aromática salsa verde.",
+      "step": "Prepara un poco de pesto con albahaca, aceite de oliva y frutos secos. Pruébalo con pasta sin salsa y ajusta la sal.",
+      "kit": "Albahaca, aceite de oliva, nueces, queso duro, mortero o batidora"
+    },
+    "fr": {
+      "name": "Fabrication de pesto",
+      "description": "Écrasez les feuilles, les noix et le fromage pour obtenir une sauce verte parfumée.",
+      "step": "Préparez une petite quantité avec du basilic, de l'huile d'olive et des noix. Dégustez-le sur des pâtes nature et rectifiez l'assaisonnement.",
+      "kit": "Basilic, huile d'olive, noix, fromage à pâte dure, mortier ou mixeur"
+    },
+    "de": {
+      "name": "Pesto-Zubereitung",
+      "description": "Blätter, Nüsse und Käse zu einer duftenden grünen Soße zerstoßen.",
+      "step": "Mache eine kleine Menge aus Basilikum, Olivenöl und Nüssen. Probiere es mit einfachen Nudeln und passe die Gewürze an.",
+      "kit": "Basilikum, Olivenöl, Nüsse, Hartkäse, Mörser oder Mixer"
+    }
+  }
+}

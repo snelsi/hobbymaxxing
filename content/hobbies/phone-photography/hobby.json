@@ -1,0 +1,68 @@
+{
+  "order": 570,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["framing", "lightImages"],
+  "categories": ["photo", "art", "tech"],
+  "fit": "colour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 45,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home", "outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Phone photography",
+      "description": "Look for one strong subject and frame the light around it.",
+      "step": "Photograph one object from three heights by a window. Pick the image with the clearest silhouette.",
+      "kit": "Phone camera, small object, window"
+    },
+    "ru": {
+      "name": "Мобильная фотография",
+      "description": "Съёмка на телефон с выбором ракурса и света.",
+      "step": "Поставь кружку у окна. Сними её сверху и сбоку, затем сравни форму и тени на двух снимках.",
+      "kit": "Камера телефона, кружка и окно."
+    },
+    "zh": {
+      "name": "手机摄影",
+      "description": "选一个吸引你注意的东西，看看光从哪边照过来，再用手机取景。",
+      "step": "从窗户旁的三个高度拍摄一个物体。选择轮廓最清晰的图像。",
+      "kit": "手机摄像头、小物体、窗户"
+    },
+    "ja": {
+      "name": "スマホ写真",
+      "description": "気になるものを一つ選び、光の当たり方を見ながらスマホで構図を決めます。",
+      "step": "窓際の 3 つの高さから 1 つの物体を撮影します。シルエットが最も鮮明な画像を選択してください。",
+      "kit": "スマホのカメラ、小物、窓辺。"
+    },
+    "es": {
+      "name": "Fotografía con el móvil",
+      "description": "Elige algo que te llame la atención y fíjate en cómo le da la luz antes de encuadrarlo.",
+      "step": "Coloca un objeto junto a una ventana y hazle fotos desde tres alturas. Quédate con la que muestre mejor su silueta.",
+      "kit": "Cámara del teléfono, objeto pequeño, ventana."
+    },
+    "fr": {
+      "name": "Photographie au smartphone",
+      "description": "Choisissez un sujet qui attire l’œil, regardez comment il est éclairé, puis cadrez-le.",
+      "step": "Photographiez un objet à trois hauteurs près d’une fenêtre. Choisissez l'image avec la silhouette la plus claire.",
+      "kit": "Caméra de téléphone, petit objet, fenêtre"
+    },
+    "de": {
+      "name": "Mit dem Smartphone fotografieren",
+      "description": "Such dir ein Motiv und achte beim Fotografieren darauf, wie das Licht darauf fällt.",
+      "step": "Fotografiere ein Objekt aus drei Höhen an einem Fenster. Wähle das Bild mit der klarsten Silhouette.",
+      "kit": "Telefonkamera, kleines Objekt, Fenster"
+    }
+  }
+}

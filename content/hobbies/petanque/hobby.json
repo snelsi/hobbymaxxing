@@ -1,0 +1,68 @@
+{
+  "order": 2050,
+  "kind": "hobby",
+  "formats": ["group"],
+  "tags": ["aiming", "ballGames"],
+  "categories": ["sports"],
+  "fit": "movement",
+  "difficulty": "easy",
+  "competition": true,
+  "budget": 15,
+  "usual": 75,
+  "ongoing": 0,
+  "energy": "activePace",
+  "places": ["outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Petanque",
+      "description": "Aim a metal boule to finish as close as possible to a small wooden jack.",
+      "step": "If you don’t have a set, use three rolled-up socks. Put one on the floor as a target and toss the other two underhand to land nearby. Use metal boules on a pétanque court.",
+      "kit": "Three rolled-up socks to try at home. Boules and a suitable court for pétanque."
+    },
+    "ru": {
+      "name": "Петанк",
+      "description": "Игра, в которой большие шары бросают как можно ближе к маленькому шару.",
+      "step": "Если набора нет, возьми три свёрнутых носка. Положи один на пол как цель и брось два других снизу, стараясь остановить их рядом. Металлические шары используй на площадке для петанка.",
+      "kit": "Для домашней пробы подойдут три свёрнутых носка. Для игры нужны шары для петанка и площадка."
+    },
+    "zh": {
+      "name": "法式滚球",
+      "description": "投出金属球，让它尽量停在小木球旁边。",
+      "step": "如果没有球具，用三团卷好的袜子。把一团放在地上当目标，用下手投另外两团，尽量让它们落在目标旁边。金属球留到法式滚球场上用。",
+      "kit": "居家练习可用三团袜子。正式玩需要滚球和适合的场地。"
+    },
+    "ja": {
+      "name": "ペタンク",
+      "description": "金属の球を投げ、小さな木の目標球にできるだけ近づけます。",
+      "step": "用具がなければ靴下を三つ丸めます。一つを床に置き、残りを下手で投げて目標の近くに止めます。金属球はペタンクのコートで使います。",
+      "kit": "家の練習には丸めた靴下を三つ。ペタンクには専用球とコートが必要です。"
+    },
+    "es": {
+      "name": "Petanca",
+      "description": "Lanza una bola metálica para que quede lo más cerca posible del boliche de madera.",
+      "step": "Si no tienes un juego de bolas, usa tres calcetines enrollados. Deja uno en el suelo como diana y lanza los otros dos por debajo para que queden cerca. Usa las bolas metálicas en una pista de petanca.",
+      "kit": "Tres calcetines enrollados para probar en casa. Bolas y pista para jugar a la petanca."
+    },
+    "fr": {
+      "name": "Pétanque",
+      "description": "Lancez une boule métallique pour l’approcher le plus possible du cochonnet.",
+      "step": "À défaut de jeu de boules, roulez trois chaussettes. Posez-en une au sol comme cible et lancez les deux autres à la cuillère pour les faire tomber tout près. Réservez les boules en métal au terrain de pétanque.",
+      "kit": "Trois chaussettes roulées pour un essai à la maison. Des boules et un terrain pour jouer."
+    },
+    "de": {
+      "name": "Petanque",
+      "description": "Wirf eine Metallkugel so, dass sie möglichst nah an der kleinen Holzkugel liegen bleibt.",
+      "step": "Falls du keine Boules hast, nimm drei zusammengerollte Socken. Lege eine als Ziel auf den Boden und wirf die anderen beiden von unten möglichst nah daran. Metallkugeln gehören auf den Pétanqueplatz.",
+      "kit": "Drei zusammengerollte Socken zum Ausprobieren. Für Pétanque brauchst du Kugeln und einen geeigneten Platz."
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "order": 1350,
+  "kind": "oneOff",
+  "formats": ["solo"],
+  "tags": ["batter", "fillings"],
+  "categories": ["food"],
+  "fit": "flavour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 5,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Crepe making",
+      "description": "Swirl a thin batter across a pan and fold the cooked crepes.",
+      "step": "Mix a small crepe batter, test a spoonful and adjust its thickness. Make three crepes and fold them into quarters.",
+      "kit": "Flour, milk, egg, pan, spatula"
+    },
+    "ru": {
+      "name": "Тонкие блины",
+      "description": "Приготовление тонких блинов на сковороде.",
+      "step": "Замешай небольшую порцию теста по рецепту. Налей немного на горячую сковороду и наклони её, чтобы тесто растеклось тонким слоем.",
+      "kit": "Мука, молоко, яйцо, масло, сковорода, лопатка."
+    },
+    "zh": {
+      "name": "制作法式薄饼",
+      "description": "转动平底锅，把面糊摊成薄薄一层，煎好后把可丽饼折起来。",
+      "step": "照食谱调一小份面糊。舀一勺倒进热锅，转动锅子，看看面糊能不能摊成薄薄一层。",
+      "kit": "面粉、牛奶、鸡蛋、平底锅、抹刀"
+    },
+    "ja": {
+      "name": "クレープ作り",
+      "description": "フライパンを傾けて生地を薄く広げ、焼けたクレープを折りたたみます。",
+      "step": "レシピを見ながら生地を少量作ります。熱したフライパンにスプーン1杯を入れ、傾けて薄く広がるか確かめましょう。",
+      "kit": "小麦粉、牛乳、卵、フライパン、ヘラ"
+    },
+    "es": {
+      "name": "Preparación de crepes",
+      "description": "Inclina la sartén para repartir una capa fina de masa y dobla las crepes una vez hechas.",
+      "step": "Prepara un poco de masa siguiendo una receta. Echa una cucharada en la sartén caliente e inclínala para ver si la masa se extiende en una capa fina.",
+      "kit": "Harina, leche, huevo, sartén, espátula"
+    },
+    "fr": {
+      "name": "Préparation de crêpes",
+      "description": "Inclinez la poêle pour répartir une fine couche de pâte, puis pliez les crêpes une fois cuites.",
+      "step": "Préparez un peu de pâte en suivant une recette. Versez-en une cuillerée dans la poêle chaude et inclinez la poêle pour voir si la pâte s’étale en couche fine.",
+      "kit": "Farine, lait, œuf, poêle, spatule"
+    },
+    "de": {
+      "name": "Crêpes backen",
+      "description": "Schwenke die Pfanne, damit sich der Teig dünn verteilt, und falte die fertigen Crêpes.",
+      "step": "Rühre eine kleine Portion Teig nach einem Rezept an. Gib einen Löffel davon in die heiße Pfanne und schwenke sie, damit du siehst, ob sich der Teig dünn verteilt.",
+      "kit": "Mehl, Milch, Ei, Pfanne, Spatel"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "order": 1500,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["routeReading", "grids"],
+  "categories": ["games"],
+  "fit": "puzzle",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 50,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Maze design",
+      "description": "Draw a path that feels obvious until its branches turn into dead ends.",
+      "step": "Draw a route between two corners of a grid, add dead ends, then give a clean copy to someone to solve.",
+      "kit": "Graph paper, pencil, eraser"
+    },
+    "ru": {
+      "name": "Рисование лабиринтов",
+      "description": "Создание лабиринтов с проходами и тупиками.",
+      "step": "На листе в клетку отметь вход и выход. Нарисуй между ними проход, затем добавь два ответвления, которые заканчиваются тупиками.",
+      "kit": "Бумага в клетку, карандаш, ластик."
+    },
+    "zh": {
+      "name": "迷宫设计",
+      "description": "画一个迷宫，让几条看似通向出口的路拐进死胡同。",
+      "step": "在网格的两个角之间画一条路线，添加死胡同，然后将干净的副本交给某人来解决。",
+      "kit": "方格纸、铅笔、橡皮"
+    },
+    "ja": {
+      "name": "迷路のデザイン",
+      "description": "出口に向かっているように見えて行き止まる道を交えながら、迷路を描きます。",
+      "step": "グリッドの 2 つの角の間にルートを描き、行き止まりを追加して、クリーン コピーを誰かに渡して解決してもらいます。",
+      "kit": "方眼紙、鉛筆、消しゴム"
+    },
+    "es": {
+      "name": "Diseño de laberinto",
+      "description": "Dibuja un laberinto con caminos que parezcan correctos pero acaben en un callejón sin salida.",
+      "step": "Dibuja una ruta entre dos esquinas de una cuadrícula, agrega callejones sin salida y luego dale una copia limpia a alguien para que la resuelva.",
+      "kit": "Papel cuadriculado, lápiz, borrador"
+    },
+    "fr": {
+      "name": "Conception de labyrinthe",
+      "description": "Dessinez un labyrinthe où certains chemins semblent mener à la sortie avant de se terminer en impasse.",
+      "step": "Tracez un itinéraire entre deux coins d'une grille, ajoutez des impasses, puis donnez une copie vierge à quelqu'un pour qu'il le résolve.",
+      "kit": "Papier millimétré, crayon, gomme"
+    },
+    "de": {
+      "name": "Labyrinth-Design",
+      "description": "Zeichne ein Labyrinth mit Wegen, die richtig aussehen, aber in einer Sackgasse enden.",
+      "step": "Zeichne eine Route zwischen zwei Ecken eines Gitters, füge Sackgassen hinzu und gib dann jemandem eine saubere Kopie zum Lösen.",
+      "kit": "Millimeterpapier, Bleistift, Radiergummi"
+    }
+  }
+}

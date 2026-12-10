@@ -1,0 +1,75 @@
+{
+  "order": 470,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["drawing", "shading", "observationDrawing"],
+  "categories": ["art"],
+  "fit": "colour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 8,
+  "usual": 60,
+  "ongoing": 1,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Drawing charcoal and paper",
+      "name": "Charcoal drawing",
+      "description": "Move between velvety shadows and sharp highlights by rubbing and lifting charcoal.",
+      "step": "Set a mug by a lamp, shade its silhouette, then lift three highlights with an eraser.",
+      "kit": "Charcoal, paper, kneaded eraser, mug"
+    },
+    "ru": {
+      "sessionCostNote": "Уголь для рисования и бумага",
+      "name": "Рисование углём",
+      "description": "Рисование углём с переходами от светлых участков к тёмным.",
+      "step": "Поставь кружку под лампу. Наметь её контур углём и заштрихуй тёмную сторону. Сотри часть штрихов там, где на кружке видно светлое пятно.",
+      "kit": "Рисовальный уголь, бумага, мягкий ластик, кружка, лампа."
+    },
+    "zh": {
+      "sessionCostNote": "绘画炭条和纸",
+      "name": "炭笔画",
+      "description": "把炭笔的痕迹抹开，画出柔和的阴影，再用橡皮擦出亮处。",
+      "step": "把杯子放在台灯旁，用炭笔勾出轮廓，再给背光的一面排线。用可塑橡皮擦去亮处的一点炭粉。",
+      "kit": "炭笔、纸、可塑橡皮、杯子和台灯。"
+    },
+    "ja": {
+      "sessionCostNote": "デッサン用の木炭と紙",
+      "name": "木炭画",
+      "description": "木炭をぼかして柔らかい影を作り、消しゴムで明るい部分を出します。",
+      "step": "マグカップをランプのそばに置き、木炭で輪郭を描いて暗い側に影をつけます。光が当たるところは練り消しゴムで木炭を少し取り除きます。",
+      "kit": "木炭、紙、練り消しゴム、マグカップ、ランプ。"
+    },
+    "es": {
+      "sessionCostNote": "Carboncillo y papel",
+      "name": "Dibujo al carboncillo",
+      "description": "Difumina el carboncillo para crear sombras y retíralo con una goma donde cae la luz.",
+      "step": "Pon una taza junto a una lámpara y dibuja el contorno con carboncillo. Sombrea el lado oscuro y usa una goma moldeable para aclarar la zona donde cae la luz.",
+      "kit": "Carboncillo, papel, goma moldeable, taza y lámpara."
+    },
+    "fr": {
+      "sessionCostNote": "Fusain et papier",
+      "name": "Dessin au fusain",
+      "description": "Estompez le fusain pour donner du velouté aux ombres, puis gommez les zones de lumière.",
+      "step": "Placez une tasse près d’une lampe et tracez son contour au fusain. Ombrez le côté sombre, puis retirez un peu de fusain à la gomme mie de pain là où tombe la lumière.",
+      "kit": "Fusain, papier, gomme mie de pain, tasse et lampe."
+    },
+    "de": {
+      "sessionCostNote": "Zeichenkohle und Papier",
+      "name": "Kohlezeichnung",
+      "description": "Verwische die Zeichenkohle für weiche Schatten und radiere helle Stellen heraus.",
+      "step": "Stell eine Tasse neben eine Lampe und zeichne den Umriss mit Kohle. Schattiere die dunkle Seite und tupfe mit einem Knetradierer etwas Kohle von der hellen Stelle ab.",
+      "kit": "Zeichenkohle, Papier, Knetradierer, Tasse und Lampe."
+    }
+  }
+}

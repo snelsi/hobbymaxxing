@@ -1,0 +1,68 @@
+{
+  "order": 740,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["botany", "framing", "natureObservation"],
+  "categories": ["photo", "nature", "art"],
+  "fit": "observe",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Wildflower photography",
+      "description": "Photograph flowers in place and notice how each bloom is constructed.",
+      "step": "Choose one flower beside a path. Make a full-plant portrait and a close view of its petals without picking it.",
+      "kit": "Phone camera, plant guide"
+    },
+    "ru": {
+      "name": "Съёмка полевых цветов",
+      "description": "Съёмка дикорастущих цветов в месте, где они растут.",
+      "step": "Сними цветок у тропы целиком, затем сделай крупный план, не срывая растение.",
+      "kit": "Камера телефона."
+    },
+    "zh": {
+      "name": "野花摄影",
+      "description": "就地拍摄花朵并注意每朵花朵的构造方式。",
+      "step": "选择路径旁边的一朵花。拍摄全植物肖像并近距离观察其花瓣，而无需采摘它。",
+      "kit": "手机拍照、植物导览"
+    },
+    "ja": {
+      "name": "野の花の写真撮影",
+      "description": "花をその場で写真に撮り、それぞれの花がどのように構成されているかに注目してください。",
+      "step": "道の横にある花を 1 つ選びます。植物全体のポートレートを作成し、花びらを摘まずに間近で観察します。",
+      "kit": "携帯電話カメラ、植物ガイド"
+    },
+    "es": {
+      "name": "Fotografía de flores silvestres",
+      "description": "Fotografía flores sin arrancarlas y fíjate en cómo se distribuyen sus pétalos.",
+      "step": "Elige una flor al lado de un camino. Haz un retrato de toda la planta y una vista cercana de sus pétalos sin arrancarlos.",
+      "kit": "Cámara del teléfono, guía de plantas."
+    },
+    "fr": {
+      "name": "Photographie de fleurs sauvages",
+      "description": "Photographiez les fleurs en place et remarquez comment chaque fleur est construite.",
+      "step": "Choisissez une fleur à côté d'un chemin. Réalisez un portrait complet de la plante et une vue rapprochée de ses pétales sans la cueillir.",
+      "kit": "Caméra du téléphone, guide des plantes"
+    },
+    "de": {
+      "name": "Wildblumenfotografie",
+      "description": "Fotografiere Blumen an Ort und Stelle und beobachte, wie jede Blüte aufgebaut ist.",
+      "step": "Such eine Blume am Wegrand. Fotografiere erst die ganze Pflanze, dann ein Detail der Blüte aus der Nähe. Lass sie dabei stehen.",
+      "kit": "Handykamera, Pflanzenführer"
+    }
+  }
+}

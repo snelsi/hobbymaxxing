@@ -1,0 +1,69 @@
+{
+  "order": 970,
+  "kind": "hobby",
+  "family": "dance",
+  "formats": ["solo", "group", "guided"],
+  "tags": ["partnerDance", "footwork", "rhythmicMovement", "dance"],
+  "categories": ["move", "social"],
+  "fit": "movement",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 75,
+  "ongoing": 0,
+  "energy": "activePace",
+  "places": ["home", "studio"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Salsa dancing",
+      "description": "Step forward and back to a repeating Latin dance rhythm.",
+      "step": "Play a beginner salsa basic-step video. Clear some space and follow one cycle with the count. Then try it to slow music.",
+      "kit": "A video, clear space and comfortable shoes. Another dancer for partner practice."
+    },
+    "ru": {
+      "name": "Сальса",
+      "description": "Танец под музыку сальсы. Можно заниматься одному или в паре.",
+      "step": "Включи видео базового шага сальсы для начинающих. Освободи место рядом с собой и повтори один цикл шагов под счёт. Затем попробуй его с медленной музыкой.",
+      "kit": "Видео, свободное место и удобная обувь. Для парной практики понадобится партнёр."
+    },
+    "zh": {
+      "name": "萨尔萨舞",
+      "description": "伴随着重复的拉丁舞节奏前进和后退。",
+      "step": "播放一段萨尔萨基本步的入门视频。腾出一点空间，跟着数拍走一遍，再配慢速音乐试一遍。",
+      "kit": "视频、空地和舒适的鞋。双人练习需要舞伴。"
+    },
+    "ja": {
+      "name": "サルサダンス",
+      "description": "繰り返しのラテンダンスのリズムに合わせて、前に行ったり後ろに行ったりします。",
+      "step": "サルサの基本ステップの入門動画をかけます。周りを片付け、一回分のステップをカウントに合わせて踏み、次はゆっくりした曲で試します。",
+      "kit": "動画、動ける場所、履きやすい靴。ペアで練習するには相手が必要です。"
+    },
+    "es": {
+      "name": "Bailar salsa",
+      "description": "Da un paso adelante y atrás al ritmo repetido de un baile latino.",
+      "step": "Pon un vídeo del paso básico de salsa para principiantes. Despeja un espacio y repite un ciclo siguiendo la cuenta. Luego pruébalo con música lenta.",
+      "kit": "Vídeo, espacio libre y calzado cómodo. Para practicar en pareja hace falta otra persona."
+    },
+    "fr": {
+      "name": "Danse salsa",
+      "description": "Avancez et reculez sur un rythme de danse latine répétitif.",
+      "step": "Lancez une vidéo du pas de base de la salsa. Dégagez un peu d’espace et suivez un cycle en comptant. Essayez ensuite sur une musique lente.",
+      "kit": "Une vidéo, de la place et des chaussures confortables. Un partenaire pour pratiquer à deux."
+    },
+    "de": {
+      "name": "Salsa-Tanzen",
+      "description": "Mache einen Schritt vor und zurück zu einem sich wiederholenden lateinamerikanischen Tanzrhythmus.",
+      "step": "Starte ein Einsteigervideo zum Salsa-Grundschritt. Schaffe Platz und tanze die Schrittfolge einmal nach Zählzeit. Probiere sie dann zu langsamer Musik.",
+      "kit": "Ein Video, freie Fläche und bequeme Schuhe. Eine weitere Person, wenn du zu zweit üben möchtest."
+    }
+  }
+}

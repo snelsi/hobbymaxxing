@@ -1,0 +1,103 @@
+{
+  "order": 2330,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["natureObservation", "fieldNotes"],
+  "categories": ["nature"],
+  "fit": "observe",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 15,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Observing ants outdoors",
+      "description": "Watch how ants follow paths, cross gaps and carry food. Visit the same spot again to see what changes.",
+      "step": "On a mild day, check the edge of a path for a trail of ants. Watch one small stretch for five minutes without disturbing them. Note where the ants go and whether any carry something.",
+      "kit": "A notebook and pencil or a notes app.",
+      "media": {
+        "cover": {
+          "alt": "A line of dark ants moving along the edge of a paving slab."
+        }
+      }
+    },
+    "ru": {
+      "name": "Наблюдение за муравьями",
+      "description": "Понаблюдай, как муравьи идут по тропам, перебираются через щели и несут еду. Вернись на то же место в другой день и посмотри, что изменилось.",
+      "step": "В тёплый день поищи муравьиную тропу у края дорожки. Пять минут наблюдай за небольшим участком, не мешая муравьям. Запиши, куда они идут и несёт ли кто-нибудь что-то.",
+      "kit": "Блокнот и карандаш или заметки в телефоне.",
+      "media": {
+        "cover": {
+          "alt": "Тёмные муравьи идут цепочкой по краю тротуарной плитки."
+        }
+      }
+    },
+    "zh": {
+      "name": "户外观察蚂蚁",
+      "description": "看看蚂蚁怎样沿路行进、越过缝隙和搬运食物。下次回到同一个地方，找找有什么变化。",
+      "step": "挑个温暖的日子，在小路边找一队蚂蚁。选一小段观察五分钟，别打扰它们。记下蚂蚁往哪儿走，有没有哪只搬着东西。",
+      "kit": "笔记本和铅笔，或手机上的备忘录。",
+      "media": {
+        "cover": {
+          "alt": "一队深色蚂蚁沿着铺路石的边缘行进。"
+        }
+      }
+    },
+    "ja": {
+      "name": "屋外でアリを観察する",
+      "description": "アリが列を作って歩き、すき間を渡り、食べ物を運ぶ様子を観察します。別の日に同じ場所を訪ねて、変化を探しましょう。",
+      "step": "暖かい日に、小道の端でアリの列を探します。邪魔をせず、列の一部分を5分間観察します。どこへ向かっているか、何かを運んでいるアリがいるかを記録しましょう。",
+      "kit": "ノートと鉛筆、またはメモアプリ。",
+      "media": {
+        "cover": {
+          "alt": "敷石の縁を列になって歩く黒っぽいアリ。"
+        }
+      }
+    },
+    "es": {
+      "name": "Observar hormigas al aire libre",
+      "description": "Fíjate en cómo las hormigas siguen caminos, cruzan grietas y llevan comida. Vuelve al mismo sitio otro día y busca cambios.",
+      "step": "En un día templado, busca una fila de hormigas en el borde de un camino. Observa un pequeño tramo durante cinco minutos sin molestarlas. Anota adónde van y si alguna lleva algo.",
+      "kit": "Una libreta y un lápiz o una aplicación de notas.",
+      "media": {
+        "cover": {
+          "alt": "Hormigas oscuras en fila por el borde de una losa."
+        }
+      }
+    },
+    "fr": {
+      "name": "Observer les fourmis dehors",
+      "description": "Regardez les fourmis suivre un chemin, franchir des fissures et transporter de la nourriture. Revenez au même endroit pour voir ce qui change.",
+      "step": "Par temps doux, cherchez une file de fourmis au bord d’un chemin. Observez une petite portion pendant cinq minutes sans les déranger. Notez où vont les fourmis et si certaines transportent quelque chose.",
+      "kit": "Un carnet et un crayon ou une application de notes.",
+      "media": {
+        "cover": {
+          "alt": "Une file de fourmis sombres longe le bord d’une dalle."
+        }
+      }
+    },
+    "de": {
+      "name": "Ameisen im Freien beobachten",
+      "description": "Schau zu, wie Ameisen ihren Wegen folgen, Spalten überqueren und Futter tragen. Geh später noch einmal zur selben Stelle und achte darauf, was sich verändert hat.",
+      "step": "Suche an einem milden Tag am Wegrand nach einer Ameisenstraße. Beobachte fünf Minuten lang einen kurzen Abschnitt, ohne die Ameisen zu stören. Notiere, wohin sie laufen und ob eine von ihnen etwas trägt.",
+      "kit": "Notizbuch und Bleistift oder eine Notiz-App.",
+      "media": {
+        "cover": {
+          "alt": "Eine Reihe dunkler Ameisen krabbelt an der Kante einer Gehwegplatte entlang."
+        }
+      }
+    }
+  }
+}

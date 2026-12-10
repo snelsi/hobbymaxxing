@@ -1,0 +1,95 @@
+@reference "../../styles.css";
+
+.page {
+  @apply grid flex-1 content-center py-6 md:py-12;
+}
+
+.layout {
+  @apply mx-auto grid w-full max-w-240 items-center gap-4 md:grid-cols-2 md:gap-8;
+}
+
+.copy h1 {
+  font-size: clamp(1.75rem, 3.05vw, 2.75rem);
+}
+
+.missing {
+  --art-travel: 1;
+}
+
+.copy header {
+  @apply mb-7 md:mb-8;
+}
+
+.copy header p {
+  @apply mt-4 leading-7 md:mt-5;
+}
+
+.code {
+  @apply mb-4 block font-extrabold text-forest tabular-nums md:mb-5;
+  font-size: clamp(4rem, 8vw, 7rem);
+  letter-spacing: -0.075em;
+  line-height: 0.95;
+}
+
+.error {
+  --art-travel: 0.55;
+}
+
+.actions {
+  @apply flex flex-wrap gap-3;
+}
+
+.illustration {
+  @apply mx-auto w-full max-w-md;
+}
+
+.artButton {
+  @apply block w-full rounded-3xl p-3 md:p-5;
+  overflow: clip;
+  overflow-clip-margin: 0.5rem;
+  touch-action: manipulation;
+}
+
+.art {
+  @apply pointer-events-none h-auto w-full rounded-3xl bg-interest-food;
+  --jelly-x: calc(var(--pointer-x, 0) * var(--art-travel));
+  --jelly-y: calc(var(--pointer-y, 0) * var(--art-travel));
+  transform: translate(calc(var(--jelly-x) * 4%), calc(var(--jelly-y) * 4%))
+    skew(calc(var(--jelly-y) * 8deg), calc(var(--jelly-x) * 5deg))
+    scale(calc(1 + var(--jelly-y) * 0.12), calc(1 - var(--jelly-y) * 0.12));
+  transition: transform 650ms linear(0, 0.32, 0.97, 1.17, 1.06, 0.96, 0.99, 1);
+}
+
+.artButton[data-tracking] .art {
+  transition: transform 180ms ease-out;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .error .illustration {
+    animation: rush-in 900ms ease-out;
+  }
+}
+
+@keyframes rush-in {
+  0% {
+    transform: translate(-8%, 2%);
+  }
+  25% {
+    transform: translate(-5%, -2%);
+  }
+  50% {
+    transform: translate(-3%, 1%);
+  }
+  75% {
+    transform: translate(-1%, -1%);
+  }
+  100% {
+    transform: translate(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .art {
+    transform: none;
+  }
+}

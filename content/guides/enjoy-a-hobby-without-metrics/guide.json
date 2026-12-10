@@ -1,0 +1,371 @@
+{
+  "order": 5,
+  "related": ["tea-brewing", "active-listening"],
+  "cover": "cover.jpg",
+  "locales": {
+    "en": {
+      "title": "How to rest when you feel you should be productive",
+      "description": "Find out when a goal helps you enjoy a hobby and when it starts to add pressure.",
+      "category": "Rest",
+      "tags": ["Enjoyment", "Productivity pressure"],
+      "imageAlt": "An unfinished clay bowl with visible fingerprints",
+      "explanation": {
+        "title": "When a break starts to feel like another task",
+        "paragraphs": [
+          "A goal can make a hobby fun. You might enjoy beating your best time or seeing how far you’ve walked. When you spend more of the session checking the number than doing what you came for, give one session a different purpose.",
+          "Pick something you’d like to notice this time, such as a sound, a texture, or a moment when you get absorbed. Afterward, ask what you’d choose to do again, even if nobody asked how much you finished."
+        ]
+      },
+      "situations": {
+        "title": "Notice when the pressure shows up",
+        "items": [
+          {
+            "title": "Every minute needs a justification",
+            "example": "Partway through a quiet break, you start wondering what you could get done instead.",
+            "action": "Choose one part of the break you want to stay with, like the end of a song or a few more minutes outside. Give it your attention, then see what you feel like doing."
+          },
+          {
+            "title": "The tally decides whether the break was good",
+            "example": "You check your steps so often that you barely notice where you’re walking.",
+            "action": "Leave the count alone for one walk. If you need the phone for directions, use the map. Notice one thing along the way you might want to see again."
+          },
+          {
+            "title": "The result has to be worth sharing",
+            "example": "While you draw, you’re already wondering whether it’s worth posting.",
+            "action": "Use a piece of paper just for yourself. Mix two colors and see what you personally like about the result."
+          }
+        ]
+      },
+      "practice": {
+        "title": "One evening without a report",
+        "intro": "Choose something familiar that has started to feel like another task.",
+        "steps": [
+          {
+            "title": "Drop one requirement",
+            "text": "Put aside the post, the page count, or the expectation of finishing in one sitting."
+          },
+          {
+            "title": "Notice the experience",
+            "text": "Pay attention to a taste, a sound, or one movement. Stop when you feel done."
+          },
+          {
+            "title": "Compare how it felt",
+            "text": "If it was easier to get absorbed, leave room for another evening like it. If you felt bored, try a different kind of break."
+          }
+        ]
+      }
+    },
+    "ru": {
+      "title": "Как отдыхать, когда хочется быть полезным",
+      "description": "Как понять, когда цель помогает получать удовольствие от отдыха, а когда создаёт давление.",
+      "category": "Отдых",
+      "tags": ["Удовольствие от процесса", "Гонка за результатом"],
+      "imageAlt": "Незаконченная глиняная миска со следами пальцев",
+      "explanation": {
+        "title": "Когда отдых начинает ощущаться как очередное дело",
+        "paragraphs": [
+          "Иногда цель добавляет интереса. Приятно побить свой рекорд или узнать длину маршрута. Но если на прогулке ты чаще смотришь на счётчик, чем по сторонам, попробуй в следующий раз сменить цель.",
+          "Выбери что-нибудь, за чем интересно понаблюдать: звук, фактуру или момент, когда занятие тебя увлечёт. Потом подумай, что захочется повторить, даже если никто не спросит о результате."
+        ]
+      },
+      "situations": {
+        "title": "По каким признакам заметить давление",
+        "items": [
+          {
+            "title": "Кажется, любую паузу нужно оправдать",
+            "example": "Посреди спокойного перерыва ты начинаешь думать, что за это время можно было бы сделать.",
+            "action": "Выбери, на чём хочешь задержаться. Например, дослушай песню или побудь ещё несколько минут на улице. Потом реши, чего хочется дальше."
+          },
+          {
+            "title": "Цифры решают, удался ли отдых",
+            "example": "Ты так часто проверяешь шаги, что почти не замечаешь, где идёшь.",
+            "action": "На одной прогулке не смотри на счётчик. Если нужно свериться с маршрутом, открой карту. Заметь по дороге одну вещь, которую тебе хотелось бы увидеть снова."
+          },
+          {
+            "title": "Хочется показать результат",
+            "example": "Мысли о том, стоит ли публиковать рисунок, появляются ещё во время работы.",
+            "action": "Возьми лист для черновика, смешай на нём два цвета и посмотри, нравится ли получившийся оттенок."
+          }
+        ]
+      },
+      "practice": {
+        "title": "Один вечер без итога",
+        "intro": "Выбери знакомое занятие, которое иногда ощущается как обязанность.",
+        "steps": [
+          {
+            "title": "Отказаться от одного требования",
+            "text": "Отложи публикацию, закрой счётчик страниц или разреши себе оставить работу незаконченной."
+          },
+          {
+            "title": "Обратить внимание на процесс",
+            "text": "Прислушайся к звуку, обрати внимание на вкус или на одно движение. Остановиться можно в любой момент."
+          },
+          {
+            "title": "Сравнить ощущения",
+            "text": "Если стало легче увлечься, можно оставить хотя бы один такой вечер на неделе. Если было скучно, попробуй другой вид отдыха."
+          }
+        ]
+      }
+    },
+    "zh": {
+      "title": "总觉得应该做点有用的事，怎样休息？",
+      "description": "分辨一个目标何时能让爱好更有趣，何时开始给你带来压力。",
+      "category": "休息",
+      "tags": ["享受过程", "效率压力"],
+      "imageAlt": "留有指印的未完成陶碗",
+      "explanation": {
+        "title": "当休息变成了另一项任务",
+        "paragraphs": [
+          "设个目标也可以让爱好更有意思。比如你喜欢打破自己的用时纪录，或者想知道走了多远。如果你花在查看数字上的时间比做活动本身还多，可以试着给下一次活动换个目的。",
+          "这次挑一样想留意的东西，比如一种声音、一种质地，或某个特别投入的时刻。结束后想一想，就算没人问你完成了多少，你还愿意再做什么？"
+        ]
+      },
+      "situations": {
+        "title": "留意压力从哪里来",
+        "items": [
+          {
+            "title": "总觉得每分钟都得用得值",
+            "example": "安静地休息到一半，你开始想着这段时间本来还能做些什么。",
+            "action": "挑一件你想继续做的事，比如听完一首歌，或在外面再待几分钟。先专心做这件事，再看接下来想干什么。"
+          },
+          {
+            "title": "总用数字判断休息得好不好",
+            "example": "你一路上总在看步数，几乎没留意走到了哪里。",
+            "action": "这次散步先不看步数。需要认路的话，用地图就好。路上留意一样你想再看一眼的东西。"
+          },
+          {
+            "title": "结果得值得发出去",
+            "example": "画着画着，就在盘算这张图值不值得发。",
+            "action": "用一张只给自己看的纸。混两种颜色，看看自己喜欢混出来的哪一点。"
+          }
+        ]
+      },
+      "practice": {
+        "title": "试一个不用交成果的晚上",
+        "intro": "选一个熟悉的活动，它最近已经开始有点像任务。",
+        "steps": [
+          {
+            "title": "去掉一条要求",
+            "text": "把发布成品、计算页数或一次做完的要求先放一放。"
+          },
+          {
+            "title": "留意过程",
+            "text": "注意一种味道、一段声音或一个动作。想结束时就停下。"
+          },
+          {
+            "title": "比较感受",
+            "text": "如果更容易享受过程，再给自己留一个类似的晚上。如果感觉无聊，就换一种休息方式。"
+          }
+        ]
+      }
+    },
+    "ja": {
+      "title": "役に立つことをしなきゃと思うときの休み方",
+      "description": "目標が趣味を楽しくする時と、プレッシャーになる時を見分けます。",
+      "category": "休息",
+      "tags": ["過程を楽しむ", "成果へのプレッシャー"],
+      "imageAlt": "指の跡が残った作りかけの粘土の器",
+      "explanation": {
+        "title": "休憩がもう一つの作業に感じられるとき",
+        "paragraphs": [
+          "目標があるほうが楽しいこともあります。自己ベストを更新したり、歩いた距離が分かったりするとうれしいこともあります。やりたかったことよりも数字の確認に時間を使っているなら、一回だけ別の目的でやってみましょう。",
+          "今回は音や手触り、夢中になる瞬間など、気づきたいことを一つ選びます。終わったら、どれだけできたかを誰にも聞かれないとしても、またやりたいことは何か考えましょう。"
+        ]
+      },
+      "situations": {
+        "title": "どんな場面で負担を感じる？",
+        "items": [
+          {
+            "title": "休む時間にも理由がほしくなる",
+            "example": "静かに休んでいる途中で、この時間に何かできるのではと考え始めます。",
+            "action": "曲を最後まで聞く、外でもう数分過ごすなど、その休憩で続けたいことを一つ選びます。そこに気持ちを向けてから、次に何をしたいか考えましょう。"
+          },
+          {
+            "title": "数字で休憩の良し悪しを決めてしまう",
+            "example": "歩数を何度も見ていて、どこを歩いているかほとんど気づきません。",
+            "action": "一回だけ歩数の確認を休みます。道順が必要なら地図は使って大丈夫です。途中でまた見たいものを一つ見つけましょう。"
+          },
+          {
+            "title": "人に見せる成果が欲しい",
+            "example": "描きながら、もう公開できる絵かどうかを考えています。",
+            "action": "自分だけの下描き用の紙を用意します。二色を混ぜて、できた色のどんなところが好きか確かめましょう。"
+          }
+        ]
+      },
+      "practice": {
+        "title": "成果を報告しない夜を一回",
+        "intro": "慣れた活動のうち、最近やるべきことのように感じるものを選びます。",
+        "steps": [
+          {
+            "title": "条件を一つ外す",
+            "text": "投稿すること、ページ数を数えること、一度で終えることなどを今回は保留します。"
+          },
+          {
+            "title": "過程に意識を戻す",
+            "text": "味、音、手の動きの一つに注意を向けます。終えたい時に終えます。"
+          },
+          {
+            "title": "感覚を比べる",
+            "text": "活動に没頭しやすかったなら、また同じような夜を作ります。退屈だったなら別の休み方を試します。"
+          }
+        ]
+      }
+    },
+    "es": {
+      "title": "Cómo descansar cuando sientes que deberías hacer algo útil",
+      "description": "Descubre cuándo un objetivo te ayuda a disfrutar de una afición y cuándo empieza a pesarte.",
+      "category": "Descanso",
+      "tags": ["Disfrutar del proceso", "Presión por rendir"],
+      "imageAlt": "Un cuenco de arcilla sin terminar con huellas de los dedos",
+      "explanation": {
+        "title": "Cuando el descanso se convierte en otra tarea",
+        "paragraphs": [
+          "Una meta puede hacer más divertida una afición. Quizá disfrutes superando tu mejor tiempo o viendo cuánto has caminado. Si pasas más rato comprobando el número que haciendo lo que querías, dale a una sesión un propósito distinto.",
+          "Elige algo a lo que quieras prestar atención, como un sonido, una textura o un momento en que te dejes llevar. Al terminar, pregúntate qué repetirías aunque nadie te preguntara cuánto has hecho."
+        ]
+      },
+      "situations": {
+        "title": "¿En qué momento aparece la presión?",
+        "items": [
+          {
+            "title": "Cada minuto parece necesitar una justificación",
+            "example": "En mitad de una pausa tranquila, te pones a pensar qué podrías adelantar durante ese rato.",
+            "action": "Elige una parte de la pausa que quieras disfrutar un poco más, como el final de una canción o unos minutos más al aire libre. Préstale atención y luego decide qué te apetece hacer."
+          },
+          {
+            "title": "La cifra decide si la pausa ha valido la pena",
+            "example": "Miras tantas veces el contador de pasos que apenas te fijas por dónde caminas.",
+            "action": "Haz un paseo sin consultar la cifra. Si necesitas orientarte, usa el mapa. Fíjate en algo del camino que te gustaría volver a ver."
+          },
+          {
+            "title": "El resultado tiene que merecer ser compartido",
+            "example": "Mientras dibujas ya estás pensando si valdrá la pena publicarlo.",
+            "action": "Reserva una hoja para ti. Mezcla dos colores y observa qué te gusta del resultado."
+          }
+        ]
+      },
+      "practice": {
+        "title": "Una tarde sin informe final",
+        "intro": "Elige algo conocido que haya empezado a parecerte otra tarea.",
+        "steps": [
+          {
+            "title": "Quita un requisito",
+            "text": "Aplaza la publicación, el recuento de páginas o la obligación de acabar de una sentada."
+          },
+          {
+            "title": "Observa la experiencia",
+            "text": "Fíjate en un sabor, un sonido o un movimiento. Para cuando te apetezca acabar."
+          },
+          {
+            "title": "Compara cómo te sentiste",
+            "text": "Si te resultó más fácil disfrutar, reserva otra tarde parecida. Si te aburriste, prueba otra forma de descansar."
+          }
+        ]
+      }
+    },
+    "fr": {
+      "title": "Comment se reposer quand on pense qu’on devrait faire quelque chose d’utile",
+      "description": "Repérez quand un objectif aide à profiter d’un loisir et quand il devient une source de pression.",
+      "category": "Repos",
+      "tags": ["Plaisir de pratiquer", "Pression de la productivité"],
+      "imageAlt": "Un bol en argile inachevé avec des traces de doigts",
+      "explanation": {
+        "title": "Quand une pause devient une tâche de plus",
+        "paragraphs": [
+          "Un objectif peut rendre un loisir plus amusant. Vous aimez peut-être battre votre record ou connaître la distance parcourue. Si vous surveillez davantage le chiffre que le paysage, donnez un autre but à votre prochaine sortie.",
+          "Choisissez un détail à remarquer, par exemple un son, une texture ou un moment où vous perdez la notion du temps. Après la séance, demandez-vous ce que vous aimeriez refaire même si personne ne voyait le résultat."
+        ]
+      },
+      "situations": {
+        "title": "Repérez quand la pression apparaît",
+        "items": [
+          {
+            "title": "Vous ressentez le besoin de justifier chaque minute",
+            "example": "Au milieu d’une pause tranquille, vous pensez déjà à ce que vous pourriez avancer pendant ce temps.",
+            "action": "Accordez-vous le temps de finir un morceau ou de rester encore un peu dehors. Décidez ensuite de ce que vous avez envie de faire."
+          },
+          {
+            "title": "Le chiffre décide si la pause était réussie",
+            "example": "Vous vérifiez si souvent votre nombre de pas que vous remarquez à peine où vous marchez.",
+            "action": "Faites une promenade sans regarder le compteur. Gardez la carte à portée de main pour vous orienter et repérez quelque chose que vous aimeriez revoir."
+          },
+          {
+            "title": "Le résultat doit être publiable",
+            "example": "Pendant que vous dessinez, vous vous demandez déjà si le dessin mérite d’être montré.",
+            "action": "Prenez une feuille pour vous seul. Mélangez deux couleurs et regardez ce que vous aimez dans le résultat."
+          }
+        ]
+      },
+      "practice": {
+        "title": "Une soirée sans bilan à rendre",
+        "intro": "Choisissez une activité familière qui commence à ressembler à une tâche.",
+        "steps": [
+          {
+            "title": "Retirez une exigence",
+            "text": "Gardez votre dessin pour vous, laissez le compteur de pages de côté ou remettez la fin du projet à un autre jour."
+          },
+          {
+            "title": "Revenez à l’expérience",
+            "text": "Faites attention à une saveur, à un son ou à un geste. Arrêtez-vous quand vous le souhaitez."
+          },
+          {
+            "title": "Comparez vos impressions",
+            "text": "Si vous vous êtes davantage plongé dans l’activité, gardez un autre soir pour la refaire. Si vous vous êtes ennuyé, changez de forme de repos."
+          }
+        ]
+      }
+    },
+    "de": {
+      "title": "Wie du dich erholst, wenn du produktiv sein willst",
+      "description": "Finde heraus, wann ein Ziel mehr Spaß am Hobby bringt und wann es dir Druck macht.",
+      "category": "Erholung",
+      "tags": ["Freude am Tun", "Leistungsdruck"],
+      "imageAlt": "Eine unfertige Tonschale mit sichtbaren Fingerabdrücken",
+      "explanation": {
+        "title": "Wenn sich die Pause wie eine weitere Aufgabe anfühlt",
+        "paragraphs": [
+          "Ein Ziel kann ein Hobby reizvoll machen. Vielleicht macht es dir Spaß, deine Bestzeit zu schlagen oder zu sehen, wie weit du gelaufen bist. Wenn du öfter auf die Zahl schaust, als dich mit dem zu beschäftigen, wofür du angefangen hast, gib einer Sitzung einen anderen Zweck.",
+          "Wähle etwas, worauf du diesmal achten möchtest. Das kann ein Geräusch, eine Oberfläche oder ein Moment sein, in dem du ganz bei der Sache bist. Überleg danach, was du gern wiederholen würdest, auch wenn dich niemand fragt, wie viel du geschafft hast."
+        ]
+      },
+      "situations": {
+        "title": "Woran du den Druck erkennst",
+        "items": [
+          {
+            "title": "Jede Minute scheint einen Grund zu brauchen",
+            "example": "Mitten in einer ruhigen Pause fragst du dich, was du stattdessen erledigen könntest.",
+            "action": "Such dir einen Teil der Pause aus, bei dem du noch bleiben möchtest, etwa das Ende eines Lieds oder ein paar Minuten mehr draußen. Schenk ihm deine Aufmerksamkeit und schau dann, worauf du Lust hast."
+          },
+          {
+            "title": "Der Zähler entscheidet, ob die Pause gut war",
+            "example": "Du schaust so oft auf den Schrittzähler, dass du kaum wahrnimmst, wo du entlanggehst.",
+            "action": "Lass den Zähler bei einem Spaziergang in Ruhe. Wenn du den Weg nachschauen musst, nutz die Karte. Achte unterwegs auf etwas, das du gern wiedersehen würdest."
+          },
+          {
+            "title": "Das Ergebnis soll gezeigt werden können",
+            "example": "Beim Zeichnen überlegst du schon, ob das Bild einen Post wert ist.",
+            "action": "Nimm ein Blatt nur für dich. Misch zwei Farben und schau, was dir an der Mischung gefällt."
+          }
+        ]
+      },
+      "practice": {
+        "title": "Ein Abend ohne Bilanz",
+        "intro": "Wähle etwas Vertrautes, das sich langsam wie eine Aufgabe anfühlt.",
+        "steps": [
+          {
+            "title": "Streich eine eigene Vorgabe",
+            "text": "Lass den Beitrag diesmal unveröffentlicht, zähl die gelesenen Seiten nicht oder erlaube dir, später weiterzumachen."
+          },
+          {
+            "title": "Achte auf die Tätigkeit selbst",
+            "text": "Konzentriere dich auf einen Geschmack, ein Geräusch oder eine Bewegung. Hör auf, wenn es reicht."
+          },
+          {
+            "title": "Vergleiche, wie es sich anfühlte",
+            "text": "Wenn du leichter versunken bist, räum dir einen weiteren solchen Abend ein. Wenn dir langweilig war, probier eine andere Pause aus."
+          }
+        ]
+      }
+    }
+  }
+}

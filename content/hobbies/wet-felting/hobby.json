@@ -1,0 +1,76 @@
+{
+  "order": 120,
+  "kind": "hobby",
+  "family": "felt",
+  "formats": ["solo"],
+  "tags": ["wool", "fibres"],
+  "categories": ["craft"],
+  "fit": "texture",
+  "difficulty": "careful",
+  "competition": false,
+  "budget": 10,
+  "usual": 60,
+  "ongoing": 3,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Felting wool",
+      "name": "Wet felting",
+      "description": "Use warm soapy water and gentle friction to join wool fibres.",
+      "step": "Overlap three thin layers of wool, wet them and rub inside mesh until a small coaster holds together.",
+      "kit": "Wool roving, mesh, soap, towel"
+    },
+    "ru": {
+      "sessionCostNote": "Шерсть для валяния",
+      "name": "Мокрое валяние",
+      "description": "Изготовление войлока из шерсти с помощью воды, мыла и трения.",
+      "step": "Разложи на подложке три тонких слоя шерсти, меняя направление каждого. Смочи их тёплой мыльной водой и осторожно потри через сетку. Когда шерсть сцепится, прополощи и высуши образец.",
+      "kit": "Шерсть для валяния, сетка, мыло, вода, полотенце."
+    },
+    "zh": {
+      "sessionCostNote": "湿毡用的羊毛",
+      "name": "湿毡",
+      "description": "使用温肥皂水并轻轻摩擦以连接羊毛纤维。",
+      "step": "重叠三层薄薄的羊毛，将其弄湿并在网内摩擦，直到一个小杯垫粘在一起。",
+      "kit": "羊毛粗纱、网布、肥皂、毛巾"
+    },
+    "ja": {
+      "sessionCostNote": "フェルト用の羊毛",
+      "name": "ウェットフェルト",
+      "description": "温かい石鹸水と穏やかな摩擦を使用してウール繊維を結合させます。",
+      "step": "羊毛の薄い層を3枚重ね、湿らせて、小さなコースターがまとまるまでメッシュの内側をこすります。",
+      "kit": "ウールロービング、メッシュ、石鹸、タオル"
+    },
+    "es": {
+      "sessionCostNote": "Lana para fieltrar",
+      "name": "Fieltro mojado",
+      "description": "Humedece la lana con agua tibia y jabón y frótala con suavidad hasta que las fibras se unan.",
+      "step": "Coloca tres capas finas de lana. Humedécelas y frótalas a través de la malla hasta que queden unidas y mantengan la forma de un posavasos.",
+      "kit": "Mecha de lana, malla, jabón, toalla."
+    },
+    "fr": {
+      "sessionCostNote": "Laine à feutrer",
+      "name": "Feutrage humide",
+      "description": "Utilisez de l'eau chaude savonneuse et une friction douce pour joindre les fibres de laine.",
+      "step": "Superposez trois fines couches de laine, mouillez-les et frottez l'intérieur du maillage jusqu'à ce qu'un petit sous-verre tienne ensemble.",
+      "kit": "mèche de laine, maille, savon, serviette"
+    },
+    "de": {
+      "sessionCostNote": "Filzwolle",
+      "name": "Nassfilzen",
+      "description": "Verwende warmes Seifenwasser und sanftes Reiben, um Wollfasern zu verbinden.",
+      "step": "Lege drei dünne Lagen Wolle übereinander, befeuchte sie und reibe die Innenseite des Netzes, bis ein kleiner Untersetzer zusammenhält.",
+      "kit": "Wollgarn, Netz, Seife, Handtuch"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "order": 1520,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["deduction", "grids"],
+  "categories": ["games"],
+  "fit": "puzzle",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 50,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Logic grids",
+      "description": "Match people, places and objects by crossing out impossible combinations.",
+      "step": "Pick a logic puzzle whose clues describe three people. Draw the grid, mark what each clue tells you directly, then use those marks to work out one missing match.",
+      "kit": "Beginner logic grid, pencil"
+    },
+    "ru": {
+      "name": "Логические таблицы",
+      "description": "Задачи, в которых ответы находят по подсказкам и отмечают в таблице.",
+      "step": "Открой задачу с тремя персонажами. Отметь в таблице, какие пары подсказки исключают, и найди одну пару, у которой остался единственный вариант.",
+      "kit": "Логическая задача с таблицей, карандаш."
+    },
+    "zh": {
+      "name": "逻辑网格",
+      "description": "通过划掉不可能的组合来匹配人物、地点和物体。",
+      "step": "选一道题目里有三个人物的逻辑推理题。画出表格，根据明确的线索做标记，再推断出一组尚未填好的对应关系。",
+      "kit": "初学者逻辑网格，铅笔"
+    },
+    "ja": {
+      "name": "ロジックグリッド",
+      "description": "不可能な組み合わせを消して、人物、場所、オブジェクトを一致させます。",
+      "step": "問題文に3人の登場人物が出てくるロジックパズルを選びます。表を描いて手がかりから分かることを記入し、まだ空いている対応関係を一つ推理します。",
+      "kit": "初心者向けロジックグリッド、鉛筆"
+    },
+    "es": {
+      "name": "Cuadrículas lógicas",
+      "description": "Une personas, lugares y objetos tachando combinaciones imposibles.",
+      "step": "Elige un acertijo de lógica con tres personajes. Dibuja la cuadrícula, marca lo que sepas por cada pista y deduce una de las relaciones que faltan.",
+      "kit": "Cuadrícula lógica para principiantes, lápiz"
+    },
+    "fr": {
+      "name": "Grilles logiques",
+      "description": "Associez des personnes, des lieux et des objets en barrant des combinaisons impossibles.",
+      "step": "Choisissez une énigme de logique dont les indices décrivent trois personnages. Dessinez la grille, cochez les correspondances données par les indices et déduisez-en une autre.",
+      "kit": "Grille logique débutant, crayon"
+    },
+    "de": {
+      "name": "Logikgitter",
+      "description": "Ordne Personen, Orte und Gegenstände zu. Streiche dafür alle Kombinationen durch, die laut den Hinweisen nicht möglich sind.",
+      "step": "Such dir ein Logikrätsel mit drei Personen. Trage zuerst die eindeutigen Hinweise ins Raster ein und ermittle dann eine fehlende Zuordnung.",
+      "kit": "Logikraster für Anfänger, Bleistift"
+    }
+  }
+}

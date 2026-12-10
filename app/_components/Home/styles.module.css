@@ -1,0 +1,263 @@
+@reference "../../styles.css";
+
+.textLink:is(:hover, :focus-visible) {
+  @apply underline underline-offset-4;
+}
+
+.hero {
+  @apply relative isolate overflow-hidden flex items-center bg-hero text-white rounded-2xl;
+  min-height: clamp(--spacing(90), 29vw, --spacing(107));
+}
+
+.heroPhoto,
+.heroShade {
+  @apply absolute inset-0 size-full -z-1;
+}
+
+.heroPhoto {
+  @apply object-cover;
+  object-position: center 54%;
+}
+
+.heroShade {
+  background: linear-gradient(
+    90deg,
+    color-mix(in srgb, var(--color-shade) 93%, transparent),
+    color-mix(in srgb, var(--color-shade) 78%, transparent) 32%,
+    color-mix(in srgb, var(--color-shade) 33%, transparent) 54%,
+    transparent 76%
+  );
+}
+
+.heroContent {
+  padding: --spacing(10) clamp(--spacing(8), 4vw, --spacing(16));
+  width: min(65%, --spacing(200));
+}
+
+.hero h1 {
+  @apply tracking-tighter leading-display;
+  font-size: var(--text-hero);
+  max-width: 19ch;
+}
+
+.heroContent p {
+  @apply mt-4 text-soft;
+  max-width: 43ch;
+  font-size: var(--text-base);
+}
+
+.heroActions {
+  @apply flex flex-wrap gap-2 mt-6;
+}
+
+.heroActions > a {
+  @apply min-h-12 px-5;
+}
+
+.interests {
+  @apply my-7;
+}
+
+.interests > header {
+  @apply mb-3;
+}
+
+.interests h2 {
+  font-size: var(--text-section);
+}
+
+.chips {
+  @apply -mx-1.5 -mt-1.5 -mb-3 flex flex-nowrap gap-2 overflow-x-auto px-1.5 pt-1.5 pb-3 whitespace-nowrap;
+  scroll-padding-inline: --spacing(4);
+  scrollbar-width: thin;
+}
+
+.textLink svg {
+  @apply size-4.5 text-forest;
+}
+
+.textLink {
+  @apply inline-flex items-center gap-2 min-h-10 text-forest font-semibold;
+  font-size: var(--text-sm);
+}
+
+.featured {
+  @apply border-t border-line pt-7 pb-3 md:pt-10 md:pb-6;
+  --aspect-hobby: 1.33;
+  --aspect-hobby-mobile: 1.14;
+}
+
+.featuredHeading {
+  @apply mb-4 flex-wrap gap-y-0 md:mb-6;
+}
+
+.featuredHeading h2 {
+  font-size: var(--text-feature);
+}
+
+@media (theme(--breakpoint-md) <= width < theme(--breakpoint-lg)) {
+  .featured :global(.activity-grid) {
+    @apply grid-cols-2;
+  }
+}
+
+.guides {
+  @apply relative isolate mb-6 overflow-hidden rounded-xl bg-soft pt-22 md:pt-0;
+}
+
+.guidePhoto {
+  @apply absolute inset-x-0 top-0 -z-1 h-25 md:inset-y-0 md:start-auto md:h-auto md:w-2/5;
+}
+
+.guidePhoto img {
+  @apply object-cover opacity-85 saturate-75;
+  object-position: 64% 55%;
+}
+
+.guidePhoto:focus-visible {
+  @apply -outline-offset-4;
+}
+
+.guidePhoto::after {
+  @apply absolute inset-0;
+  content: "";
+  --guide-fade-direction: 0deg;
+  background: linear-gradient(
+    var(--guide-fade-direction),
+    var(--color-soft),
+    color-mix(in srgb, var(--color-soft) 85%, transparent) 12%,
+    color-mix(in srgb, var(--color-soft) 42%, transparent) 30%,
+    color-mix(in srgb, var(--color-soft) 8%, transparent) 54%,
+    transparent 72%
+  );
+
+  @media (width >= theme(--breakpoint-md)) {
+    --guide-fade-direction: 90deg;
+  }
+}
+
+.guideContents {
+  @apply px-4 pt-3 pb-4 md:w-3/5 md:py-6;
+
+  @media (width >= theme(--breakpoint-md)) {
+    padding-inline: clamp(--spacing(6), 3vw, --spacing(10));
+  }
+}
+
+.guideContents h2 {
+  font-size: var(--text-2xl);
+}
+
+.guideContents h2 a:is(:hover, :focus-visible) {
+  @apply underline underline-offset-4;
+}
+
+.guideContents p {
+  @apply mt-3 max-w-[65ch] text-sm text-muted;
+}
+
+.guideList {
+  @apply mt-4 max-w-148 divide-y divide-line border-t border-line md:mt-5;
+}
+
+.guideLink {
+  @apply flex min-h-12 items-center justify-between gap-4 py-2.5 text-sm leading-snug font-semibold;
+}
+
+.guideLink svg {
+  @apply size-4.5 text-forest;
+}
+
+.guideLink:is(:hover, :focus-visible) span {
+  @apply text-forest underline underline-offset-4;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .textLink svg {
+    @apply transition-transform ease-out;
+  }
+
+  .textLink:is(:hover, :focus-visible) svg {
+    @apply translate-x-0.5;
+  }
+}
+
+@media (width < theme(--breakpoint-md)) {
+  .heroContent {
+    @apply px-6;
+    width: 74%;
+  }
+
+  .hero h1 {
+    font-size: var(--text-hero-tablet);
+  }
+
+  .chips {
+    @apply -mx-4 px-4;
+  }
+
+  .interests {
+    @apply my-6;
+  }
+}
+
+@media (width < theme(--breakpoint-sm)) {
+  .hero {
+    @apply block pt-26 min-h-0 rounded-xl bg-hero;
+  }
+
+  .heroPhoto {
+    @apply h-39;
+    object-position: 76% 57%;
+  }
+
+  .heroShade {
+    height: --spacing(39.25);
+    background: linear-gradient(
+      0deg,
+      var(--color-hero) 1%,
+      color-mix(in srgb, var(--color-hero) 13%, transparent) 36%,
+      transparent 60%
+    );
+  }
+
+  .heroContent {
+    @apply relative w-full pt-0 px-5 pb-5;
+  }
+
+  .hero h1 {
+    @apply leading-display;
+    font-size: var(--text-hero-mobile);
+    max-width: none;
+  }
+
+  .heroContent p {
+    @apply mt-3;
+    font-size: var(--text-sm);
+  }
+
+  .heroActions {
+    @apply mt-4;
+  }
+
+  .heroActions > a {
+    @apply px-3.5;
+  }
+
+  .interests {
+    @apply my-5;
+  }
+
+  .interests h2 {
+    font-size: var(--text-xl);
+  }
+
+  .interests > header {
+    @apply mb-2;
+  }
+
+  .textLink {
+    @apply gap-1;
+    font-size: var(--text-caption);
+  }
+}

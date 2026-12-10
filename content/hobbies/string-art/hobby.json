@@ -1,0 +1,75 @@
+{
+  "order": 360,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["cords", "geometricPatterns"],
+  "categories": ["craft", "art"],
+  "fit": "texture",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 7,
+  "usual": 75,
+  "ongoing": 2,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Thick card and colored thread",
+      "name": "String art",
+      "description": "Stretch thread between points to make curves from straight lines.",
+      "step": "Pierce two rows of numbered holes in card and stitch between opposite numbers to draw a fan.",
+      "kit": "Thick card, needle, coloured thread"
+    },
+    "ru": {
+      "sessionCostNote": "Плотный картон и цветная нить",
+      "name": "Изонить",
+      "description": "Вышивка геометрических узоров нитками по отверстиям в картоне.",
+      "step": "Нарисуй две линии под углом и отметь на каждой по восемь точек. Проколи их на подложке. Считая от вершины угла, соедини нитью первую точку на одной линии с восьмой на другой, вторую с седьмой и так далее.",
+      "kit": "Плотный картон, подложка, игла и цветная нить."
+    },
+    "zh": {
+      "sessionCostNote": "厚卡纸和彩线",
+      "name": "绕线画",
+      "description": "在不同的点之间拉线，让多根直线组成看起来像曲线的图案。",
+      "step": "在卡片上穿两排编号孔，然后将相对的编号缝合起来，画出一把扇子。",
+      "kit": "厚卡、针、彩线"
+    },
+    "ja": {
+      "sessionCostNote": "厚紙と色糸",
+      "name": "糸かけアート",
+      "description": "点と点を糸で結び、まっすぐな糸を重ねて曲線に見える模様を作ります。",
+      "step": "カードに番号の付いた穴を 2 列開け、反対側の番号の間をステッチして扇形を描きます。",
+      "kit": "厚いカード、針、色糸"
+    },
+    "es": {
+      "sessionCostNote": "Cartón grueso e hilo de colores",
+      "name": "Hilorama",
+      "description": "Tensa hilos entre varios puntos para formar curvas con tramos rectos.",
+      "step": "Perfora dos filas de agujeros numerados en la tarjeta y cose entre números opuestos para dibujar un abanico.",
+      "kit": "Cartulina gruesa, aguja, hilo de colores."
+    },
+    "fr": {
+      "sessionCostNote": "Carton épais et fil de couleur",
+      "name": "Tableaux en fils tendus",
+      "description": "Tendez des fils entre des points pour dessiner des courbes à partir de lignes droites.",
+      "step": "Percez deux rangées de trous numérotés dans la carte et cousez entre les numéros opposés pour dessiner un éventail.",
+      "kit": "Carton épais, aiguille, fil de couleur"
+    },
+    "de": {
+      "sessionCostNote": "Fester Karton und farbiges Garn",
+      "name": "Fadenbilder",
+      "description": "Spanne Fäden zwischen mehreren Punkten, bis aus geraden Linien eine Kurve entsteht.",
+      "step": "Stich zwei Reihen nummerierter Löcher in die Karte und nähe zwischen gegenüberliegenden Zahlen, um einen Fächer zu zeichnen.",
+      "kit": "Dicker Karton, Nadel, farbiger Faden"
+    }
+  }
+}

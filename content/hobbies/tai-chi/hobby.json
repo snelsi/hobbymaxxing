@@ -1,0 +1,68 @@
+{
+  "order": 990,
+  "kind": "hobby",
+  "formats": ["solo", "guided"],
+  "tags": ["balance", "movementSequences"],
+  "categories": ["move"],
+  "fit": "movement",
+  "difficulty": "careful",
+  "competition": false,
+  "budget": 0,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "activePace",
+  "places": ["home", "studio", "outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Tai chi",
+      "description": "Move slowly through connected postures while shifting your weight.",
+      "step": "Play a beginner tai chi video and clear a level space. Follow the starting stance and one slow shift of weight from one foot to the other.",
+      "kit": "Comfortable clothes, level floor and a beginner video."
+    },
+    "ru": {
+      "name": "Тайцзи",
+      "description": "Выполнение последовательности медленных движений с переносом веса.",
+      "step": "Включи вводное видео по тайцзи и освободи место на ровном полу. Повтори исходную стойку и один медленный перенос веса с ноги на ногу.",
+      "kit": "Удобная одежда, ровный пол и вводное видео."
+    },
+    "zh": {
+      "name": "太极拳",
+      "description": "在转移体重的同时，通过连接的姿势缓慢移动。",
+      "step": "播放太极入门视频，在平坦的地面腾出空间。跟做起势，再慢慢把重心从一条腿移到另一条腿。",
+      "kit": "舒适的衣服、平坦地面和入门视频。"
+    },
+    "ja": {
+      "name": "太極拳",
+      "description": "体重を移動しながら、つながった姿勢でゆっくりと動きます。",
+      "step": "太極拳の入門動画をかけ、平らな床に場所を空けます。最初の姿勢を取り、片足からもう片方へゆっくり体重を移します。",
+      "kit": "動きやすい服、平らな床、入門動画。"
+    },
+    "es": {
+      "name": "Taichí",
+      "description": "Pasa despacio de una postura a otra mientras trasladas el peso de un pie al otro.",
+      "step": "Pon un vídeo de iniciación al taichí y despeja un suelo llano. Imita la postura inicial y desplaza lentamente el peso de un pie al otro una vez.",
+      "kit": "Ropa cómoda, suelo llano y un vídeo de iniciación."
+    },
+    "fr": {
+      "name": "Taï-chi",
+      "description": "Déplacez-vous lentement dans des postures connectées tout en déplaçant votre poids.",
+      "step": "Lancez une vidéo d’initiation au tai-chi et dégagez un sol plat. Reproduisez la posture de départ et transférez lentement le poids d’un pied à l’autre.",
+      "kit": "Des vêtements confortables, un sol plat et une vidéo d’initiation."
+    },
+    "de": {
+      "name": "Tai-Chi",
+      "description": "Bewege dich langsam durch verbundene Haltungen und verlagere dabei dein Gewicht.",
+      "step": "Starte ein Tai-Chi-Einsteigervideo und schaffe auf ebenem Boden Platz. Übernimm die Ausgangsstellung und verlagere einmal langsam dein Gewicht von einem Fuß auf den anderen.",
+      "kit": "Bequeme Kleidung, ebener Boden und ein Einsteigervideo."
+    }
+  }
+}

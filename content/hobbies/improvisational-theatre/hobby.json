@@ -1,0 +1,68 @@
+{
+  "order": 1960,
+  "kind": "hobby",
+  "formats": ["group", "guided"],
+  "tags": ["improvisation", "roleplay", "performance"],
+  "categories": ["social", "art"],
+  "fit": "people",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 12,
+  "usual": 90,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["community"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Improvisational theatre",
+      "description": "Build a scene from an unexpected suggestion and a partner's response.",
+      "step": "Set a one-minute timer. Open a scene with “I’ve been waiting for this bus for an hour” and reply immediately as the other character. In a scene with a partner, build on their opening in the same way.",
+      "kit": "A timer for the exercise. A partner for a shared scene."
+    },
+    "ru": {
+      "name": "Театральная импровизация",
+      "description": "Разыгрывание сцен без заранее написанного текста.",
+      "step": "Поставь таймер на минуту. Начни сцену с фразы «Я ждал этот автобус час» и сразу ответь за второго героя. В парной сцене так же продолжай предложенную партнёром ситуацию.",
+      "kit": "Для пробы хватит таймера. Для совместной сцены нужен партнёр."
+    },
+    "zh": {
+      "name": "即兴戏剧",
+      "description": "根据意想不到的建议和合作伙伴的反应构建场景。",
+      "step": "设一分钟计时。用“我等这班车已经一个小时了”开场，马上换成第二个角色回答。与搭档演出时，也可以这样接着对方提出的情境演下去。",
+      "kit": "练习只需要计时器。双人场景需要搭档。"
+    },
+    "ja": {
+      "name": "即興演劇",
+      "description": "予期せぬ提案とパートナーの反応からシーンを構築します。",
+      "step": "タイマーを一分にセットします。「このバスを一時間待っている」で場面を始め、すぐに別の役で答えます。相手と演じるときも、相手が出した状況を受けて続けます。",
+      "kit": "練習にはタイマー。二人で演じるには相手が必要です。"
+    },
+    "es": {
+      "name": "Teatro de improvisación",
+      "description": "Improvisa una escena a partir de una idea inesperada y de lo que haga tu pareja de escena.",
+      "step": "Pon un temporizador de un minuto. Empieza con «Llevo una hora esperando este autobús» y responde enseguida como el otro personaje. En pareja, continúa del mismo modo la situación que plantee tu compañero.",
+      "kit": "Un temporizador para practicar. Otra persona para una escena en pareja."
+    },
+    "fr": {
+      "name": "Théâtre d'improvisation",
+      "description": "Construisez une scène à partir d’une suggestion inattendue et de la réponse d’un partenaire.",
+      "step": "Réglez un minuteur sur une minute. Commencez par « J’attends ce bus depuis une heure » et répondez aussitôt dans le rôle de l’autre personnage. En duo, prolongez de la même façon la situation proposée par votre partenaire.",
+      "kit": "Un minuteur pour l’exercice. Un partenaire pour jouer à deux."
+    },
+    "de": {
+      "name": "Improvisationstheater",
+      "description": "Erstelle eine Szene aus einem unerwarteten Vorschlag und der Antwort eines Partners.",
+      "step": "Stelle einen Timer auf eine Minute. Beginne mit „Ich warte seit einer Stunde auf diesen Bus“ und antworte sofort in der zweiten Rolle. Im Duo greifst du den Einstieg deines Gegenübers genauso auf.",
+      "kit": "Ein Timer zum Üben. Für eine gemeinsame Szene brauchst du ein Gegenüber."
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "order": 2250,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["baking", "doughShaping", "flavourTasting"],
+  "categories": ["food"],
+  "fit": "flavour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 5,
+  "usual": 50,
+  "ongoing": 2,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Homemade crackers",
+      "description": "Bake crisp savoury crackers and test how dough thickness and toppings change the result.",
+      "step": "Follow a basic cracker recipe and roll one piece of dough thinner than another. Cut both into squares, prick them with a fork and bake as directed. Let them cool before comparing the crunch.",
+      "kit": "Cracker recipe, ingredients, rolling pin, fork, tray and oven",
+      "sessionCostNote": "Flour, oil and seasonings"
+    },
+    "ru": {
+      "name": "Домашние крекеры",
+      "description": "Выпечка хрустящих крекеров с разной толщиной теста и посыпкой.",
+      "step": "Замеси тесто по простому рецепту крекеров. Раскатай два куска, один тоньше другого. Нарежь их квадратиками, наколи вилкой и испеки по рецепту. Дай остыть и сравни, какие сильнее хрустят.",
+      "kit": "Рецепт, продукты, скалка, вилка, противень и духовка.",
+      "sessionCostNote": "Мука, масло и приправы."
+    },
+    "zh": {
+      "name": "烤自制薄脆饼干",
+      "description": "烤咸味薄脆饼干，试试面团厚度和撒料会怎样改变口感。",
+      "step": "按基础配方做面团，把其中一块擀得比另一块薄。都切成方块，用叉子扎孔，按配方烤好。放凉后比较哪一块更脆。",
+      "kit": "饼干配方和食材、擀面杖、叉子、烤盘及烤箱",
+      "sessionCostNote": "面粉、油和调味料"
+    },
+    "ja": {
+      "name": "手作りクラッカー",
+      "description": "塩味のクラッカーを焼き、生地の厚さやトッピングで食感や風味がどう変わるか試す。",
+      "step": "基本のレシピで生地を作り、2つに分けて片方を薄めに伸ばす。四角く切ってフォークで穴を開け、レシピどおりに焼く。冷ましてから歯ごたえを比べる。",
+      "kit": "レシピ、材料、麺棒、フォーク、天板、オーブン",
+      "sessionCostNote": "小麦粉、油、調味料"
+    },
+    "es": {
+      "name": "Galletas saladas caseras",
+      "description": "Hornea galletas crujientes y descubre cómo influyen el grosor de la masa y los condimentos.",
+      "step": "Sigue una receta básica y estira una porción de masa más fina que otra. Corta ambas en cuadrados, pínchalos con un tenedor y hornéalos según la receta. Déjalos enfriar y compara lo crujientes que quedan.",
+      "kit": "Receta, ingredientes, rodillo, tenedor, bandeja y horno",
+      "sessionCostNote": "Harina, aceite y condimentos"
+    },
+    "fr": {
+      "name": "Crackers maison",
+      "description": "Faites cuire des biscuits salés. Comparez le résultat en changeant l’épaisseur de la pâte ou la garniture.",
+      "step": "Suivez une recette de base et étalez un morceau de pâte plus finement qu’un autre. Découpez les deux morceaux en carrés, piquez-les à la fourchette et faites-les cuire selon la recette. Laissez refroidir avant de comparer le croquant.",
+      "kit": "Recette, ingrédients, rouleau, fourchette, plaque et four",
+      "sessionCostNote": "Farine, huile et assaisonnements"
+    },
+    "de": {
+      "name": "Cracker backen",
+      "description": "Backe knusprige Salzcracker und vergleiche unterschiedliche Teigdicken und Beläge.",
+      "step": "Bereite den Teig nach einem einfachen Rezept zu. Rolle ein Stück dünner aus als das andere. Schneide Quadrate, stich sie mit der Gabel ein und backe sie nach Rezept. Vergleiche nach dem Abkühlen, welche stärker knuspern.",
+      "kit": "Rezept, Zutaten, Nudelholz, Gabel, Blech und Ofen",
+      "sessionCostNote": "Mehl, Öl und Gewürze"
+    }
+  }
+}

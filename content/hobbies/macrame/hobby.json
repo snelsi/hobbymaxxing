@@ -1,0 +1,75 @@
+{
+  "order": 100,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["knotting", "cords", "textilePatterns"],
+  "categories": ["craft"],
+  "fit": "texture",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 10,
+  "usual": 60,
+  "ongoing": 3,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Cord for one piece",
+      "name": "Macrame",
+      "description": "Arrange simple knots into repeating ropes and patterns.",
+      "step": "Fold two cords over a key ring. Tie six square knots underneath and trim the fringe.",
+      "kit": "Cotton cord, key ring, scissors"
+    },
+    "ru": {
+      "sessionCostNote": "Шнур на одно изделие",
+      "name": "Макраме",
+      "description": "Плетение украшений и подвесок из шнуров с помощью узлов.",
+      "step": "Закрепи два сложенных пополам шнура на кольце. По схеме завяжи один плоский узел и повтори его два раза.",
+      "kit": "Хлопковый шнур, кольцо для ключей, ножницы."
+    },
+    "zh": {
+      "sessionCostNote": "一件作品所需的编织绳",
+      "name": "绳结编织",
+      "description": "重复打几种简单的结，编出绳带或装饰花纹。",
+      "step": "把两根绳对折，挂到钥匙圈上。在下方打六个平结，再把末端修齐。",
+      "kit": "棉绳、钥匙圈、剪刀"
+    },
+    "ja": {
+      "sessionCostNote": "作品1点分のひも",
+      "name": "マクラメ",
+      "description": "同じ結び方を繰り返し、ひもや飾り模様を作ります。",
+      "step": "コードを2本、キーリングに二つ折りにして掛けます。下に平結びを6つ作り、余った端を切りそろえます。",
+      "kit": "コットンコード、キーホルダー、ハサミ"
+    },
+    "es": {
+      "sessionCostNote": "Cordón para una pieza",
+      "name": "Macramé",
+      "description": "Repite unos nudos sencillos para formar cordones o dibujos decorativos.",
+      "step": "Dobla dos cordones sobre un llavero. Haz seis nudos cuadrados debajo y recorta el fleco.",
+      "kit": "Cordón de algodón, llavero, tijeras."
+    },
+    "fr": {
+      "sessionCostNote": "Cordon pour une pièce",
+      "name": "Macramé",
+      "description": "Répétez des nœuds simples pour former des cordons ou des motifs décoratifs.",
+      "step": "Pliez deux cordons sur un porte-clés. Faites six nœuds carrés en dessous et coupez la frange.",
+      "kit": "Cordon en coton, porte-clés, ciseaux"
+    },
+    "de": {
+      "sessionCostNote": "Kordel für ein Stück",
+      "name": "Makramee",
+      "description": "Knüpfe wiederkehrende Knoten zu Kordeln oder dekorativen Mustern.",
+      "step": "Lege zwei Kordeln über einen Schlüsselring. Knüpfe darunter sechs Kreuzknoten und kürze die losen Enden.",
+      "kit": "Baumwollschnur, Schlüsselanhänger, Schere"
+    }
+  }
+}

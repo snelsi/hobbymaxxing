@@ -1,0 +1,68 @@
+{
+  "order": 1830,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["collecting", "cataloguing"],
+  "categories": ["collect"],
+  "fit": "observe",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 45,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Button collecting",
+      "description": "Compare the shapes, materials and fastening holes of old buttons.",
+      "step": "Choose eight buttons from a spare jar. Sort them by material and attach three favourites to a labelled card.",
+      "kit": "Spare buttons, card, thread"
+    },
+    "ru": {
+      "name": "Коллекционирование пуговиц",
+      "description": "Коллекция пуговиц по материалу, форме или происхождению.",
+      "step": "Найди три непохожие пуговицы. Разложи их на картоне и подпиши, чем они различаются.",
+      "kit": "Запасные пуговицы, картон, карандаш."
+    },
+    "zh": {
+      "name": "纽扣收藏",
+      "description": "比较旧纽扣的形状、材料和紧固孔。",
+      "step": "从备用罐子中选择八颗纽扣。按材料对它们进行分类，并将最喜欢的三个附加到贴有标签的卡片上。",
+      "kit": "备用纽扣、卡片、线"
+    },
+    "ja": {
+      "name": "ボタン収集",
+      "description": "古いボタンの形状、材質、留め穴を比較してください。",
+      "step": "予備の瓶から 8 つのボタンを選択します。素材ごとに分類し、お気に入りの 3 つをラベル付きカードに貼り付けます。",
+      "kit": "予備ボタン、カード、糸"
+    },
+    "es": {
+      "name": "Coleccionismo de botones",
+      "description": "Compara las formas, materiales y orificios para sujetar botones viejos.",
+      "step": "Busca ocho botones que tengas guardados. Sepáralos por material y pega tres de tus favoritos en una tarjeta con etiquetas.",
+      "kit": "Botones de repuesto, tarjeta, hilo."
+    },
+    "fr": {
+      "name": "Collection de boutons",
+      "description": "Comparez les formes, les matériaux et les trous de fixation des anciens boutons.",
+      "step": "Choisissez huit boutons dans un pot de rechange. Triez-les par matériau et attachez trois favoris à une carte étiquetée.",
+      "kit": "Boutons de rechange, carte, fil"
+    },
+    "de": {
+      "name": "Knöpfe sammeln",
+      "description": "Vergleiche Formen, Materialien und Befestigungslöcher alter Knöpfe.",
+      "step": "Such dir acht Knöpfe aus deinem Vorrat aus. Sortiere sie nach Material und klebe drei deiner liebsten auf eine beschriftete Karte.",
+      "kit": "Ersatzknöpfe, Karte, Faden"
+    }
+  }
+}

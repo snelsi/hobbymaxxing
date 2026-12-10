@@ -1,0 +1,68 @@
+{
+  "order": 2280,
+  "kind": "hobby",
+  "formats": ["group"],
+  "tags": ["creativeWriting", "storytelling", "improvisation"],
+  "categories": ["social", "art"],
+  "fit": "people",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 35,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home", "community"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Collaborative story writing",
+      "description": "Write a story with someone else, taking turns to add to what is already on the page.",
+      "step": "Write two opening sentences. Leave a detail for the next writer to pick up, such as a package with no return address. Trade the page or send it to a friend for two more sentences.",
+      "kit": "A writing partner and a shared notebook, document or chat"
+    },
+    "ru": {
+      "name": "Совместное сочинение историй",
+      "description": "Написание истории по очереди, когда каждый продолжает текст другого.",
+      "step": "Напиши два первых предложения. Оставь деталь, за которую можно зацепиться, например посылку без обратного адреса. Передай текст другу и предложи дописать два предложения.",
+      "kit": "Напарник и общий блокнот, документ или чат."
+    },
+    "zh": {
+      "name": "合作写故事",
+      "description": "和另一个人轮流写作，接着对方留下的内容推进故事。",
+      "step": "先写两句开场，留个线索让对方接下去，比如一个没有寄件地址的包裹。把纸递给朋友或把文字发过去，请对方续写两句。",
+      "kit": "一位搭档，以及共享笔记本、文档或聊天工具"
+    },
+    "ja": {
+      "name": "共同で物語を書く",
+      "description": "二人で交代しながら、相手が書いた文章の続きをつなげていく。",
+      "step": "冒頭を2文書く。差出人不明の小包など、次の人が拾える手がかりを残す。紙を渡すか文章を友達に送って、次の2文を書いてもらう。",
+      "kit": "一緒に書く人と、共有ノート、文書、またはチャット"
+    },
+    "es": {
+      "name": "Escritura de historias en colaboración",
+      "description": "Escribe una historia con otra persona, por turnos, a partir de lo que ya hay en la página.",
+      "step": "Escribe dos frases iniciales. Deja una pista para la otra persona, como un paquete sin remitente. Pásale la hoja o envíale el texto a alguien para que añada dos frases.",
+      "kit": "Una persona con quien escribir y un cuaderno, documento o chat compartido"
+    },
+    "fr": {
+      "name": "Écriture d’histoires à plusieurs",
+      "description": "Écrivez un récit à deux en ajoutant à tour de rôle quelques phrases à ce qui est déjà écrit.",
+      "step": "Écrivez deux phrases d’ouverture. Glissez-y un détail à reprendre, par exemple un colis sans adresse de retour. Passez la feuille ou envoyez le texte à quelqu’un pour qu’il y ajoute deux phrases.",
+      "kit": "Partenaire d’écriture et carnet, document ou discussion partagés"
+    },
+    "de": {
+      "name": "Gemeinsam Geschichten schreiben",
+      "description": "Schreibe mit jemandem eine Geschichte, indem ihr abwechselnd den Text fortsetzt.",
+      "step": "Schreibe zwei Anfangssätze. Lass ein Detail offen, etwa ein Paket ohne Absender. Gib das Blatt weiter oder schick jemandem den Text mit der Bitte um zwei weitere Sätze.",
+      "kit": "Eine Person zum Mitschreiben und ein gemeinsames Heft, Dokument oder Chat"
+    }
+  }
+}

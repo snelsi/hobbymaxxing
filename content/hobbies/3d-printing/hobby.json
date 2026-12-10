@@ -1,0 +1,75 @@
+{
+  "order": 1770,
+  "kind": "hobby",
+  "formats": ["solo", "guided"],
+  "tags": ["digitalModels", "modelAssembly"],
+  "categories": ["tech", "craft"],
+  "fit": "puzzle",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 90,
+  "ongoing": 3,
+  "energy": "focused",
+  "places": ["home", "studio", "community"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Filament for a small print",
+      "name": "3D printing",
+      "description": "Turn a digital model into stacked layers of solid material.",
+      "step": "Install PrusaSlicer and select a built-in printer preset for practice, such as Original Prusa MK4. Add a cube from the Shape Gallery, click Slice, and move the slider in Preview to see how the cube is built up layer by layer.",
+      "kit": "For this exercise, a computer and the free PrusaSlicer app. To print a part, you’ll need a 3D printer, filament, and a preset for that printer."
+    },
+    "ru": {
+      "sessionCostNote": "Пластик для печати небольшой детали",
+      "name": "3D-печать",
+      "description": "Изготовление предметов из пластика по цифровой модели.",
+      "step": "Установи PrusaSlicer и выбери готовый профиль принтера для тренировки, например Original Prusa MK4. Добавь куб из галереи фигур и нажми кнопку нарезки. Двигай ползунок в предпросмотре, чтобы увидеть, как куб собирается слой за слоем.",
+      "kit": "Для упражнения хватит компьютера и бесплатной программы PrusaSlicer. Чтобы напечатать деталь, понадобятся 3D-принтер, пластик и профиль этой модели принтера."
+    },
+    "zh": {
+      "sessionCostNote": "打印小零件用的耗材",
+      "name": "3D打印",
+      "description": "根据数字模型逐层打印，把模型做成实物。",
+      "step": "安装 PrusaSlicer，选择一个内置打印机预设来练习，例如 Original Prusa MK4。从形状库添加一个立方体，点击切片，然后拖动预览中的滑块，看看立方体是怎样逐层构成的。",
+      "kit": "练习只需要电脑和免费的 PrusaSlicer 软件。打印实物时需要 3D 打印机、耗材和相应的打印机预设。"
+    },
+    "ja": {
+      "sessionCostNote": "小さな部品を印刷するフィラメント",
+      "name": "3Dプリント",
+      "description": "デジタルモデルをもとに、材料を一層ずつ重ねて立体を作ります。",
+      "step": "PrusaSlicerをインストールし、練習用にOriginal Prusa MK4などの組み込みプロファイルを選びます。形状ギャラリーから立方体を追加してスライスし、プレビューのスライダーで層が重なる様子を確認します。",
+      "kit": "練習にはパソコンと無料のPrusaSlicerがあれば十分です。実際の造形には3Dプリンター、フィラメント、機種に合ったプロファイルが必要です。"
+    },
+    "es": {
+      "sessionCostNote": "Filamento para imprimir una pieza pequeña",
+      "name": "Impresión 3D",
+      "description": "Crea una pieza a partir de un modelo digital imprimiéndola capa a capa.",
+      "step": "Instala PrusaSlicer y elige un perfil de impresora integrado para practicar, como Original Prusa MK4. Añade un cubo de la galería de formas, lamínalo y mueve el control de la vista previa para ver cómo se forma capa a capa.",
+      "kit": "Para practicar, un ordenador y el programa gratuito PrusaSlicer. Para imprimir, necesitarás una impresora 3D, filamento y el perfil de esa impresora."
+    },
+    "fr": {
+      "sessionCostNote": "Filament pour imprimer une petite pièce",
+      "name": "Impression 3D",
+      "description": "Fabriquez une pièce à partir d’un modèle numérique en imprimant la matière couche par couche.",
+      "step": "Installez PrusaSlicer et choisissez un profil d’imprimante intégré pour vous exercer, par exemple Original Prusa MK4. Ajoutez un cube depuis la galerie de formes, lancez le découpage et déplacez le curseur dans l’aperçu pour voir les couches se superposer.",
+      "kit": "Pour l’exercice, un ordinateur et le logiciel gratuit PrusaSlicer. Pour imprimer une pièce, il faut une imprimante 3D, du filament et le profil de cette imprimante."
+    },
+    "de": {
+      "sessionCostNote": "Filament für ein kleines Druckteil",
+      "name": "3D-Druck",
+      "description": "Stelle aus einem digitalen Modell ein Werkstück her, das der Drucker Schicht für Schicht aufbaut.",
+      "step": "Installiere PrusaSlicer und wähle zum Üben ein integriertes Druckerprofil, etwa Original Prusa MK4. Füge aus der Formengalerie einen Würfel hinzu und starte das Slicen. Ziehe den Regler in der Vorschau, um zu sehen, wie der Würfel Schicht für Schicht aufgebaut wird.",
+      "kit": "Zum Üben genügen ein Computer und das kostenlose PrusaSlicer. Zum Drucken brauchst du einen 3D-Drucker, Filament und das passende Druckerprofil."
+    }
+  }
+}

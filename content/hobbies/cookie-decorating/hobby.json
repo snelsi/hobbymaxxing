@@ -1,0 +1,76 @@
+{
+  "order": 1250,
+  "kind": "hobby",
+  "family": "cake-decoration",
+  "formats": ["solo"],
+  "tags": ["piping", "foodDecoration"],
+  "categories": ["food"],
+  "fit": "flavour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 8,
+  "usual": 60,
+  "ongoing": 3,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Cookies and icing",
+      "name": "Cookie decorating",
+      "description": "Pipe coloured lines onto a flat cookie and let the pattern set.",
+      "step": "Decorate three plain biscuits with dots, stripes and a spiral of ready-to-use icing.",
+      "kit": "Plain biscuits, icing, piping bag"
+    },
+    "ru": {
+      "sessionCostNote": "Печенье и глазурь",
+      "name": "Роспись печенья",
+      "description": "Рисование глазурью на готовом печенье.",
+      "step": "Нанеси на три печенья разные узоры: точки, полоски и спираль. Дай глазури высохнуть.",
+      "kit": "Плоское печенье, готовая глазурь, кондитерский мешок."
+    },
+    "zh": {
+      "sessionCostNote": "饼干和糖霜",
+      "name": "饼干装饰",
+      "description": "用彩色糖霜在饼干上画线，等图案干透。",
+      "step": "用圆点、条纹和螺旋状即用糖霜装饰三块普通饼干。",
+      "kit": "原味饼干、糖霜、裱花袋"
+    },
+    "ja": {
+      "sessionCostNote": "クッキーとアイシング",
+      "name": "クッキーデコレーション",
+      "description": "色つきのアイシングでクッキーに線を描き、乾かします。",
+      "step": "3 つのプレーン ビスケットをドット、ストライプ、そしてすぐに使えるアイシングのスパイラルで飾ります。",
+      "kit": "プレーンビスケット、アイシング、絞り袋"
+    },
+    "es": {
+      "sessionCostNote": "Galletas y glaseado",
+      "name": "Decoración de galletas",
+      "description": "Dibuja sobre una galleta con glaseado de colores y deja que se seque.",
+      "step": "Decora tres galletas simples con lunares, rayas y una espiral de glaseado listo para usar.",
+      "kit": "Galletas simples, glaseado, manga pastelera"
+    },
+    "fr": {
+      "sessionCostNote": "Biscuits et glaçage",
+      "name": "Décoration de biscuits",
+      "description": "Tracez des lignes de glaçage coloré sur un biscuit et laissez-les sécher.",
+      "step": "Décorez trois biscuits unis avec des pois, des rayures et une spirale de glaçage prêt à l'emploi.",
+      "kit": "Biscuits nature, glaçage, poche à douille"
+    },
+    "de": {
+      "sessionCostNote": "Kekse und Zuckerguss",
+      "name": "Keksdekoration",
+      "description": "Ziehe mit buntem Zuckerguss Linien auf einen Keks und lass das Muster trocknen.",
+      "step": "Verziere drei einfache Kekse mit Punkten, Streifen und einer Spirale aus gebrauchsfertigem Zuckerguss.",
+      "kit": "Einfache Kekse, Zuckerguss, Spritzbeutel"
+    }
+  }
+}

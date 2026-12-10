@@ -1,0 +1,75 @@
+{
+  "order": 90,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["yarn", "loops", "textilePatterns"],
+  "categories": ["craft"],
+  "fit": "texture",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 9,
+  "usual": 60,
+  "ongoing": 3,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Yarn for a small piece",
+      "name": "Crochet",
+      "description": "Use one hook to pull loops through loops and build a dense little fabric.",
+      "step": "Chain twelve stitches and work four rows of single crochet. Compare the edges and keep the sample.",
+      "kit": "Hook, medium yarn, scissors"
+    },
+    "ru": {
+      "sessionCostNote": "Пряжа на небольшое изделие",
+      "name": "Вязание крючком",
+      "description": "Вязание полотна и узоров крючком из пряжи.",
+      "step": "Найди схему воздушной петли и по ней свяжи цепочку из шести петель.",
+      "kit": "Крючок, пряжа средней толщины, ножницы."
+    },
+    "zh": {
+      "sessionCostNote": "一件小作品所需的毛线",
+      "name": "钩针编织",
+      "description": "用钩针把一个线圈从另一个线圈里拉出来，一针针钩成一小块织物。",
+      "step": "先钩十二针锁针，再钩四行短针。比较两边的边缘，把这小块练习留着。",
+      "kit": "钩针、中粗毛线、剪刀"
+    },
+    "ja": {
+      "sessionCostNote": "小物1点分の毛糸",
+      "name": "かぎ針編み",
+      "description": "かぎ針で糸の輪に次の輪を通し、少しずつ編み地を作ります。",
+      "step": "くさり編みを12目作り、その上に細編みを4段編みます。両端の編み目を見比べ、試し編みを取っておきます。",
+      "kit": "かぎ針、並太の毛糸、はさみ"
+    },
+    "es": {
+      "sessionCostNote": "Lana para una pieza pequeña",
+      "name": "Ganchillo",
+      "description": "Con un ganchillo, pasa una lazada por otra hasta formar un tejido.",
+      "step": "Encadena doce puntos y trabaja cuatro hileras de puntos bajos. Compara los bordes y guarda la muestra.",
+      "kit": "Gancho, hilo mediano, tijeras."
+    },
+    "fr": {
+      "sessionCostNote": "Fil pour un petit ouvrage",
+      "name": "Crochet",
+      "description": "Avec un crochet, tirez une boucle de fil à travers une autre et voyez le tissu prendre forme.",
+      "step": "Enchaînez douze mailles et travaillez quatre rangs de mailles serrées. Comparez les bords et conservez l’échantillon.",
+      "kit": "Crochet, fil moyen, ciseaux"
+    },
+    "de": {
+      "sessionCostNote": "Garn für ein kleines Stück",
+      "name": "Häkeln",
+      "description": "Zieh mit einer Häkelnadel eine Schlaufe durch die nächste, bis ein kleines Stück Stoff entsteht.",
+      "step": "Häkle zwölf Luftmaschen und danach vier Reihen feste Maschen. Vergleiche die beiden Seitenkanten und heb die Probe auf.",
+      "kit": "Häkelnadel, mitteldickes Garn, Schere"
+    }
+  }
+}

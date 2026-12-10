@@ -1,0 +1,68 @@
+{
+  "order": 1810,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["collecting", "cataloguing", "recordedMusic"],
+  "categories": ["collect", "music"],
+  "fit": "observe",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 8,
+  "usual": 75,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Vinyl collecting",
+      "description": "Explore the artwork, pressing details and sound of physical records.",
+      "step": "Pick a familiar album and compare photos of two vinyl editions. Note the release year and label shown on the sleeve or record. Start with a record you already own if you have one.",
+      "kit": "Photos or a record you own, and notes. A turntable to play it."
+    },
+    "ru": {
+      "name": "Виниловые пластинки",
+      "description": "Сбор пластинок и сравнение разных изданий альбомов.",
+      "step": "Выбери знакомый альбом и сравни фотографии двух его изданий на виниле. Запиши год и название издателя с обложки или этикетки. Если пластинка уже есть, начни с неё.",
+      "kit": "Фотографии изданий или своя пластинка и заметки. Для прослушивания пластинки нужен проигрыватель."
+    },
+    "zh": {
+      "name": "黑胶唱片收藏",
+      "description": "比较黑胶唱片的封套、压片版本和声音。",
+      "step": "选一张熟悉的专辑，比较两版黑胶唱片的图片。从封套或盘标上记下发行年份和唱片公司。如果已有一张唱片，可以先看自己的。",
+      "kit": "图片或已有的唱片，以及笔记。播放黑胶需要唱机。"
+    },
+    "ja": {
+      "name": "レコード収集",
+      "description": "レコードのジャケットやプレスの違い、音の響きを聴き比べます。",
+      "step": "知っているアルバムを選び、レコードの二つの版の写真を比べます。ジャケットやラベルにある発売年とレーベルをメモします。手元に一枚あれば、それから始めます。",
+      "kit": "写真か手元のレコードとメモ。再生にはレコードプレーヤーが必要です。"
+    },
+    "es": {
+      "name": "Coleccionismo de vinilos",
+      "description": "Compara las portadas, las ediciones y el sonido de los discos de vinilo.",
+      "step": "Elige un álbum conocido y compara fotos de dos ediciones en vinilo. Apunta el año y el sello que figuren en la funda o la etiqueta. Si ya tienes un disco, empieza por él.",
+      "kit": "Fotos o un disco que ya tengas, y notas. Un tocadiscos para escucharlo."
+    },
+    "fr": {
+      "name": "Collection de vinyles",
+      "description": "Comparez les pochettes, les pressages et le son de vos vinyles.",
+      "step": "Choisissez un album que vous connaissez et comparez les photos de deux éditions vinyle. Notez l’année et le label indiqués sur la pochette ou le disque. Si vous en avez déjà un, commencez par celui-là.",
+      "kit": "Des photos ou un disque à vous, et des notes. Une platine pour l’écouter."
+    },
+    "de": {
+      "name": "Schallplatten sammeln",
+      "description": "Vergleiche bei Schallplatten das Cover, die Pressung und den Klang.",
+      "step": "Wähle ein bekanntes Album und vergleiche Fotos von zwei Vinyl-Ausgaben. Notiere Erscheinungsjahr und Label vom Cover oder von der Platte. Wenn du schon eine Platte hast, beginne mit ihr.",
+      "kit": "Fotos oder eine eigene Platte und Notizen. Zum Abspielen brauchst du einen Plattenspieler."
+    }
+  }
+}

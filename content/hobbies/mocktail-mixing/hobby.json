@@ -1,0 +1,75 @@
+{
+  "order": 2240,
+  "kind": "hobby",
+  "formats": ["solo", "group"],
+  "tags": ["flavourPairing", "flavourTasting"],
+  "categories": ["food"],
+  "fit": "flavour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 4,
+  "usual": 25,
+  "ongoing": 2,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Alcohol-free cocktails",
+      "description": "Mix alcohol-free drinks and experiment with acidity, sweetness and aroma.",
+      "step": "Pour sparkling water into two small glasses. Add a squeeze of lemon to both and crushed mint to one. Taste them side by side and note what the mint changes.",
+      "kit": "Sparkling water, lemon, mint and two glasses",
+      "sessionCostNote": "Fruit, herbs and mixers"
+    },
+    "ru": {
+      "name": "Безалкогольные коктейли",
+      "description": "Смешивание напитков с разной кислотой, сладостью и ароматом.",
+      "step": "Налей газированную воду в два маленьких стакана. В оба выжми немного лимона, а в один добавь мяту, размятую пальцами. Попробуй оба напитка и отметь, что изменила мята.",
+      "kit": "Газированная вода, лимон, мята и два стакана.",
+      "sessionCostNote": "Фрукты, травы и напитки для смешивания."
+    },
+    "zh": {
+      "name": "无酒精鸡尾酒调制",
+      "description": "调制无酒精饮品，尝试不同的酸度、甜度和香气。",
+      "step": "把气泡水倒进两个小杯。每杯挤一点柠檬汁，只在其中一杯加揉过的薄荷叶。两杯都尝尝，看看薄荷带来了什么变化。",
+      "kit": "气泡水、柠檬、薄荷和两个杯子",
+      "sessionCostNote": "水果、香草及调饮用饮料"
+    },
+    "ja": {
+      "name": "ノンアルコールカクテル作り",
+      "description": "お酒を使わずに飲み物を作り、酸味・甘み・香りの組み合わせを試す。",
+      "step": "小さなグラス2個に炭酸水を注ぐ。両方にレモンを少し絞り、片方にだけ指でつぶしたミントを入れる。飲み比べてミントで何が変わるか確かめる。",
+      "kit": "炭酸水、レモン、ミント、グラス2個",
+      "sessionCostNote": "果物、ハーブ、割り材"
+    },
+    "es": {
+      "name": "Cócteles sin alcohol",
+      "description": "Mezcla bebidas sin alcohol y prueba combinaciones de acidez, dulzor y aroma.",
+      "step": "Vierte agua con gas en dos vasos pequeños. Pon unas gotas de limón en ambos y menta machacada en uno. Pruébalos seguidos y fíjate en qué cambia con la menta.",
+      "kit": "Agua con gas, limón, menta y dos vasos",
+      "sessionCostNote": "Fruta, hierbas y bebidas para mezclar"
+    },
+    "fr": {
+      "name": "Cocktails sans alcool",
+      "description": "Mélangez des boissons sans alcool et variez leur acidité, leur douceur et leurs arômes.",
+      "step": "Versez de l’eau gazeuse dans deux petits verres. Pressez un peu de citron dans chacun et ajoutez de la menthe froissée dans un seul. Goûtez les deux et notez ce que la menthe change.",
+      "kit": "Eau gazeuse, citron, menthe et deux verres",
+      "sessionCostNote": "Fruits, herbes et boissons à mélanger"
+    },
+    "de": {
+      "name": "Alkoholfreie Cocktails",
+      "description": "Mische alkoholfreie Getränke und variiere Säure, Süße und Aroma.",
+      "step": "Fülle zwei kleine Gläser mit Sprudelwasser. Gib in beide etwas Zitronensaft und in eines zerdrückte Minze. Probiere beide und achte darauf, was die Minze verändert.",
+      "kit": "Sprudelwasser, Zitrone, Minze und zwei Gläser",
+      "sessionCostNote": "Obst, Kräuter und Getränke zum Mischen"
+    }
+  }
+}

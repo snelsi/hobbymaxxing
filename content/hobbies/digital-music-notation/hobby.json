@@ -1,0 +1,68 @@
+{
+  "order": 1760,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["composition", "melody"],
+  "categories": ["tech", "music"],
+  "fit": "puzzle",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Digital music notation",
+      "description": "Place notes on a staff and hear a written phrase played back.",
+      "step": "Enter four bars in a free notation editor. Add a rest, change one note length and play the result.",
+      "kit": "Computer, notation editor"
+    },
+    "ru": {
+      "name": "Нотная запись",
+      "description": "Запись и прослушивание мелодий в нотном редакторе.",
+      "step": "В нотном редакторе открой готовую мелодию. Нажми «Воспроизвести», затем замени одну ноту паузой и послушай, как изменился ритм.",
+      "kit": "Компьютер, нотный редактор."
+    },
+    "zh": {
+      "name": "数字乐谱",
+      "description": "在五线谱上写下几个音符，点播放听听自己写的乐句。",
+      "step": "在乐谱编辑器里打开一段示例旋律，点播放听一遍。把一个音符换成休止符，再听听节奏有什么变化。",
+      "kit": "电脑和乐谱编辑器。"
+    },
+    "ja": {
+      "name": "デジタル楽譜",
+      "description": "五線譜に音符を並べ、再生して書いたフレーズを聴きます。",
+      "step": "楽譜エディターで見本のメロディーを開いて再生します。音符を一つ休符に変え、リズムがどう変わったか聴いてみましょう。",
+      "kit": "コンピュータ、記譜エディタ"
+    },
+    "es": {
+      "name": "Notación musical digital",
+      "description": "Escribe unas notas en el pentagrama y escucha cómo suena lo que has escrito.",
+      "step": "Abre una melodía de ejemplo en un editor de partituras. Reprodúcela, cambia una nota por un silencio y vuelve a escuchar cómo cambia el ritmo.",
+      "kit": "Computadora, editor de notación"
+    },
+    "fr": {
+      "name": "Notation musicale numérique",
+      "description": "Placez quelques notes sur une portée et lancez la lecture pour entendre votre phrase musicale.",
+      "step": "Ouvrez une mélodie d’exemple dans un éditeur de partitions. Écoutez-la, remplacez une note par un silence, puis relancez la lecture pour entendre la différence.",
+      "kit": "Ordinateur, éditeur de notation"
+    },
+    "de": {
+      "name": "Digitale Musiknotation",
+      "description": "Setze ein paar Noten ins Notensystem und höre dir die Melodie an.",
+      "step": "Öffne eine Beispielmelodie in einem Noteneditor. Spiel sie ab, ersetze eine Note durch eine Pause und hör dir an, wie sich der Rhythmus verändert.",
+      "kit": "Computer, Notationseditor"
+    }
+  }
+}

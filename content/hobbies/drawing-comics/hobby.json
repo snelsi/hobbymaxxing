@@ -1,0 +1,103 @@
+{
+  "order": 2320,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["storytelling", "drawing", "creativeWriting"],
+  "categories": ["art"],
+  "fit": "colour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 20,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Drawing comics",
+      "description": "Tell a story in a few drawings. What changes between panels helps the reader follow the action.",
+      "step": "Draw four boxes. In the first, sketch a character spotting an apple. In the next two, show the apple rolling away and the character chasing it. In the last, draw what happens when they catch up. Simple shapes are enough to show the action.",
+      "kit": "Paper and a pencil.",
+      "media": {
+        "cover": {
+          "alt": "Four hand-drawn comic panels showing a character chasing an apple."
+        }
+      }
+    },
+    "ru": {
+      "name": "Рисование комиксов",
+      "description": "Расскажи историю в нескольких рисунках. Читатель поймёт, что происходит, по тому, что меняется от кадра к кадру.",
+      "step": "Нарисуй четыре рамки. В первой герой замечает яблоко. В следующих двух покажи, как яблоко катится, а герой бежит за ним. В последней нарисуй, что происходит, когда герой его догоняет. Движение можно передать простыми фигурами.",
+      "kit": "Бумага и карандаш.",
+      "media": {
+        "cover": {
+          "alt": "Четыре нарисованных от руки кадра, где герой гонится за яблоком."
+        }
+      }
+    },
+    "zh": {
+      "name": "画漫画",
+      "description": "用几格画面讲故事。读者可以从前后两格的变化看出发生了什么。",
+      "step": "画四个方框。第一格画一个角色看见苹果。中间两格分别画苹果滚走和角色追上去。最后一格画追上苹果后发生的事。用简单的形状就能表现动作。",
+      "kit": "纸和铅笔。",
+      "media": {
+        "cover": {
+          "alt": "四格手绘漫画，画的是一个角色追苹果。"
+        }
+      }
+    },
+    "ja": {
+      "name": "漫画を描く",
+      "description": "何枚かの絵を並べて物語を伝えます。コマごとの変化が、読み手に動きや出来事を伝えます。",
+      "step": "コマを4つ描きます。1コマ目は登場人物がリンゴに気づく場面。次の2コマはリンゴが転がり、登場人物が追いかける場面です。最後のコマに、追いついたときに何が起きるかを描きます。簡単な形でも動きは伝わります。",
+      "kit": "紙と鉛筆。",
+      "media": {
+        "cover": {
+          "alt": "登場人物がリンゴを追いかける手描きの4コマ漫画。"
+        }
+      }
+    },
+    "es": {
+      "name": "Dibujar cómics",
+      "description": "Cuenta una historia con unos pocos dibujos. Los cambios de una viñeta a otra ayudan a seguir la acción.",
+      "step": "Dibuja cuatro viñetas. En la primera, un personaje ve una manzana. En las dos siguientes, dibuja cómo la manzana rueda y el personaje sale tras ella. En la última, muestra qué pasa cuando la alcanza. Con formas sencillas se entiende la acción.",
+      "kit": "Papel y lápiz.",
+      "media": {
+        "cover": {
+          "alt": "Cuatro viñetas dibujadas a mano en las que un personaje persigue una manzana."
+        }
+      }
+    },
+    "fr": {
+      "name": "Dessiner des bandes dessinées",
+      "description": "Racontez une histoire en quelques dessins. Les changements d’une case à l’autre permettent de suivre l’action.",
+      "step": "Tracez quatre cases. Dans la première, un personnage aperçoit une pomme. Dans les deux suivantes, la pomme roule et le personnage la poursuit. Dans la dernière, dessinez ce qui se passe quand il la rattrape. Des formes simples suffisent pour montrer l’action.",
+      "kit": "Du papier et un crayon.",
+      "media": {
+        "cover": {
+          "alt": "Quatre cases dessinées à la main, où un personnage poursuit une pomme."
+        }
+      }
+    },
+    "de": {
+      "name": "Comics zeichnen",
+      "description": "Erzähle eine Geschichte in wenigen Bildern. An den Veränderungen von Bild zu Bild lässt sich die Handlung ablesen.",
+      "step": "Zeichne vier Kästchen. Im ersten entdeckt eine Figur einen Apfel. In den nächsten beiden rollt der Apfel weg und die Figur läuft ihm hinterher. Zeichne zum Schluss, was passiert, wenn sie den Apfel einholt. Einfache Formen reichen, um die Bewegung zu zeigen.",
+      "kit": "Papier und Bleistift.",
+      "media": {
+        "cover": {
+          "alt": "Vier handgezeichnete Comicbilder, in denen eine Figur einem Apfel hinterherläuft."
+        }
+      }
+    }
+  }
+}

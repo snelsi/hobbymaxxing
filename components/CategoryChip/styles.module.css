@@ -1,0 +1,80 @@
+@reference "../../app/styles.css";
+
+.chip {
+  @apply inline-flex items-center justify-center flex-none gap-2 min-h-11 py-2 px-3 border rounded-full font-semibold;
+  @apply motion-safe:transition-[background-color,border-color,box-shadow] motion-safe:duration-200 ease-out;
+  --chip-fill: var(--color-interest-all);
+  border-color: color-mix(in srgb, var(--chip-fill) 92%, black);
+  background: var(--chip-fill);
+  font-size: var(--text-sm);
+}
+
+.chip[data-interest="craft"] {
+  --chip-fill: var(--color-interest-craft);
+}
+
+.chip[data-interest="nature"] {
+  --chip-fill: var(--color-interest-nature);
+}
+
+.chip[data-interest="move"] {
+  --chip-fill: var(--color-interest-move);
+}
+
+.chip[data-interest="sports"] {
+  --chip-fill: var(--color-interest-sports);
+}
+
+.chip[data-interest="food"] {
+  --chip-fill: var(--color-interest-food);
+}
+
+.chip[data-interest="art"] {
+  --chip-fill: var(--color-interest-art);
+}
+
+.chip[data-interest="photo"] {
+  --chip-fill: var(--color-interest-photo);
+}
+
+.chip[data-interest="music"] {
+  --chip-fill: var(--color-interest-music);
+}
+
+.chip[data-interest="games"] {
+  --chip-fill: var(--color-interest-games);
+}
+
+.chip[data-interest="tech"] {
+  --chip-fill: var(--color-interest-tech);
+}
+
+.chip[data-interest="collect"] {
+  --chip-fill: var(--color-interest-collect);
+}
+
+.chip[data-interest="social"] {
+  --chip-fill: var(--color-interest-social);
+}
+
+.chip:is(:hover, :focus-visible) {
+  border-color: color-mix(in srgb, var(--chip-fill) 85%, black);
+  background: color-mix(in srgb, var(--chip-fill) 93%, var(--color-forest));
+}
+
+.chip svg {
+  @apply size-4.5 text-forest;
+}
+
+.chip[aria-pressed="true"] {
+  --chip-selected-line: color-mix(in srgb, var(--chip-fill) 76%, black);
+  border-color: var(--chip-selected-line);
+  background: color-mix(in srgb, var(--chip-fill) 76%, white);
+  box-shadow: inset 0 0 0 1px var(--chip-selected-line);
+}
+
+@media (width < theme(--breakpoint-sm)) {
+  .chip {
+    font-size: var(--text-caption);
+  }
+}

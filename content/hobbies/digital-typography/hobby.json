@@ -1,0 +1,68 @@
+{
+  "order": 1670,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["lettering", "pageDesign"],
+  "categories": ["tech", "art"],
+  "fit": "puzzle",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 90,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Digital typography",
+      "description": "Adjust curves and spacing until a set of letters looks like a family.",
+      "step": "Draw a lowercase n, o and h on a grid with matching stroke widths. Set them in a row and inspect the spacing.",
+      "kit": "Grid paper or free font editor"
+    },
+    "ru": {
+      "name": "Дизайн шрифтов",
+      "description": "Рисование букв для шрифта и настройка расстояний между ними.",
+      "step": "Нарисуй на сетке латинские n, o и h одинаковой высоты. Поставь их рядом и сравни, как выглядят промежутки между разными буквами.",
+      "kit": "Бумага в клетку или бесплатный редактор шрифтов."
+    },
+    "zh": {
+      "name": "字体设计",
+      "description": "调整曲线和间距，直到一组字母看起来像一个家族。",
+      "step": "在网格上以匹配的笔划宽度绘制小写的 n、o 和 h。将它们排成一排并检查间距。",
+      "kit": "网格纸或免费字体编辑器"
+    },
+    "ja": {
+      "name": "書体デザイン",
+      "description": "一連の文字がファミリーのように見えるまで、曲線と間隔を調整します。",
+      "step": "一致するストローク幅でグリッド上に小文字の n、o、および h を描画します。並べて設置し、間隔を確認してください。",
+      "kit": "方眼紙またはフリーフォントエディター"
+    },
+    "es": {
+      "name": "Diseño de tipografías",
+      "description": "Ajusta las curvas y los espacios de varias letras hasta que formen una tipografía coherente.",
+      "step": "Dibuja una n, o y h minúsculas en una cuadrícula con anchos de trazo coincidentes. Colóquelos en una fila e inspeccione el espacio.",
+      "kit": "Papel cuadriculado o editor de fuentes gratuito"
+    },
+    "fr": {
+      "name": "Dessin de caractères",
+      "description": "Ajustez les courbes et l'espacement jusqu'à ce qu'un ensemble de lettres ressemble à une famille.",
+      "step": "Dessinez un n, un o et un h minuscules sur une grille avec des largeurs de trait correspondantes. Placez-les dans une rangée et inspectez l'espacement.",
+      "kit": "Papier quadrillé ou éditeur de polices gratuit"
+    },
+    "de": {
+      "name": "Schriftgestaltung",
+      "description": "Passe Kurven und Abstände an, bis eine Reihe von Buchstaben wie eine Familie aussieht.",
+      "step": "Zeichne in einem Raster ein kleines n, o und h mit passenden Strichstärken. Stelle sie in eine Reihe und prüfe den Abstand.",
+      "kit": "Rasterpapier oder kostenloser Schrifteditor"
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "order": 2620,
+  "kind": "hobby",
+  "formats": ["solo", "group"],
+  "tags": ["aiming", "ballGames", "coordination"],
+  "categories": ["sports"],
+  "fit": "movement",
+  "difficulty": "easy",
+  "competition": true,
+  "budget": 15,
+  "usual": 45,
+  "ongoing": 15,
+  "energy": "focused",
+  "places": ["studio"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Ten-pin bowling",
+      "description": "Roll a ball down a lane and change your aim based on which pins stay up.",
+      "step": "Roll a sock ball towards three empty plastic bottles. Watch which one it hits first and adjust your aim. At a bowling alley, borrow shoes and choose a house ball you can hold comfortably.",
+      "kit": "Socks and empty bottles to start. For bowling, a lane, house ball and bowling shoes.",
+      "sessionCostNote": "Lane fee and shoe rental"
+    },
+    "ru": {
+      "name": "Боулинг",
+      "description": "Кати шар по дорожке и меняй прицел в зависимости от того, какие кегли устояли.",
+      "step": "Прокати свёрнутые носки к трём пустым пластиковым бутылкам. Посмотри, какую задело первой, и поправь прицел. В боулинге возьми обувь напрокат и выбери шар, который удобно держать.",
+      "kit": "Для начала хватит носков и пустых бутылок. Для игры нужны дорожка, шар и обувь для боулинга.",
+      "sessionCostNote": "Дорожка и прокат обуви"
+    },
+    "zh": {
+      "name": "保龄球",
+      "description": "把球滚过球道，看哪些球瓶没倒，再调整瞄准位置。",
+      "step": "把袜子卷滚向三个空塑料瓶，看看先碰到哪一个，再调整瞄准点。去保龄球馆后租鞋，挑一个握起来舒服的公用球。",
+      "kit": "入门用袜子和空瓶。上球道需要保龄球和保龄球鞋。",
+      "sessionCostNote": "球道费和租鞋费"
+    },
+    "ja": {
+      "name": "ボウリング",
+      "description": "レーンにボールを転がし、残ったピンを見て次の狙いを変えます。",
+      "step": "丸めた靴下を空のペットボトル3本に向けて転がし、最初に当たった1本を見て、次の狙いを調整します。ボウリング場では靴を借り、持ちやすいハウスボールを選びます。",
+      "kit": "はじめは靴下と空のボトル。会場ではレーン、ハウスボール、ボウリングシューズが必要です。",
+      "sessionCostNote": "レーン利用料とシューズレンタル"
+    },
+    "es": {
+      "name": "Bolos",
+      "description": "Rueda una bola por la pista y ajusta la puntería según los bolos que queden en pie.",
+      "step": "Rueda unos calcetines enrollados hacia tres botellas de plástico vacías. Mira cuál tocan primero y corrige la puntería. En la bolera, alquila zapatos y elige una bola que puedas sostener con comodidad.",
+      "kit": "Calcetines y botellas vacías para empezar. Para jugar, pista, bola y zapatos de bolos.",
+      "sessionCostNote": "Tarifa de pista y alquiler de zapatos"
+    },
+    "fr": {
+      "name": "Bowling",
+      "description": "Faites rouler la boule et ajustez votre visée selon les quilles restées debout.",
+      "step": "Faites rouler une paire de chaussettes vers trois bouteilles en plastique vides. Observez celle qui est touchée en premier et corrigez votre visée. Au bowling, louez des chaussures et choisissez une boule que vous tenez facilement.",
+      "kit": "Des chaussettes et des bouteilles vides pour commencer. Pour jouer, une piste, une boule et des chaussures de bowling.",
+      "sessionCostNote": "Prix de la piste et location des chaussures"
+    },
+    "de": {
+      "name": "Bowling",
+      "description": "Rolle eine Kugel über die Bahn und richte den nächsten Wurf danach aus, welche Pins stehen bleiben.",
+      "step": "Rolle ein Sockenknäuel auf drei leere Plastikflaschen zu. Beobachte, welche du zuerst triffst, und korrigiere dein Ziel. Leih dir in der Bowlinghalle Schuhe und wähle eine Kugel, die du gut halten kannst.",
+      "kit": "Socken und leere Flaschen zum Einstieg. Zum Bowling brauchst du eine Bahn, eine Kugel und Bowlingschuhe.",
+      "sessionCostNote": "Bahngebühr und Leihschuhe"
+    }
+  }
+}

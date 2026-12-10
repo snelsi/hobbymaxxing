@@ -1,0 +1,110 @@
+{
+  "order": 2310,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["paperCraft", "sculpting"],
+  "categories": ["craft"],
+  "fit": "texture",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 3,
+  "usual": 25,
+  "ongoing": 2,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Papier-mâché",
+      "description": "Build light, hollow shapes from layers of torn paper and glue, then paint them once they’re dry.",
+      "step": "Wrap the outside of an upside-down bowl in cling film. Brush glue onto torn paper strips and lay them over the bowl in three overlapping layers. Let the shell air-dry for a day or longer, until it feels stiff all over, then lift it off.",
+      "kit": "Scrap paper, white craft glue, a brush, a small bowl and cling film.",
+      "sessionCostNote": "Glue for new pieces.",
+      "media": {
+        "cover": {
+          "alt": "Shallow papier-mâché bowls with blue and yellow painted rims."
+        }
+      }
+    },
+    "ru": {
+      "name": "Папье-маше",
+      "description": "Из слоёв бумаги и клея можно делать лёгкие полые фигурки, а после высыхания раскрашивать их.",
+      "step": "Переверни миску и обтяни её снаружи пищевой плёнкой. Намажь клеем полоски рваной бумаги и уложи их в три слоя внахлёст. Оставь сохнуть на сутки или дольше. Сними заготовку, когда она станет твёрдой по всей поверхности.",
+      "kit": "Ненужная бумага, клей ПВА, кисть, небольшая миска и пищевая плёнка.",
+      "sessionCostNote": "Клей для новых поделок.",
+      "media": {
+        "cover": {
+          "alt": "Неглубокие мисочки из папье-маше с синими и жёлтыми краями."
+        }
+      }
+    },
+    "zh": {
+      "name": "纸糊塑形",
+      "description": "用碎纸和胶水叠出轻巧的中空造型，晾干后还可以上色。",
+      "step": "把小碗倒扣，在外面包一层保鲜膜。把纸撕成条，刷上胶水，交错贴满三层。风干至少一天，等纸壳各处都变硬后再取下来。",
+      "kit": "废纸、白胶、刷子、小碗和保鲜膜。",
+      "sessionCostNote": "制作新作品用的胶水。",
+      "media": {
+        "cover": {
+          "alt": "几个边缘涂成蓝色或黄色的浅纸糊碗。"
+        }
+      }
+    },
+    "ja": {
+      "name": "張り子",
+      "description": "ちぎった紙をのりで重ねて、軽い空洞のある形を作ります。乾いたら色を塗れます。",
+      "step": "小さなボウルを伏せ、外側をラップで覆います。細長くちぎった紙に工作用のりを塗り、端を重ねながら3層貼ります。1日以上自然乾燥させ、全体が硬くなったら型から外しましょう。",
+      "kit": "不要な紙、白い工作用のり、筆、小さなボウル、ラップ。",
+      "sessionCostNote": "新しい作品に使うのり。",
+      "media": {
+        "cover": {
+          "alt": "縁を青や黄色に塗った浅い張り子の器。"
+        }
+      }
+    },
+    "es": {
+      "name": "Papel maché",
+      "description": "Forma piezas ligeras y huecas con capas de papel rasgado y cola. Cuando se sequen, puedes pintarlas.",
+      "step": "Pon un cuenco boca abajo y cubre el exterior con film transparente. Unta tiras de papel rasgado con cola y colócalas en tres capas solapadas. Deja secar al aire un día o más. Retira la pieza cuando esté dura por completo.",
+      "kit": "Papel usado, cola blanca, un pincel, un cuenco pequeño y film transparente.",
+      "sessionCostNote": "Cola para nuevas piezas.",
+      "media": {
+        "cover": {
+          "alt": "Cuencos poco profundos de papel maché con bordes azules y amarillos."
+        }
+      }
+    },
+    "fr": {
+      "name": "Papier mâché",
+      "description": "Superposez du papier déchiré et de la colle pour créer des formes légères et creuses. Vous pourrez les peindre une fois sèches.",
+      "step": "Retournez un bol et recouvrez l’extérieur de film alimentaire. Enduisez de colle des bandes de papier déchiré et posez-les en trois couches en les faisant se chevaucher. Laissez sécher à l’air libre une journée ou plus. Démoulez quand la coque est rigide partout.",
+      "kit": "Papier de récupération, colle blanche, pinceau, petit bol et film alimentaire.",
+      "sessionCostNote": "Colle pour les nouvelles pièces.",
+      "media": {
+        "cover": {
+          "alt": "Coupelles en papier mâché aux bords peints en bleu et en jaune."
+        }
+      }
+    },
+    "de": {
+      "name": "Pappmaché",
+      "description": "Forme aus gerissenem Papier und Kleber leichte, hohle Stücke. Wenn sie trocken sind, kannst du sie bemalen.",
+      "step": "Stelle eine kleine Schüssel auf den Kopf und umwickle sie außen mit Frischhaltefolie. Bestreiche gerissene Papierstreifen mit Kleber und lege sie in drei überlappenden Schichten auf. Lass die Schale einen Tag oder länger an der Luft trocknen. Löse sie ab, sobald sie überall fest ist.",
+      "kit": "Altpapier, weißer Bastelkleber, Pinsel, kleine Schüssel und Frischhaltefolie.",
+      "sessionCostNote": "Kleber für neue Stücke.",
+      "media": {
+        "cover": {
+          "alt": "Flache Pappmachéschalen mit blau und gelb bemalten Rändern."
+        }
+      }
+    }
+  }
+}

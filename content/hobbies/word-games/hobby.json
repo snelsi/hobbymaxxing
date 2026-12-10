@@ -1,0 +1,68 @@
+{
+  "order": 1590,
+  "kind": "hobby",
+  "formats": ["solo", "group"],
+  "tags": ["wordPuzzles", "wordplay"],
+  "categories": ["games"],
+  "fit": "puzzle",
+  "difficulty": "easy",
+  "competition": true,
+  "budget": 0,
+  "usual": 45,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Word games",
+      "description": "Find unexpected words under changing letter constraints.",
+      "step": "Write down a long word. Give yourself three minutes to make shorter words from its letters. Try beating your score or compare lists with a friend.",
+      "kit": "Paper, pencil and a timer."
+    },
+    "ru": {
+      "name": "Словесные игры",
+      "description": "Игры со словами и буквами. Можно составлять слова из букв другого слова.",
+      "step": "Напиши длинное слово. За три минуты составь из его букв как можно больше коротких слов. Каждую букву используй не чаще, чем она встречается в исходном слове.",
+      "kit": "Бумага, карандаш и таймер."
+    },
+    "zh": {
+      "name": "文字游戏",
+      "description": "在不断变化的字母限制下找到意想不到的单词。",
+      "step": "写下一串字母，限时三分钟用它们组成短词。可以挑战自己的纪录，也可以和朋友比较词表。",
+      "kit": "纸、笔和计时器。"
+    },
+    "ja": {
+      "name": "言葉遊び",
+      "description": "変化する文字制約の下で予期しない単語を見つけます。",
+      "step": "長めの言葉を書き、その文字を使って3分で短い言葉を作ります。自己記録に挑戦するか、友達とリストを比べてみましょう。",
+      "kit": "紙、鉛筆、タイマー。"
+    },
+    "es": {
+      "name": "Juegos de palabras",
+      "description": "Busca palabras a medida que cambian las letras que puedes usar.",
+      "step": "Escribe una palabra larga. Forma otras más cortas con sus letras en tres minutos. Intenta superar tu marca o compara tu lista con la de un amigo.",
+      "kit": "Papel, lápiz y temporizador."
+    },
+    "fr": {
+      "name": "Jeux de mots",
+      "description": "Trouvez des mots inattendus sous des contraintes de lettres changeantes.",
+      "step": "Écrivez un mot long. En trois minutes, formez des mots plus courts avec ses lettres. Battez votre record ou comparez vos listes à deux.",
+      "kit": "Du papier, un crayon et un minuteur."
+    },
+    "de": {
+      "name": "Wortspiele",
+      "description": "Finde unerwartete Wörter unter sich ändernden Buchstabenbeschränkungen.",
+      "step": "Schreibe ein langes Wort auf. Bilde in drei Minuten kürzere Wörter aus seinen Buchstaben. Schlage deinen Rekord oder vergleiche Listen mit jemandem.",
+      "kit": "Papier, Stift und Timer."
+    }
+  }
+}

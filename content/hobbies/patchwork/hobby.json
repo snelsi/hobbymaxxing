@@ -1,0 +1,68 @@
+{
+  "order": 240,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["stitching", "assemblage", "textilePatterns"],
+  "categories": ["craft"],
+  "fit": "texture",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 10,
+  "usual": 90,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Patchwork",
+      "description": "Sew fabric scraps edge to edge to make a new patterned panel.",
+      "step": "Cut four equal squares from two fabrics. Sew two pairs, then join them into a checkerboard.",
+      "kit": "Fabric scraps, needle, thread, scissors"
+    },
+    "ru": {
+      "name": "Пэчворк",
+      "description": "Сшей лоскуты по краям, чтобы из них получилось новое полотно с узором.",
+      "step": "Вырежи по два одинаковых квадрата из двух тканей. Сшей их попарно, затем соедини полоски так, чтобы цвета чередовались.",
+      "kit": "Лоскуты двух тканей, игла, нитки, ножницы."
+    },
+    "zh": {
+      "name": "拼布",
+      "description": "把布片沿边缘缝在一起，拼成一块新的花纹布。",
+      "step": "从两块布料上剪下四个相等的正方形。缝两对，然后将它们连接成棋盘。",
+      "kit": "布屑、针、线、剪刀"
+    },
+    "ja": {
+      "name": "パッチワーク",
+      "description": "端切れの縁を縫い合わせて、模様のある新しい布を作ります。",
+      "step": "2枚の生地から4つの等しい正方形を切り取ります。 2 組を縫い、市松模様につなぎます。",
+      "kit": "生地の端切れ、針、糸、はさみ"
+    },
+    "es": {
+      "name": "Patchwork",
+      "description": "Cose retales borde con borde para crear una pieza de tela con un motivo.",
+      "step": "Corta cuatro cuadrados iguales de dos telas. Cose dos pares y luego únelos formando un tablero de ajedrez.",
+      "kit": "Retales de tela, aguja, hilo, tijeras."
+    },
+    "fr": {
+      "name": "Patchwork",
+      "description": "Assemblez des chutes bord à bord pour créer une nouvelle pièce de tissu à motifs.",
+      "step": "Découpez quatre carrés égaux dans deux tissus. Cousez deux paires, puis réunissez-les en damier.",
+      "kit": "Chutes de tissu, aiguille, fil, ciseaux"
+    },
+    "de": {
+      "name": "Patchwork",
+      "description": "Nähe Stoffreste Kante an Kante zu einer neuen gemusterten Fläche zusammen.",
+      "step": "Schneide vier gleiche Quadrate aus zwei Stoffen. Nähe zwei Paare und füge sie dann zu einem Schachbrett zusammen.",
+      "kit": "Stoffreste, Nadel, Faden, Schere"
+    }
+  }
+}

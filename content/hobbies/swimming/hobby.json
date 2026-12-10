@@ -1,0 +1,75 @@
+{
+  "order": 960,
+  "kind": "hobby",
+  "formats": ["solo", "guided"],
+  "tags": ["endurance", "rhythmicMovement"],
+  "categories": ["sports"],
+  "fit": "movement",
+  "difficulty": "careful",
+  "competition": false,
+  "budget": 14,
+  "usual": 60,
+  "ongoing": 8,
+  "energy": "activePace",
+  "places": ["studio"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Admission to the pool",
+      "name": "Swimming",
+      "description": "Find a comfortable rhythm between strokes and breathing in a pool.",
+      "step": "At home, watch what the first poolside exercise looks like in a beginner lesson. If you can’t swim yet, start your time in the water with an instructor.",
+      "kit": "A video to get familiar. For a session, a pool, swimwear and a towel."
+    },
+    "ru": {
+      "sessionCostNote": "Вход в бассейн",
+      "name": "Плавание",
+      "description": "Занятия плаванием в бассейне.",
+      "step": "Посмотри дома, как выглядит первое упражнение у бортика на уроке для начинающих. На воде начни с занятия с инструктором, если пока не умеешь плавать.",
+      "kit": "Для знакомства хватит видео. Для занятия нужны бассейн, купальник или плавки и полотенце."
+    },
+    "zh": {
+      "sessionCostNote": "游泳馆门票",
+      "name": "游泳",
+      "description": "在泳池中找到划水和呼吸之间舒适的节奏。",
+      "step": "在家先看入门游泳课如何做第一个池边练习。如果还不会游泳，下水时从教练指导的课开始。",
+      "kit": "预习可先看视频。上课需要游泳池、泳衣和毛巾。"
+    },
+    "ja": {
+      "sessionCostNote": "プールの利用料",
+      "name": "水泳",
+      "description": "プールでのストロークと呼吸の間に快適なリズムを見つけてください。",
+      "step": "家で初心者向け水泳レッスンの最初のプールサイド練習を見ます。まだ泳げない場合は、水に入るときに指導者のいるレッスンから始めます。",
+      "kit": "準備には動画。レッスンにはプール、水着、タオルが必要です。"
+    },
+    "es": {
+      "sessionCostNote": "Entrada a la piscina",
+      "name": "Natación",
+      "description": "Busca un ritmo cómodo entre las brazadas y la respiración en la piscina.",
+      "step": "Mira en casa cómo es el primer ejercicio junto al borde en una clase de iniciación. Si todavía no sabes nadar, empieza en el agua con un instructor.",
+      "kit": "Un vídeo para familiarizarte. Para la clase, piscina, traje de baño y toalla."
+    },
+    "fr": {
+      "sessionCostNote": "Entrée à la piscine",
+      "name": "Natation",
+      "description": "Trouvez un rythme confortable entre les brasses et la respiration dans une piscine.",
+      "step": "Regardez chez vous à quoi ressemble le premier exercice au bord du bassin dans un cours débutant. Si vous ne savez pas encore nager, commencez dans l’eau avec un moniteur.",
+      "kit": "Une vidéo pour découvrir. Pour le cours, une piscine, un maillot de bain et une serviette."
+    },
+    "de": {
+      "sessionCostNote": "Eintritt ins Schwimmbad",
+      "name": "Schwimmen",
+      "description": "Finde einen angenehmen Rhythmus zwischen den Bewegungen und der Atmung im Pool.",
+      "step": "Schau dir zu Hause an, wie die erste Übung am Beckenrand in einem Anfängerkurs aussieht. Wenn du noch nicht schwimmen kannst, beginne im Wasser mit Anleitung.",
+      "kit": "Ein Video zum Einstieg. Für den Kurs brauchst du ein Schwimmbecken, Badesachen und ein Handtuch."
+    }
+  }
+}

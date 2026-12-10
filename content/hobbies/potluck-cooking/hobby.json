@@ -1,0 +1,68 @@
+{
+  "order": 1970,
+  "kind": "oneOff",
+  "formats": ["group"],
+  "tags": ["sharedCooking", "foodAssembly"],
+  "categories": ["social", "food"],
+  "fit": "people",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 8,
+  "usual": 120,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home", "community"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Potluck cooking",
+      "description": "Bring a modest dish to a table built by several cooks.",
+      "step": "Choose a dish that fits in a container and is easy to portion. Make a small batch at home. Before a shared dinner, check what the other participants can eat.",
+      "kit": "Ingredients and a food container. Other people for a shared dinner."
+    },
+    "ru": {
+      "name": "Ужин вскладчину",
+      "description": "Общий ужин, на который каждый приносит одно блюдо.",
+      "step": "Выбери блюдо, которое помещается в контейнер и удобно делится на порции. Приготовь дома небольшую порцию. Перед общим ужином уточни пищевые ограничения участников.",
+      "kit": "Продукты и пищевой контейнер. Для общего ужина нужны другие участники."
+    },
+    "zh": {
+      "name": "做一道菜带去聚餐",
+      "description": "参加一人带一道菜的聚餐，做份简单的菜和大家分着吃。",
+      "step": "选一道能装进餐盒、容易分份的菜，在家先做一小份。聚餐前确认其他参加者的饮食限制。",
+      "kit": "食材和餐盒。聚餐需要其他参加者。"
+    },
+    "ja": {
+      "name": "持ち寄り料理",
+      "description": "一人一品を持ち寄る食事会に、手軽な料理を一つ持っていきます。",
+      "step": "容器に入れやすく、取り分けやすい料理を選び、家で少量を作ります。持ち寄りの前に参加者の食事制限を確認します。",
+      "kit": "食材と食品容器。持ち寄りには参加者が必要です。"
+    },
+    "es": {
+      "name": "Comida compartida",
+      "description": "Lleva un plato sencillo a una comida en la que cada persona aporta algo.",
+      "step": "Elige un plato que quepa en un recipiente y se reparta fácilmente. Haz una porción pequeña en casa. Antes de la cena, consulta qué pueden comer los demás.",
+      "kit": "Ingredientes y un recipiente. Para una cena compartida hacen falta participantes."
+    },
+    "fr": {
+      "name": "Cuisine à partager",
+      "description": "Apportez un plat simple à un repas où chacun apporte quelque chose à partager.",
+      "step": "Choisissez un plat qui tient dans une boîte et se partage facilement. Préparez une petite portion chez vous. Avant le repas commun, vérifiez les restrictions alimentaires des participants.",
+      "kit": "Des ingrédients et une boîte alimentaire. Pour le repas commun, il faut d’autres participants."
+    },
+    "de": {
+      "name": "Potluck-Kochen",
+      "description": "Bring ein einfaches Gericht zu einem Essen mit, zu dem alle etwas beisteuern.",
+      "step": "Wähle ein Gericht, das in einen Behälter passt und sich leicht portionieren lässt. Bereite zu Hause eine kleine Portion zu. Kläre vor dem Essen die Ernährungsvorgaben der anderen.",
+      "kit": "Zutaten und ein Lebensmittelbehälter. Für ein gemeinsames Essen brauchst du weitere Teilnehmende."
+    }
+  }
+}

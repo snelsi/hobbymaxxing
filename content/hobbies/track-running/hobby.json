@@ -1,0 +1,68 @@
+{
+  "order": 2550,
+  "kind": "hobby",
+  "formats": ["solo", "group"],
+  "tags": ["endurance", "footwork", "rhythmicMovement"],
+  "categories": ["sports"],
+  "fit": "movement",
+  "difficulty": "easy",
+  "competition": true,
+  "budget": 0,
+  "usual": 30,
+  "ongoing": 0,
+  "energy": "activePace",
+  "places": ["outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Track running",
+      "description": "Use marked lanes and measured laps to practise running at a steady pace.",
+      "step": "At a public track, walk a lap to get familiar with the markings. Then alternate easy running on the straights with walking on the bends. Follow the track’s posted lane rules.",
+      "kit": "Running shoes and a public athletics track."
+    },
+    "ru": {
+      "name": "Бег на стадионе",
+      "description": "Используй размеченные дорожки и круги известной длины, чтобы отработать ровный темп.",
+      "step": "На открытом стадионе пройди круг пешком и посмотри на разметку. Затем чередуй лёгкий бег на прямых с ходьбой на поворотах. Соблюдай правила дорожек на стадионе.",
+      "kit": "Беговые кроссовки и общедоступный стадион с дорожками."
+    },
+    "zh": {
+      "name": "跑道跑步",
+      "description": "利用有标线的跑道和固定长度的圈来练习匀速跑。",
+      "step": "在公共跑道先走一圈，熟悉标线。然后在直道轻松跑，在弯道步行。遵守场地张贴的跑道使用规则。",
+      "kit": "跑鞋和公共田径跑道。"
+    },
+    "ja": {
+      "name": "トラックランニング",
+      "description": "レーンの線と一定の周回距離を使い、安定したペースで走ります。",
+      "step": "一般開放の陸上トラックを一周歩いて目印を確認します。それから直線はゆっくり走り、カーブは歩いてみます。レーンの利用ルールに従いましょう。",
+      "kit": "ランニングシューズと一般開放の陸上トラック。"
+    },
+    "es": {
+      "name": "Carrera en pista",
+      "description": "Aprovecha los carriles marcados y las vueltas medidas para practicar un ritmo constante.",
+      "step": "Camina una vuelta en una pista pública para reconocer las marcas. Después alterna trote suave en las rectas y caminata en las curvas. Respeta las normas de uso de los carriles.",
+      "kit": "Zapatillas de correr y una pista pública de atletismo."
+    },
+    "fr": {
+      "name": "Course sur piste",
+      "description": "Utilisez des couloirs marqués et des tours de longueur connue pour travailler une allure régulière.",
+      "step": "Sur une piste publique, marchez un tour pour découvrir les repères. Puis trottinez en ligne droite et marchez dans les virages. Suivez les consignes affichées pour les couloirs.",
+      "kit": "Des chaussures de course et une piste d’athlétisme publique."
+    },
+    "de": {
+      "name": "Laufen auf der Bahn",
+      "description": "Nutze markierte Bahnen und abgemessene Runden, um gleichmäßiges Tempo zu üben.",
+      "step": "Geh auf einer öffentlichen Laufbahn eine Runde und schau dir die Markierungen an. Lauf dann die Geraden locker und geh die Kurven. Halte dich an die ausgehängten Bahnregeln.",
+      "kit": "Laufschuhe und eine öffentliche Leichtathletikbahn."
+    }
+  }
+}

@@ -1,0 +1,371 @@
+{
+  "order": 6,
+  "related": ["phone-photography", "origami"],
+  "cover": "cover.jpg",
+  "locales": {
+    "en": {
+      "title": "Try a hobby before you buy the gear",
+      "description": "Use what you have for one real attempt. Borrow or rent the equipment when it’s part of the experience.",
+      "category": "Getting started",
+      "tags": ["Low-cost hobbies", "Equipment"],
+      "imageAlt": "A folded paper boat, a scrap of paper, and a pencil on a wooden table",
+      "explanation": {
+        "title": "Choose what you want to try",
+        "paragraphs": [
+          "Think of a part of the hobby you’d like to do yourself, such as making a fold, playing a rhythm, or looking for details outdoors. Check what you could use for one attempt. Reused paper can work for a fold, and tapping your fingers on a table lets you try a rhythm.",
+          "When a venue or a particular piece of gear is part of the activity, ask about introductory sessions, loan equipment, or rentals. Check what’s included and what you’d have to bring or pay for."
+        ]
+      },
+      "situations": {
+        "title": "What can you use for the first try?",
+        "items": [
+          {
+            "title": "You have something that will work",
+            "example": "You want to try origami and have ordinary printer paper.",
+            "action": "Use the blank side of an old sheet. Pick a simple fold that suits the shape of your paper."
+          },
+          {
+            "title": "You only need a tool for one session",
+            "example": "You want to try binoculars for birdwatching.",
+            "action": "Ask someone you know if you can borrow a pair for a walk, or start by watching a nearby bird without them."
+          },
+          {
+            "title": "The starter kit has more than you need",
+            "example": "A sewing kit has tools for several kinds of projects.",
+            "action": "Pick one repair, such as sewing on a button. Check whether you already have the button, a needle, thread, and scissors."
+          }
+        ]
+      },
+      "practice": {
+        "title": "One try with what you have",
+        "intro": "Choose something you’re curious about. Give yourself five to ten minutes to plan a first try and start it if you can.",
+        "steps": [
+          {
+            "title": "Pick an action",
+            "text": "Choose one thing you can see or hear yourself do. You could make a shape, find three textures on a walk, or repeat a short rhythm."
+          },
+          {
+            "title": "Find a way to try it",
+            "text": "Check what you can use at home. If the activity needs equipment or a venue, pick one place to ask about a trial or borrowing what you need."
+          },
+          {
+            "title": "Name what would help",
+            "text": "After the try, note one part you’d do again and anything that got in the way. If you’re thinking about buying something, you can now say what you’d use it for."
+          }
+        ]
+      }
+    },
+    "ru": {
+      "title": "Как попробовать хобби без покупки снаряжения",
+      "description": "Для первой попытки возьми то, что есть под рукой. Если без специального снаряжения не обойтись, узнай, где его можно одолжить или взять напрокат.",
+      "category": "Первые шаги",
+      "tags": ["Хобби без больших затрат", "Снаряжение"],
+      "imageAlt": "Бумажный кораблик, листок бумаги и карандаш на деревянном столе",
+      "explanation": {
+        "title": "Выбери, что хочешь попробовать",
+        "paragraphs": [
+          "Подумай, что именно тебе хочется сделать своими руками. Например, сложить фигурку, отбить ритм или присмотреться к деталям на прогулке. Посмотри, что сгодится для одной попытки. Для сгиба подойдёт старый лист, а ритм можно отбить пальцами по столу.",
+          "Если для занятия нужно специальное место или снаряжение, спроси о пробных занятиях и прокате. Уточни, что входит в стоимость, за что нужно доплатить и что брать с собой."
+        ]
+      },
+      "situations": {
+        "title": "Что пригодится для первой попытки",
+        "items": [
+          {
+            "title": "Подходящий материал уже есть",
+            "example": "Хочется попробовать оригами, а под рукой обычная бумага для принтера.",
+            "action": "Возьми старый лист с чистой оборотной стороной. Выбери простую фигурку, для которой подойдёт лист такой формы."
+          },
+          {
+            "title": "Инструмент нужен на один раз",
+            "example": "Хочется посмотреть на птиц в бинокль.",
+            "action": "Спроси у знакомых, можно ли одолжить бинокль на прогулку. А начать можно с наблюдения за птицей поблизости."
+          },
+          {
+            "title": "В наборе много лишнего для твоей задачи",
+            "example": "В швейном наборе есть инструменты для разных работ.",
+            "action": "Выбери одну задачу, например пришить пуговицу. Проверь, есть ли у тебя пуговица, иголка, нитки и ножницы."
+          }
+        ]
+      },
+      "practice": {
+        "title": "Одна попытка с тем, что есть",
+        "intro": "Выбери занятие, которое тебе интересно. Выдели 5–10 минут, чтобы придумать первый шаг и по возможности сразу его сделать.",
+        "steps": [
+          {
+            "title": "Выбери действие",
+            "text": "Придумай, что сможешь увидеть или услышать. Например, сделай фигурку, найди на прогулке три разные фактуры или повтори короткий ритм."
+          },
+          {
+            "title": "Придумай, как попробовать",
+            "text": "Посмотри, что есть дома. Если нужно снаряжение или специальное место, найди, где можно спросить о пробном занятии или прокате."
+          },
+          {
+            "title": "Реши, что поможет",
+            "text": "После попытки запиши, что хочется повторить и что помешало. Если думаешь о покупке, теперь можно сказать, для чего именно она нужна."
+          }
+        ]
+      }
+    },
+    "zh": {
+      "title": "买装备之前，先试一次",
+      "description": "用手边的东西实际试一回。如果活动离不开专用装备，可以先借用或租用。",
+      "category": "入门",
+      "tags": ["低成本爱好", "装备"],
+      "imageAlt": "木桌上放着一只折好的纸船、一张废纸和一支铅笔",
+      "explanation": {
+        "title": "先选一件想试的事",
+        "paragraphs": [
+          "想一想这个爱好里有什么是你想亲手做的，比如折一下纸、敲一段节奏，或者出门观察细节。找找手边有什么能用来试一次。旧纸可以拿来练折法，用手指在桌上也能敲节奏。",
+          "如果活动需要特定场地或装备，问问有没有体验场，装备能不能借或租。确认费用包含什么，还有什么需要自带或另外付钱。"
+        ]
+      },
+      "situations": {
+        "title": "第一次可以用什么？",
+        "items": [
+          {
+            "title": "手边已经有合适的材料",
+            "example": "想试折纸，手边只有普通打印纸。",
+            "action": "找一张背面空白的旧纸，选一个适合这张纸形状的简单折法。"
+          },
+          {
+            "title": "工具只用一次",
+            "example": "想用望远镜观鸟。",
+            "action": "问问熟人能不能借一副双筒望远镜，散步时带上。也可以先用肉眼观察附近的一只鸟。"
+          },
+          {
+            "title": "入门套装里的东西用不完",
+            "example": "针线套装里的工具能做很多种活。",
+            "action": "先挑一件要修的东西，比如缝回一颗纽扣。看看手边有没有纽扣、针、线和剪刀。"
+          }
+        ]
+      },
+      "practice": {
+        "title": "用手边的东西试一次",
+        "intro": "选一件感兴趣的事。花五到十分钟想好怎么试，能动手的话就开始。",
+        "steps": [
+          {
+            "title": "挑一个动作",
+            "text": "选一件做完能看到或听到结果的事。比如做出一个形状，散步时找到三种不同的质地，或者重复一小段节奏。"
+          },
+          {
+            "title": "找个办法试试",
+            "text": "看看家里有什么能用的。如果需要装备或场地，找一个可以咨询体验或借用的地方。"
+          },
+          {
+            "title": "想清楚还需要什么",
+            "text": "试完后，记下想再做的一个部分，以及哪里卡住了。要是打算买东西，现在就能说清楚要用它做什么。"
+          }
+        ]
+      }
+    },
+    "ja": {
+      "title": "道具を買う前に、趣味を一度試してみる",
+      "description": "手元にあるもので一度やってみましょう。専用の道具が必要なら、借りられる場所を探してみます。",
+      "category": "はじめの一歩",
+      "tags": ["お金をかけずに", "道具"],
+      "imageAlt": "木のテーブルに置かれた折り紙の船、紙切れ、鉛筆",
+      "explanation": {
+        "title": "何を試したいか決める",
+        "paragraphs": [
+          "紙を折る、リズムを刻む、外で何かをじっくり観察するなど、自分でやってみたいことを一つ考えます。一回試すのに使えるものを探しましょう。折り方は使いかけの紙で試せますし、指で机をたたけばリズムを試せます。",
+          "専用の場所や用具が必要なら、体験会や貸し出しがあるか聞いてみましょう。料金に含まれるもの、持参するもの、別料金のものを確かめます。"
+        ]
+      },
+      "situations": {
+        "title": "最初の一回に使えるもの",
+        "items": [
+          {
+            "title": "手元に使えるものがある",
+            "example": "折り紙を試してみたいけれど、普通のコピー用紙しかありません。",
+            "action": "裏が白い使いかけの紙を用意します。その紙の形で作れる簡単な折り方を選びましょう。"
+          },
+          {
+            "title": "道具を一回だけ使ってみたい",
+            "example": "双眼鏡で野鳥を見てみたいと思っています。",
+            "action": "散歩の間だけ借りられないか、知り合いに聞いてみましょう。まずは近くの鳥を肉眼で観察するのも一つの方法です。"
+          },
+          {
+            "title": "入門セットには使わない道具も入っている",
+            "example": "裁縫セットには、いろいろな作業に使う道具が入っています。",
+            "action": "ボタンを縫い付けるなど、直したいものを一つ選びます。ボタン、針、糸、はさみが手元にあるか確かめましょう。"
+          }
+        ]
+      },
+      "practice": {
+        "title": "手元にあるもので一回試す",
+        "intro": "気になることを一つ選びます。５〜１０分で最初の一歩を考え、できそうならその場で始めてみましょう。",
+        "steps": [
+          {
+            "title": "やることを一つ選ぶ",
+            "text": "結果を目や耳で確かめられることにします。形を一つ作る、散歩で質感の違うものを３つ見つける、短いリズムを繰り返すなどです。"
+          },
+          {
+            "title": "試し方を考える",
+            "text": "家で使えるものを確認します。道具や場所が必要なら、体験や貸し出しについて聞けるところを一つ探しましょう。"
+          },
+          {
+            "title": "何があると助かるか考える",
+            "text": "試したあとで、またやりたいことと、困ったことを書き留めます。何か買うことを考えているなら、何に使うのか具体的に言えるはずです。"
+          }
+        ]
+      }
+    },
+    "es": {
+      "title": "Prueba una afición antes de comprar el equipo",
+      "description": "Haz una primera prueba con lo que tienes. Si necesitas material específico, mira si puedes pedirlo prestado o alquilarlo.",
+      "category": "Primeros pasos",
+      "tags": ["Aficiones económicas", "Equipo"],
+      "imageAlt": "Un barco de papel, una hoja usada y un lápiz sobre una mesa de madera",
+      "explanation": {
+        "title": "Elige qué quieres probar",
+        "paragraphs": [
+          "Piensa en una parte de la afición que te apetezca probar, como hacer un pliegue, marcar un ritmo o buscar detalles al aire libre. Mira qué tienes para un primer intento. Sirve una hoja usada para probar el pliegue, y puedes marcar el ritmo con los dedos sobre la mesa.",
+          "Si la actividad requiere un lugar o un material específico, pregunta por sesiones de iniciación, material de préstamo o alquiler. Comprueba qué incluye el precio y qué tendrías que llevar o pagar aparte."
+        ]
+      },
+      "situations": {
+        "title": "¿Qué puedes usar en el primer intento?",
+        "items": [
+          {
+            "title": "Ya tienes algo que sirve",
+            "example": "Quieres probar el origami y tienes papel de impresora.",
+            "action": "Usa la cara en blanco de una hoja usada. Elige una figura sencilla que puedas doblar con ese formato de papel."
+          },
+          {
+            "title": "Solo necesitas el equipo para una sesión",
+            "example": "Te apetece observar aves con prismáticos.",
+            "action": "Pregunta a alguien que conozcas si te presta unos para un paseo. También puedes empezar observando un pájaro cercano a simple vista."
+          },
+          {
+            "title": "El kit trae más cosas de las que necesitas",
+            "example": "Un costurero lleva utensilios para varios tipos de proyectos.",
+            "action": "Elige un arreglo, como coser un botón. Comprueba si ya tienes el botón, una aguja, hilo y tijeras."
+          }
+        ]
+      },
+      "practice": {
+        "title": "Un intento con lo que tienes",
+        "intro": "Elige algo que te dé curiosidad. Dedica entre cinco y diez minutos a preparar una primera prueba y empieza si puedes.",
+        "steps": [
+          {
+            "title": "Elige una acción",
+            "text": "Busca algo cuyo resultado puedas ver u oír. Puedes hacer una forma, descubrir tres texturas en un paseo o repetir un ritmo corto."
+          },
+          {
+            "title": "Busca cómo probarlo",
+            "text": "Mira qué puedes usar en casa. Si hace falta material o un lugar específico, busca dónde preguntar por una sesión de prueba o material de préstamo."
+          },
+          {
+            "title": "Anota lo que te ayudaría",
+            "text": "Después, apunta qué repetirías y qué te frenó. Si estás pensando en comprar algo, ahora puedes decir para qué lo usarías."
+          }
+        ]
+      }
+    },
+    "fr": {
+      "title": "Comment essayer un loisir avant d’acheter le matériel",
+      "description": "Faites un premier essai avec ce que vous avez. Si l’activité demande du matériel particulier, voyez si vous pouvez l’emprunter ou le louer.",
+      "category": "Premiers pas",
+      "tags": ["Loisirs à petit budget", "Matériel"],
+      "imageAlt": "Un bateau en papier, un bout de papier et un crayon sur une table en bois",
+      "explanation": {
+        "title": "Choisissez ce que vous voulez essayer",
+        "paragraphs": [
+          "Pensez à un geste qui vous tente, comme plier du papier, jouer un rythme ou repérer des détails dehors. Une feuille de brouillon suffit pour tester un pli. Pour un rythme, essayez de taper des doigts sur la table.",
+          "Si l’activité demande un lieu ou du matériel particulier, renseignez-vous sur les séances d’initiation, le prêt ou la location. Vérifiez ce qui est compris, ce qu’il faut apporter et les frais supplémentaires."
+        ]
+      },
+      "situations": {
+        "title": "De quoi avez-vous besoin pour le premier essai ?",
+        "items": [
+          {
+            "title": "Vous avez déjà quelque chose qui convient",
+            "example": "Vous voulez essayer l’origami et vous avez du papier d’imprimante.",
+            "action": "Utilisez le côté vierge d’une feuille de brouillon. Choisissez un pliage qui convient à la forme de la feuille."
+          },
+          {
+            "title": "Le matériel ne servira que pour une sortie",
+            "example": "Vous aimeriez observer les oiseaux avec des jumelles.",
+            "action": "Demandez à quelqu’un de vous prêter une paire pour une promenade. Vous pouvez aussi commencer à l’œil nu avec un oiseau posé près de vous."
+          },
+          {
+            "title": "Le kit contient plus que le nécessaire",
+            "example": "Une trousse de couture contient des outils pour plusieurs types de travaux.",
+            "action": "Choisissez une réparation, comme recoudre un bouton. Vérifiez si vous avez déjà le bouton, une aiguille, du fil et des ciseaux."
+          }
+        ]
+      },
+      "practice": {
+        "title": "Un essai avec ce que vous avez",
+        "intro": "Choisissez quelque chose qui vous intrigue. Prenez cinq à dix minutes pour prévoir un premier essai et commencez si vous le pouvez.",
+        "steps": [
+          {
+            "title": "Choisissez une action",
+            "text": "Faites quelque chose dont vous pourrez voir ou entendre le résultat. Vous pouvez plier une forme, repérer trois textures en promenade ou répéter un rythme court."
+          },
+          {
+            "title": "Trouvez comment faire un essai",
+            "text": "Regardez ce que vous avez chez vous. S’il faut un équipement ou un lieu particulier, repérez un endroit où demander un essai ou du matériel de prêt."
+          },
+          {
+            "title": "Notez ce qui vous aiderait",
+            "text": "Après l’essai, notez ce que vous aimeriez refaire et ce qui vous a gêné. Si vous envisagez un achat, vous savez maintenant à quoi il servirait."
+          }
+        ]
+      }
+    },
+    "de": {
+      "title": "Probiere ein Hobby aus, bevor du Ausrüstung kaufst",
+      "description": "Nutze für den ersten Versuch, was du schon hast. Spezielle Ausrüstung kannst du vielleicht ausleihen oder mieten.",
+      "category": "Erste Schritte",
+      "tags": ["Günstige Hobbys", "Ausrüstung"],
+      "imageAlt": "Ein Papierboot, ein Stück Papier und ein Bleistift auf einem Holztisch",
+      "explanation": {
+        "title": "Such dir aus, was du probieren möchtest",
+        "paragraphs": [
+          "Überleg, welchen Teil des Hobbys du selbst ausprobieren willst. Vielleicht möchtest du Papier falten, einen Rhythmus spielen oder draußen auf Details achten. Schau, was du für einen Versuch verwenden kannst. Eine Faltung geht mit einem alten Blatt, einen Rhythmus kannst du mit den Fingern auf den Tisch klopfen.",
+          "Wenn du einen bestimmten Ort oder spezielle Ausrüstung brauchst, frag nach Schnupperterminen oder Leihmaterial. Klär, was im Preis enthalten ist, was du mitbringen musst und wofür du extra zahlst."
+        ]
+      },
+      "situations": {
+        "title": "Was kannst du für den ersten Versuch verwenden?",
+        "items": [
+          {
+            "title": "Du hast schon etwas Passendes",
+            "example": "Du willst Origami ausprobieren und hast normales Druckerpapier.",
+            "action": "Verwende die freie Rückseite eines alten Blatts. Such dir eine einfache Figur aus, die sich mit dieser Papierform falten lässt."
+          },
+          {
+            "title": "Du brauchst die Ausrüstung nur einmal",
+            "example": "Du möchtest mit einem Fernglas Vögel beobachten.",
+            "action": "Frag jemanden, den du kennst, ob du ein Fernglas für einen Spaziergang leihen kannst. Du kannst auch erst einmal einen Vogel in deiner Nähe ohne Fernglas beobachten."
+          },
+          {
+            "title": "Im Set ist mehr, als du brauchst",
+            "example": "Ein Nähset enthält Werkzeug für verschiedene Arbeiten.",
+            "action": "Such dir eine Reparatur aus, zum Beispiel einen Knopf anzunähen. Schau nach, ob du den Knopf, eine Nadel, Garn und eine Schere hast."
+          }
+        ]
+      },
+      "practice": {
+        "title": "Ein Versuch mit dem, was du hast",
+        "intro": "Such etwas aus, das dich neugierig macht. Nimm dir fünf bis zehn Minuten für den ersten Schritt und fang an, wenn du kannst.",
+        "steps": [
+          {
+            "title": "Such dir eine Handlung aus",
+            "text": "Wähle etwas, dessen Ergebnis du sehen oder hören kannst. Forme etwas, entdecke beim Spaziergang drei verschiedene Oberflächen oder wiederhole einen kurzen Rhythmus."
+          },
+          {
+            "title": "Finde heraus, wie du es ausprobieren kannst",
+            "text": "Schau, was du zu Hause verwenden kannst. Wenn du Ausrüstung oder einen bestimmten Ort brauchst, such dir eine Stelle, bei der du nach einer Schnupperstunde oder Leihmaterial fragen kannst."
+          },
+          {
+            "title": "Schreib auf, was helfen würde",
+            "text": "Notiere nach dem Versuch, was du gern wiederholen würdest und was dich aufgehalten hat. Wenn du überlegst, etwas zu kaufen, kannst du jetzt sagen, wofür du es brauchst."
+          }
+        ]
+      }
+    }
+  }
+}

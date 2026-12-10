@@ -1,0 +1,68 @@
+{
+  "order": 1170,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["percussion", "rhythmicPatterns"],
+  "categories": ["music"],
+  "fit": "rhythm",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 12,
+  "usual": 55,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Hand drumming",
+      "description": "Find contrasting low and high drum sounds by changing where you strike.",
+      "step": "Practise a rhythm at home. Alternate a clap and a light tap on your thigh, then repeat four times at an even pace. If you have a drum, try the same rhythm on it.",
+      "kit": "For the exercise, just your hands. A hand drum to play it on the instrument."
+    },
+    "ru": {
+      "name": "Игра на ручном барабане",
+      "description": "Игра ритмов на барабане ладонями и пальцами.",
+      "step": "Потренируй ритм дома. Чередуй хлопок и лёгкий удар ладонью по бедру, затем повтори четыре раза в одном темпе. Если есть барабан, попробуй тот же ритм на нём.",
+      "kit": "Для упражнения хватит ладоней. Для игры на инструменте нужен ручной барабан."
+    },
+    "zh": {
+      "name": "手击鼓",
+      "description": "通过改变击打位置来找到对比鲜明的低音和高音鼓声。",
+      "step": "在家练节奏。交替拍手和轻拍大腿，以均匀的速度重复四次。如果有手鼓，再用手鼓打同一节奏。",
+      "kit": "练习只需要双手。要用乐器演奏时需要手鼓。"
+    },
+    "ja": {
+      "name": "ハンドドラム演奏",
+      "description": "叩く場所を変えて、低音と高音のコントラストのあるドラムサウンドを見つけてください。",
+      "step": "家でリズムを練習します。手拍子と太ももを軽くたたく音を交互に鳴らし、同じ速さで四回繰り返します。太鼓があれば同じリズムを打ちます。",
+      "kit": "練習には手だけで十分です。楽器で演奏するにはハンドドラムが必要です。"
+    },
+    "es": {
+      "name": "Tambores de mano",
+      "description": "Golpea un tambor en distintos puntos y fíjate en dónde suena más grave o más agudo.",
+      "step": "Practica un ritmo en casa. Alterna una palmada y un toque suave en el muslo y repite cuatro veces a un ritmo constante. Si tienes un tambor, toca el mismo ritmo con él.",
+      "kit": "Para el ejercicio bastan las manos. Para tocar con el instrumento necesitas un tambor de mano."
+    },
+    "fr": {
+      "name": "Tambour à main",
+      "description": "Trouvez des sons de batterie graves et aigus contrastés en changeant l'endroit où vous frappez.",
+      "step": "Entraînez-vous chez vous. Alternez un claquement de mains et un léger tapotement sur la cuisse, quatre fois à la même cadence. Si vous avez un tambour, reprenez ce rythme dessus.",
+      "kit": "Vos mains suffisent pour l’exercice. Pour jouer sur un instrument, il faut un tambour à main."
+    },
+    "de": {
+      "name": "Handtrommeln",
+      "description": "Schlage die Trommel an verschiedenen Stellen an und höre, wo der Ton tiefer oder höher klingt.",
+      "step": "Übe zu Hause einen Rhythmus. Klatsche und tippe danach leicht auf deinen Oberschenkel. Wiederhole das viermal im gleichen Tempo. Auf einer Trommel kannst du denselben Rhythmus ausprobieren.",
+      "kit": "Für die Übung genügen deine Hände. Zum Spielen auf dem Instrument brauchst du eine Handtrommel."
+    }
+  }
+}

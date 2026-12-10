@@ -1,0 +1,75 @@
+{
+  "order": 20,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["clay", "sculpting"],
+  "categories": ["craft"],
+  "fit": "texture",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 10,
+  "usual": 60,
+  "ongoing": 3,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Air-dry clay for one piece",
+      "name": "Clay modelling",
+      "description": "Shape an uneven lump of clay into a little vessel with your fingertips.",
+      "step": "Press one thumb into a ball of air-dry clay. Turn and pinch the walls to make a ring dish, then leave it to dry.",
+      "kit": "Air-dry clay, water, washable mat"
+    },
+    "ru": {
+      "sessionCostNote": "Самозатвердевающая глина на одну работу",
+      "name": "Лепка из глины",
+      "description": "Лепка небольших предметов руками.",
+      "step": "Скатай шар из самозатвердевающей глины. Продави середину большим пальцем и разомни края, чтобы получилась небольшая чаша. Высуши её по инструкции на упаковке.",
+      "kit": "Самозатвердевающая глина, коврик или другая моющаяся подложка."
+    },
+    "zh": {
+      "sessionCostNote": "一件作品所需的风干黏土",
+      "name": "黏土塑形",
+      "description": "用指尖将一块不均匀的粘土塑造成一个小容器。",
+      "step": "将一根拇指按入一团风干的粘土中。转动并捏紧墙壁，制成环形盘，然后将其晾干。",
+      "kit": "风干粘土、水、可洗垫"
+    },
+    "ja": {
+      "sessionCostNote": "作品1点分の自然乾燥粘土",
+      "name": "粘土細工",
+      "description": "粘土のかたまりを指先でつまみ、小さな器にします。",
+      "step": "自然乾燥粘土を丸め、親指でくぼみを作ります。回しながら縁をつまんで指輪用の小皿にし、乾かします。",
+      "kit": "自然乾燥粘土、水、洗える作業マット。"
+    },
+    "es": {
+      "sessionCostNote": "Arcilla de secado al aire para una pieza",
+      "name": "Modelado en arcilla",
+      "description": "Con las yemas de los dedos, forme un pequeño recipiente con un trozo desigual de arcilla.",
+      "step": "Hunde el pulgar en una bola de arcilla de secado al aire. Gírala y aprieta las paredes con los dedos hasta formar un cuenco pequeño. Deja que se seque según las indicaciones del paquete.",
+      "kit": "Arcilla seca al aire, agua, tapete lavable."
+    },
+    "fr": {
+      "sessionCostNote": "Argile autodurcissante pour une pièce",
+      "name": "Modelage en argile",
+      "description": "Façonnez un morceau d'argile inégal dans un petit récipient du bout des doigts.",
+      "step": "Appuyez un pouce sur une boule d'argile séchée à l'air. Retournez et pincez les parois pour en faire un cercle, puis laissez sécher.",
+      "kit": "Argile séchée à l'air, eau, tapis lavable"
+    },
+    "de": {
+      "sessionCostNote": "Lufttrocknender Ton für ein Stück",
+      "name": "Modellieren mit Ton",
+      "description": "Forme mit den Fingerspitzen einen ungleichmäßigen Tonklumpen zu einem kleinen Gefäß.",
+      "step": "Drücke den Daumen in eine Kugel aus lufttrocknendem Ton. Drehe die Kugel in der Hand und drücke die Wand ringsum dünner, bis ein kleines Schälchen entsteht. Lass es nach Packungsanleitung trocknen.",
+      "kit": "Lufttrockener Ton, Wasser, waschbare Matte"
+    }
+  }
+}

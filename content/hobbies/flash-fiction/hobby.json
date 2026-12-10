@@ -1,0 +1,68 @@
+{
+  "order": 630,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["creativeWriting", "storytelling"],
+  "categories": ["art"],
+  "fit": "colour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 45,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Flash fiction",
+      "description": "Tell a whole story in a handful of sentences.",
+      "step": "Write a hundred words about a lost key. Let the final sentence change who you think owns it.",
+      "kit": "Paper and pen or text editor"
+    },
+    "ru": {
+      "name": "Микропроза",
+      "description": "Написание коротких художественных историй.",
+      "step": "Напиши историю о потерянном ключе в трёх предложениях. В последнем объясни, кому на самом деле принадлежал ключ.",
+      "kit": "Бумага с ручкой или заметки в телефоне."
+    },
+    "zh": {
+      "name": "微型小说",
+      "description": "用几句话讲述整个故事。",
+      "step": "写一百个关于丢失钥匙的字。让最后一句话改变你认为拥有它的人。",
+      "kit": "纸和笔或文本编辑器"
+    },
+    "ja": {
+      "name": "掌編小説",
+      "description": "いくつかの文で全体のストーリーを伝えます。",
+      "step": "紛失した鍵について 100 語書きます。最後の文で、誰がそれを所有していると思うかを変えてみましょう。",
+      "kit": "紙とペンまたはテキストエディター"
+    },
+    "es": {
+      "name": "Microrrelatos",
+      "description": "Cuenta una historia completa en unas pocas frases.",
+      "step": "Escribe cien palabras sobre una llave perdida. Deja que la frase final cambie quién crees que es el dueño.",
+      "kit": "Papel y bolígrafo o editor de texto."
+    },
+    "fr": {
+      "name": "Microfiction",
+      "description": "Racontez toute une histoire en quelques phrases.",
+      "step": "Écrivez cent mots sur une clé perdue. Laissez la dernière phrase changer à qui, selon vous, en est propriétaire.",
+      "kit": "Papier et stylo ou éditeur de texte"
+    },
+    "de": {
+      "name": "Kürzestgeschichten",
+      "description": "Erzähle eine ganze Geschichte in wenigen Sätzen.",
+      "step": "Schreib eine Geschichte von etwa hundert Wörtern über einen verlorenen Schlüssel. Lass den letzten Satz verraten, wem er wirklich gehört.",
+      "kit": "Papier- und Stift- oder Texteditor"
+    }
+  }
+}

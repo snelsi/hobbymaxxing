@@ -1,0 +1,68 @@
+{
+  "order": 1710,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["electronics", "simulation"],
+  "categories": ["tech"],
+  "fit": "puzzle",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Circuit simulation",
+      "description": "Arrange virtual electronic parts and observe how a circuit behaves.",
+      "step": "In a simulator, connect a virtual battery, resistor and LED. Run it, then vary the resistance and compare brightness.",
+      "kit": "Computer, beginner circuit simulator"
+    },
+    "ru": {
+      "name": "Симуляция схем",
+      "description": "Сборка и проверка электронных схем на компьютере.",
+      "step": "Открой в симуляторе готовую схему со светодиодом, резистором и батареей. Увеличь сопротивление резистора и сравни яркость светодиода.",
+      "kit": "Компьютер, симулятор электронных схем для начинающих."
+    },
+    "zh": {
+      "name": "电路仿真",
+      "description": "排列虚拟电子零件并观察电路的行为方式。",
+      "step": "在模拟器中，连接虚拟电池、电阻器和 LED。运行它，然后改变电阻并比较亮度。",
+      "kit": "电脑和适合新手的电路仿真软件。"
+    },
+    "ja": {
+      "name": "回路シミュレーション",
+      "description": "仮想的な電子部品を配置し、回路がどのように動作するかを観察します。",
+      "step": "シミュレーターで、仮想バッテリー、抵抗、LED を接続します。実行してから抵抗を変えて明るさを比較してください。",
+      "kit": "パソコン、初心者向け回路シミュレータ"
+    },
+    "es": {
+      "name": "Simulación de circuito",
+      "description": "Conecta componentes electrónicos en un simulador y observa cómo se comporta el circuito.",
+      "step": "En un simulador, conecte una batería virtual, una resistencia y un LED. Ejecútelo, luego varíe la resistencia y compare el brillo.",
+      "kit": "Computadora, simulador de circuito para principiantes."
+    },
+    "fr": {
+      "name": "Simulation de circuits",
+      "description": "Disposez des composants électroniques virtuels et observez le comportement d'un circuit.",
+      "step": "Dans un simulateur, connectez une batterie virtuelle, une résistance et une LED. Exécutez-le, puis faites varier la résistance et comparez la luminosité.",
+      "kit": "Ordinateur, simulateur de circuit débutant"
+    },
+    "de": {
+      "name": "Schaltungssimulation",
+      "description": "Ordne virtuelle elektronische Teile an und beobachte, wie sich eine Schaltung verhält.",
+      "step": "Schließe in einem Simulator eine virtuelle Batterie, einen Widerstand und eine LED an. Lasse es laufen, variiere dann den Widerstand und vergleiche die Helligkeit.",
+      "kit": "Computer, Einsteiger-Zirkelsimulator"
+    }
+  }
+}

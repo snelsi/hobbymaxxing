@@ -1,0 +1,69 @@
+{
+  "order": 1890,
+  "kind": "hobby",
+  "family": "coin-collections",
+  "formats": ["solo"],
+  "tags": ["coins", "collecting"],
+  "categories": ["collect"],
+  "fit": "observe",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 3,
+  "usual": 40,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home", "community"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Pressed penny collecting",
+      "description": "Compare stamped souvenir designs and trace the places they came from.",
+      "step": "Look at images of two pressed souvenir coins. Compare the designs and note where each came from. Start with one of your own if you have it.",
+      "kit": "Coin images or a coin you already own, and notes. A press to make a new coin."
+    },
+    "ru": {
+      "name": "Сувенирные монеты",
+      "description": "Сбор сувенирных монет, на которых рисунок выдавлен прессом.",
+      "step": "Посмотри изображения двух сувенирных монет, сделанных прессом. Сравни рисунки и подпиши, откуда каждая монета. Если у тебя уже есть монета, начни с неё.",
+      "kit": "Изображения монет или монета из своей коллекции и заметки. Для изготовления новой понадобится пресс."
+    },
+    "zh": {
+      "name": "压制纪念币收藏",
+      "description": "比较盖章纪念品设计并追踪它们的来源。",
+      "step": "看两枚压制纪念币的图片，比较图案，记录各自来自哪里。如果你已经有一枚，可以先从它开始。",
+      "kit": "纪念币图片或手头已有的币，以及笔记。制作新币需要压币机。"
+    },
+    "ja": {
+      "name": "記念メダル集め",
+      "description": "スタンプされた記念品のデザインを比較し、それらがどこから来たのかを追跡します。",
+      "step": "プレスで作った記念コイン二枚の写真を見ます。図柄を比べ、それぞれの場所をメモします。手元に一枚あれば、そこから始めます。",
+      "kit": "記念コインの画像か手元の一枚とメモ。新しく作るにはプレス機が必要です。"
+    },
+    "es": {
+      "name": "Colección de monedas elongadas",
+      "description": "Compara diseños de souvenirs estampados y rastrea los lugares de donde provienen.",
+      "step": "Mira imágenes de dos monedas de recuerdo prensadas. Compara los dibujos y apunta de dónde viene cada una. Si ya tienes una, empieza por ella.",
+      "kit": "Imágenes de monedas o una que ya tengas, y notas. Para hacer una nueva, una prensa."
+    },
+    "fr": {
+      "name": "Collection de pièces écrasées",
+      "description": "Comparez les modèles de souvenirs estampillés et tracez leurs lieux d'origine.",
+      "step": "Regardez les images de deux pièces-souvenirs aplaties à la presse. Comparez les motifs et notez leur provenance. Si vous en possédez une, commencez par celle-ci.",
+      "kit": "Des images ou une pièce déjà en votre possession, et des notes. Une presse pour en fabriquer une nouvelle."
+    },
+    "de": {
+      "name": "Souvenirmünzen sammeln",
+      "description": "Vergleiche gestempelte Souvenirdesigns und verfolge die Herkunftsorte.",
+      "step": "Schau dir Bilder von zwei geprägten Souvenirmünzen an. Vergleiche die Motive und notiere, woher sie kommen. Wenn du bereits eine hast, fang mit ihr an.",
+      "kit": "Bilder oder eine eigene Münze und Notizen. Für eine neue Münze brauchst du eine Prägepresse."
+    }
+  }
+}

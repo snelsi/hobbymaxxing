@@ -1,0 +1,68 @@
+{
+  "order": 1800,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["postalHistory", "collecting", "archives"],
+  "categories": ["collect"],
+  "fit": "observe",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 5,
+  "usual": 50,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Postcard collecting",
+      "description": "Group postcards by subject and track where their images came from.",
+      "step": "Find three cards with a shared theme and write the location and approximate date on separate labels.",
+      "kit": "Postcards, sleeves, labels"
+    },
+    "ru": {
+      "name": "Коллекционирование открыток",
+      "description": "Сбор открыток по теме, месту или времени выпуска.",
+      "step": "Найди три открытки на общую тему. Положи их рядом и подпиши на отдельных бумажках, где и примерно когда вышла каждая.",
+      "kit": "Открытки, прозрачные карманы, этикетки."
+    },
+    "zh": {
+      "name": "收集明信片",
+      "description": "按主题对明信片进行分组并跟踪其图像的来源。",
+      "step": "找到三张具有共同主题的卡片，并在不同的标签上写下地点和大致日期。",
+      "kit": "明信片、封套、标签"
+    },
+    "ja": {
+      "name": "ポストカード収集",
+      "description": "ポストカードを主題ごとにグループ化し、画像の出所を追跡します。",
+      "step": "共通のテーマを持つ 3 枚のカードを見つけて、場所とおおよその日付を別々のラベルに書き込みます。",
+      "kit": "ポストカード、スリーブ、ラベル"
+    },
+    "es": {
+      "name": "Coleccionismo de postales",
+      "description": "Agrupe las postales por tema y rastree de dónde provienen sus imágenes.",
+      "step": "Busca tres postales que tengan un tema en común. Anota el lugar y la fecha aproximada de cada una en etiquetas separadas.",
+      "kit": "Postales, fundas, etiquetas."
+    },
+    "fr": {
+      "name": "Collection de cartes postales",
+      "description": "Regroupez les cartes postales par sujet et suivez la provenance de leurs images.",
+      "step": "Trouvez trois cartes avec un thème commun et écrivez le lieu et la date approximative sur des étiquettes séparées.",
+      "kit": "Cartes postales, pochettes, étiquettes"
+    },
+    "de": {
+      "name": "Sammeln von Postkarten",
+      "description": "Gruppiere Postkarten nach Themen und verfolge, woher ihre Bilder stammen.",
+      "step": "Finde drei Karten mit einem gemeinsamen Thema und schreibe den Ort und das ungefähre Datum auf separate Etiketten.",
+      "kit": "Postkarten, Hüllen, Etiketten"
+    }
+  }
+}

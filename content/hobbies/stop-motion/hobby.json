@@ -1,0 +1,69 @@
+{
+  "order": 560,
+  "kind": "hobby",
+  "family": "animation",
+  "formats": ["solo"],
+  "tags": ["animation", "framing", "visualStorytelling"],
+  "categories": ["photo", "art", "tech"],
+  "fit": "colour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 90,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Stop motion",
+      "description": "Move an object a little at a time to bring it to life on camera.",
+      "step": "Prop your phone on books. Take twelve pictures of a button travelling across the table and play them as a loop.",
+      "kit": "Phone, books, button, stop-motion app"
+    },
+    "ru": {
+      "name": "Покадровая анимация",
+      "description": "Создание анимации из фотографий предмета, который понемногу перемещают между кадрами.",
+      "step": "Закрепи телефон так, чтобы камера оставалась неподвижной. Сфотографируй пуговицу несколько раз, понемногу двигая её между снимками. Соедини кадры в приложении для анимации.",
+      "kit": "Телефон, книги, пуговица, приложение для покадровой съёмки."
+    },
+    "zh": {
+      "name": "定格动画",
+      "description": "一次稍微移动一个物体，使其在相机上栩栩如生。",
+      "step": "把手机靠在几本书上。每拍一张照片，就把桌上的纽扣挪一点。拍十二张后连起来播放，看看纽扣怎么动。",
+      "kit": "手机、几本书、一颗纽扣和定格动画应用。"
+    },
+    "ja": {
+      "name": "コマ撮りアニメ",
+      "description": "オブジェクトを少しずつ動かして、カメラ上で生き生きとさせます。",
+      "step": "スマホを本に立てかけます。ボタンを少しずつ動かしながら12枚撮り、続けて再生してみましょう。",
+      "kit": "スマホ、本、ボタン、コマ撮りアプリ。"
+    },
+    "es": {
+      "name": "Animación fotograma a fotograma",
+      "description": "Mueve un objeto un poco entre foto y foto para que parezca moverse al reproducirlas seguidas.",
+      "step": "Apoya el móvil sobre unos libros. Haz doce fotos de un botón, moviéndolo un poco por la mesa después de cada foto. Reproduce la secuencia en bucle.",
+      "kit": "Teléfono, libros, botón, aplicación stop-motion"
+    },
+    "fr": {
+      "name": "Animation image par image",
+      "description": "Déplacez un objet petit à petit pour lui donner vie devant la caméra.",
+      "step": "Posez votre téléphone sur des livres. Prenez douze photos d'un bouton se déplaçant sur la table et jouez-les en boucle.",
+      "kit": "Téléphone, livres, bouton, application stop-motion"
+    },
+    "de": {
+      "name": "Stop-Motion-Animation",
+      "description": "Bewege ein Objekt nach und nach, um es vor der Kamera zum Leben zu erwecken.",
+      "step": "Stelle dein Telefon auf Bücher. Mache zwölf Bilder von einem Knopf, der sich über den Tisch bewegt, und spiele sie als Schleife ab.",
+      "kit": "Telefon, Bücher, Knopf, Stop-Motion-App"
+    }
+  }
+}

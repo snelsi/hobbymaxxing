@@ -1,0 +1,68 @@
+{
+  "order": 1690,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["maps", "visualData"],
+  "categories": ["tech", "art"],
+  "fit": "puzzle",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 75,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Map making",
+      "description": "Decide which details a map needs to tell a useful story.",
+      "step": "Sketch a familiar walking route from memory. Add three landmarks, a north arrow and your own symbol key.",
+      "kit": "Paper, pencil, reference map"
+    },
+    "ru": {
+      "name": "Картография",
+      "description": "Рисование карт с дорогами, расстояниями и ориентирами.",
+      "step": "Нарисуй по памяти знакомый маршрут с тремя ориентирами. Открой карту и проверь, верно ли отмечены повороты.",
+      "kit": "Бумага, карандаш, карта для сверки."
+    },
+    "zh": {
+      "name": "地图绘制",
+      "description": "想想别人拿着你的地图怎么走，选出需要画上的几个地标。",
+      "step": "凭记忆画一条熟悉的步行路线，标出三个地标和北方。选几个简单的符号，在地图角上写清它们各代表什么。",
+      "kit": "纸、铅笔、参考地图"
+    },
+    "ja": {
+      "name": "地図作り",
+      "description": "地図を見た人が迷わないように、何を目印として描くか考えます。",
+      "step": "記憶に基づいてよく知っている散歩ルートをスケッチします。 3 つのランドマーク、方位記号、および独自のシンボル キーを追加します。",
+      "kit": "紙、鉛筆、参考地図"
+    },
+    "es": {
+      "name": "Cartografía",
+      "description": "Decide qué puntos de referencia necesita alguien para seguir tu mapa.",
+      "step": "Dibuja de memoria una ruta familiar para caminar. Añade tres puntos de referencia, una flecha norte y tu propia clave de símbolo.",
+      "kit": "Papel, lápiz, mapa de referencia."
+    },
+    "fr": {
+      "name": "Cartographie",
+      "description": "Choisissez les repères dont une personne aura besoin pour lire votre carte et s’orienter.",
+      "step": "Dessinez de mémoire un itinéraire de marche familier. Ajoutez trois points de repère, une flèche nord et votre propre clé de symbole.",
+      "kit": "Papier, crayon, carte de référence"
+    },
+    "de": {
+      "name": "Karten zeichnen",
+      "description": "Entscheide, welche Orientierungspunkte jemand braucht, um deiner Karte zu folgen.",
+      "step": "Skizziere eine bekannte Wanderroute aus dem Gedächtnis. Füge drei Orientierungspunkte, einen Nordpfeil und deinen eigenen Symbolschlüssel hinzu.",
+      "kit": "Papier, Bleistift, Referenzkarte"
+    }
+  }
+}

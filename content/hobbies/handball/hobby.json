@@ -1,0 +1,68 @@
+{
+  "order": 2530,
+  "kind": "hobby",
+  "formats": ["solo", "group"],
+  "tags": ["teamPlay", "ballGames", "aiming"],
+  "categories": ["sports"],
+  "fit": "movement",
+  "difficulty": "careful",
+  "competition": true,
+  "budget": 18,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "activePace",
+  "places": ["studio", "outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Handball",
+      "description": "Pass, dribble and shoot at a goal with your team.",
+      "step": "Toss a pair of rolled socks into a laundry basket from a few steps away. Then try short passes with one partner at a court before joining a team session.",
+      "kit": "Socks and a basket to start. A handball, sports shoes, court with goals and teammates for play."
+    },
+    "ru": {
+      "name": "Гандбол",
+      "description": "Передавай и веди мяч, а затем бросай по воротам вместе с командой.",
+      "step": "С нескольких шагов забрось свёрнутую пару носков в корзину для белья. На площадке попробуй короткие передачи с партнёром, а потом присоединись к командной тренировке.",
+      "kit": "Для начала нужны носки и корзина. Для игры нужны гандбольный мяч, спортивная обувь, площадка с воротами и команда."
+    },
+    "zh": {
+      "name": "手球",
+      "description": "和队友传球、运球，并向球门射门。",
+      "step": "站在几步外，把卷成团的袜子投进洗衣篮。到了球场先和一位搭档练短传，再参加球队训练。",
+      "kit": "入门用袜子和篮子。打球需要手球、运动鞋、有球门的场地和队友。"
+    },
+    "ja": {
+      "name": "ハンドボール",
+      "description": "チームでパスとドリブルをつなぎ、ゴールに向かってシュートします。",
+      "step": "少し離れて立ち、丸めた靴下を洗濯かごに投げ入れます。コートでは一人と短いパスを練習してからチーム練習に参加します。",
+      "kit": "はじめは靴下と洗濯かご。試合にはボール、運動靴、ゴールのあるコート、チームメイトが必要です。"
+    },
+    "es": {
+      "name": "Balonmano",
+      "description": "Pasa, bota y tira a portería con tu equipo.",
+      "step": "Lanza un par de calcetines enrollados a un cesto desde unos pasos. En una pista, prueba pases cortos con otra persona antes de unirte al entrenamiento del equipo.",
+      "kit": "Calcetines y cesto para empezar. Para jugar, balón de balonmano, zapatillas, pista con porterías y equipo."
+    },
+    "fr": {
+      "name": "Handball",
+      "description": "Faites circuler le ballon, dribblez et tirez au but en équipe.",
+      "step": "À quelques pas d’un panier à linge, lancez-y des chaussettes roulées. Sur le terrain, essayez des passes courtes avec un partenaire avant de rejoindre l’entraînement collectif.",
+      "kit": "Des chaussettes et un panier à linge pour commencer. Pour jouer, un ballon de handball, des chaussures de sport, un terrain avec des buts et une équipe."
+    },
+    "de": {
+      "name": "Handball",
+      "description": "Passe, prelle und wirf mit deinem Team aufs Tor.",
+      "step": "Wirf ein Paar zusammengerollte Socken aus ein paar Schritten Entfernung in einen Wäschekorb. Übe auf dem Platz kurze Pässe zu zweit, bevor du beim Teamtraining mitmachst.",
+      "kit": "Socken und ein Wäschekorb zum Einstieg. Zum Spielen einen Handball, Sportschuhe, einen Platz mit Toren und Mitspieler."
+    }
+  }
+}

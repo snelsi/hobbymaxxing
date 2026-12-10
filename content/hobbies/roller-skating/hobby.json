@@ -1,0 +1,69 @@
+{
+  "order": 950,
+  "kind": "hobby",
+  "family": "skating",
+  "formats": ["solo", "guided"],
+  "tags": ["gliding", "balance"],
+  "categories": ["sports"],
+  "fit": "movement",
+  "difficulty": "careful",
+  "competition": false,
+  "budget": 18,
+  "usual": 75,
+  "ongoing": 0,
+  "energy": "activePace",
+  "places": ["studio", "outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Roller skating",
+      "description": "Shift weight from one rolling foot to the other on a smooth floor.",
+      "step": "Watch a beginner video on stance and stopping at home. Notice where the skater places their feet. With skates and protective gear, practise on a clear, level surface or in a lesson.",
+      "kit": "A video to get familiar. To skate, roller skates, a helmet and wrist, knee and elbow protection."
+    },
+    "ru": {
+      "name": "Роликовые коньки",
+      "description": "Освоение езды, поворотов и торможения на роликовых коньках.",
+      "step": "Посмотри дома вводное видео о стойке и торможении на роликах. Разбери, как ставят ноги. Когда будешь с коньками и защитой, потренируй это на ровной свободной площадке или на занятии.",
+      "kit": "Для знакомства хватит видео. Для катания нужны ролики, шлем, защита запястий, коленей и локтей."
+    },
+    "zh": {
+      "name": "轮滑",
+      "description": "在平整的地面上滑行，练习把重心从一只轮滑鞋移到另一只。",
+      "step": "在家先看轮滑站姿和刹停的入门视频，注意脚的位置。有轮滑鞋和护具后，在空旷平地或课堂上练习。",
+      "kit": "入门可先看视频。轮滑需要轮滑鞋、头盔、护腕、护膝和护肘。"
+    },
+    "ja": {
+      "name": "ローラースケート",
+      "description": "滑らかな床の上で、左右のローラースケートに交互に体重を乗せます。",
+      "step": "家でローラースケートの姿勢と止まり方の入門動画を見て、足の位置を確認します。靴と防具がそろったら、平らな広い場所かレッスンで練習します。",
+      "kit": "準備には動画。滑るにはローラースケート靴、ヘルメット、手首・膝・肘の防具が必要です。"
+    },
+    "es": {
+      "name": "Patinaje sobre ruedas",
+      "description": "Pasa el peso de un patín al otro mientras ruedas sobre una superficie lisa.",
+      "step": "Mira en casa un vídeo inicial sobre postura y frenado. Fíjate en la posición de los pies. Con patines y protecciones, practica en una superficie plana y despejada o en una clase.",
+      "kit": "Un vídeo para familiarizarte. Para patinar, patines, casco y protección para muñecas, rodillas y codos."
+    },
+    "fr": {
+      "name": "Patinage à roulettes",
+      "description": "Sur un sol lisse, passez le poids du corps d’un patin à l’autre en roulant.",
+      "step": "Regardez chez vous une vidéo sur la posture et le freinage en rollers. Observez la position des pieds. Une fois équipé, entraînez-vous sur une surface plate et dégagée ou lors d’un cours.",
+      "kit": "Une vidéo pour découvrir. Des rollers, un casque et des protections pour poignets, genoux et coudes pour rouler."
+    },
+    "de": {
+      "name": "Rollschuhlaufen",
+      "description": "Verlagere beim Rollen das Gewicht von einem Rollschuh auf den anderen.",
+      "step": "Sieh dir zu Hause ein Einsteigervideo zu Haltung und Bremsen an. Achte auf die Fußstellung. Mit Skates und Schutzausrüstung übst du auf einer ebenen, freien Fläche oder im Kurs.",
+      "kit": "Ein Video zum Einstieg. Zum Fahren brauchst du Rollschuhe, Helm sowie Handgelenk-, Knie- und Ellbogenschützer."
+    }
+  }
+}

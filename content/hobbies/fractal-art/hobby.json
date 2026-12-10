@@ -1,0 +1,68 @@
+{
+  "order": 1700,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["geometricPatterns", "digitalDrawing"],
+  "categories": ["tech", "art"],
+  "fit": "puzzle",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Fractal art",
+      "description": "Explore repeating mathematical shapes at different magnifications.",
+      "step": "Open a fractal explorer, change the zoom and colour palette and save one image with its coordinates.",
+      "kit": "Computer or phone, free fractal explorer"
+    },
+    "ru": {
+      "name": "Фрактальная графика",
+      "description": "Создание изображений из узоров, которые повторяются при увеличении.",
+      "step": "Открой программу для просмотра фракталов. Увеличь один участок, поменяй цвета и сохрани изображение.",
+      "kit": "Компьютер или телефон, просмотрщик фракталов."
+    },
+    "zh": {
+      "name": "分形艺术",
+      "description": "探索不同放大倍数下的重复数学形状。",
+      "step": "打开分形浏览工具，试试放大画面和换配色。存下一张喜欢的图，记下坐标。",
+      "kit": "电脑或手机，以及免费的分形浏览工具。"
+    },
+    "ja": {
+      "name": "フラクタルアート",
+      "description": "異なる倍率で繰り返される数学的形状を探索します。",
+      "step": "フラクタルを表示できるツールを開き、拡大率と配色を変えてみます。気に入った画面を保存し、座標も控えます。",
+      "kit": "スマホかパソコンと、無料のフラクタル表示ツール。"
+    },
+    "es": {
+      "name": "Arte fractal",
+      "description": "Explora formas matemáticas repetidas con diferentes aumentos.",
+      "step": "Abre un visor de fractales y prueba distintos niveles de zoom y colores. Guarda una imagen y apunta sus coordenadas.",
+      "kit": "Computadora o teléfono, explorador de fractales gratuito"
+    },
+    "fr": {
+      "name": "Art fractal",
+      "description": "Explorez des formes mathématiques répétitives à différents grossissements.",
+      "step": "Ouvrez un explorateur fractal, modifiez le zoom et la palette de couleurs et enregistrez une image avec ses coordonnées.",
+      "kit": "Ordinateur ou téléphone, explorateur fractal gratuit"
+    },
+    "de": {
+      "name": "Fraktale Kunst",
+      "description": "Entdecke sich wiederholende mathematische Formen in verschiedenen Vergrößerungen.",
+      "step": "Öffne einen Fraktal-Explorer, ändere den Zoom und die Farbpalette und speichere ein Bild mit seinen Koordinaten.",
+      "kit": "Computer oder Telefon, kostenloser Fraktal-Explorer"
+    }
+  }
+}

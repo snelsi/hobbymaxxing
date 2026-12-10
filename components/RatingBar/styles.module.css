@@ -1,0 +1,136 @@
+@reference "../../app/styles.css";
+
+.ratingBar {
+  @apply grid grid-cols-3 gap-1;
+}
+
+.question {
+  @apply col-span-full;
+}
+
+p.question {
+  @apply mb-1 text-center text-sm font-medium text-muted;
+}
+
+.ratingBar button {
+  @apply relative flex min-h-14 min-w-0 flex-col items-center justify-center gap-0.5 rounded-lg border px-1 py-1.5 text-center text-xs leading-snug font-medium wrap-anywhere;
+  @apply transition-colors ease-out;
+  --rating-accent: var(--color-forest);
+  --rating-surface: var(--color-soft);
+  border-color: var(--rating-highlight-color, var(--color-line));
+  background-color: var(--rating-highlight-background, var(--color-white));
+  color: var(--rating-highlight-color, var(--color-ink));
+}
+
+.ratingBar button[data-rating="-1"] {
+  --rating-accent: var(--color-red-800);
+  --rating-surface: var(--color-red-100);
+}
+
+.ratingBar button[data-rating="1"] {
+  --rating-accent: var(--color-rating-interested-ink);
+  --rating-surface: var(--color-rating-interested-selected);
+}
+
+.ratingBar svg {
+  @apply size-4.5;
+}
+
+.ratingBar button:where(:enabled):is(:hover, :focus-visible),
+.ratingBar button[aria-pressed="true"] {
+  --rating-highlight-color: var(--rating-accent);
+  --rating-highlight-background: color-mix(
+    in oklab,
+    var(--rating-surface) 40%,
+    var(--color-white)
+  );
+  --rating-icon-scale: 1.15;
+}
+
+.ratingBar button[aria-pressed="true"] {
+  @apply font-semibold;
+  --rating-highlight-background: var(--rating-surface);
+}
+
+.ratingBar button[data-rating="1"][aria-pressed="true"] {
+  border-color: transparent;
+}
+
+.compact {
+  @apply relative gap-0;
+}
+
+.compact button {
+  @apply min-h-11 min-w-11 rounded-full border-0 touch-manipulation;
+  background-color: var(--rating-highlight-background, transparent);
+  color: var(--rating-highlight-color, var(--color-white));
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .ratingBar [data-rating-icon] > svg {
+    @apply transition-transform;
+    scale: var(--rating-icon-scale, 1);
+  }
+
+  .waves {
+    @apply pointer-events-none absolute inset-0 z-1;
+    border-radius: inherit;
+    color: var(--rating-accent);
+  }
+
+  .waves::before,
+  .waves::after {
+    content: "";
+    @apply absolute inset-0 border-2 border-current opacity-0;
+    border-radius: inherit;
+    animation: rating-wave 420ms ease-out;
+  }
+
+  .waves::after {
+    animation-delay: 90ms;
+  }
+
+  .iconFeedback {
+    animation: rating-pop 320ms ease-out;
+  }
+
+  button[data-rating="-1"] .iconFeedback {
+    animation-name: rating-cross;
+  }
+}
+
+.waves {
+  @apply motion-reduce:hidden;
+}
+
+@keyframes rating-wave {
+  from {
+    opacity: 0.58;
+    transform: scale(1);
+  }
+
+  to {
+    opacity: 0;
+    transform: scale(1.13, 1.36);
+  }
+}
+
+@keyframes rating-pop {
+  35% {
+    transform: scale(1.28);
+  }
+
+  70% {
+    transform: scale(0.94);
+  }
+}
+
+@keyframes rating-cross {
+  30% {
+    transform: rotate(-16deg) scale(1.15);
+  }
+
+  65% {
+    transform: rotate(10deg);
+  }
+}

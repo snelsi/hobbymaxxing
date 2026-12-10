@@ -1,0 +1,68 @@
+{
+  "order": 2020,
+  "kind": "oneOff",
+  "formats": ["group"],
+  "tags": ["shapePuzzles", "exchange"],
+  "categories": ["social", "games"],
+  "fit": "people",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["community"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Puzzle swap",
+      "description": "Meet other puzzlers and circulate completed sets.",
+      "step": "Check that one puzzle is complete, photograph the box and arrange a single swap at a library or community event.",
+      "kit": "Complete puzzle, exchange partner"
+    },
+    "ru": {
+      "name": "Обмен пазлами",
+      "description": "Обмен пазлами после того, как их собрали.",
+      "step": "Убедись, что все детали на месте. Сфотографируй коробку и предложи обмен в районной группе, клубе или библиотеке, где принимают пазлы.",
+      "kit": "Пазл со всеми деталями и место, где можно предложить обмен."
+    },
+    "zh": {
+      "name": "拼图交换",
+      "description": "和其他拼图爱好者互换一套零件齐全的拼图。",
+      "step": "检查拼图是不是一块不少，再拍一张盒子的照片。可以在图书馆或社区活动上找人交换。",
+      "kit": "一盒拼块齐全的拼图，以及愿意交换拼图的人"
+    },
+    "ja": {
+      "name": "パズル交換",
+      "description": "パズル好き同士で、ピースがすべてそろったパズルを交換します。",
+      "step": "ピースがすべてそろっているか確認して、箱の写真を撮ります。図書館や地域の集まりで、交換してみませんかと声をかけます。",
+      "kit": "全ピースがそろったパズルと、交換してくれる相手"
+    },
+    "es": {
+      "name": "Intercambio de rompecabezas",
+      "description": "Intercambia rompecabezas que conserven todas sus piezas con otras personas aficionadas.",
+      "step": "Comprueba que el puzle tenga todas las piezas y fotografía la caja. Propón un intercambio en una biblioteca o en un encuentro del barrio.",
+      "kit": "Rompecabezas completo, compañero de intercambio."
+    },
+    "fr": {
+      "name": "Échange de puzzles",
+      "description": "Échangez des puzzles dont il reste toutes les pièces avec d’autres amateurs.",
+      "step": "Vérifiez qu'un puzzle est terminé, photographiez la boîte et organisez un seul échange lors d'un événement à la bibliothèque ou dans la communauté.",
+      "kit": "Puzzle complet, partenaire d'échange"
+    },
+    "de": {
+      "name": "Puzzle-Tausch",
+      "description": "Tausche vollständige Puzzles mit anderen aus, die gern puzzeln.",
+      "step": "Überprüfe, ob ein Puzzle vollständig ist, fotografiere die Schachtel und vereinbare einen einzelnen Tausch bei einer Bibliotheks- oder Gemeinschaftsveranstaltung.",
+      "kit": "Vollständiges Puzzle und jemand, der mit dir tauschen möchte"
+    }
+  }
+}

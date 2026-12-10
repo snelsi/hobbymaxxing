@@ -1,0 +1,75 @@
+{
+  "order": 400,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["paperCraft", "sculpting", "cutting"],
+  "categories": ["craft"],
+  "fit": "texture",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 6,
+  "usual": 60,
+  "ongoing": 2,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Crepe paper and floral wire",
+      "name": "Paper flowers",
+      "description": "Curl and layer paper petals to give a flower a full, rounded head.",
+      "step": "Cut five crepe-paper petals, stretch the centres and wrap them around one rolled paper bud.",
+      "kit": "Crepe paper, floral wire, tape, scissors"
+    },
+    "ru": {
+      "sessionCostNote": "Креповая бумага и флористическая проволока",
+      "name": "Бумажная флористика",
+      "description": "Изготовление цветов из бумаги.",
+      "step": "Вырежи пять лепестков из креповой бумаги. Слегка растяни середину каждого. Собери их вокруг шарика из той же бумаги и закрепи лентой на стебле.",
+      "kit": "Креповая бумага, флористическая проволока, лента, ножницы."
+    },
+    "zh": {
+      "sessionCostNote": "皱纹纸和花艺铁丝",
+      "name": "纸花",
+      "description": "把纸花瓣弯出弧度，一层层围起来，做成一朵饱满的花。",
+      "step": "剪下五个皱纹纸花瓣，拉伸中心并将它们包裹在一个卷好的纸芽上。",
+      "kit": "皱纹纸、花线、胶带、剪刀"
+    },
+    "ja": {
+      "sessionCostNote": "クレープ紙とフラワーワイヤー",
+      "name": "紙の花",
+      "description": "紙の花びらを丸めて重ね、ふっくらした花に仕上げます。",
+      "step": "クレープ紙の花びらを5枚切り、中心を伸ばして、丸めた紙のつぼみに巻き付けます。",
+      "kit": "クレープ紙、フラワーワイヤー、テープ、ハサミ"
+    },
+    "es": {
+      "sessionCostNote": "Papel crepé y alambre floral",
+      "name": "Flores de papel",
+      "description": "Curva los pétalos de papel y colócalos en capas hasta formar una flor redonda.",
+      "step": "Corta cinco pétalos de papel crepé, estira los centros y envuélvelos alrededor de un capullo de papel enrollado.",
+      "kit": "Papel crepé, alambre floral, cinta adhesiva, tijeras."
+    },
+    "fr": {
+      "sessionCostNote": "Papier crépon et fil de fleuriste",
+      "name": "Fleurs en papier",
+      "description": "Enroulez et superposez les pétales de papier pour donner à une fleur une tête pleine et arrondie.",
+      "step": "Coupez cinq pétales de papier crépon, étirez les centres et enroulez-les autour d'un bourgeon de papier roulé.",
+      "kit": "Papier crépon, fil floral, ruban adhésif, ciseaux"
+    },
+    "de": {
+      "sessionCostNote": "Krepppapier und Floristendraht",
+      "name": "Papierblumen",
+      "description": "Biege Blütenblätter aus Papier und lege sie in mehreren Lagen übereinander, bis eine runde Blüte entsteht.",
+      "step": "Schneide fünf Blütenblätter aus Krepppapier ab, strecke die Mitte und wickle sie um eine gerollte Papierknospe.",
+      "kit": "Krepppapier, Blumendraht, Klebeband, Schere"
+    }
+  }
+}

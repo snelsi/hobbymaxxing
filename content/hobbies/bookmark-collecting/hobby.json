@@ -1,0 +1,68 @@
+{
+  "order": 1860,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["collecting", "reading"],
+  "categories": ["collect"],
+  "fit": "observe",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 45,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Bookmark collecting",
+      "description": "Use bookmarks to trace bookshops, artists and reading memories.",
+      "step": "Lay out five bookmarks and group them by material. Record where you found your favourite.",
+      "kit": "Bookmarks, notebook, envelope"
+    },
+    "ru": {
+      "name": "Коллекционирование закладок",
+      "description": "Сбор и хранение книжных закладок.",
+      "step": "Найди три закладки. Выбери любимую и запиши, откуда она и с какой книгой у тебя связана.",
+      "kit": "Закладки, блокнот, конверт."
+    },
+    "zh": {
+      "name": "书签收集",
+      "description": "使用书签追踪书店、艺术家和阅读记忆。",
+      "step": "找出五张书签，按纸、布等材料分组。挑一张最喜欢的，记下它是从哪儿来的。",
+      "kit": "书签、笔记本、信封"
+    },
+    "ja": {
+      "name": "しおり集め",
+      "description": "ブックマークを使用して、書店、アーティスト、読書の思い出をたどります。",
+      "step": "5 つのしおりを配置し、素材ごとにグループ化します。お気に入りを見つけた場所を記録します。",
+      "kit": "しおり、ノート、封筒"
+    },
+    "es": {
+      "name": "Colección de marcadores",
+      "description": "Reúne marcapáginas que te recuerden librerías, ilustradores o libros que has leído.",
+      "step": "Reúne cinco marcapáginas y ordénalos según el material. Elige tu favorito y anota dónde lo encontraste.",
+      "kit": "Marcadores, cuaderno, sobre."
+    },
+    "fr": {
+      "name": "Collecte de signets",
+      "description": "Utilisez des signets pour retracer les librairies, les artistes et les souvenirs de lecture.",
+      "step": "Disposez cinq signets et regroupez-les par matériau. Enregistrez où vous avez trouvé votre favori.",
+      "kit": "Signets, cahier, enveloppe"
+    },
+    "de": {
+      "name": "Lesezeichen sammeln",
+      "description": "Verwende Lesezeichen, um Buchhandlungen, Künstler und Leseerinnerungen aufzuspüren.",
+      "step": "Lege fünf Lesezeichen bereit und sortiere sie nach Material. Notiere bei deinem liebsten Lesezeichen, wo du es gefunden hast.",
+      "kit": "Lesezeichen, Notizbuch, Umschlag"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "order": 2210,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["creativeWriting", "storytelling", "ruleDesign"],
+  "categories": ["tech", "art", "games"],
+  "fit": "puzzle",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 45,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Interactive fiction",
+      "description": "Write branching stories in which readers choose what happens next.",
+      "step": "Write an opening scene and give the reader two actions to choose from. On paper, draw an arrow from each choice to a different outcome. Put the scenes in a branching story editor when you want to share a playable version.",
+      "kit": "Paper and pencil, with a computer for publishing a playable story"
+    },
+    "ru": {
+      "name": "Интерактивная проза",
+      "description": "Написание историй, где решения читателя меняют ход событий.",
+      "step": "Напиши короткую сцену и предложи читателю два действия. Проведи от каждого стрелку к своему продолжению. Если захочешь поделиться игрой, перенеси сцены в редактор интерактивных историй.",
+      "kit": "Бумага и карандаш, компьютер для публикации игры."
+    },
+    "zh": {
+      "name": "互动小说",
+      "description": "写有分支的故事，让读者决定接下来发生什么。",
+      "step": "写一个开场，让读者从两种行动中选择。在纸上从每个选项画一条箭头，指向不同的结果。想分享可玩的版本时，再把场景录入互动故事编辑器。",
+      "kit": "纸和铅笔；发布可玩版本时需要电脑"
+    },
+    "ja": {
+      "name": "インタラクティブ小説",
+      "description": "読者の選択で展開が変わる物語を書く。",
+      "step": "冒頭の場面を書き、読者が選べる行動を2つ用意する。紙にそれぞれの選択肢から別の結末への矢印を描く。遊べる形で公開したくなったら、分岐型の物語を作れるエディターに移す。",
+      "kit": "紙と鉛筆、公開用のパソコン"
+    },
+    "es": {
+      "name": "Ficción interactiva",
+      "description": "Escribe historias ramificadas en las que el lector decide qué ocurre después.",
+      "step": "Escribe una escena inicial con dos acciones posibles. Dibuja en papel una flecha desde cada opción hasta un resultado distinto. Si quieres compartir una versión jugable, pasa las escenas a un editor de historias interactivas.",
+      "kit": "Papel y lápiz; ordenador para publicar una versión jugable"
+    },
+    "fr": {
+      "name": "Fiction interactive",
+      "description": "Écrivez des récits dont la suite dépend des choix de la personne qui lit.",
+      "step": "Écrivez une scène d’ouverture et proposez deux actions. Sur le papier, tracez une flèche de chaque choix vers une conséquence différente. Pour partager une version jouable, saisissez les scènes dans un éditeur de récits interactifs.",
+      "kit": "Papier et crayon, ordinateur pour publier une version jouable"
+    },
+    "de": {
+      "name": "Interaktive Geschichten",
+      "description": "Schreibe Geschichten, deren Verlauf sich durch die Entscheidungen der Lesenden ändert.",
+      "step": "Schreibe eine kurze Einstiegsszene mit zwei Handlungsoptionen. Zeichne von jeder Option einen Pfeil zu einer anderen Folge. Wenn du eine spielbare Fassung teilen willst, übertrage die Szenen in einen Editor für verzweigte Geschichten.",
+      "kit": "Papier und Stift, zum Veröffentlichen ein Computer"
+    }
+  }
+}

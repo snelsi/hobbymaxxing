@@ -1,0 +1,75 @@
+{
+  "order": 40,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["assemblage", "tiledPatterns"],
+  "categories": ["craft", "art"],
+  "fit": "texture",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 18,
+  "usual": 90,
+  "ongoing": 4,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Mosaic pieces, adhesive and grout",
+      "name": "Mosaic",
+      "description": "Fit small coloured pieces together to build a picture from fragments.",
+      "step": "Arrange precut tiles into a two-colour wave on a coaster. Glue them down and let the adhesive cure before grouting.",
+      "kit": "Precut tiles, coaster, tile adhesive, grout"
+    },
+    "ru": {
+      "sessionCostNote": "Кусочки мозаики, клей и затирка",
+      "name": "Мозаика",
+      "description": "Сборка рисунка из небольших кусочков плитки, стекла или камня.",
+      "step": "Выложи на основе узор из готовых кусочков. Закрепи их клеем по инструкции. Заполни швы после высыхания клея.",
+      "kit": "Готовые кусочки мозаики, основа для подставки, плиточный клей, затирка."
+    },
+    "zh": {
+      "sessionCostNote": "马赛克片、黏合剂和填缝剂",
+      "name": "马赛克",
+      "description": "将彩色小块拼凑在一起，用碎片构建一幅图画。",
+      "step": "将预先切割的瓷砖在杯垫上排列成双色波浪。将它们粘下来并在灌浆之前让粘合剂固化。",
+      "kit": "预切瓷砖、杯垫、瓷砖粘合剂、灌浆"
+    },
+    "ja": {
+      "sessionCostNote": "モザイク片、接着剤、目地材",
+      "name": "モザイク",
+      "description": "小さな色付きのピースを組み合わせて、断片から絵を構築します。",
+      "step": "コースターにカット済みのタイルを並べ、2色で波の模様を作ります。タイルを貼り、接着剤が固まってから隙間に目地材を詰めます。",
+      "kit": "プレカットタイル、コースター、タイル接着剤、目地材"
+    },
+    "es": {
+      "sessionCostNote": "Piezas de mosaico, adhesivo y lechada",
+      "name": "Mosaico",
+      "description": "Junta piezas pequeñas de colores para formar una imagen.",
+      "step": "Coloca piezas de mosaico precortadas sobre un posavasos hasta formar una ola de dos colores. Pégalas y deja secar el adhesivo antes de rellenar las juntas.",
+      "kit": "Azulejos precortados, posavasos, adhesivo para azulejos, lechada."
+    },
+    "fr": {
+      "sessionCostNote": "Tesselles, colle et mortier à joints",
+      "name": "Mosaïque",
+      "description": "Assemblez de petites pièces colorées pour créer une image à partir de fragments.",
+      "step": "Disposez les carreaux prédécoupés en une vague bicolore sur un dessous de verre. Collez-les et laissez la colle durcir avant de jointoyer.",
+      "kit": "Carreaux prédécoupés, dessous de verre, colle à carrelage, coulis"
+    },
+    "de": {
+      "sessionCostNote": "Mosaiksteine, Kleber und Fugenmasse",
+      "name": "Mosaik",
+      "description": "Füge kleine farbige Teile zusammen, um aus Fragmenten ein Bild zu erstellen.",
+      "step": "Ordne vorgeschnittene Fliesen zu einer zweifarbigen Welle auf einem Untersetzer an. Klebe sie fest und lasse den Kleber vor dem Verfugen aushärten.",
+      "kit": "Vorgeschnittene Fliesen, Untersetzer, Fliesenkleber, Fugenmörtel"
+    }
+  }
+}

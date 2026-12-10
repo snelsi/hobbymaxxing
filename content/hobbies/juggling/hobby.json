@@ -1,0 +1,68 @@
+{
+  "order": 1010,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["tossAndCatch", "coordination"],
+  "categories": ["move"],
+  "fit": "movement",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 5,
+  "usual": 40,
+  "ongoing": 0,
+  "energy": "activePace",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Juggling",
+      "description": "Toss and catch soft objects in crossing arcs.",
+      "step": "Roll three pairs of socks into balls. Practise two crossing throws and catches before adding the third.",
+      "kit": "Two or three soft juggling balls or rolled socks"
+    },
+    "ru": {
+      "name": "Жонглирование",
+      "description": "Подбрасывание и ловля нескольких предметов по очереди.",
+      "step": "Сверни две пары носков в мягкие мячи. Подбрось один из правой руки в левую. Пока он в воздухе, подбрось второй из левой руки в правую и поймай оба.",
+      "kit": "Два-три мягких мяча или свёрнутые носки."
+    },
+    "zh": {
+      "name": "抛接杂耍",
+      "description": "以交叉弧线抛掷和接住柔软的物体。",
+      "step": "把两双袜子各卷成一个球。先把一个球从一只手抛向另一只手。它还在空中时，从下方反向抛出第二个球，再把两个都接住。",
+      "kit": "两个或三个柔软的杂耍球或卷起的袜子"
+    },
+    "ja": {
+      "name": "ジャグリング",
+      "description": "交差する円弧で柔らかい物体を投げてキャッチします。",
+      "step": "靴下を2組丸めてボールにします。片手からもう片方へ1つ投げ、空中にあるうちに2つ目をその下から逆向きに投げます。両方を受け取ってみましょう。",
+      "kit": "ソフトジャグリングボール2～3個または丸めた靴下"
+    },
+    "es": {
+      "name": "Malabares",
+      "description": "Lanza y atrapa objetos blandos en arcos cruzados.",
+      "step": "Enrolla dos pares de calcetines para hacer dos bolas. Lanza una de una mano a la otra. Mientras está en el aire, lanza la segunda por debajo en sentido contrario y atrapa las dos.",
+      "kit": "Dos o tres pelotas de malabarismo suaves o calcetines enrollados"
+    },
+    "fr": {
+      "name": "Jonglage",
+      "description": "Lancez et attrapez des objets mous en arcs croisés.",
+      "step": "Roulez deux paires de chaussettes en boules. Lancez-en une d’une main à l’autre. Avant de la rattraper, lancez la seconde en dessous, en sens inverse, puis rattrapez les deux.",
+      "kit": "Deux ou trois balles de jonglage souples ou chaussettes roulées"
+    },
+    "de": {
+      "name": "Jonglieren",
+      "description": "Weiche Gegenstände in sich kreuzenden Bögen werfen und fangen.",
+      "step": "Rolle zwei Paar Socken zu Bällen. Wirf den ersten Ball in einem Bogen zur anderen Hand. Wirf den zweiten darunter durch, bevor du den ersten fängst.",
+      "kit": "Zwei oder drei weiche Jonglierbälle oder gerollte Socken"
+    }
+  }
+}

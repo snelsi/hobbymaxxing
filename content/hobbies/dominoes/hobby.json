@@ -1,0 +1,68 @@
+{
+  "order": 1570,
+  "kind": "hobby",
+  "formats": ["solo", "group"],
+  "tags": ["tileGames", "strategy"],
+  "categories": ["games"],
+  "fit": "puzzle",
+  "difficulty": "easy",
+  "competition": true,
+  "budget": 0,
+  "usual": 45,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Dominoes",
+      "description": "Build a chain by matching the ends of numbered tiles.",
+      "step": "Open a practice game and play against the computer. Try adding a tile to an end of the chain so the numbers match.",
+      "kit": "An app with a computer opponent. For tabletop play, a set of dominoes and another player."
+    },
+    "ru": {
+      "name": "Домино",
+      "description": "Игра с костяшками, которые соединяют сторонами с одинаковым числом точек.",
+      "step": "Открой тренировочную партию в приложении и сыграй против компьютера. Попробуй добавить костяшку к концу цепочки так, чтобы числа совпали.",
+      "kit": "Приложение с компьютерным соперником. Для игры за столом нужны набор домино и второй игрок."
+    },
+    "zh": {
+      "name": "多米诺骨牌",
+      "description": "把点数相同的两端接起来，用多米诺骨牌排成一条长链。",
+      "step": "打开应用的练习局，与电脑对战。试着把骨牌接到牌链的一端，让相邻数字相同。",
+      "kit": "带电脑对手的应用。线下对局需要一副多米诺骨牌和另一位玩家。"
+    },
+    "ja": {
+      "name": "ドミノ",
+      "description": "同じ数の目がある端をつなぎ、ドミノの牌を一列に並べます。",
+      "step": "アプリの練習モードでコンピューターと対戦します。数字が合うように、列の端に牌を一枚つなげてみます。",
+      "kit": "コンピューター対戦ができるアプリ。卓上で遊ぶにはドミノ牌と相手が必要です。"
+    },
+    "es": {
+      "name": "Dominó",
+      "description": "Haz una cadena de fichas de dominó juntando los extremos que tengan el mismo número.",
+      "step": "Abre una partida de práctica y juega contra el ordenador. Añade una ficha al extremo de la cadena donde coincidan los números.",
+      "kit": "Una aplicación con rival informático. En mesa, un juego de dominó y otro jugador."
+    },
+    "fr": {
+      "name": "Dominos",
+      "description": "Formez une chaîne de dominos en reliant les extrémités qui portent le même nombre de points.",
+      "step": "Lancez une partie d’entraînement contre l’ordinateur. Ajoutez un domino au bout de la chaîne en faisant correspondre les chiffres.",
+      "kit": "Une application avec un adversaire virtuel. À table, un jeu de dominos et une autre personne."
+    },
+    "de": {
+      "name": "Dominosteine",
+      "description": "Lege Dominosteine mit gleicher Augenzahl aneinander, bis eine Kette entsteht.",
+      "step": "Öffne eine Übungsrunde gegen den Computer. Lege einen Stein an ein Ende der Reihe, sodass die Zahlen übereinstimmen.",
+      "kit": "Eine App mit Computergegner. Am Tisch brauchst du Dominosteine und eine weitere Person."
+    }
+  }
+}

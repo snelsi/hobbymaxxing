@@ -1,0 +1,68 @@
+{
+  "order": 2140,
+  "kind": "hobby",
+  "formats": ["solo", "group"],
+  "tags": ["aiming", "coordination", "trailRoutes"],
+  "categories": ["sports"],
+  "fit": "movement",
+  "difficulty": "easy",
+  "competition": true,
+  "budget": 15,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "activePace",
+  "places": ["outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Disc golf",
+      "description": "Throw a disc into metal baskets along a course and count how many throws you need.",
+      "step": "Roll up a pair of socks and aim at a laundry basket from two steps away. On a disc golf course, borrow a disc and try the same short distance at a practice basket.",
+      "kit": "Disc golf disc and access to a course"
+    },
+    "ru": {
+      "name": "Диск-гольф",
+      "description": "Броски диском в корзины на маршруте. На каждой лунке считают, сколько бросков понадобилось.",
+      "step": "Сверни пару носков и попробуй попасть в корзину для белья с двух шагов. На площадке одолжи диск и попробуй бросить с того же расстояния в тренировочную корзину.",
+      "kit": "Диск для диск-гольфа и площадка с корзинами."
+    },
+    "zh": {
+      "name": "飞盘高尔夫",
+      "description": "沿着球道把飞盘投进金属篮，记录每一洞用了几次投掷。",
+      "step": "把一双袜子卷成球，从两步外投进洗衣篮。到了球场，借一个飞盘，从同样的距离向练习篮投掷。",
+      "kit": "飞盘高尔夫专用飞盘和球场"
+    },
+    "ja": {
+      "name": "ディスクゴルフ",
+      "description": "コースに沿ってディスクを金属製のバスケットに入れ、投げた回数を数える。",
+      "step": "丸めた靴下を洗濯かごに向けて、2歩離れた所から投げてみよう。コースではディスクを借り、練習用バスケットに同じ距離から投げてみる。",
+      "kit": "ディスクゴルフ用のディスクとコース"
+    },
+    "es": {
+      "name": "Disc golf",
+      "description": "Lanza un disco a las cestas de un recorrido y cuenta los lanzamientos de cada hoyo.",
+      "step": "Enrolla un par de calcetines y apunta a un cesto de ropa desde dos pasos de distancia. En un campo de disc golf, pide prestado un disco y lanza desde la misma distancia a una cesta de práctica.",
+      "kit": "Disco de disc golf y acceso a un campo"
+    },
+    "fr": {
+      "name": "Disc golf",
+      "description": "Lancez un disque dans les paniers d’un parcours et comptez les lancers nécessaires à chaque étape.",
+      "step": "Roulez une paire de chaussettes en boule et visez le panier à linge à deux pas de distance. Sur un parcours, empruntez un disque et essayez à la même distance sur un panier d’entraînement.",
+      "kit": "Disque de disc golf et accès à un parcours"
+    },
+    "de": {
+      "name": "Disc Golf",
+      "description": "Wirf eine Scheibe auf die Körbe eines Parcours und zähle deine Würfe pro Bahn.",
+      "step": "Rolle ein Paar Socken zusammen und wirf aus zwei Schritten Entfernung in einen Wäschekorb. Leih dir auf einem Parcours eine Scheibe und versuche dieselbe Entfernung am Übungskorb.",
+      "kit": "Disc-Golf-Scheibe und ein Parcours"
+    }
+  }
+}

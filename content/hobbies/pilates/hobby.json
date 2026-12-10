@@ -1,0 +1,68 @@
+{
+  "order": 2150,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["mobility", "movementSequences", "balance"],
+  "categories": ["move"],
+  "fit": "movement",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 30,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Mat Pilates",
+      "description": "Practise slow exercises on the floor, coordinating your breathing and movement.",
+      "step": "Lie on your back with your knees bent. Slowly slide one heel away along the floor and bring it back. Keep your pelvis still and breathe normally, then switch legs.",
+      "kit": "Exercise mat or folded towel"
+    },
+    "ru": {
+      "name": "Пилатес на коврике",
+      "description": "Медленные упражнения на полу, в которых движение сочетается с дыханием.",
+      "step": "Ляг на спину и согни колени. Медленно скользни одной пяткой вперёд по полу и верни её обратно. Дыши ровно, держи таз неподвижно, затем поменяй ногу.",
+      "kit": "Коврик или сложенное полотенце."
+    },
+    "zh": {
+      "name": "垫上普拉提",
+      "description": "在垫上缓慢练习，让呼吸和动作相配合。",
+      "step": "仰卧，双膝弯曲。让一侧脚跟沿地面慢慢向前滑，再收回来。保持骨盆稳定，自然呼吸，然后换腿。",
+      "kit": "运动垫或折叠的毛巾"
+    },
+    "ja": {
+      "name": "マットピラティス",
+      "description": "床の上で、呼吸と動きを合わせながらゆっくり体を動かす。",
+      "step": "仰向けで膝を曲げる。片方のかかとを床につけたままゆっくり前に滑らせ、元に戻す。骨盤を動かさずに自然に呼吸し、反対の脚でも試す。",
+      "kit": "運動用マット、または折ったタオル"
+    },
+    "es": {
+      "name": "Pilates en colchoneta",
+      "description": "Haz ejercicios lentos en el suelo coordinando la respiración con el movimiento.",
+      "step": "Túmbate boca arriba con las rodillas flexionadas. Desliza lentamente un talón hacia delante por el suelo y vuelve. Mantén quieta la pelvis, respira con normalidad y cambia de pierna.",
+      "kit": "Colchoneta o toalla doblada"
+    },
+    "fr": {
+      "name": "Pilates au tapis",
+      "description": "Enchaînez des exercices lents au sol en coordonnant les mouvements et la respiration.",
+      "step": "Allongez-vous sur le dos, genoux pliés. Faites glisser lentement un talon au sol, puis ramenez-le. Gardez le bassin immobile, respirez normalement et changez de jambe.",
+      "kit": "Tapis de sol ou serviette pliée"
+    },
+    "de": {
+      "name": "Mattenpilates",
+      "description": "Verbinde bei langsamen Übungen am Boden deine Atmung mit der Bewegung.",
+      "step": "Lege dich auf den Rücken und beuge die Knie. Schiebe eine Ferse langsam am Boden nach vorn und ziehe sie zurück. Halte das Becken ruhig, atme normal weiter und wechsle dann das Bein.",
+      "kit": "Übungsmatte oder gefaltetes Handtuch"
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "order": 380,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["textilePatterns", "colourLayering"],
+  "categories": ["craft"],
+  "fit": "texture",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 15,
+  "usual": 90,
+  "ongoing": 4,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Fabric dye",
+      "name": "Fabric dyeing",
+      "description": "Fold and bind fabric so colour settles into repeated shapes.",
+      "step": "Tie three bands around a cotton square. Apply fabric dye according to its label, then rinse and reveal the stripes.",
+      "kit": "Cotton square, bands, fabric dye, gloves"
+    },
+    "ru": {
+      "sessionCostNote": "Краситель для ткани",
+      "name": "Окрашивание ткани",
+      "description": "Окрашивание ткани. Чтобы получить узор, ткань складывают и перетягивают.",
+      "step": "Сложи хлопковый лоскут гармошкой и стяни резинками. В перчатках нанеси краситель и прополощи ткань по инструкции.",
+      "kit": "Хлопковый лоскут, резинки, краситель для ткани, перчатки."
+    },
+    "zh": {
+      "sessionCostNote": "织物染料",
+      "name": "织物染色",
+      "description": "染色前先把布折起来扎紧，染完展开就能看到重复的花纹。",
+      "step": "将三根带子绑在棉质方块上。根据标签使用织物染料，然后冲洗并露出条纹。",
+      "kit": "棉方巾、带子、织物染料、手套"
+    },
+    "ja": {
+      "sessionCostNote": "布用染料",
+      "name": "生地の染色",
+      "description": "布を折ってしばってから染め、模様の繰り返しを作ります。",
+      "step": "四角い綿の周りに3本のバンドを結びます。ラベルに従って布地染料を塗布し、すすいでストライプを露出させます。",
+      "kit": "角綿、バンド、生地染料、手袋"
+    },
+    "es": {
+      "sessionCostNote": "Tinte para tela",
+      "name": "Teñido de telas",
+      "description": "Dobla y ata la tela antes de teñirla para que salgan formas que se repiten.",
+      "step": "Ata tres tiras alrededor de un cuadrado de algodón. Aplica tinte para tela según su etiqueta, luego enjuaga y deja ver las rayas.",
+      "kit": "Cuadrado de algodón, bandas, tinte para tela, guantes."
+    },
+    "fr": {
+      "sessionCostNote": "Teinture textile",
+      "name": "Teinture de tissus",
+      "description": "Pliez et nouez le tissu avant de le teindre pour obtenir des motifs répétés.",
+      "step": "Nouez trois bandes autour d'un carré de coton. Appliquez la teinture pour tissu selon son étiquette, puis rincez et révélez les rayures.",
+      "kit": "Carré de coton, bandes, teinture pour tissu, gants"
+    },
+    "de": {
+      "sessionCostNote": "Textilfarbe",
+      "name": "Färben von Stoffen",
+      "description": "Falte und binde den Stoff vor dem Färben ab, damit sich wiederkehrende Muster bilden.",
+      "step": "Binde drei Gummibänder um ein Stück Baumwollstoff. Färbe und spüle den Stoff nach Packungsanleitung aus. Löse die Bänder und schau dir die hellen Streifen an.",
+      "kit": "Baumwollquadrat, Bänder, Stofffarbe, Handschuhe"
+    }
+  }
+}

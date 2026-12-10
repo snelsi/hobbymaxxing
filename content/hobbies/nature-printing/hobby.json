@@ -1,0 +1,69 @@
+{
+  "order": 2110,
+  "kind": "oneOff",
+  "family": "stamp-prints",
+  "formats": ["solo"],
+  "tags": ["printmaking", "botany", "textures"],
+  "categories": ["art", "nature"],
+  "fit": "colour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 5,
+  "usual": 45,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Nature printing",
+      "description": "Use the veins and uneven edges of leaves as natural printing blocks.",
+      "step": "Roll a thin layer of washable paint onto the underside of a fallen leaf. Press it onto paper and peel it away.",
+      "kit": "Fallen leaf, washable paint, roller, paper"
+    },
+    "ru": {
+      "name": "Печать листьями",
+      "description": "Получение отпечатков листьев на бумаге.",
+      "step": "Нанеси чуть-чуть смываемой краски на опавший лист снизу. Прижми к бумаге и подними за черешок.",
+      "kit": "Опавший лист, смываемая краска, валик, бумага."
+    },
+    "zh": {
+      "name": "自然印花",
+      "description": "使用叶子的纹理和不平坦的边缘作为天然的印刷块。",
+      "step": "在落叶的背面滚上一层薄薄的可洗油漆。将其压在纸上并将其剥离。",
+      "kit": "落叶、可洗油漆、滚筒、纸"
+    },
+    "ja": {
+      "name": "ネイチャープリント",
+      "description": "葉の葉脈や凹凸を自然な版木として利用します。",
+      "step": "落ち葉の下側に洗えるペイントの薄い層を転がします。紙に押し付けて剥がします。",
+      "kit": "落ち葉、洗える塗料、ローラー、紙"
+    },
+    "es": {
+      "name": "Impresión de la naturaleza",
+      "description": "Estampa los nervios y los bordes de distintas hojas sobre papel.",
+      "step": "Aplica una capa fina de pintura lavable al revés de una hoja caída. Presiónala sobre el papel y levántala para ver la huella.",
+      "kit": "Hoja caída, pintura lavable, rodillo, papel."
+    },
+    "fr": {
+      "name": "Impression nature",
+      "description": "Utilisez les nervures et les bords inégaux des feuilles comme blocs d'impression naturels.",
+      "step": "Appliquez une fine couche de peinture lavable sur le dessous d'une feuille tombée. Pressez-le sur du papier et décollez-le.",
+      "kit": "Feuille morte, peinture lavable, rouleau, papier"
+    },
+    "de": {
+      "name": "Naturdruck",
+      "description": "Nutze die Adern und unebenen Ränder der Blätter als natürliche Druckstöcke.",
+      "step": "Rolle eine dünne Schicht abwaschbarer Farbe auf die Unterseite eines abgefallenen Blattes. Drücke es auf Papier und ziehe es ab.",
+      "kit": "Abgefallenes Blatt, abwaschbare Farbe, Rolle, Papier"
+    }
+  }
+}

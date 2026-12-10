@@ -1,0 +1,76 @@
+{
+  "order": 1000,
+  "kind": "hobby",
+  "family": "dance",
+  "formats": ["solo", "guided"],
+  "tags": ["footwork", "percussion", "rhythmicMovement", "dance"],
+  "categories": ["move"],
+  "fit": "movement",
+  "difficulty": "careful",
+  "competition": false,
+  "budget": 20,
+  "usual": 75,
+  "ongoing": 12,
+  "energy": "activePace",
+  "places": ["studio"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "A lesson at a dance studio",
+      "name": "Tap dancing",
+      "description": "Use your feet as percussion against a resonant floor.",
+      "step": "Sit on a chair with your feet on the floor. Tap a toe, then a heel, and repeat to a count. Tap shoes and a suitable floor are needed for the full sound.",
+      "kit": "A chair and ordinary shoes for the exercise. Tap shoes and a suitable floor to dance."
+    },
+    "ru": {
+      "sessionCostNote": "Урок в танцевальной студии",
+      "name": "Степ",
+      "description": "Танец, в котором ритм отбивают носками и каблуками обуви.",
+      "step": "Сядь на стул и поставь ноги на пол. По очереди коснись пола носком и каблуком, затем повтори оба движения под счёт. Для звучных ударов в степе нужны специальные туфли и подходящий пол.",
+      "kit": "Стул и обычная обувь для упражнения. Туфли для степа и подходящий пол для танца."
+    },
+    "zh": {
+      "sessionCostNote": "舞蹈工作室的课费",
+      "name": "踢踏舞",
+      "description": "用脚敲击有共鸣的地板。",
+      "step": "坐在椅子上，双脚放地。交替用鞋尖和脚跟轻碰地面，跟着数拍重复。要练踢踏舞的清晰击打声，需要专用舞鞋和合适地板。",
+      "kit": "练习需要椅子和普通鞋。跳舞需要踢踏舞鞋和合适地板。"
+    },
+    "ja": {
+      "sessionCostNote": "ダンススタジオのレッスン料",
+      "name": "タップダンス",
+      "description": "共鳴する床に対して足をパーカッションとして使用します。",
+      "step": "椅子に座って足を床に付けます。つま先とかかとで交互に軽く床を打ち、カウントに合わせて繰り返します。音を出して踊るにはタップシューズと適した床が必要です。",
+      "kit": "練習には椅子と普通の靴。踊るにはタップシューズと適した床。"
+    },
+    "es": {
+      "sessionCostNote": "Clase en un estudio de baile",
+      "name": "Claqué",
+      "description": "Marca un ritmo con los pies y escucha cómo suena cada golpe en el suelo.",
+      "step": "Siéntate con los pies en el suelo. Toca el suelo con la punta y luego con el talón. Repite siguiendo una cuenta. Para conseguir el sonido del claqué hacen falta zapatos especiales y un suelo adecuado.",
+      "kit": "Silla y calzado corriente para practicar. Zapatos de claqué y suelo adecuado para bailar."
+    },
+    "fr": {
+      "sessionCostNote": "Cours en studio de danse",
+      "name": "Claquettes",
+      "description": "Utilisez vos pieds comme percussions contre un sol résonnant.",
+      "step": "Asseyez-vous les pieds au sol. Touchez le sol de la pointe, puis du talon, et répétez en comptant. Le son des claquettes demande des chaussures et un sol adaptés.",
+      "kit": "Une chaise et des chaussures ordinaires pour l’exercice. Des chaussures de claquettes et un sol adapté pour danser."
+    },
+    "de": {
+      "sessionCostNote": "Unterricht im Tanzstudio",
+      "name": "Stepptanz",
+      "description": "Benutze deine Füße als Schlagzeug gegen einen schwingenden Boden.",
+      "step": "Setz dich mit den Füßen auf den Boden. Tippe erst mit der Spitze, dann mit der Ferse auf und wiederhole es im Takt. Für den Klang beim Stepptanz brauchst du Steppschuhe und einen geeigneten Boden.",
+      "kit": "Stuhl und normale Schuhe für die Übung. Steppschuhe und geeigneter Boden zum Tanzen."
+    }
+  }
+}

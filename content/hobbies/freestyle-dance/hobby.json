@@ -1,0 +1,69 @@
+{
+  "order": 1040,
+  "kind": "hobby",
+  "family": "dance",
+  "formats": ["solo"],
+  "tags": ["improvisation", "rhythmicMovement", "dance"],
+  "categories": ["move"],
+  "fit": "movement",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 35,
+  "ongoing": 0,
+  "energy": "activePace",
+  "places": ["home", "studio", "outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Freestyle dance",
+      "description": "Follow a song with spontaneous movements at your own pace.",
+      "step": "Pick a short track and move only your shoulders for the intro. Add steps at the chorus.",
+      "kit": "Music player, open space"
+    },
+    "ru": {
+      "name": "Танцевальная импровизация",
+      "description": "Танец под музыку без заранее выученной последовательности движений.",
+      "step": "Освободи место и включи песню. Во вступлении двигай плечами в такт. На припеве добавь шаг вправо и шаг влево.",
+      "kit": "Музыка, место для движения."
+    },
+    "zh": {
+      "name": "自由舞",
+      "description": "放一首歌，跟着自己的节奏，把随兴想到的动作连起来。",
+      "step": "选择一首短曲，在前奏时只移动肩膀。在合唱部分添加步骤。",
+      "kit": "音乐播放器、开放空间"
+    },
+    "ja": {
+      "name": "フリースタイルダンス",
+      "description": "曲に合わせて、思いついた動きを自分のペースでつなげます。",
+      "step": "短いトラックを選択し、イントロでは肩だけを動かします。サビ部分にステップを追加します。",
+      "kit": "音楽プレーヤー、オープンスペース"
+    },
+    "es": {
+      "name": "Baile estilo libre",
+      "description": "Sigue una canción con movimientos espontáneos a tu propio ritmo.",
+      "step": "Elige una pista corta y mueve solo los hombros para la introducción. Añade pasos en el coro.",
+      "kit": "Reproductor de música, espacio abierto."
+    },
+    "fr": {
+      "name": "Danse libre",
+      "description": "Bougez comme vous en avez envie, en suivant le rythme d’un morceau.",
+      "step": "Choisissez une piste courte et bougez uniquement vos épaules pour l’intro. Ajoutez des pas au refrain.",
+      "kit": "Lecteur de musique, espace ouvert"
+    },
+    "de": {
+      "name": "Freestyle-Tanz",
+      "description": "Folge einem Lied mit spontanen Bewegungen in deinem eigenen Tempo.",
+      "step": "Wähle einen kurzen Titel und bewege für das Intro nur deine Schultern. Füge Schritte im Refrain hinzu.",
+      "kit": "Musikplayer, offener Raum"
+    }
+  }
+}

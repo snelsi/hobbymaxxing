@@ -1,0 +1,75 @@
+{
+  "order": 340,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["stitching", "textilePatterns", "collage"],
+  "categories": ["craft"],
+  "fit": "texture",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 7,
+  "usual": 60,
+  "ongoing": 2,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Felt, fabric and thread",
+      "name": "Applique",
+      "description": "Layer one piece of fabric on another to make a raised picture.",
+      "step": "Cut a felt cloud and attach it to a fabric square with small stitches around its edge.",
+      "kit": "Felt, fabric, needle, thread, scissors"
+    },
+    "ru": {
+      "sessionCostNote": "Фетр, ткань и нитки",
+      "name": "Аппликация из ткани",
+      "description": "Рисунок из кусочков ткани, пришитых к основе.",
+      "step": "Вырежи из фетра облако и положи на хлопковый лоскут. Пришей его короткими стежками по краю.",
+      "kit": "Фетр, ткань, игла, нитки, ножницы."
+    },
+    "zh": {
+      "sessionCostNote": "毛毡、布料和线",
+      "name": "贴布绣",
+      "description": "把剪好的布片缝在另一块布上，做出有层次的图案。",
+      "step": "剪一块毛毡云，将其固定在一块方形布料上，边缘周围缝上小针。",
+      "kit": "毛毡、布、针、线、剪刀"
+    },
+    "ja": {
+      "sessionCostNote": "フェルト、布、糸",
+      "name": "アップリケ",
+      "description": "布を切って別の布に重ね、立体感のある模様を作ります。",
+      "step": "フェルトの雲を切り取り、端の周りに小さなステッチを入れて正方形の布地に貼り付けます。",
+      "kit": "フェルト、布、針、糸、はさみ"
+    },
+    "es": {
+      "sessionCostNote": "Fieltro, tela e hilo",
+      "name": "Apliques",
+      "description": "Superpón retales para crear un dibujo con relieve.",
+      "step": "Corta una nube de fieltro y fíjala a un cuadrado de tela con pequeños puntos alrededor de su borde.",
+      "kit": "Fieltro, tela, aguja, hilo, tijeras."
+    },
+    "fr": {
+      "sessionCostNote": "Feutrine, tissu et fil",
+      "name": "Appliqué",
+      "description": "Superposez un morceau de tissu sur un autre pour créer une image en relief.",
+      "step": "Découpez un nuage de feutre et attachez-le à un carré de tissu avec de petits points sur son pourtour.",
+      "kit": "Feutre, tissu, aiguille, fil, ciseaux"
+    },
+    "de": {
+      "sessionCostNote": "Filz, Stoff und Garn",
+      "name": "Applikation",
+      "description": "Lege ein Stück Stoff auf ein anderes, um ein Motiv mit Relief zu gestalten.",
+      "step": "Schneide eine Filzwolke aus und befestige sie mit kleinen Stichen am Rand an einem Stoffquadrat.",
+      "kit": "Filz, Stoff, Nadel, Faden, Schere"
+    }
+  }
+}

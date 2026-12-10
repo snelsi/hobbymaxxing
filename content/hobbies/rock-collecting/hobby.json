@@ -1,0 +1,110 @@
+{
+  "order": 730,
+  "kind": "hobby",
+  "family": "stone-collections",
+  "formats": ["solo"],
+  "tags": ["geology", "specimens", "cataloguing"],
+  "categories": ["collect", "nature"],
+  "fit": "observe",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["outdoors", "home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    },
+    {
+      "id": "mineral-cataloguing",
+      "type": "image",
+      "file": "mineral-cataloguing.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Rock and mineral collecting",
+      "description": "Compare the grains in ordinary stones and the shape and shine of crystals. Keep a label with each specimen.",
+      "step": "Where collecting is permitted, choose three loose stones. Sketch and label their texture and location. At home, start a mineral catalogue with a labelled specimen. Sketch one face and copy the location on its label.",
+      "kit": "Notebook and pencil. A magnifier helps with small grains and crystal faces.",
+      "media": {
+        "mineral-cataloguing": {
+          "alt": "A purple crystal cluster beside a blank label and magnifier."
+        }
+      }
+    },
+    "ru": {
+      "name": "Коллекционирование камней и минералов",
+      "description": "Сравни зёрна в обычных камнях, форму и блеск кристаллов. Подпиши каждый образец.",
+      "step": "Там, где сбор разрешён, выбери пару лежащих камней. Запиши место и по одной детали, по которой отличишь каждый. Дома начни каталог минералов с подписанного образца. Зарисуй одну грань и перепиши место находки с этикетки.",
+      "kit": "Блокнот и карандаш. Мелкие зёрна и грани удобно рассматривать через лупу.",
+      "media": {
+        "mineral-cataloguing": {
+          "alt": "Фиолетовые кристаллы рядом с пустой этикеткой и лупой."
+        }
+      }
+    },
+    "zh": {
+      "name": "岩石和矿物收藏",
+      "description": "比较普通石头的颗粒和晶体的形状、光泽。给每件标本留一张标签。",
+      "step": "在允许收集的情况下，选择三块松散的石头。绘制草图并标记其纹理和位置。在家可以用一件带标签的标本开始矿物编目。画下一处晶面，并抄下标签上的产地。",
+      "kit": "笔记本和铅笔。放大镜有助于看清细小颗粒和晶面。",
+      "media": {
+        "mineral-cataloguing": {
+          "alt": "一簇紫色晶体，旁边有空白标签和放大镜。"
+        }
+      }
+    },
+    "ja": {
+      "name": "岩石と鉱物の収集",
+      "description": "身近な石の粒や、結晶の形と光沢を見比べます。標本には一つずつラベルを付けます。",
+      "step": "収集が許可されている場合は、ルースストーンを 3 つ選択します。テクスチャと位置をスケッチしてラベルを付けます。家では、ラベル付きの標本一つから鉱物カタログを作れます。結晶の面を一つ描き、ラベルの産地を書き写します。",
+      "kit": "ノートと鉛筆。細かな粒や結晶の面にはルーペが役立ちます。",
+      "media": {
+        "mineral-cataloguing": {
+          "alt": "紫色の結晶のそばに、空白のラベルとルーペがある。"
+        }
+      }
+    },
+    "es": {
+      "name": "Colección de rocas y minerales",
+      "description": "Compara los granos de las rocas y la forma y el brillo de los cristales. Etiqueta cada ejemplar.",
+      "step": "Cuando esté permitido recolectar, elija tres piedras sueltas. Dibuja y etiqueta su textura y ubicación. En casa, empieza la catalogación de minerales con un ejemplar etiquetado. Dibuja una cara y copia la procedencia de la etiqueta.",
+      "kit": "Cuaderno y lápiz. Una lupa ayuda a ver los granos y las caras pequeñas.",
+      "media": {
+        "mineral-cataloguing": {
+          "alt": "Un grupo de cristales morados junto a una etiqueta en blanco y una lupa."
+        }
+      }
+    },
+    "fr": {
+      "name": "Collection de roches et de minéraux",
+      "description": "Comparez les grains des pierres et la forme et l’éclat des cristaux. Gardez une étiquette avec chaque spécimen.",
+      "step": "Là où la collecte est autorisée, choisissez trois pierres en vrac. Esquissez et étiquetez leur texture et leur emplacement. Chez vous, commencez le catalogage des minéraux avec un spécimen étiqueté. Dessinez une face et recopiez le lieu indiqué sur l’étiquette.",
+      "kit": "Carnet et crayon. Une loupe aide à observer les petits grains et les faces des cristaux.",
+      "media": {
+        "mineral-cataloguing": {
+          "alt": "Un amas de cristaux violets à côté d’une étiquette vierge et d’une loupe."
+        }
+      }
+    },
+    "de": {
+      "name": "Steine und Mineralien sammeln",
+      "description": "Vergleiche die Körnung von Steinen und die Form und den Glanz von Kristallen. Beschrifte jedes Fundstück.",
+      "step": "Such drei lose Steine an einem Ort, an dem Sammeln erlaubt ist. Skizziere ihre Oberflächen und notiere für jeden Stein den Fundort. Beginne zu Hause mit der Katalogisierung von Mineralien. Zeichne eine Fläche eines beschrifteten Kristalls und übernimm den Fundort vom Etikett.",
+      "kit": "Notizbuch und Bleistift. Eine Lupe hilft bei kleinen Körnern und Kristallflächen.",
+      "media": {
+        "mineral-cataloguing": {
+          "alt": "Violette Kristalle neben einem leeren Etikett und einer Lupe."
+        }
+      }
+    }
+  }
+}

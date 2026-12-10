@@ -1,0 +1,68 @@
+{
+  "order": 2300,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["archives", "lightImages", "composition"],
+  "categories": ["photo", "tech", "art"],
+  "fit": "observe",
+  "difficulty": "careful",
+  "competition": false,
+  "budget": 0,
+  "usual": 45,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Digital photo restoration",
+      "description": "Make digital copies of old prints and repair fading, dust marks and small scratches.",
+      "step": "Photograph an old print in even light. Duplicate the image, then crop the copy and correct one dust spot with the retouch tool in a photo editor. Compare it with the original file.",
+      "kit": "A printed photo, phone or scanner, and a photo editor with a retouch tool"
+    },
+    "ru": {
+      "name": "Цифровая реставрация фотографий",
+      "description": "Работа с цифровыми копиями старых снимков: восстановление контраста и удаление пятен и царапин.",
+      "step": "Сфотографируй старый отпечаток при ровном свете. Сделай копию файла, обрежь лишнее и убери на копии одно пятнышко инструментом ретуши. Сравни результат с исходным файлом.",
+      "kit": "Бумажная фотография, телефон или сканер и фоторедактор с инструментом ретуши."
+    },
+    "zh": {
+      "name": "老照片数字修复",
+      "description": "为老照片制作数字副本，处理褪色、尘点和细小划痕。",
+      "step": "在光线均匀的地方拍下旧照片。复制图像，裁掉副本多余的边缘，再用编辑器的修复工具去掉一个尘点，和原始文件比较。",
+      "kit": "纸质照片、手机或扫描仪，以及带修复工具的图片编辑器"
+    },
+    "ja": {
+      "name": "古い写真のデジタル修復",
+      "description": "古いプリントをデジタル化し、色あせやほこり、小さな傷を修正する。",
+      "step": "光が均等に当たる場所で古い写真を撮る。画像を複製して余分な部分を切り取り、修復ツールでほこりの跡を1つ消す。元のファイルと見比べる。",
+      "kit": "紙焼き写真、スマートフォンかスキャナー、修復ツール付きの写真編集ソフト"
+    },
+    "es": {
+      "name": "Restauración digital de fotos",
+      "description": "Digitaliza fotos antiguas y corrige el desvanecimiento, las motas de polvo y los arañazos pequeños.",
+      "step": "Fotografía una copia en papel con luz uniforme. Duplica el archivo, recorta el sobrante de la copia y borra una mota con la herramienta de retoque de un editor. Compara el resultado con el archivo original.",
+      "kit": "Foto impresa, móvil o escáner y editor con herramienta de retoque"
+    },
+    "fr": {
+      "name": "Restauration numérique de photos",
+      "description": "Numérisez des tirages anciens et corrigez les couleurs passées, les traces de poussière et les petites rayures.",
+      "step": "Photographiez un tirage ancien sous une lumière uniforme. Dupliquez le fichier, recadrez la copie et effacez une tache avec l’outil de retouche d’un éditeur photo. Comparez avec le fichier original.",
+      "kit": "Tirage papier, téléphone ou scanner et éditeur photo avec outil de retouche"
+    },
+    "de": {
+      "name": "Digitale Fotorestaurierung",
+      "description": "Digitalisiere alte Abzüge und korrigiere verblasste Farben, Staubflecken und kleine Kratzer.",
+      "step": "Fotografiere einen alten Abzug bei gleichmäßigem Licht. Dupliziere das Bild, schneide die Kopie zu und entferne einen Staubfleck mit dem Retuschewerkzeug. Vergleiche die Kopie mit der Originaldatei.",
+      "kit": "Fotoabzug, Handy oder Scanner und Bildbearbeitung mit Retuschewerkzeug"
+    }
+  }
+}

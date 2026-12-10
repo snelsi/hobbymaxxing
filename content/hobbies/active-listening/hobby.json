@@ -1,0 +1,68 @@
+{
+  "order": 1150,
+  "kind": "oneOff",
+  "formats": ["solo"],
+  "tags": ["musicalEar", "recordedMusic"],
+  "categories": ["music"],
+  "fit": "rhythm",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 40,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Active listening",
+      "description": "Follow one instrument through a track and hear how the arrangement changes.",
+      "step": "Play a favourite song twice. First trace the bass line, then mark the moments when a new sound appears.",
+      "kit": "Recording, headphones or speakers, notes"
+    },
+    "ru": {
+      "name": "Вдумчивое слушание музыки",
+      "description": "Прослушивание музыки с вниманием к отдельным инструментам и голосам.",
+      "step": "Включи знакомую песню. До первого припева прислушивайся к барабанам. Затем включи песню с начала и прислушайся к другому инструменту.",
+      "kit": "Знакомая песня, наушники или колонки."
+    },
+    "zh": {
+      "name": "专心听音乐",
+      "description": "听歌时盯住一种乐器的声音，留意其他声音什么时候加入，什么时候停下。",
+      "step": "放一首熟悉的歌，听到第一段副歌前，只留意鼓声。再从头放一遍，这次听另一种乐器。",
+      "kit": "一首熟悉的歌，耳机或音箱。"
+    },
+    "ja": {
+      "name": "音楽をじっくり聴く",
+      "description": "曲の中で一つの楽器に耳を傾け、ほかの音が入ったり消えたりするところを探します。",
+      "step": "知っている曲をかけて、最初のサビまでドラムの音に耳を傾けます。曲を頭に戻し、今度は別の楽器を追ってみましょう。",
+      "kit": "聞き慣れた曲と、イヤホンかスピーカー。"
+    },
+    "es": {
+      "name": "Escucha atenta de música",
+      "description": "Sigue un instrumento a lo largo de una canción y escucha cuándo entran o salen los demás.",
+      "step": "Pon una canción que conozcas. Hasta el primer estribillo, presta atención a la batería. Vuelve al principio y sigue otro instrumento.",
+      "kit": "Una canción que conozcas y auriculares o altavoces."
+    },
+    "fr": {
+      "name": "Écoute attentive de musique",
+      "description": "Suivez un instrument tout au long d’un morceau. Écoutez quand les autres entrent ou se taisent.",
+      "step": "Lancez un morceau que vous connaissez. Suivez la batterie jusqu’au premier refrain. Reprenez au début et concentrez-vous sur un autre instrument.",
+      "kit": "Un morceau que vous connaissez et des écouteurs ou des haut-parleurs."
+    },
+    "de": {
+      "name": "Musik bewusst hören",
+      "description": "Hör in einem Stück auf ein Instrument und achte darauf, wann die anderen einsetzen oder aussetzen.",
+      "step": "Spiel ein Lied ab, das du kennst. Hör bis zum ersten Refrain auf das Schlagzeug. Fang noch einmal von vorne an und achte diesmal auf ein anderes Instrument.",
+      "kit": "Ein Lied, das du kennst, und Kopfhörer oder Lautsprecher."
+    }
+  }
+}

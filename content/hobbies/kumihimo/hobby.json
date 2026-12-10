@@ -1,0 +1,76 @@
+{
+  "order": 270,
+  "kind": "hobby",
+  "family": "bracelet-braiding",
+  "formats": ["solo"],
+  "tags": ["braiding", "cords", "jewellery"],
+  "categories": ["craft"],
+  "fit": "texture",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 6,
+  "usual": 60,
+  "ongoing": 2,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Yarn for one braid",
+      "name": "Kumihimo",
+      "description": "Move strands around a slotted disk to form a round braid.",
+      "step": "Cut a cardboard disk with eight slots. Follow a seven-strand spiral braid until you have a key fob.",
+      "kit": "Cardboard, seven strands of yarn, scissors"
+    },
+    "ru": {
+      "sessionCostNote": "Пряжа на один шнур",
+      "name": "Кумихимо",
+      "description": "Плетение шнуров из нескольких нитей на диске.",
+      "step": "Возьми схему плетения из семи нитей. Сделай в картонном круге восемь прорезей по краю и отверстие в центре. Свяжи концы нитей, пропусти их в центр и закрепи нити в семи прорезях. Перекладывай третью нить в пустую прорезь, считая каждый раз в одну сторону.",
+      "kit": "Картон, семь отрезков пряжи, ножницы, схема плетения."
+    },
+    "zh": {
+      "sessionCostNote": "编一根绳用的线",
+      "name": "日式组纽编织",
+      "description": "将线绕着带槽的圆盘移动，形成圆形编织物。",
+      "step": "剪出一个有八个槽的纸板盘。沿着七股螺旋辫子编织，直到获得钥匙扣。",
+      "kit": "卡纸、七股纱线、剪刀"
+    },
+    "ja": {
+      "sessionCostNote": "組みひも1本分の糸",
+      "name": "組みひも",
+      "description": "スロット付きディスクの周りでストランドを動かして、丸い組紐を形成します。",
+      "step": "8 つのスロットを備えたボール紙のディスクを切り取ります。キーホルダーが完成するまで、7 本の螺旋状の三つ編みを繰り返します。",
+      "kit": "ボール紙、糸7本、ハサミ"
+    },
+    "es": {
+      "sessionCostNote": "Hilo para un cordón",
+      "name": "Trenzado kumihimo",
+      "description": "Mueve los hilos de una ranura a otra en el disco hasta formar un cordón redondo.",
+      "step": "Corta un disco de cartón con ocho ranuras. Sigue una trenza en espiral de siete hebras hasta que tengas un llavero.",
+      "kit": "Cartón, siete hilos de hilo, tijeras."
+    },
+    "fr": {
+      "sessionCostNote": "Fil pour un cordon",
+      "name": "Tressage kumihimo",
+      "description": "Déplacez les brins autour d’un disque fendu pour former une tresse ronde.",
+      "step": "Découpez un disque en carton comportant huit fentes. Suivez une tresse en spirale à sept brins jusqu'à ce que vous ayez un porte-clés.",
+      "kit": "Carton, sept brins de fil, ciseaux"
+    },
+    "de": {
+      "sessionCostNote": "Garn für eine Kordel",
+      "name": "Kumihimo flechten",
+      "description": "Führe die Stränge um eine Schlitzscheibe herum, sodass ein runder Zopf entsteht.",
+      "step": "Schneide eine Pappscheibe mit acht Schlitzen zurecht. Flechte nach einer Anleitung mit sieben Fäden eine kurze Spiralkordel für einen Schlüsselanhänger.",
+      "kit": "Karton, sieben Garnstränge, Schere"
+    }
+  }
+}

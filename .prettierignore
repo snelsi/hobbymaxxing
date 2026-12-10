@@ -1,0 +1,10 @@
+.next/
+next-env.d.ts
+*.tsbuildinfo
+output/
+.playwright-cli/
+pnpm-lock.yaml
+generated/hobbies/
+generated/guides/
+public/hobby-media/
+public/guide-media/

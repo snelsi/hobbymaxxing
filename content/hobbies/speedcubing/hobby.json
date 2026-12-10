@@ -1,0 +1,68 @@
+{
+  "order": 1490,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["shapePuzzles", "geometricPatterns"],
+  "categories": ["games"],
+  "fit": "puzzle",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 12,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Speedcubing",
+      "description": "Rotate layers of a cube to build colour patterns efficiently.",
+      "step": "Use a beginner guide to solve just the white cross, matching the side colours to their centres.",
+      "kit": "Three-by-three cube, beginner diagram"
+    },
+    "ru": {
+      "name": "Спидкубинг",
+      "description": "Сборка кубика Рубика на время. Начать можно с изучения последовательности ходов.",
+      "step": "Найди инструкцию по сборке кубика 3 × 3 для начинающих. По схеме собери белый крест и проверь, что боковые цвета его деталей совпадают с цветами центров.",
+      "kit": "Кубик 3 × 3, схема для начинающих."
+    },
+    "zh": {
+      "name": "魔方速拧",
+      "description": "旋转立方体的层以有效地构建颜色图案。",
+      "step": "使用初学者指南来解决白色十字，将侧面颜色与其中心相匹配。",
+      "kit": "三阶魔方和入门图解"
+    },
+    "ja": {
+      "name": "スピードキューブ",
+      "description": "立方体のレイヤーを回転させて、カラーパターンを効率的に構築します。",
+      "step": "初心者ガイドを使用して、白い十字だけを解き、側面の色を中心に合わせます。",
+      "kit": "3×3のキューブと初心者向けの手順図"
+    },
+    "es": {
+      "name": "Cubo de Rubik a contrarreloj",
+      "description": "Gira las capas del cubo para colocar las piezas en su sitio con cada vez menos pausas.",
+      "step": "Sigue una guía para principiantes y forma una cruz blanca. Comprueba que el otro color de cada pieza de la cruz coincida con el centro de su cara.",
+      "kit": "Cubo de tres por tres, diagrama para principiantes"
+    },
+    "fr": {
+      "name": "Résolution rapide du cube",
+      "description": "Faites pivoter les couches d'un cube pour créer efficacement des motifs de couleurs.",
+      "step": "Utilisez un guide pour débutant pour résoudre uniquement la croix blanche, en faisant correspondre les couleurs des côtés à leurs centres.",
+      "kit": "Cube trois par trois, diagramme pour débutant"
+    },
+    "de": {
+      "name": "Speedcubing",
+      "description": "Drehe die Schichten eines Würfels, um Farbmuster effizient zu erstellen.",
+      "step": "Verwende eine Anleitung für Anfänger, um nur das weiße Kreuz zu lösen und die Seitenfarben an ihre Mitte anzupassen.",
+      "kit": "Drei-mal-drei-Würfel, Diagramm für Anfänger"
+    }
+  }
+}

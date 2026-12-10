@@ -1,0 +1,75 @@
+{
+  "order": 1220,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["breadDough", "baking", "fermentation"],
+  "categories": ["food"],
+  "fit": "flavour",
+  "difficulty": "careful",
+  "competition": false,
+  "budget": 9,
+  "usual": 50,
+  "ongoing": 2,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Flour and salt for a bake",
+      "name": "Sourdough",
+      "description": "Work with a living starter and watch slow fermentation give bread its texture.",
+      "step": "Mix 50 g of whole-grain flour and 50 g of water in a jar. Cover loosely and leave at room temperature. The next day, keep 50 g of the mixture and add 50 g each of flour and water. From day three, repeat morning and evening. Give it at least five days. Once it reliably doubles within 6–8 hours of feeding, use it in a simple bread recipe.",
+      "kit": "To start: whole-grain flour, water, a jar, and kitchen scales. For baking: flour, salt, a bowl, and an oven."
+    },
+    "ru": {
+      "sessionCostNote": "Мука и соль на выпечку",
+      "name": "Хлеб на закваске",
+      "description": "Выведение закваски из муки и воды и выпечка хлеба на ней.",
+      "step": "Смешай в банке 50 г цельнозерновой муки и 50 г воды. Прикрой крышкой и оставь при комнатной температуре. На следующий день оставь 50 г смеси и добавь по 50 г муки и воды. С третьего дня повторяй это утром и вечером. Закваске понадобится минимум пять дней. Когда она будет стабильно удваиваться за 6–8 часов после подкормки, можно печь хлеб.",
+      "kit": "Для закваски нужны цельнозерновая мука, вода, банка и кухонные весы. Для хлеба пригодятся мука, соль, миска и духовка."
+    },
+    "zh": {
+      "sessionCostNote": "烤一炉面包用的面粉和盐",
+      "name": "制作酸种面包",
+      "description": "用活跃的面包酵种和面，观察面团在慢慢发酵中膨胀。",
+      "step": "在罐子里混合 50 克全麦面粉和 50 克水，盖上盖子，留一点缝，在室温下放置。第二天只留 50 克混合物，再加入 50 克面粉和 50 克水。从第三天起每天早晚各重复一次。培养酸种至少需要五天。每次喂养后，酸种都能在 6–8 小时内涨到原来的两倍，就可以用来烤面包了。",
+      "kit": "培养酸种需要全麦面粉、水、罐子和厨房秤。做面包还需要面粉、盐、碗和烤箱。"
+    },
+    "ja": {
+      "sessionCostNote": "パン1回分の小麦粉と塩",
+      "name": "天然酵母パン作り",
+      "description": "元気なパン種を生地に混ぜ、ゆっくり膨らむ様子を観察します。",
+      "step": "びんに全粒粉50gと水50gを入れて混ぜ、ふたを軽くのせて室温に置きます。翌日は混ぜたものを50gだけ残し、小麦粉と水を50gずつ加えます。3日目からは朝晩に同じ作業を繰り返します。種が育つまで少なくとも5日かかります。粉と水を足してから6〜8時間で安定して2倍に膨らむようになったら、パンを焼けます。",
+      "kit": "種作りには全粒粉、水、びん、キッチンスケール。パン作りには小麦粉、塩、ボウル、オーブン。"
+    },
+    "es": {
+      "sessionCostNote": "Harina y sal para una hornada",
+      "name": "Pan de masa madre",
+      "description": "Mezcla una masa con un cultivo activo y observa cómo gana volumen durante la fermentación.",
+      "step": "Mezcla 50 g de harina integral y 50 g de agua en un tarro. Tápalo sin cerrarlo del todo y déjalo a temperatura ambiente. Al día siguiente, conserva 50 g de la mezcla y añade 50 g de harina y 50 g de agua. A partir del tercer día, repite por la mañana y por la noche. Calcula al menos cinco días. Cuando la masa madre duplique su volumen en 6–8 horas tras cada alimentación, estará lista para hacer pan.",
+      "kit": "Para empezar, harina integral, agua, un tarro y una báscula de cocina. Para el pan, harina, sal, un bol y un horno."
+    },
+    "fr": {
+      "sessionCostNote": "Farine et sel pour une fournée",
+      "name": "Pain au levain",
+      "description": "Préparez une petite pâte avec du levain actif et observez sa lente fermentation.",
+      "step": "Mélangez 50 g de farine complète et 50 g d’eau dans un bocal. Posez le couvercle sans le visser et laissez le bocal à température ambiante. Le lendemain, gardez 50 g du mélange et ajoutez 50 g de farine et 50 g d’eau. À partir du troisième jour, répétez matin et soir. Comptez au moins cinq jours. Quand le levain double de volume en 6 à 8 heures après chaque rafraîchi, vous pouvez l’utiliser pour faire du pain.",
+      "kit": "Pour le levain, de la farine complète, de l’eau, un bocal et une balance de cuisine. Pour le pain, de la farine, du sel, un saladier et un four."
+    },
+    "de": {
+      "sessionCostNote": "Mehl und Salz für einen Backdurchgang",
+      "name": "Sauerteigbrot backen",
+      "description": "Setze einen kleinen Teig mit aktivem Sauerteig an und beobachte, wie er langsam aufgeht.",
+      "step": "Verrühre 50 g Vollkornmehl und 50 g Wasser in einem Glas. Lege den Deckel locker auf und lass das Glas bei Raumtemperatur stehen. Behalte am nächsten Tag 50 g der Mischung und gib je 50 g Mehl und Wasser dazu. Wiederhole das ab dem dritten Tag morgens und abends. Rechne mit mindestens fünf Tagen. Wenn sich das Volumen nach dem Füttern zuverlässig in 6–8 Stunden verdoppelt, kannst du damit Brot backen.",
+      "kit": "Für den Sauerteigansatz brauchst du Vollkornmehl, Wasser, ein Glas und eine Küchenwaage. Zum Brotbacken brauchst du Mehl, Salz, eine Schüssel und einen Backofen."
+    }
+  }
+}

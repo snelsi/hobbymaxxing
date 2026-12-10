@@ -1,0 +1,68 @@
+{
+  "order": 1360,
+  "kind": "oneOff",
+  "formats": ["solo"],
+  "tags": ["flavourTasting", "flavourPairing"],
+  "categories": ["food"],
+  "fit": "flavour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 7,
+  "usual": 30,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Spice blending",
+      "description": "Compare ground spices by scent and combine them into a personal blend.",
+      "step": "Mix small pinches of cumin, coriander and paprika. Try the blend on a roasted potato and record the ratio.",
+      "kit": "Three spices, spoons, small jar, potato"
+    },
+    "ru": {
+      "name": "Смеси специй",
+      "description": "Составление смесей специй для разных блюд.",
+      "step": "Смешай по щепотке молотой зиры, кориандра и паприки. Добавь немного смеси к кусочку готового картофеля и запиши пропорции, если захочешь повторить.",
+      "kit": "Три молотые специи, ложки, маленькая банка, готовый картофель."
+    },
+    "zh": {
+      "name": "香料混合",
+      "description": "按气味比较研磨香料，并将它们组合成个人混合物。",
+      "step": "混合小撮孜然、香菜和辣椒粉。在烤土豆上尝试混合并记录比例。",
+      "kit": "三种香料，勺子，小罐子，土豆"
+    },
+    "ja": {
+      "name": "スパイスブレンド",
+      "description": "粉砕したスパイスを香りで比較し、個人的なブレンドに組み合わせます。",
+      "step": "クミン、コリアンダー、パプリカを少しずつ混ぜます。ローストポテトにブレンドを試して、その比率を記録してください。",
+      "kit": "スパイス3種、スプーン、小瓶、ジャガイモ"
+    },
+    "es": {
+      "name": "Mezcla de especias",
+      "description": "Huele varias especias molidas y combina las que te gusten en una mezcla.",
+      "step": "Mezcla pequeñas pizcas de comino, cilantro y pimentón. Prueba la mezcla con una patata asada y apunta cuánto has usado de cada especia.",
+      "kit": "Tres especias, cucharas, tarro pequeño, patata."
+    },
+    "fr": {
+      "name": "Mélange d'épices",
+      "description": "Comparez les épices moulues par parfum et combinez-les dans un mélange personnel.",
+      "step": "Mélangez des petites pincées de cumin, de coriandre et de paprika. Essayez le mélange sur une pomme de terre rôtie et notez le rapport.",
+      "kit": "Trois épices, cuillères, petit pot, pomme de terre"
+    },
+    "de": {
+      "name": "Gewürzmischung",
+      "description": "Vergleiche gemahlene Gewürze nach Duft und kombiniere sie zu einer persönlichen Mischung.",
+      "step": "Kleine Prisen Kreuzkümmel, Koriander und Paprika vermischen. Probiere die Mischung mit einer Bratkartoffel aus und notiere das Verhältnis.",
+      "kit": "Drei Gewürze, Löffel, kleines Glas, Kartoffel"
+    }
+  }
+}

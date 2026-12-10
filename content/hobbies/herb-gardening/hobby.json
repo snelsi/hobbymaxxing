@@ -1,0 +1,68 @@
+{
+  "order": 820,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["growing", "plantCare", "ediblePlants"],
+  "categories": ["nature"],
+  "fit": "observe",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 8,
+  "usual": 20,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home", "outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Herb gardening",
+      "description": "Grow herbs near a window and watch each new set of leaves unfold.",
+      "step": "Fill a pot that has drainage holes with potting mix. Sow basil seeds at the depth on the packet, water them and add a label with the date.",
+      "kit": "Pot, saucer, potting mix, basil seeds"
+    },
+    "ru": {
+      "name": "Травы на подоконнике",
+      "description": "Выращивание съедобных трав в горшках дома.",
+      "step": "Насыпь грунт в горшок с отверстиями. Посей базилик по инструкции на пакете, полей и поставь этикетку с датой.",
+      "kit": "Горшок, поддон, грунт, семена базилика."
+    },
+    "zh": {
+      "name": "种植香草",
+      "description": "在窗户附近种植香草，观察每一片新叶子的展开。",
+      "step": "选一个底部有排水孔的花盆，装入盆栽土。按种子袋上标明的深度播下罗勒种子，浇水，再插上写有日期的标签。",
+      "kit": "花盆、盆托、盆栽土、罗勒种子"
+    },
+    "ja": {
+      "name": "ハーブ栽培",
+      "description": "窓の近くでハーブを育て、新しい葉が展開するのを観察してください。",
+      "step": "底に穴のある鉢に培養土を入れます。種袋に書かれた深さにバジルの種をまき、水をやって、日付を書いたラベルを立てます。",
+      "kit": "植木鉢、受け皿、培養土、バジルの種"
+    },
+    "es": {
+      "name": "Cultivo de hierbas aromáticas",
+      "description": "Cultiva hierbas junto a una ventana y observa cómo se abren las hojas nuevas.",
+      "step": "Llena de sustrato una maceta con agujeros. Siembra albahaca a la profundidad indicada en el paquete y pon una etiqueta con la fecha.",
+      "kit": "Maceta con agujeros, plato, sustrato y semillas de albahaca"
+    },
+    "fr": {
+      "name": "Culture d’herbes aromatiques",
+      "description": "Faites pousser des herbes près d’une fenêtre et regardez chaque nouvelle série de feuilles se déployer.",
+      "step": "Remplissez de terreau un pot percé au fond. Semez le basilic à la profondeur indiquée sur le sachet, arrosez et ajoutez une étiquette avec la date.",
+      "kit": "Pot, soucoupe, terreau, graines de basilic"
+    },
+    "de": {
+      "name": "Kräuter ziehen",
+      "description": "Züchte Kräuter in der Nähe eines Fensters und beobachte, wie sich jedes neue Blattpaar entfaltet.",
+      "step": "Fülle einen Topf mit Abflusslöchern mit Blumenerde. Säe die Basilikumsamen so tief, wie es auf der Packung steht. Gieß sie an und steck ein Schild mit dem Datum dazu.",
+      "kit": "Topf, Untertasse, Blumenerde, Basilikumsamen"
+    }
+  }
+}

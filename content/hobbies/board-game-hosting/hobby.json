@@ -1,0 +1,68 @@
+{
+  "order": 1940,
+  "kind": "oneOff",
+  "formats": ["group"],
+  "tags": ["boardTactics", "sharedGames"],
+  "categories": ["social", "games"],
+  "fit": "people",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 120,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home", "community"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Board game hosting",
+      "description": "Choose a game, explain the rules and help a table get playing.",
+      "step": "Set up a game with short rules at home. Take one turn as each of two players so you can explain how the game starts.",
+      "kit": "A board game and a table. You’ll need other players to host a game."
+    },
+    "ru": {
+      "name": "Вечера настольных игр",
+      "description": "Подбор настольных игр и проведение встреч, на которых в них играют.",
+      "step": "Возьми игру с короткими правилами и разложи её дома. Сделай по одному ходу за двух игроков, чтобы проверить, как объяснить начало партии.",
+      "kit": "Настольная игра и стол. Для встречи нужны участники."
+    },
+    "zh": {
+      "name": "组织桌游之夜",
+      "description": "挑一款桌游，讲清规则，带大家玩完开头几轮。",
+      "step": "在家摆好一款规则简单的桌游。分别替两名玩家走一步，练习怎样说明游戏开局。",
+      "kit": "桌游和桌子。正式开局时需要其他玩家。"
+    },
+    "ja": {
+      "name": "ボードゲーム会の企画",
+      "description": "ゲームを選んでルールを説明し、みんなが最初の手番を進められるように手伝います。",
+      "step": "ルールが短いゲームを家で並べます。二人分の最初の手番を一人で試して、ゲームの始め方を説明できるようにします。",
+      "kit": "ボードゲームと机。会を開くときは参加者が必要です。"
+    },
+    "es": {
+      "name": "Organizar noches de juegos",
+      "description": "Elige un juego, explica las reglas y ayuda al grupo a jugar los primeros turnos.",
+      "step": "Prepara en casa un juego de reglas breves. Haz un turno por cada uno de dos jugadores para ensayar cómo explicar el inicio.",
+      "kit": "Un juego de mesa y una mesa. Para organizar una partida necesitarás participantes."
+    },
+    "fr": {
+      "name": "Organisation de soirées jeux",
+      "description": "Choisissez un jeu, expliquez les règles et accompagnez le groupe pendant les premiers tours.",
+      "step": "Installez chez vous un jeu aux règles courtes. Jouez un tour pour chacun de deux joueurs pour préparer l’explication du début de partie.",
+      "kit": "Un jeu de société et une table. Pour organiser une partie, il faudra des participants."
+    },
+    "de": {
+      "name": "Spieleabende organisieren",
+      "description": "Such ein Spiel aus, erklär die Regeln und hilf der Runde bei den ersten Zügen.",
+      "step": "Baue zu Hause ein Spiel mit kurzen Regeln auf. Spiele für zwei Personen je einen Zug durch, damit du den Anfang erklären kannst.",
+      "kit": "Ein Brettspiel und ein Tisch. Für die Spielrunde brauchst du weitere Teilnehmende."
+    }
+  }
+}

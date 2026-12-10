@@ -1,0 +1,68 @@
+{
+  "order": 1090,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["chords", "melody", "keys"],
+  "categories": ["music"],
+  "fit": "rhythm",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Keyboard",
+      "description": "Arrange notes into chords and hear how their colours change.",
+      "step": "Use a free virtual keyboard or a borrowed one. Find C, E and G and sound them together, then separately.",
+      "kit": "Keyboard or virtual piano, note diagram"
+    },
+    "ru": {
+      "name": "Клавишные",
+      "description": "Игра мелодий и аккордов на клавишном инструменте.",
+      "step": "Открой виртуальное пианино или найди схему нот для клавиш. Найди до, ми и соль. Сыграй их по очереди, затем нажми вместе, если инструмент это позволяет.",
+      "kit": "Клавишный инструмент или виртуальное пианино, схема нот."
+    },
+    "zh": {
+      "name": "电子琴",
+      "description": "同时按下几个琴键，换一个和弦，听听两次的声音有什么不同。",
+      "step": "使用免费的虚拟键盘或借用的虚拟键盘。找到 C、E 和 G，将它们一起发声，然后分别发声。",
+      "kit": "键盘或虚拟钢琴，音符图"
+    },
+    "ja": {
+      "name": "電子キーボード",
+      "description": "いくつかの音を同時に鳴らし、和音を変えると響きがどう違うか聴き比べます。",
+      "step": "無料の仮想キーボードまたは借用した仮想キーボードを使用します。 C、E、G を見つけて、一緒に鳴らしたり、別々に鳴らしたりします。",
+      "kit": "キーボードまたは仮想ピアノ、音符図"
+    },
+    "es": {
+      "name": "Teclado musical",
+      "description": "Toca varias notas a la vez y escucha cómo cambia el sonido al cambiar de acorde.",
+      "step": "Abre un teclado virtual gratuito o usa uno prestado. Busca do, mi y sol. Toca las tres notas juntas y luego una por una.",
+      "kit": "Teclado o piano virtual, diagrama de notas."
+    },
+    "fr": {
+      "name": "Clavier musical",
+      "description": "Jouez plusieurs notes à la fois et écoutez la différence d’un accord à l’autre.",
+      "step": "Utilisez un clavier virtuel gratuit ou emprunté. Trouvez C, E et G et faites-les entendre ensemble, puis séparément.",
+      "kit": "Clavier ou piano virtuel, diagramme de notes"
+    },
+    "de": {
+      "name": "Keyboard spielen",
+      "description": "Spiele mehrere Töne gleichzeitig und höre, wie unterschiedlich die Akkorde klingen.",
+      "step": "Benutze eine kostenlose virtuelle Tastatur oder eine geliehene. Finde C, E und G und lasse sie zusammen und dann einzeln erklingen.",
+      "kit": "Tastatur oder virtuelles Klavier, Notendiagramm"
+    }
+  }
+}

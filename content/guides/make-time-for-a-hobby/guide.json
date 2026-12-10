@@ -1,0 +1,371 @@
+{
+  "order": 3,
+  "related": ["knitting", "nature-journaling"],
+  "cover": "cover.jpg",
+  "locales": {
+    "en": {
+      "title": "How to come back to a hobby without a rigid schedule",
+      "description": "Tie a small action to a moment that already happens, and plan how to pick it up after a missed session.",
+      "category": "Habits",
+      "tags": ["Routines", "Starting again"],
+      "imageAlt": "A cup of tea next to knitting in progress",
+      "explanation": {
+        "title": "Choose a moment that already happens",
+        "paragraphs": [
+          "Link a small action to something you already do. While the kettle heats, pick out three edge pieces from a jigsaw puzzle. While a file opens, write one line. Keep the supplies where you’ll use them.",
+          "If you miss the moment, use the same cue the next time it happens. A step you can do on a busy day makes it easier to come back after a break."
+        ]
+      },
+      "situations": {
+        "title": "Make it easy to pick up",
+        "items": [
+          {
+            "title": "Your schedule keeps shifting",
+            "example": "Twenty minutes at the same time works only on some days.",
+            "action": "Link a few stitches to sitting down after dinner and keep the knitting nearby."
+          },
+          {
+            "title": "You always have to find your place again",
+            "example": "Even a short session starts by finding the pattern and counting rows.",
+            "action": "Before putting it away, mark the next row or leave yourself one sentence about where to start."
+          },
+          {
+            "title": "A missed session turns into a long break",
+            "example": "After a week off, it feels as though you need a whole evening to catch up.",
+            "action": "At the next familiar cue, return to one row or one line. Decide how much more to do once you’ve started."
+          }
+        ]
+      },
+      "practice": {
+        "title": "One cue, three opportunities",
+        "intro": "Choose a familiar moment and try the same short action the next three times it comes up.",
+        "steps": [
+          {
+            "title": "Pick a moment and an action",
+            "text": "Choose something you often do, then add a small part of your hobby. After clearing the table, you could sort a few puzzle pieces or sketch one object."
+          },
+          {
+            "title": "Set out what you need",
+            "text": "Put the supplies where the action will happen. If you’re using a tool or file, leave it ready at the point where you’ll start."
+          },
+          {
+            "title": "Check whether the cue helped",
+            "text": "After each chance, notice whether you remembered your plan and started. If you often forgot, try a cue that happens closer to your supplies."
+          }
+        ]
+      }
+    },
+    "ru": {
+      "title": "Как возвращаться к хобби без жёсткого графика",
+      "description": "Как связать хобби с привычным действием и проще вернуться к занятию после перерыва.",
+      "category": "Привычки",
+      "tags": ["Регулярность", "Возвращение после паузы"],
+      "imageAlt": "Чашка чая рядом с начатым вязанием",
+      "explanation": {
+        "title": "Выбери привычный момент дня",
+        "paragraphs": [
+          "Свяжи короткое действие с тем, что уже делаешь. Пока греется чайник, найди три детали пазла с прямым краем. Пока открывается файл, запиши одну строку. Держи материалы там, где они понадобятся.",
+          "Если момент прошёл, попробуй снова, когда он повторится. К короткому действию проще вернуться даже в день, когда мало времени."
+        ]
+      },
+      "situations": {
+        "title": "Что помогает вернуться к занятию",
+        "items": [
+          {
+            "title": "Расписание всё время меняется",
+            "example": "Не каждый день получается выделить 20 минут на хобби в одно и то же время.",
+            "action": "Оставь вязание у кресла, чтобы после ужина можно было сесть и провязать несколько петель."
+          },
+          {
+            "title": "Трудно вспомнить, где продолжить",
+            "example": "Даже короткое занятие начинается с поисков схемы и подсчёта рядов.",
+            "action": "Перед тем как убрать работу, отметь следующий ряд маркером или оставь короткую подсказку."
+          },
+          {
+            "title": "Пропуск тянет за собой паузу",
+            "example": "После недели без хобби хочется ждать свободного вечера, чтобы наверстать.",
+            "action": "При следующей возможности начни с одного ряда или одной строки. Решить, продолжать ли, можно уже в процессе."
+          }
+        ]
+      },
+      "practice": {
+        "title": "Три попытки с одной привычкой",
+        "intro": "Выбери знакомый момент дня и попробуй трижды повторить после него одно короткое действие.",
+        "steps": [
+          {
+            "title": "Выбери момент и действие",
+            "text": "Выбери привычное дело и добавь к нему один маленький шаг. Например, когда уберёшь со стола после ужина, разложи несколько деталей пазла или набросай один предмет."
+          },
+          {
+            "title": "Подготовь всё нужное",
+            "text": "Оставь материалы там, где будешь заниматься. Если нужен инструмент или файл, подготовь его так, чтобы было понятно, с чего начать."
+          },
+          {
+            "title": "Проверь, сработало ли напоминание",
+            "text": "Каждый раз отмечай, получилось ли вспомнить о занятии и начать. Если часто забываешь, выбери момент, когда нужные вещи уже под рукой."
+          }
+        ]
+      }
+    },
+    "zh": {
+      "title": "没有固定时间，怎么接着做自己喜欢的事？",
+      "description": "把一个小动作接在每天或每周都会做的事后面。哪怕有一次没做成，也知道下次从哪儿接上。",
+      "category": "习惯",
+      "tags": ["日常安排", "中断后重拾"],
+      "imageAlt": "一杯茶旁边放着没织完的毛线活",
+      "explanation": {
+        "title": "选一个生活里本来就有的时刻",
+        "paragraphs": [
+          "把一个小动作接在平时就会做的事后面。比如等水烧开时，找出三块有直边的拼图；等文件打开时，写一行字。把材料放在会用到的地方。",
+          "如果错过了，就等下次同一个时刻再试。选一个忙的时候也能做的小动作，停了一阵也容易重新开始。"
+        ]
+      },
+      "situations": {
+        "title": "也给下次留好起点",
+        "items": [
+          {
+            "title": "每天的空闲时间都不一样",
+            "example": "固定在同一时间做二十分钟，只有少数日子能做到。",
+            "action": "把织几针接在晚饭后坐下的动作后面，织物就放手边。"
+          },
+          {
+            "title": "每次都要找上次做到哪儿",
+            "example": "哪怕只做一会儿，也要先找图样、数行数。",
+            "action": "收起前标出下一行，或留一句话提醒自己从哪里继续。"
+          },
+          {
+            "title": "漏了一次就越停越久",
+            "example": "一周没有做，就想等一整个空闲晚上补回来。",
+            "action": "熟悉的时机再次出现时，先做一行或写一句。动手之后再决定做多少。"
+          }
+        ]
+      },
+      "practice": {
+        "title": "用同一个提醒试三次",
+        "intro": "选一个熟悉的时刻。接下来三次遇到这个时刻，就试着做同一个小动作。",
+        "steps": [
+          {
+            "title": "选一个时刻和一个动作",
+            "text": "选一件经常做的事，在它后面接上一小段爱好活动。比如收好桌子后，挑几块拼图，或者画一件东西。"
+          },
+          {
+            "title": "备好要用的东西",
+            "text": "把材料放在活动要进行的地方。如果要用工具或文件，就提前准备到能直接开始的位置。"
+          },
+          {
+            "title": "看看提醒有没有用",
+            "text": "每次留意自己有没有想起计划、有没有动手。要是常忘，就换成一个离材料更近的时刻。"
+          }
+        ]
+      }
+    },
+    "ja": {
+      "title": "決まった時間がなくても趣味に戻る方法",
+      "description": "いつもの出来事に小さな動作をつなぎ、一度休んだ後にも再開しやすくします。",
+      "category": "習慣",
+      "tags": ["日課", "再開"],
+      "imageAlt": "お茶のカップと編みかけの毛糸",
+      "explanation": {
+        "title": "普段からある出来事をきっかけにする",
+        "paragraphs": [
+          "短い作業を、普段していることと結びつけます。お湯が沸くのを待つ間にジグソーパズルの端のピースを3つ探す、ファイルが開くのを待つ間に一行書く、などです。道具は使う場所に置いておきましょう。",
+          "そのときにできなかったら、同じきっかけが来たときに試します。忙しい日にもできる一歩なら、間が空いても再開しやすくなります。"
+        ]
+      },
+      "situations": {
+        "title": "戻るときの準備をしておく",
+        "items": [
+          {
+            "title": "予定がよく変わる",
+            "example": "毎日同じ時間に20分取れる日は限られています。",
+            "action": "夕食後に座ったら数目編む、と決めて編み物を手の届くところに置きます。"
+          },
+          {
+            "title": "毎回、途中の位置を探す",
+            "example": "短く練習したいのに、編み図を探して段を数えるところから始まります。",
+            "action": "しまう前に次の段に印をつけるか、次にする手順を一文で書きます。"
+          },
+          {
+            "title": "一度休むと長い中断になる",
+            "example": "一週間の後、取り返せるような空き時間を待っています。",
+            "action": "いつものきっかけが来たら、一段か一行だけ再開します。始めてから、どこまで続けるか決められます。"
+          }
+        ]
+      },
+      "practice": {
+        "title": "同じきっかけで３回試す",
+        "intro": "普段からある出来事を一つ選び、次にその機会が来るたびに同じ短い作業を３回試します。",
+        "steps": [
+          {
+            "title": "きっかけと作業を選ぶ",
+            "text": "よくすることのあとに、趣味の小さな作業を足します。テーブルを片づけたらパズルのピースを少し分ける、物を一つスケッチする、などです。"
+          },
+          {
+            "title": "使うものを出しておく",
+            "text": "作業する場所に道具を置きます。道具やファイルを使うなら、続きからすぐ始められるように準備しておきます。"
+          },
+          {
+            "title": "きっかけが役に立ったか確かめる",
+            "text": "機会が来るたびに、思い出したか、始められたかを振り返ります。忘れがちなら、道具の近くにいるときをきっかけに変えましょう。"
+          }
+        ]
+      }
+    },
+    "es": {
+      "title": "Cómo retomar una afición sin un horario rígido",
+      "description": "Vincula una acción breve a algo que ya haces con frecuencia y decide cómo retomar la afición si un día no puedes.",
+      "category": "Hábitos",
+      "tags": ["Rutinas", "Retomar una afición"],
+      "imageAlt": "Una taza de té al lado de una labor de punto a medias",
+      "explanation": {
+        "title": "Elige un momento que ya forme parte de tu día",
+        "paragraphs": [
+          "Relaciona una acción pequeña con algo que ya haces. Mientras se calienta el agua, busca tres piezas del borde de un puzle. Mientras se abre un archivo, escribe una línea. Deja los materiales donde vayas a usarlos.",
+          "Si se te pasa el momento, aprovecha la siguiente vez que ocurra. Un paso que puedes hacer incluso en un día ajetreado te ayuda a retomar la afición después de una pausa."
+        ]
+      },
+      "situations": {
+        "title": "Prepara el momento de volver",
+        "items": [
+          {
+            "title": "Tu horario cambia mucho",
+            "example": "Veinte minutos a la misma hora solo te encajan algunos días.",
+            "action": "Asocia unas puntadas a sentarte después de cenar y deja el tejido a mano."
+          },
+          {
+            "title": "Siempre tienes que buscar por dónde ibas",
+            "example": "Incluso una sesión corta empieza buscando el patrón y contando filas.",
+            "action": "Antes de guardar el tejido, marca la siguiente fila o deja una nota sobre dónde continuar."
+          },
+          {
+            "title": "Una pausa corta se alarga",
+            "example": "Tras una semana sin practicar, parece que necesitas una tarde entera para ponerte al día.",
+            "action": "Cuando vuelva a aparecer la señal habitual, retoma con una fila o una línea. Decide cuánto haces después de empezar."
+          }
+        ]
+      },
+      "practice": {
+        "title": "Un recordatorio, tres oportunidades",
+        "intro": "Elige un momento habitual y prueba a hacer la misma acción corta las tres próximas veces que llegue.",
+        "steps": [
+          {
+            "title": "Elige un momento y una acción",
+            "text": "Añade un pequeño paso de tu afición a algo que ya haces a menudo. Después de recoger la mesa, puedes ordenar unas piezas de un puzle o dibujar un objeto."
+          },
+          {
+            "title": "Prepara lo que necesitas",
+            "text": "Deja los materiales donde vayas a usarlos. Si necesitas una herramienta o un archivo, déjalos listos en el punto donde empezarás."
+          },
+          {
+            "title": "Comprueba si el recordatorio te sirvió",
+            "text": "Cada vez, fíjate en si recordaste el plan y llegaste a empezar. Si se te olvidó a menudo, elige un momento en que estés más cerca de los materiales."
+          }
+        ]
+      }
+    },
+    "fr": {
+      "title": "Comment reprendre un loisir sans horaire fixe",
+      "description": "Associez un petit geste à un moment familier et prévoyez comment reprendre après une séance manquée.",
+      "category": "Habitudes",
+      "tags": ["Routines", "Reprendre après une pause"],
+      "imageAlt": "Une tasse de thé à côté d’un tricot en cours",
+      "explanation": {
+        "title": "Choisissez un moment qui existe déjà dans votre journée",
+        "paragraphs": [
+          "Associez un petit geste à quelque chose que vous faites déjà. Pendant que l’eau chauffe, cherchez trois pièces de bord de votre puzzle. En attendant qu’un fichier s’ouvre, écrivez une ligne. Gardez le matériel là où vous comptez l’utiliser.",
+          "Si l’occasion vous échappe, réessayez la prochaine fois qu’elle se présente. Un petit geste à votre portée les jours chargés sera plus facile à reprendre après une pause."
+        ]
+      },
+      "situations": {
+        "title": "Préparez la reprise",
+        "items": [
+          {
+            "title": "Les horaires changent souvent",
+            "example": "Un créneau fixe de vingt minutes convient seulement certains jours.",
+            "action": "Associez quelques mailles au moment où vous vous asseyez après le dîner. Gardez le tricot à portée de main."
+          },
+          {
+            "title": "Vous devez retrouver votre place chaque fois",
+            "example": "Même une courte séance commence par chercher le patron et recompter les rangs.",
+            "action": "Avant de ranger, marquez le prochain rang ou laissez-vous une phrase pour savoir où reprendre."
+          },
+          {
+            "title": "Une séance manquée devient une longue pause",
+            "example": "Après une semaine de pause, vous attendez une soirée entière pour rattraper le retard.",
+            "action": "La prochaine fois que l’occasion se présente, reprenez avec un rang ou une ligne. Une fois lancé, vous déciderez si vous voulez continuer."
+          }
+        ]
+      },
+      "practice": {
+        "title": "Un repère, trois occasions",
+        "intro": "Choisissez un moment familier et essayez la même petite action les trois prochaines fois qu’il se présente.",
+        "steps": [
+          {
+            "title": "Choisissez un moment et une action",
+            "text": "Ajoutez un petit geste à quelque chose que vous faites souvent. Après avoir débarrassé la table, triez quelques pièces de puzzle ou dessinez un objet."
+          },
+          {
+            "title": "Préparez ce qu’il vous faut",
+            "text": "Déposez le matériel à l’endroit prévu. Si vous utilisez un outil ou un fichier, laissez-le à portée de main."
+          },
+          {
+            "title": "Vérifiez si le repère vous a aidé",
+            "text": "À chaque occasion, remarquez si vous avez pensé au projet et si vous l’avez commencé. En cas d’oubli fréquent, choisissez un moment où vous êtes plus près du matériel."
+          }
+        ]
+      }
+    },
+    "de": {
+      "title": "Wie du ohne starren Zeitplan zum Hobby zurückkehrst",
+      "description": "Verknüpfe eine kleine Handlung mit einem vertrauten Moment und mach dir den Wiedereinstieg nach einer Pause leicht.",
+      "category": "Gewohnheiten",
+      "tags": ["Alltag", "Wiedereinstieg"],
+      "imageAlt": "Eine Tasse Tee neben einem angefangenen Strickstück",
+      "explanation": {
+        "title": "Such dir einen Moment aus, den es schon gibt",
+        "paragraphs": [
+          "Verbinde einen kleinen Schritt mit etwas, das du ohnehin tust. Während das Wasser heiß wird, such drei Randstücke aus einem Puzzle heraus. Während sich eine Datei öffnet, schreib eine Zeile. Bewahre das Material dort auf, wo du es brauchst.",
+          "Wenn du den Moment verpasst, nutz den gleichen Anlass beim nächsten Mal. Ein Schritt, der auch an einem vollen Tag machbar ist, erleichtert den Wiedereinstieg nach einer Pause."
+        ]
+      },
+      "situations": {
+        "title": "Bereite die Rückkehr vor",
+        "items": [
+          {
+            "title": "Dein Zeitplan ändert sich oft",
+            "example": "Zwanzig Minuten zur selben Uhrzeit passen nur an manchen Tagen.",
+            "action": "Nimm dir ein paar Maschen vor, wenn du nach dem Essen sitzt. Lass das Strickzeug in Reichweite."
+          },
+          {
+            "title": "Du musst jedes Mal die richtige Stelle finden",
+            "example": "Auch eine kurze Einheit beginnt mit der Mustersuche und dem Reihenzählen.",
+            "action": "Markiere die nächste Reihe oder notiere beim Wegräumen, wo du weitermachst."
+          },
+          {
+            "title": "Aus einem Ausfall wird eine lange Pause",
+            "example": "Nach einer Woche Pause wartest du auf einen freien Abend, um aufzuholen.",
+            "action": "Kehre beim nächsten vertrauten Signal zu einer Reihe oder einer Zeile zurück. Entscheide nach dem Anfang, wie viel du machen willst."
+          }
+        ]
+      },
+      "practice": {
+        "title": "Ein Anlass, drei Gelegenheiten",
+        "intro": "Wähle einen vertrauten Moment und probiere denselben kleinen Schritt die nächsten drei Male aus, wenn sich die Gelegenheit ergibt.",
+        "steps": [
+          {
+            "title": "Such dir einen Moment und eine Handlung aus",
+            "text": "Häng einen kleinen Teil deines Hobbys an etwas, das du oft machst. Nachdem du den Tisch abgeräumt hast, kannst du ein paar Puzzleteile sortieren oder einen Gegenstand skizzieren."
+          },
+          {
+            "title": "Leg bereit, was du brauchst",
+            "text": "Leg das Material dorthin, wo du es benutzen wirst. Wenn du ein Werkzeug oder eine Datei brauchst, lass sie dort bereit, wo du anfangen willst."
+          },
+          {
+            "title": "Prüfe, ob der Anlass geholfen hat",
+            "text": "Achte jedes Mal darauf, ob du an deinen Plan gedacht und angefangen hast. Wenn du es oft vergisst, wähle einen Moment, in dem das Material näher bei dir ist."
+          }
+        ]
+      }
+    }
+  }
+}

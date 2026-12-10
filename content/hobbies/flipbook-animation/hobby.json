@@ -1,0 +1,69 @@
+{
+  "order": 590,
+  "kind": "hobby",
+  "family": "animation",
+  "formats": ["solo"],
+  "tags": ["animation", "drawing", "bookArts"],
+  "categories": ["art"],
+  "fit": "colour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 3,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Flipbook animation",
+      "description": "Make a drawing change a little on every page and watch it move under your thumb.",
+      "step": "Draw a bouncing dot on the corners of twenty sticky notes. Flip them and adjust the spacing near the bounce.",
+      "kit": "Sticky notes, pen"
+    },
+    "ru": {
+      "name": "Флипбук",
+      "description": "Анимация из рисунков на страницах маленькой книжки.",
+      "step": "Нарисуй мяч у свободного края блока бумаги. На каждом следующем листе рисуй его немного выше. Пролистай листы большим пальцем.",
+      "kit": "Небольшой блок бумаги и карандаш."
+    },
+    "zh": {
+      "name": "手翻书动画",
+      "description": "每页把图画改一点，再用拇指快速翻页，看它动起来。",
+      "step": "在便签本能翻动的一侧画一个球。每翻到下一页，就把球画高一点。用拇指快速翻页，看看球怎么往上动。",
+      "kit": "一本小便签本和一支铅笔。"
+    },
+    "ja": {
+      "name": "パラパラ漫画作り",
+      "description": "ページごとに絵を少しずつ変え、ぱらぱらめくって動きを作ります。",
+      "step": "メモ帳のめくる側の端にボールを描きます。次のページでは少し上にずらして描き、何枚か繰り返します。親指でぱらぱらめくって、動きを見てみましょう。",
+      "kit": "小さなメモ帳と鉛筆。"
+    },
+    "es": {
+      "name": "Animación con folioscopio",
+      "description": "Cambia un poco el dibujo en cada página y pásalas rápido con el pulgar para verlo moverse.",
+      "step": "Dibuja una pelota cerca del borde libre de un bloc. En cada hoja, dibújala un poco más arriba. Pasa las hojas rápido con el pulgar para ver cómo sube.",
+      "kit": "Un bloc pequeño de papel y un lápiz."
+    },
+    "fr": {
+      "name": "Fabriquer un folioscope",
+      "description": "Modifiez le dessin de page en page, puis feuilletez le carnet rapidement pour le voir bouger.",
+      "step": "Dessinez une balle près du bord libre d’un bloc. Sur chaque feuille, dessinez-la un peu plus haut. Feuilletez le bloc du pouce pour voir la balle monter.",
+      "kit": "Un petit bloc de papier et un crayon."
+    },
+    "de": {
+      "name": "Flipbook-Animation",
+      "description": "Verändere die Zeichnung auf jeder Seite ein wenig. Blättere schnell durch, damit sie sich scheinbar bewegt.",
+      "step": "Zeichne einen Ball an den freien Rand eines Blocks. Zeichne ihn auf jedem neuen Blatt etwas weiter oben. Blättere den Block mit dem Daumen durch und schau, wie der Ball nach oben wandert.",
+      "kit": "Ein kleiner Papierblock und ein Bleistift."
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "order": 1640,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["programming", "digitalDrawing", "geometricPatterns"],
+  "categories": ["tech", "art"],
+  "fit": "puzzle",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 75,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Creative coding",
+      "description": "Give simple drawing instructions to a computer and watch a pattern appear.",
+      "step": "Open a beginner drawing sandbox, draw one circle and use a loop to repeat it in five colours.",
+      "kit": "Computer, browser-based drawing editor"
+    },
+    "ru": {
+      "name": "Творческое программирование",
+      "description": "Создание рисунков и анимаций с помощью кода.",
+      "step": "Открой готовый пример с кругом в редакторе для рисования кодом. Измени значение, которое задаёт цвет или положение круга, и запусти пример снова.",
+      "kit": "Компьютер, браузерный редактор для рисования кодом."
+    },
+    "zh": {
+      "name": "创意编程",
+      "description": "向计算机发出简单的绘图指令并观察图案的出现。",
+      "step": "打开初学者绘图沙箱，画一个圆圈，然后使用循环以五种颜色重复它。",
+      "kit": "电脑和一个能在浏览器里用代码画图的编辑器。"
+    },
+    "ja": {
+      "name": "クリエイティブコーディング",
+      "description": "簡単な描画命令をコンピュータに与えると、パターンが表示されるのを観察します。",
+      "step": "初心者向けの描画サンドボックスを開き、円を 1 つ描き、ループを使用してそれを 5 色で繰り返します。",
+      "kit": "コンピュータ、ブラウザベースの描画エディタ"
+    },
+    "es": {
+      "name": "Programación creativa",
+      "description": "Escribe unas líneas de código para dibujar una figura y mira cómo aparece en la pantalla.",
+      "step": "Abre un editor de dibujo con código para principiantes. Dibuja un círculo y usa un bucle para repetirlo en cinco colores.",
+      "kit": "Editor de dibujos basado en navegador para computadora"
+    },
+    "fr": {
+      "name": "Programmation créative",
+      "description": "Donnez des instructions de dessin simples à un ordinateur et regardez un motif apparaître.",
+      "step": "Ouvrez un bac à sable pour débutants, dessinez un cercle et utilisez une boucle pour le répéter en cinq couleurs.",
+      "kit": "Éditeur de dessins sur ordinateur et sur navigateur"
+    },
+    "de": {
+      "name": "Kreatives Programmieren",
+      "description": "Gib einem Computer einfache Zeichenanweisungen und beobachte, wie ein Muster erscheint.",
+      "step": "Öffne einen einfachen Online-Editor zum Zeichnen mit Code. Lass einen Kreis zeichnen und wiederhole ihn mit einer Schleife in fünf Farben.",
+      "kit": "Computerbasierter, browserbasierter Zeicheneditor"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "order": 2290,
+  "kind": "hobby",
+  "formats": ["solo", "group"],
+  "tags": ["boardTactics", "strategy", "sharedGames"],
+  "categories": ["games"],
+  "fit": "puzzle",
+  "difficulty": "easy",
+  "competition": true,
+  "budget": 0,
+  "usual": 25,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Mancala (Kalah)",
+      "description": "Play a two-player counting game by moving stones one by one around a board of pits.",
+      "step": "Draw two rows of six circles and a larger oval at each end. Put four beans in each circle. Empty a circle on your side and drop one bean in each following space counterclockwise, skipping the far player’s store. Use a Kalah rulesheet or play online against a computer for a full game.",
+      "kit": "Paper and 48 beans, a Kalah set, or a digital version"
+    },
+    "ru": {
+      "name": "Манкала (калах)",
+      "description": "Игра для двоих, в которой камешки раскладывают по лункам по одному и заранее считают, куда попадёт последний.",
+      "step": "Нарисуй два ряда по шесть кругов и по большой лунке на каждом конце. Положи в каждый круг по четыре фасолины. Возьми содержимое одного круга со своей стороны и разложи по одной против часовой стрелки, пропуская большую лунку соперника. Для полной партии открой правила калаха или сыграй онлайн с компьютером.",
+      "kit": "Бумага и 48 фасолин, набор для калаха или онлайн-игра."
+    },
+    "zh": {
+      "name": "播棋（卡拉哈）",
+      "description": "双人计数游戏，把棋子沿着棋盘上的坑一个个分下去。",
+      "step": "在纸上画两排圆圈，每排六个，两端各画一个大坑。每个小圈放四颗豆子。拿起己方一圈的豆子，从下一格开始逆时针逐格放一颗，跳过对方的大坑。想玩完整一局，可以查看卡拉哈规则或在线和电脑对弈。",
+      "kit": "纸和48颗豆子、卡拉哈棋具或网页版游戏"
+    },
+    "ja": {
+      "name": "マンカラ（カラハ）",
+      "description": "盤のくぼみに石を1個ずつ配り、最後の石の行き先を考える2人用のゲーム。",
+      "step": "紙に丸を6つずつ2列描き、両端に大きな穴を1つずつ描く。小さな丸には豆を4粒ずつ置く。自分側の丸から豆を取り、次の穴から反時計回りに1粒ずつ入れ、相手側の大きな穴は飛ばす。1局遊ぶならカラハのルールを読むか、オンラインでコンピューターと対戦する。",
+      "kit": "紙と豆48粒、カラハのセット、またはオンライン版"
+    },
+    "es": {
+      "name": "Mancala (Kalah)",
+      "description": "Juega entre dos repartiendo piedras de una en una por los huecos de un tablero.",
+      "step": "Dibuja dos filas de seis círculos y un óvalo grande en cada extremo. Pon cuatro alubias en cada círculo. Vacía un círculo de tu lado y reparte una alubia en cada hueco siguiente en sentido contrario a las agujas del reloj, saltándote el óvalo rival. Para una partida completa, consulta las reglas del Kalah o juega en línea contra el ordenador.",
+      "kit": "Papel y 48 alubias, un tablero de Kalah o una versión digital"
+    },
+    "fr": {
+      "name": "Mancala (Kalah)",
+      "description": "Jouez à deux en distribuant des pierres une par une dans les cases d’un plateau.",
+      "step": "Dessinez deux rangées de six cercles et un grand ovale à chaque extrémité. Mettez quatre haricots dans chaque cercle. Videz un cercle de votre côté et déposez un haricot dans chaque case suivante, dans le sens inverse des aiguilles d’une montre, en sautant la réserve adverse. Pour une partie complète, lisez les règles du Kalah ou jouez en ligne contre l’ordinateur.",
+      "kit": "Papier et 48 haricots, jeu de Kalah ou version numérique"
+    },
+    "de": {
+      "name": "Mancala (Kalaha)",
+      "description": "Verteile zu zweit Steine einzeln auf die Mulden eines Spielbretts und plane, wo der letzte Stein landet.",
+      "step": "Zeichne zwei Reihen mit je sechs Kreisen und an jedem Ende ein großes Oval. Lege vier Bohnen in jeden kleinen Kreis. Nimm die Bohnen aus einem Kreis auf deiner Seite und verteile sie einzeln gegen den Uhrzeigersinn, beginnend im nächsten Feld. Überspringe das gegnerische Oval. Lies für eine ganze Partie die Kalaha-Regeln oder spiele online gegen den Computer.",
+      "kit": "Papier und 48 Bohnen, ein Kalaha-Spiel oder eine digitale Variante"
+    }
+  }
+}

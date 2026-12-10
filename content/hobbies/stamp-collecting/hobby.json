@@ -1,0 +1,68 @@
+{
+  "order": 1780,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["collecting", "cataloguing", "postalHistory"],
+  "categories": ["collect"],
+  "fit": "observe",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 5,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Stamp collecting",
+      "description": "Sort tiny printed images by place, year or design.",
+      "step": "Choose five used stamps from envelopes and make a stockbook page with a country and theme for each.",
+      "kit": "Used stamps, stock page, pencil"
+    },
+    "ru": {
+      "name": "Филателия",
+      "description": "Сбор почтовых марок по стране, времени выпуска или теме.",
+      "step": "Найди несколько использованных марок. Разложи их в альбоме и подпиши страну и сюжет, если их удалось определить.",
+      "kit": "Почтовые марки, альбом для марок, бумага для подписей."
+    },
+    "zh": {
+      "name": "集邮",
+      "description": "按地点、年份或设计对微小的印刷图像进行分类。",
+      "step": "从旧信封上挑五枚用过的邮票，放进集邮册的一页。给每枚邮票标上发行国家或地区，再记下图案的主题。",
+      "kit": "用过的邮票、集邮册内页、铅笔"
+    },
+    "ja": {
+      "name": "切手収集",
+      "description": "小さな印刷された画像を場所、年、またはデザインごとに分類します。",
+      "step": "封筒から使用済みの切手を 5 枚選び、それぞれの国とテーマを指定したストックブックのページを作成します。",
+      "kit": "使用済み切手、ストックページ、鉛筆"
+    },
+    "es": {
+      "name": "Coleccionismo de sellos",
+      "description": "Ordena sellos por su lugar de origen, su año o su dibujo.",
+      "step": "Elige cinco sellos usados de sobres que tengas. Ponlos en una página del álbum y anota el país y el tema de cada uno.",
+      "kit": "Sellos usados, hoja de álbum para sellos y lápiz"
+    },
+    "fr": {
+      "name": "Collection de timbres",
+      "description": "Triez les petites images imprimées par lieu, année ou motif.",
+      "step": "Choisissez cinq timbres usagés dans des enveloppes et créez une page de classeur avec un pays et un thème pour chacun.",
+      "kit": "Timbres oblitérés, feuille de classeur pour timbres, crayon"
+    },
+    "de": {
+      "name": "Briefmarkensammeln",
+      "description": "Sortiere kleine gedruckte Bilder nach Ort, Jahr oder Design.",
+      "step": "Wähle fünf gebrauchte Briefmarken aus Umschlägen aus und erstelle für jede eine Einsteckbuchseite mit einem Land und einem Thema.",
+      "kit": "Gebrauchte Briefmarken, Einsteckblatt, Bleistift"
+    }
+  }
+}

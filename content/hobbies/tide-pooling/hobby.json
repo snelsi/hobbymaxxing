@@ -1,0 +1,68 @@
+{
+  "order": 760,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["wildlife", "natureObservation", "shore"],
+  "categories": ["nature"],
+  "fit": "observe",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 90,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Tide pooling",
+      "description": "Look into pools left by the tide to see a miniature shore community.",
+      "step": "Check local tide times and visit an accessible pool on a falling tide. Count three kinds of animal without lifting them.",
+      "kit": "Tide table, grippy shoes, notebook"
+    },
+    "ru": {
+      "name": "Наблюдение за приливными лужами",
+      "description": "Наблюдение за морскими животными в лужах, которые остаются после отлива.",
+      "step": "Сверься с местным расписанием приливов. На отливе осмотри лужу, доступную с берега, не трогая животных. Держи путь назад свободным и вернись до подъёма воды.",
+      "kit": "Таблица приливов, обувь с нескользкой подошвой, блокнот."
+    },
+    "zh": {
+      "name": "潮池观察",
+      "description": "退潮后在岸边的小水池观察海洋生物。",
+      "step": "先查当地潮汐表，在退潮时选一个从岸上就能到达的潮池。观察并记录三种生物，不搬动它们，在涨潮前沿原路返回。",
+      "kit": "当地潮汐表、防滑鞋、笔记本。"
+    },
+    "ja": {
+      "name": "磯の潮だまり観察",
+      "description": "潮が引いたあとの岩場の水たまりで、小さな生き物を観察します。",
+      "step": "地元の潮見表を確認し、潮が引く時間に岸から無理なく行ける潮だまりを選びます。生き物を動かさずに三種類記録し、潮が満ち始める前に戻りましょう。",
+      "kit": "潮見表、滑りにくい靴、ノート。"
+    },
+    "es": {
+      "name": "Observación de pozas de marea",
+      "description": "Observa los animales de las pozas que quedan al descubierto cuando baja la marea.",
+      "step": "Consulta la tabla de mareas y acércate desde la orilla mientras baja el agua. Anota tres tipos de seres vivos sin tocarlos y regresa antes de que suba la marea.",
+      "kit": "Tabla de mareas, calzado con buen agarre, cuaderno."
+    },
+    "fr": {
+      "name": "Exploration des mares de marée",
+      "description": "Observez les petits animaux dans les mares laissées sur le rivage par la marée descendante.",
+      "step": "Consultez les horaires locaux et rejoignez une mare accessible depuis le rivage à marée descendante. Notez trois formes de vie sans les déplacer et rentrez avant la remontée des eaux.",
+      "kit": "Annuaire des marées, chaussures antidérapantes, carnet."
+    },
+    "de": {
+      "name": "Gezeitentümpel erkunden",
+      "description": "Beobachte in kleinen Gezeitentümpeln die Tiere, die nach dem Rückzug des Meeres zurückbleiben.",
+      "step": "Prüfe die örtlichen Gezeiten und besuche bei ablaufendem Wasser einen vom Ufer erreichbaren Tümpel. Notiere drei Lebewesen und kehre zurück, bevor das Wasser wieder steigt.",
+      "kit": "Gezeitenkalender, rutschfeste Schuhe, Notizbuch."
+    }
+  }
+}

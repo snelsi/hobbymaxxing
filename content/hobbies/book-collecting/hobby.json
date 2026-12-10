@@ -1,0 +1,68 @@
+{
+  "order": 2260,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["collecting", "reading", "cataloguing"],
+  "categories": ["collect"],
+  "fit": "observe",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 40,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Book collecting",
+      "description": "Build a collection around an author, a series, an illustrator or a kind of edition.",
+      "step": "Pull three books from your shelf that share a theme. Check the copyright pages and note the publisher and year of each edition. Decide which detail you want to look for in your next book.",
+      "kit": "Books you already own and a notebook or spreadsheet"
+    },
+    "ru": {
+      "name": "Коллекционирование книг",
+      "description": "Собирание книг одного автора, серии, иллюстратора или типа издания.",
+      "step": "Найди на полке три книги, которые хочется собрать вместе. Посмотри выходные данные и запиши издательство и год каждого издания. Реши, по какому признаку будешь искать следующую книгу.",
+      "kit": "Книги с твоей полки и блокнот или таблица."
+    },
+    "zh": {
+      "name": "收藏书籍",
+      "description": "围绕一位作者、一个书系、一位插画家或某类版本建立收藏。",
+      "step": "从书架上挑三本有共同点的书。翻到版权页，记下出版社和出版年份。选一个你想继续追踪的特点，用它来找下一本。",
+      "kit": "已有的书，以及笔记本或电子表格"
+    },
+    "ja": {
+      "name": "本のコレクション",
+      "description": "作家、シリーズ、挿絵画家、版の種類など、テーマを決めて本を集める。",
+      "step": "本棚から共通点のある本を3冊選ぶ。奥付を開いて出版社と刊行年を記録し、次の1冊を選ぶときに注目したい点を決める。",
+      "kit": "手持ちの本とノートか表計算シート"
+    },
+    "es": {
+      "name": "Coleccionismo de libros",
+      "description": "Reúne libros en torno a un autor, una serie, un ilustrador o un tipo de edición.",
+      "step": "Saca de tu estantería tres libros con algo en común. Busca en los créditos la editorial y el año de cada edición. Decide qué detalle observarás al buscar el próximo libro.",
+      "kit": "Libros que ya tengas y un cuaderno u hoja de cálculo"
+    },
+    "fr": {
+      "name": "Collection de livres",
+      "description": "Faites une collection autour d’un auteur, d’une série, d’un illustrateur ou d’un type d’édition.",
+      "step": "Sortez cinq livres que vous avez déjà. Trouvez un point commun et notez le titre, l’auteur et l’édition de chacun.",
+      "kit": "Des livres que vous avez déjà et un carnet ou un tableur."
+    },
+    "de": {
+      "name": "Bücher sammeln",
+      "description": "Baue eine Sammlung nach Autor, Reihe, Illustration oder Art der Ausgabe auf.",
+      "step": "Suche drei Bücher mit einem gemeinsamen Merkmal aus deinem Regal. Notiere Verlag und Erscheinungsjahr aus dem Impressum. Lege fest, auf welches Merkmal du beim nächsten Buch achtest.",
+      "kit": "Eigene Bücher und ein Notizbuch oder eine Tabelle"
+    }
+  }
+}

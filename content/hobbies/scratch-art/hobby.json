@@ -1,0 +1,75 @@
+{
+  "order": 2100,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["drawing", "engraving", "silhouettes"],
+  "categories": ["art"],
+  "fit": "colour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 6,
+  "usual": 60,
+  "ongoing": 2,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "A scratch-art sheet",
+      "name": "Scratch art",
+      "description": "Scratch fine pale lines into a dark coated surface.",
+      "step": "Sketch a feather on scrap paper, then scratch its central shaft and fine barbs into one small scratchboard.",
+      "kit": "Prepared scratchboard, scratch tool, reference sketch"
+    },
+    "ru": {
+      "sessionCostNote": "Лист для граттажа",
+      "name": "Граттаж",
+      "description": "Рисование процарапыванием верхнего слоя бумаги.",
+      "step": "Процарапай на готовом листе центральную линию пера. Добавь по бокам короткие штрихи, чтобы открыть цвет под верхним слоем.",
+      "kit": "Лист для граттажа, инструмент для процарапывания."
+    },
+    "zh": {
+      "sessionCostNote": "一张刮画纸",
+      "name": "刮画艺术",
+      "description": "在深色涂层表面上划出细细的浅色线条。",
+      "step": "先在废纸上画一根羽毛作参考，再用刮画笔在一张小刮画纸上刮出中间的羽轴，以及从两侧斜伸出去的细线。",
+      "kit": "刮画纸、刮画笔、铅笔和草稿纸"
+    },
+    "ja": {
+      "sessionCostNote": "スクラッチアート用のシート1枚",
+      "name": "スクラッチアート",
+      "description": "濃い色の塗装面に細い淡い線を引きます。",
+      "step": "紙に羽を1枚下描きします。それを見ながらスクラッチボードを専用ペンで引っかき、中央の軸と、両側に伸びる細い線を描きます。",
+      "kit": "準備されたスクラッチボード、スクラッチツール、リファレンススケッチ"
+    },
+    "es": {
+      "sessionCostNote": "Una lámina de arte raspado",
+      "name": "Arte de rascar",
+      "description": "Raspe líneas finas y pálidas en una superficie revestida de color oscuro.",
+      "step": "Dibuja una pluma en papel para usarla como referencia. En una lámina de esgrafiado, raspa primero la línea central y después las líneas finas que salen a los lados.",
+      "kit": "Lámina de esgrafiado, punzón para raspar, lápiz y papel para el boceto"
+    },
+    "fr": {
+      "sessionCostNote": "Une feuille à gratter",
+      "name": "Art à gratter",
+      "description": "Grattez de fines lignes pâles sur une surface sombre.",
+      "step": "Dessinez une plume sur du papier brouillon, puis grattez sa tige centrale et ses fines barbes pour en faire un petit tableau à gratter.",
+      "kit": "Tableau à gratter préparé, outil de grattage, croquis de référence"
+    },
+    "de": {
+      "sessionCostNote": "Ein Kratzbildbogen",
+      "name": "Kratzkunst",
+      "description": "Kratze feine helle Linien in eine dunkel beschichtete Oberfläche.",
+      "step": "Skizziere eine Feder auf Altpapier. Kratze auf einem kleinen Stück Kratzpapier zuerst den Kiel frei, dann die feinen Linien, die zu beiden Seiten davon abzweigen.",
+      "kit": "Vorbereitetes Kratzbrett, Kratzwerkzeug, Referenzskizze"
+    }
+  }
+}

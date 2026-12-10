@@ -1,0 +1,68 @@
+{
+  "order": 920,
+  "kind": "hobby",
+  "formats": ["solo", "group"],
+  "tags": ["windControl", "coordination"],
+  "categories": ["move"],
+  "fit": "movement",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 15,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "activePace",
+  "places": ["outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Kite flying",
+      "description": "Follow the pull of the breeze and steer a kite above an open field.",
+      "step": "Find an open field away from roads and overhead wires. Stand with your back to the wind and raise a single-line kite. As it catches the breeze, let out line gradually. A friend can help with the launch.",
+      "kit": "Single-line kite, spool, open field"
+    },
+    "ru": {
+      "name": "Воздушные змеи",
+      "description": "Запуск воздушного змея на открытом воздухе.",
+      "step": "Найди открытое поле вдали от дорог и проводов. Для первой пробы возьми однолинейного змея и запусти его по инструкции к модели.",
+      "kit": "Однолинейный змей, катушка с нитью, открытое поле."
+    },
+    "zh": {
+      "name": "放风筝",
+      "description": "跟随微风的牵引力，在开阔的田野上控制风筝。",
+      "step": "找一片远离道路和电线的空地。背风站立，举起单线风筝，等它吃住风后慢慢放线。也可以请朋友帮忙起飞。",
+      "kit": "单线风筝、线轴、空旷场地"
+    },
+    "ja": {
+      "name": "凧揚げ",
+      "description": "そよ風に従って、凧を野原の上に操縦します。",
+      "step": "道路や電線から離れた広場に立ちます。風を背に一本糸の凧を掲げ、風に乗ったら少しずつ糸を繰り出します。揚げ始めは友達に手伝ってもらうこともできます。",
+      "kit": "シングルラインカイト、スプール、オープンフィールド"
+    },
+    "es": {
+      "name": "Volar cometas",
+      "description": "Aprovecha la brisa para guiar una cometa en un espacio abierto.",
+      "step": "Busca un campo lejos de carreteras y cables. De espaldas al viento, levanta una cometa de un hilo y suelta cuerda poco a poco cuando coja aire. Puedes pedir ayuda para el lanzamiento.",
+      "kit": "Cometa de una sola línea, carrete, campo abierto."
+    },
+    "fr": {
+      "name": "Cerf-volant",
+      "description": "Suivez l'attraction de la brise et dirigez un cerf-volant au-dessus d'un champ ouvert.",
+      "step": "Choisissez un terrain dégagé loin des routes et des lignes électriques. Dos au vent, levez un cerf-volant monofil et déroulez le fil doucement dès qu’il prend le vent. Un ami peut aider au départ.",
+      "kit": "Cerf-volant monofil, bobine, champ libre"
+    },
+    "de": {
+      "name": "Drachensteigen",
+      "description": "Folge der Brise und steuere einen Drachen über einem offenen Feld.",
+      "step": "Suche eine freie Wiese fern von Straßen und Stromleitungen. Hebe den Einleiner mit dem Rücken zum Wind hoch. Gib nach und nach Leine, sobald er Wind fängt. Beim Start kann jemand helfen.",
+      "kit": "Einleinerdrachen, Spule, offenes Feld"
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "order": 390,
+  "kind": "hobby",
+  "family": "collage",
+  "formats": ["solo"],
+  "tags": ["collage", "assemblage", "paperCraft", "geometricPatterns"],
+  "categories": ["craft", "art"],
+  "fit": "texture",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 3,
+  "usual": 45,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    },
+    {
+      "id": "washi-tape-art",
+      "type": "image",
+      "file": "washi-tape-art.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Collage",
+      "description": "Build a new scene from bits of photographs and coloured paper.",
+      "step": "Cut out one figure, one landscape and one unexpected object. Arrange them on a postcard before gluing. For washi tape art, use strips of coloured tape to build a simple skyline on a postcard.",
+      "kit": "Old magazines, scissors, card, glue. Washi tape is another option for adding colour and shapes.",
+      "media": {
+        "washi-tape-art": {
+          "alt": "A landscape collage made with patterned washi tape."
+        }
+      }
+    },
+    "ru": {
+      "name": "Коллаж",
+      "description": "Изображение, собранное из вырезок и других материалов.",
+      "step": "Вырежи из журнала изображение человека, фрагмент фона и один предмет. Разложи вырезки на листе и приклей их. Для картины из васи-ленты сделай на открытке силуэты домов из полосок цветного скотча.",
+      "kit": "Старые журналы, ножницы, картон, клей. Вместо части бумаги можно взять цветную васи-ленту.",
+      "media": {
+        "washi-tape-art": {
+          "alt": "Пейзаж из полосок васи-ленты с узорами."
+        }
+      }
+    },
+    "zh": {
+      "name": "拼贴画",
+      "description": "用一些照片和彩纸构建一个新场景。",
+      "step": "剪出一幅人物、一幅风景和一个意想不到的物体。粘合前将它们排列在明信片上。想试和纸胶带艺术，就用彩色胶带条在明信片上拼出简单的城市天际线。",
+      "kit": "旧杂志、剪刀、卡片、胶水。也可以用和纸胶带拼出颜色和形状。",
+      "media": {
+        "washi-tape-art": {
+          "alt": "用带花纹的和纸胶带拼成的风景。"
+        }
+      }
+    },
+    "ja": {
+      "name": "コラージュ",
+      "description": "写真や色紙の切れ端から新しいシーンを構築します。",
+      "step": "1 つの人物、1 つの風景、そして 1 つの予期せぬ物体を切り取ります。貼り付ける前にポストカード上に並べてください。和紙テープアートなら、はがきの上に色のついたテープを貼り、建物のシルエットを作ります。",
+      "kit": "古い雑誌、はさみ、カード、接着剤。色や形を足すなら和紙テープも使えます。",
+      "media": {
+        "washi-tape-art": {
+          "alt": "柄入りの和紙テープで作った風景のコラージュ。"
+        }
+      }
+    },
+    "es": {
+      "name": "Collage",
+      "description": "Construye una nueva escena a partir de trozos de fotografías y papel de colores.",
+      "step": "Recorta una figura, un paisaje y un objeto inesperado. Colóquelos en una postal antes de pegarlos. Para probar el arte con cinta washi, compón una silueta de edificios en una postal con tiras de cinta de colores.",
+      "kit": "Revistas viejas, tijeras, cartulina, pegamento. También puedes usar cinta washi para añadir formas y color.",
+      "media": {
+        "washi-tape-art": {
+          "alt": "Un paisaje hecho con cinta washi estampada."
+        }
+      }
+    },
+    "fr": {
+      "name": "Collages",
+      "description": "Construisez une nouvelle scène à partir de morceaux de photographies et de papier de couleur.",
+      "step": "Découpez une figure, un paysage et un objet inattendu. Disposez-les sur une carte postale avant de coller. Avec des bandes washi colorées, vous pouvez aussi composer une silhouette de ville sur une carte postale.",
+      "kit": "Vieux magazines, ciseaux, carte, colle. Le ruban washi permet aussi d’ajouter des formes et de la couleur.",
+      "media": {
+        "washi-tape-art": {
+          "alt": "Un paysage composé de bandes washi à motifs."
+        }
+      }
+    },
+    "de": {
+      "name": "Collage",
+      "description": "Erstelle eine neue Szene aus Fotostücken und farbigem Papier.",
+      "step": "Schneide eine Figur, eine Landschaft und ein unerwartetes Objekt aus. Ordne sie vor dem Aufkleben auf einer Postkarte an. Klebe für Washi-Tape-Kunst farbige Klebestreifen als einfache Häuserzeile auf eine Postkarte.",
+      "kit": "Alte Zeitschriften, Scheren, Karton, Kleber. Für farbige Formen kannst du auch Washi-Tape nehmen.",
+      "media": {
+        "washi-tape-art": {
+          "alt": "Eine Landschaft aus gemustertem Washi-Tape."
+        }
+      }
+    }
+  }
+}

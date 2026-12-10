@@ -1,0 +1,109 @@
+{
+  "order": 220,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["stitching", "repair", "textilePatterns", "repeatingMotifs"],
+  "categories": ["craft"],
+  "fit": "texture",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 5,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    },
+    {
+      "id": "sashiko",
+      "type": "image",
+      "file": "sashiko.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Visible mending",
+      "description": "Repair worn clothes with a contrasting patch or stitches. In Japanese sashiko, rows of running stitches can reinforce the fabric.",
+      "step": "Place a scrap under a small hole and secure it with parallel running stitches across the worn area.",
+      "kit": "Worn garment, patch, needle, thread",
+      "media": {
+        "sashiko": {
+          "alt": "White sashiko stitches follow overlapping circles on dark cloth."
+        }
+      }
+    },
+    "ru": {
+      "name": "Декоративная штопка",
+      "description": "Почини потёртую одежду заметной заплаткой или цветными стежками. В японской технике сашико ткань укрепляют рядами простых стежков.",
+      "step": "Подложи лоскут под небольшую дырку и закрепи его края. Прошей ткань вместе с заплаткой несколькими рядами стежков.",
+      "kit": "Одежда с потёртостью, лоскут ткани, игла, нитка.",
+      "media": {
+        "sashiko": {
+          "alt": "Белые стежки сашико повторяют пересекающиеся круги на тёмной ткани."
+        }
+      }
+    },
+    "zh": {
+      "name": "装饰性织补",
+      "description": "用醒目的布片或针脚修补磨损的衣物。日本的刺子绣可以用一排排平针加固布料。",
+      "step": "将一块废料放在一个小孔下，并在磨损区域用平行缝线将其固定。",
+      "kit": "旧衣服、补丁、针、线",
+      "media": {
+        "sashiko": {
+          "alt": "深色布上，白色刺子绣针脚沿着相交的圆圈排列。"
+        }
+      }
+    },
+    "ja": {
+      "name": "飾り繕い",
+      "description": "すり切れた服を、目立つ色の布や糸で繕います。日本の刺し子では、並縫いを何列も重ねて布を補強できます。",
+      "step": "小さな穴の下に端切れを置き、摩耗した部分を平行に走る縫い目で固定します。",
+      "kit": "摩耗した衣服、パッチ、針、糸",
+      "media": {
+        "sashiko": {
+          "alt": "濃い色の布に白い刺し子で重なる円を縫っている。"
+        }
+      }
+    },
+    "es": {
+      "name": "Remiendo decorativo",
+      "description": "Repara prendas gastadas con parches o puntadas de color. En el bordado sashiko japonés, varias hileras de puntadas pueden reforzar la tela.",
+      "step": "Pon un retal debajo de un agujero pequeño. Sujétalo con puntadas paralelas que crucen la zona desgastada.",
+      "kit": "Prenda gastada, parche, aguja, hilo.",
+      "media": {
+        "sashiko": {
+          "alt": "Puntadas blancas de sashiko siguen círculos que se cruzan sobre una tela oscura."
+        }
+      }
+    },
+    "fr": {
+      "name": "Raccommodage décoratif",
+      "description": "Réparez un vêtement usé avec une pièce de tissu ou des points contrastants. La broderie sashiko japonaise permet de renforcer le tissu avec des rangées de points avant.",
+      "step": "Placez un morceau sous un petit trou et fixez-le avec des points parallèles sur la zone usée.",
+      "kit": "Vêtement usé, patch, aiguille, fil",
+      "media": {
+        "sashiko": {
+          "alt": "Des points de sashiko blancs suivent des cercles qui se croisent sur un tissu foncé."
+        }
+      }
+    },
+    "de": {
+      "name": "Kreatives Flicken",
+      "description": "Flicke abgenutzte Kleidung mit einem sichtbaren Flicken oder mit farbigen Stichen. Beim Sashiko-Sticken kannst du den Stoff mit Reihen von Vorstichen verstärken.",
+      "step": "Lege einen Stoffrest unter ein kleines Loch und befestige ihn mit parallel verlaufenden Stichen über die abgenutzte Stelle.",
+      "kit": "Abgenutztes Kleidungsstück, Flicken, Nadel, Faden",
+      "media": {
+        "sashiko": {
+          "alt": "Weiße Sashiko-Stiche folgen sich überlappenden Kreisen auf dunklem Stoff."
+        }
+      }
+    }
+  }
+}

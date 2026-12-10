@@ -1,0 +1,76 @@
+{
+  "order": 110,
+  "kind": "hobby",
+  "family": "felt",
+  "formats": ["solo"],
+  "tags": ["wool", "sculpting"],
+  "categories": ["craft"],
+  "fit": "texture",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 15,
+  "usual": 75,
+  "ongoing": 3,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Felting wool",
+      "name": "Needle felting",
+      "description": "Compact loose wool into small sculptural forms.",
+      "step": "Roll wool into a ball. On a felting pad, poke it evenly with the needle until it holds its shape.",
+      "kit": "Felting wool, felting needle, pad, finger guards"
+    },
+    "ru": {
+      "sessionCostNote": "Шерсть для валяния",
+      "name": "Сухое валяние",
+      "description": "Придание формы шерсти с помощью иглы для валяния.",
+      "step": "Надень напальчники и сверни немного шерсти в шарик. На толстой подложке прокалывай его со всех сторон, держа пальцы подальше от иглы.",
+      "kit": "Шерсть для валяния, игла, подложка, напальчники."
+    },
+    "zh": {
+      "sessionCostNote": "针毡用的羊毛",
+      "name": "针毡法",
+      "description": "将松散的羊毛压缩成小雕塑形状。",
+      "step": "将羊毛卷成球。在毡垫上，用针均匀地戳它，直到它保持形状。",
+      "kit": "毡毛、毡针、垫、护指套"
+    },
+    "ja": {
+      "sessionCostNote": "フェルト用の羊毛",
+      "name": "ニードルフェルト",
+      "description": "緩んだ羊毛を小さな彫刻の形に圧縮します。",
+      "step": "羊毛をボール状に丸めます。フェルトパッドの上で、形が保たれるまで針で均等に刺します。",
+      "kit": "フェルト羊毛、フェルトニードル、パッド、フィンガーガード"
+    },
+    "es": {
+      "sessionCostNote": "Lana para fieltrar",
+      "name": "Fieltrado con aguja",
+      "description": "Compacta la lana suelta en pequeñas formas escultóricas.",
+      "step": "Forma una bola con la lana. Sobre una base de fieltro, pínchala con la aguja de manera uniforme hasta que mantenga la forma.",
+      "kit": "Lana para fieltrar, aguja para fieltrar, almohadilla, protectores para los dedos."
+    },
+    "fr": {
+      "sessionCostNote": "Laine à feutrer",
+      "name": "Feutrage à l'aiguille",
+      "description": "Compactez la laine lâche en petites formes sculpturales.",
+      "step": "Roulez la laine en boule. Sur un tampon de feutrage, piquez-le uniformément avec l'aiguille jusqu'à ce qu'il conserve sa forme.",
+      "kit": "Laine à feutrer, aiguille à feutrer, tampon, protège-doigts"
+    },
+    "de": {
+      "sessionCostNote": "Filzwolle",
+      "name": "Nadelfilzen",
+      "description": "Verdichte lose Wolle zu kleinen skulpturalen Formen.",
+      "step": "Rolle etwas Wolle zu einer Kugel. Stich auf einer Filzunterlage gleichmäßig mit der Filznadel hinein, bis die Kugel ihre Form hält.",
+      "kit": "Filzwolle, Filznadel, Pad, Fingerschutz"
+    }
+  }
+}

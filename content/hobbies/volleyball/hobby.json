@@ -1,0 +1,68 @@
+{
+  "order": 2450,
+  "kind": "hobby",
+  "formats": ["solo", "group"],
+  "tags": ["ballGames", "teamPlay", "coordination"],
+  "categories": ["sports"],
+  "fit": "movement",
+  "difficulty": "careful",
+  "competition": true,
+  "budget": 18,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "activePace",
+  "places": ["outdoors", "studio"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Volleyball",
+      "description": "Keep the ball off the floor and build a rally with a team.",
+      "step": "Tap a balloon upwards with your forearms and try to keep it within one step. At a court, try short passes with one partner before joining a team.",
+      "kit": "A balloon and clear space to start. A volleyball, a net and other players for a game."
+    },
+    "ru": {
+      "name": "Волейбол",
+      "description": "Не дай мячу упасть и поддерживай розыгрыш вместе с командой.",
+      "step": "Подбей воздушный шар предплечьями так, чтобы до него можно было дотянуться за один шаг. На площадке попробуй короткие передачи с партнёром, а потом присоединяйся к команде.",
+      "kit": "Для начала хватит шарика и свободного места. Для игры нужны волейбольный мяч, сетка и другие игроки."
+    },
+    "zh": {
+      "name": "排球",
+      "description": "和队友配合，尽量让球不落地，把回合打下去。",
+      "step": "用前臂把气球向上垫，试着让它始终落在一步以内。到了球场，先和一位搭档练短传，再加入球队。",
+      "kit": "入门需要气球和空地。比赛需要排球、球网和其他球员。"
+    },
+    "ja": {
+      "name": "バレーボール",
+      "description": "ボールを床に落とさず、チームでラリーをつなぎます。",
+      "step": "前腕で風船を軽く上げ、次も一歩で届くところに返してみます。コートでは一人と短いパスを練習してからチームに入ります。",
+      "kit": "はじめは風船と空いた場所。試合にはバレーボール、ネット、一緒にプレーする人が必要です。"
+    },
+    "es": {
+      "name": "Voleibol",
+      "description": "Mantén el balón en el aire y alarga el intercambio con tu equipo.",
+      "step": "Da toques a un globo hacia arriba con los antebrazos e intenta que quede a un paso. En la cancha, prueba pases cortos con otra persona antes de unirte a un equipo.",
+      "kit": "Un globo y espacio despejado para empezar. Para jugar, balón de voleibol, red y otros jugadores."
+    },
+    "fr": {
+      "name": "Volley-ball",
+      "description": "Gardez le ballon en l’air et construisez les échanges en équipe.",
+      "step": "Faites monter un ballon de baudruche avec les avant-bras et gardez-le à un pas de vous. Sur le terrain, essayez des passes courtes avec une personne avant de rejoindre une équipe.",
+      "kit": "Un ballon de baudruche et un espace dégagé pour commencer. Pour jouer, un ballon de volley, un filet et d’autres joueurs."
+    },
+    "de": {
+      "name": "Volleyball",
+      "description": "Halt den Ball in der Luft und spiele mit deinem Team einen möglichst langen Ballwechsel.",
+      "step": "Spiel einen Luftballon mit den Unterarmen nach oben und versuche, ihn in Reichweite eines Schritts zu halten. Übe auf dem Platz kurze Pässe zu zweit, bevor du dich einem Team anschließt.",
+      "kit": "Zum Einstieg ein Luftballon und freie Fläche. Für ein Spiel brauchst du einen Volleyball, ein Netz und Mitspieler."
+    }
+  }
+}

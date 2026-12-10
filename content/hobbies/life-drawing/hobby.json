@@ -1,0 +1,68 @@
+{
+  "order": 610,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["drawing", "observationDrawing"],
+  "categories": ["art"],
+  "fit": "observe",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 5,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home", "studio"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Figure sketching",
+      "description": "Capture the tilt of a torso and the angle of a limb in a few lines. At home, sketch a jointed figure or your reflection.",
+      "step": "Pose a figure mid-step or stand in front of a mirror. Spend two minutes marking the shoulders, hips and supporting leg. Change the pose and repeat.",
+      "kit": "Paper, pencil and a jointed figure or mirror."
+    },
+    "ru": {
+      "name": "Рисунок фигуры с натуры",
+      "description": "Зарисовки поз и пропорций тела с натуры.",
+      "step": "Сядь перед зеркалом или поставь фигурку в позу. За две минуты наметь на бумаге линии плеч, таза и ног.",
+      "kit": "Бумага, карандаш и фигурка или зеркало."
+    },
+    "zh": {
+      "name": "人体动态速写",
+      "description": "用几条线抓住躯干的倾斜和四肢的方向。在家可以画木制关节人偶，也可以对镜自画。",
+      "step": "让人偶摆出迈步姿势，或自己对镜站好。用两分钟画出肩、胯和支撑腿的线条，再换个姿势画一次。",
+      "kit": "纸、铅笔、关节人偶或镜子。"
+    },
+    "ja": {
+      "name": "人物クロッキー",
+      "description": "胴体の傾きや手足の向きを数本の線で捉えます。家ではデッサン人形や鏡に映った自分をモデルにできます。",
+      "step": "人形を歩くポーズにするか、自分で鏡の前に立ちます。2分で肩、腰、軸足の線を描き、ポーズを変えてもう一度描きます。",
+      "kit": "紙、鉛筆、デッサン人形または鏡。"
+    },
+    "es": {
+      "name": "Bocetos de la figura humana",
+      "description": "Capta la inclinación del torso y los ángulos de las extremidades con unos trazos. En casa puedes usar un maniquí articulado o tu reflejo.",
+      "step": "Coloca el maniquí como si diera un paso o posa ante el espejo. Dedica dos minutos a marcar hombros, caderas y pierna de apoyo. Cambia de postura y repite.",
+      "kit": "Papel, lápiz y un maniquí articulado o espejo."
+    },
+    "fr": {
+      "name": "Croquis de silhouette",
+      "description": "Quelques traits suffisent pour saisir l’inclinaison du buste et des membres. À la maison, dessinez un mannequin articulé ou votre reflet.",
+      "step": "Placez le mannequin en position de marche ou prenez la pose devant un miroir. En deux minutes, tracez les épaules, le bassin et la jambe d’appui. Changez de pose et recommencez.",
+      "kit": "Du papier, un crayon et un mannequin articulé ou un miroir."
+    },
+    "de": {
+      "name": "Figurenskizzen",
+      "description": "Halte die Neigung von Oberkörper und Gliedmaßen mit wenigen Linien fest. Zu Hause kannst du eine Gliederpuppe oder dein Spiegelbild zeichnen.",
+      "step": "Stelle die Figur in Schrittstellung oder nimm die Pose vor dem Spiegel ein. Skizziere in zwei Minuten Schultern, Becken und Standbein. Wechsle dann die Haltung.",
+      "kit": "Papier, Bleistift und eine Gliederpuppe oder ein Spiegel."
+    }
+  }
+}

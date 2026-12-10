@@ -1,0 +1,68 @@
+{
+  "order": 1610,
+  "kind": "hobby",
+  "formats": ["group"],
+  "tags": ["roleplay", "storytelling", "sharedGames", "dice"],
+  "categories": ["games", "social"],
+  "fit": "people",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 150,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home", "community"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Tabletop roleplaying",
+      "description": "Decide what your character says and does. The players’ choices build a story, and the rules settle what happens when someone takes a risk.",
+      "step": "Open a short beginner ruleset and fill out one character sheet. Decide what the character wants in their first scene and what they’ll try. You can use those notes in a group game later.",
+      "kit": "Rules and paper or notes. Other players for a regular group game."
+    },
+    "ru": {
+      "name": "Настольные ролевые игры",
+      "description": "Совместная игра, где участники придумывают персонажей и решают, как те действуют.",
+      "step": "Открой короткие правила для начинающих и заполни одну карточку персонажа. Придумай, чего он хочет в первой сцене и что попробует сделать. Эту заготовку можно использовать в общей игре.",
+      "kit": "Правила, бумага или заметки. Для обычной партии понадобятся остальные участники."
+    },
+    "zh": {
+      "name": "桌面角色扮演",
+      "description": "决定自己的角色说什么、做什么。大家的选择推动故事发展，冒险行动的结果则按规则判定。",
+      "step": "找一份简短的入门规则，填一张角色卡。想想角色在第一个场景里想要什么，会采取什么行动。这些准备可以留到多人游戏时用。",
+      "kit": "规则和纸或笔记。常规多人团需要其他玩家。"
+    },
+    "ja": {
+      "name": "テーブルトップロールプレイング",
+      "description": "自分のキャラクターのせりふや行動を決めます。全員の選択で物語が進み、危険な行動の結果はルールに沿って決めます。",
+      "step": "短い入門ルールを読み、キャラクターシートを一枚作ります。最初の場面で何を望み、何を試すか考えます。あとでグループのゲームに使えます。",
+      "kit": "ルールと紙かメモ。通常のグループプレイにはほかの参加者が必要です。"
+    },
+    "es": {
+      "name": "Juegos de rol de mesa",
+      "description": "Decide qué dice y hace tu personaje. Las decisiones del grupo construyen la historia y las reglas resuelven lo que pasa al correr un riesgo.",
+      "step": "Abre unas reglas breves para principiantes y rellena una ficha de personaje. Decide qué quiere en la primera escena y qué intentará hacer. Luego puedes usarlo en una partida compartida.",
+      "kit": "Reglas y papel o notas. Para una partida en grupo hacen falta otros jugadores."
+    },
+    "fr": {
+      "name": "Jeu de rôle sur table",
+      "description": "Décidez de ce que dit et fait votre personnage. Les choix des joueurs composent l’histoire et les règles tranchent l’issue des actions risquées.",
+      "step": "Lisez des règles d’initiation courtes et remplissez une fiche de personnage. Décidez ce qu’il veut dans la première scène et ce qu’il tentera de faire. Vous pourrez utiliser ces notes en groupe.",
+      "kit": "Des règles et de quoi écrire. D’autres joueurs pour une partie en groupe."
+    },
+    "de": {
+      "name": "Tabletop-Rollenspiel",
+      "description": "Du entscheidest, was deine Figur sagt und tut. Aus den Entscheidungen am Tisch entsteht die Geschichte. Die Regeln klären den Ausgang riskanter Aktionen.",
+      "step": "Lies ein kurzes Einsteigerregelwerk und fülle einen Charakterbogen aus. Entscheide, was die Figur in der ersten Szene will und was sie versucht. Du kannst die Vorlage später in einer Gruppenrunde nutzen.",
+      "kit": "Regeln und Papier oder Notizen. Für eine normale Gruppenrunde brauchst du weitere Mitspielende."
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "order": 540,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["painting", "brushwork", "graphicInk", "shading"],
+  "categories": ["art"],
+  "fit": "colour",
+  "difficulty": "careful",
+  "competition": false,
+  "budget": 10,
+  "usual": 60,
+  "ongoing": 1,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Drawing ink and paper",
+      "name": "Ink wash",
+      "description": "Build depth with water and a single shade of ink.",
+      "step": "Mix three strengths of ink. Paint three overlapping mountain ridges, lightest first.",
+      "kit": "Ink, brush, saucer, paper"
+    },
+    "ru": {
+      "sessionCostNote": "Тушь и бумага",
+      "name": "Рисование тушью",
+      "description": "Рисование тушью разной насыщенности.",
+      "step": "Разбавь тушь водой в двух ёмкостях. Сделай один раствор светлее другого. Нарисуй дальний горный хребет светлой тушью, а ближний более тёмной.",
+      "kit": "Тушь, кисть, вода, две небольшие ёмкости, бумага."
+    },
+    "zh": {
+      "sessionCostNote": "墨汁和纸",
+      "name": "水墨画",
+      "description": "用水和单一色调的墨水构建深度。",
+      "step": "混合三种强度的墨水。画三个重叠的山脊，从最轻的开始。",
+      "kit": "墨水、毛笔、碟子、纸"
+    },
+    "ja": {
+      "sessionCostNote": "墨と紙",
+      "name": "水墨画",
+      "description": "水と単色のインクで深みを出します。",
+      "step": "3種類の強さのインクを混ぜ合わせます。重なっている 3 つの山の尾根を、最も明るいものから順にペイントします。",
+      "kit": "インク、筆、受け皿、紙"
+    },
+    "es": {
+      "sessionCostNote": "Tinta de dibujo y papel",
+      "name": "Pintura a la aguada",
+      "description": "Crea profundidad con agua y un solo tono de tinta.",
+      "step": "Prepara tres tonos de una misma tinta con distintas cantidades de agua. Pinta tres crestas de montaña, una delante de otra, empezando por la más clara.",
+      "kit": "Tinta, pincel, platillo, papel."
+    },
+    "fr": {
+      "sessionCostNote": "Encre de dessin et papier",
+      "name": "Lavis à l’encre",
+      "description": "Créez de la profondeur avec de l’eau et une seule nuance d’encre.",
+      "step": "Mélangez trois forces d’encre. Peignez trois crêtes de montagne qui se chevauchent, la plus claire en premier.",
+      "kit": "Encre, pinceau, soucoupe, papier"
+    },
+    "de": {
+      "sessionCostNote": "Tusche und Papier",
+      "name": "Tuschemalerei",
+      "description": "Baue Tiefe mit Wasser und einem einzigen Farbton Tinte auf.",
+      "step": "Mische drei Tintenstärken. Male drei überlappende Bergkämme, die hellsten zuerst.",
+      "kit": "Tinte, Pinsel, Untertasse, Papier"
+    }
+  }
+}

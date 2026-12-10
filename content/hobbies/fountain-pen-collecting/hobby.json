@@ -1,0 +1,68 @@
+{
+  "order": 2270,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["collecting", "cataloguing", "lettering"],
+  "categories": ["collect", "craft"],
+  "fit": "observe",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 10,
+  "usual": 35,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Fountain pen collecting",
+      "description": "Compare fountain pens by their nibs, filling systems and the lines they leave on paper.",
+      "step": "With a pen you already own, write a sentence and a row of loops. Note the model and the nib size if it is marked. Keep the sample so you can compare it with another pen on the same paper later.",
+      "kit": "A fountain pen, compatible ink and a notebook"
+    },
+    "ru": {
+      "name": "Коллекционирование перьевых ручек",
+      "description": "Собирание перьевых ручек и сравнение их перьев, способов заправки и следов на бумаге.",
+      "step": "Возьми ручку, которая у тебя уже есть. Напиши фразу и ряд петель, подпиши модель и ширину пера, если она указана. Сохрани образец, чтобы позже сравнить с другой ручкой на такой же бумаге.",
+      "kit": "Перьевая ручка, подходящие чернила и блокнот."
+    },
+    "zh": {
+      "name": "收藏钢笔",
+      "description": "收藏钢笔，比较笔尖、上墨方式以及纸上的笔迹。",
+      "step": "用手头的钢笔写一句话，再画一排圈。记下型号和笔尖标注的粗细。留好样张，以后在同样的纸上和另一支笔比较。",
+      "kit": "一支钢笔、相配的墨水和笔记本"
+    },
+    "ja": {
+      "name": "万年筆集め",
+      "description": "万年筆を集め、ペン先やインクの入れ方、紙に残る線を比べる。",
+      "step": "手持ちの1本で一文を書き、輪をいくつか描く。型番と、表示があればペン先の太さを記録する。同じ紙で別の万年筆と比べられるように見本を取っておく。",
+      "kit": "万年筆、対応するインク、ノート"
+    },
+    "es": {
+      "name": "Coleccionismo de plumas estilográficas",
+      "description": "Compara plumas por su plumín, su sistema de carga y el trazo que dejan en el papel.",
+      "step": "Con una pluma que ya tengas, escribe una frase y una fila de bucles. Anota el modelo y el grosor del plumín si está marcado. Guarda la muestra para compararla más adelante con otra pluma sobre el mismo papel.",
+      "kit": "Pluma estilográfica, tinta compatible y cuaderno"
+    },
+    "fr": {
+      "name": "Collection de stylos-plume",
+      "description": "Comparez plusieurs stylos-plume. Observez la plume, le système de remplissage et le trait sur le papier.",
+      "step": "Écrivez une phrase et une rangée de boucles avec un stylo que vous avez déjà. Notez le modèle et la largeur de la plume si elle est indiquée. Gardez ce tracé pour le comparer plus tard sur le même papier.",
+      "kit": "Stylo-plume, encre compatible et carnet"
+    },
+    "de": {
+      "name": "Füllfederhalter sammeln",
+      "description": "Vergleiche Füller nach Feder, Füllsystem und Schriftbild.",
+      "step": "Schreibe mit einem vorhandenen Füller einen Satz und eine Reihe Schlaufen. Notiere das Modell und die Federbreite, falls sie angegeben ist. Hebe die Probe zum Vergleich mit einem anderen Füller auf demselben Papier auf.",
+      "kit": "Füller, passende Tinte und Notizbuch"
+    }
+  }
+}

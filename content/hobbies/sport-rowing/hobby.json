@@ -1,0 +1,75 @@
+{
+  "order": 2570,
+  "kind": "hobby",
+  "formats": ["guided"],
+  "tags": ["teamPlay", "rhythmicMovement", "endurance"],
+  "categories": ["sports"],
+  "fit": "movement",
+  "difficulty": "guided",
+  "competition": true,
+  "budget": 25,
+  "usual": 75,
+  "ongoing": 20,
+  "energy": "activePace",
+  "places": ["outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Rowing",
+      "description": "Find a steady stroke and learn to move a rowing boat with your crew.",
+      "step": "Watch a short clip of a crew and notice when the oars enter the water together. For your first outing, ask a rowing club about a coached taster, swimming requirements and what gear they provide.",
+      "kit": "A video to start. A club, boat, oars and the safety gear the coach specifies for the water.",
+      "sessionCostNote": "Coached rowing session and equipment"
+    },
+    "ru": {
+      "name": "Академическая гребля",
+      "description": "Найди ровный ритм гребка и попробуй двигать лодку вместе с экипажем.",
+      "step": "Посмотри короткое видео экипажа и заметь, когда вёсла одновременно входят в воду. Для первого выхода спроси в клубе о пробном занятии с тренером, требованиях к плаванию и выдаче экипировки.",
+      "kit": "Для начала хватит видео. Для выхода на воду нужны клуб, лодка, вёсла и защитное снаряжение по указанию тренера.",
+      "sessionCostNote": "Занятие с тренером и снаряжение"
+    },
+    "zh": {
+      "name": "赛艇",
+      "description": "和队友找到稳定的划桨节奏，一起让赛艇前进。",
+      "step": "看一段短视频，留意队员什么时候同时下桨。第一次下水前，问赛艇俱乐部有没有教练带的体验课、需要什么游泳水平、会提供哪些装备。",
+      "kit": "入门先看视频。下水需要俱乐部、赛艇、桨和教练指定的安全装备。",
+      "sessionCostNote": "教练带领的赛艇课和装备"
+    },
+    "ja": {
+      "name": "ボート競技",
+      "description": "一定のリズムでオールを動かし、クルーで艇を進めます。",
+      "step": "クルーの短い動画を見て、オールが同時に水に入る瞬間を観察します。初めて水に出る前に、クラブへ指導付きの体験会、泳力の条件、借りられる用具を聞きましょう。",
+      "kit": "予習には動画。水上ではクラブの艇とオール、コーチが指定する安全用具が必要です。",
+      "sessionCostNote": "コーチ付きの体験料と用具代"
+    },
+    "es": {
+      "name": "Remo",
+      "description": "Encuentra un ritmo de palada constante y aprende a mover un bote en equipo.",
+      "step": "Mira un vídeo breve de una tripulación y observa cuándo entran todos los remos en el agua. Pregunta en un club por una sesión con instructor, los requisitos de natación y el material que prestan.",
+      "kit": "Un vídeo para empezar. Para salir al agua, un club, bote, remos y el equipo de seguridad que indique el instructor.",
+      "sessionCostNote": "Sesión de remo con instructor y material"
+    },
+    "fr": {
+      "name": "Aviron",
+      "description": "Trouvez un rythme régulier et apprenez à faire avancer un bateau en équipage.",
+      "step": "Regardez une courte vidéo et repérez quand les rames entrent ensemble dans l’eau. Pour votre première sortie, demandez à un club s’il propose une initiation encadrée, quel niveau de natation il exige et quel matériel il fournit.",
+      "kit": "Une vidéo pour commencer. Sur l’eau, un club, un bateau, des rames et l’équipement de sécurité indiqué par l’encadrant.",
+      "sessionCostNote": "Séance d’aviron encadrée et matériel"
+    },
+    "de": {
+      "name": "Rudern",
+      "description": "Finde einen gleichmäßigen Ruderschlag und bring mit deiner Mannschaft das Boot voran.",
+      "step": "Schau einen kurzen Clip und beobachte, wann die Ruder gleichzeitig ins Wasser tauchen. Frag vor der ersten Ausfahrt beim Verein nach Schnuppertraining, Anforderungen ans Schwimmen und Leihausrüstung.",
+      "kit": "Zum Einstieg ein Video. Auf dem Wasser brauchst du ein Vereinsboot, Ruder und die vom Trainer vorgegebene Sicherheitsausrüstung.",
+      "sessionCostNote": "Rudertraining mit Anleitung und Ausrüstung"
+    }
+  }
+}

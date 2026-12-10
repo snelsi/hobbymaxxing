@@ -1,0 +1,68 @@
+{
+  "order": 1560,
+  "kind": "hobby",
+  "formats": ["solo", "group"],
+  "tags": ["strategy", "boardTactics", "dice"],
+  "categories": ["games"],
+  "fit": "puzzle",
+  "difficulty": "careful",
+  "competition": true,
+  "budget": 0,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Backgammon",
+      "description": "Move checkers according to dice while weighing risk and position.",
+      "step": "Set up the checkers on a board or in an app. Play a practice game with a computer or a friend, checking the legal moves after each roll.",
+      "kit": "A board, checkers and dice, or an app with a computer opponent."
+    },
+    "ru": {
+      "name": "Нарды",
+      "description": "Настольная игра, где кубики определяют, на сколько пунктов можно передвинуть шашку.",
+      "step": "Открой тренировочную партию с подсказками. Брось кубики и сделай первый ход, который показывает приложение.",
+      "kit": "Приложение с обучающим режимом. Для игры за столом нужны доска, шашки и кубики."
+    },
+    "zh": {
+      "name": "双陆棋",
+      "description": "按骰子的点数走棋，想想这一手该走稳一点，还是值得冒险。",
+      "step": "在棋盘或应用中摆好棋子，和电脑或朋友下一局，每次掷骰后看看有哪些合法走法。",
+      "kit": "棋盘、棋子和骰子，或可与电脑对弈的应用。"
+    },
+    "ja": {
+      "name": "バックギャモン",
+      "description": "さいころの目に合わせて駒を進め、安全に動くか、思い切って攻めるかを考えます。",
+      "step": "盤かアプリに駒を並べ、コンピューターや友人と一局。さいころを振るたびに可能な手を確認します。",
+      "kit": "盤と駒とさいころ、またはコンピューター対戦ができるアプリ。"
+    },
+    "es": {
+      "name": "Backgammon",
+      "description": "Mueve las fichas según lo que salga en los dados y decide cuándo conviene arriesgarte.",
+      "step": "Coloca las fichas en el tablero o la aplicación. Juega con el ordenador o con alguien y comprueba los movimientos permitidos tras cada tirada.",
+      "kit": "Tablero, fichas y dados, o una aplicación con oponente virtual."
+    },
+    "fr": {
+      "name": "Backgammon",
+      "description": "Déplacez vos pions selon les dés et choisissez quand les mettre à l’abri ou prendre un risque.",
+      "step": "Installez les pions sur le plateau ou dans une application. Jouez contre l’ordinateur ou un ami et vérifiez les déplacements permis après chaque lancer.",
+      "kit": "Un plateau, des pions et des dés, ou une application avec adversaire virtuel."
+    },
+    "de": {
+      "name": "Backgammon",
+      "description": "Ziehe die Steine nach dem Würfelwurf und entscheide, wann sich ein riskanter Zug lohnt.",
+      "step": "Stelle die Steine am Brett oder in einer App auf. Spiele gegen den Computer oder einen Freund und prüfe nach jedem Wurf die möglichen Züge.",
+      "kit": "Brett, Steine und Würfel oder eine App mit Computergegner."
+    }
+  }
+}

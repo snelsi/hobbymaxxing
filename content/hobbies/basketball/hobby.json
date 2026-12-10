@@ -1,0 +1,68 @@
+{
+  "order": 2130,
+  "kind": "hobby",
+  "formats": ["solo", "group"],
+  "tags": ["ballGames", "aiming", "teamPlay"],
+  "categories": ["sports"],
+  "fit": "movement",
+  "difficulty": "easy",
+  "competition": true,
+  "budget": 20,
+  "usual": 45,
+  "ongoing": 0,
+  "energy": "activePace",
+  "places": ["outdoors", "community"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Basketball",
+      "description": "Practise dribbling and shooting on a court, or play with a team.",
+      "step": "At home, rehearse a pivot. Keep one foot planted and step around it with the other, then switch sides. Take a ball to a court with a hoop to practise real shots.",
+      "kit": "Basketball, trainers and a court with a hoop"
+    },
+    "ru": {
+      "name": "Баскетбол",
+      "description": "Ведение мяча, броски в кольцо и командная игра.",
+      "step": "Дома попробуй поворот на опорной ноге. Оставь одну стопу на месте и шагни другой в сторону, затем поменяй ноги. Для бросков возьми мяч и найди площадку с кольцом.",
+      "kit": "Баскетбольный мяч, кроссовки и площадка с кольцом."
+    },
+    "zh": {
+      "name": "篮球",
+      "description": "在球场上练习运球和投篮，也可以组队打比赛。",
+      "step": "先在家练转身。让一只脚留在原地，另一只脚向侧面迈一步，再换脚。练投篮时，带上篮球去有篮筐的球场。",
+      "kit": "篮球、运动鞋和有篮筐的球场"
+    },
+    "ja": {
+      "name": "バスケットボール",
+      "description": "コートでドリブルやシュートを練習したり、チームで試合をしたりする。",
+      "step": "家でピボットを試そう。片足を軸にして、もう片方の足を横へ踏み出す。軸足を替えて繰り返す。シュート練習にはボールを持ってゴールのあるコートへ。",
+      "kit": "バスケットボール、運動靴、ゴールのあるコート"
+    },
+    "es": {
+      "name": "Baloncesto",
+      "description": "Practica el bote y el tiro a canasta, o juega en equipo.",
+      "step": "Ensaya un pivote en casa. Deja un pie fijo y da un paso lateral con el otro. Cambia de pie. Para practicar tiros, lleva un balón a una cancha con canasta.",
+      "kit": "Balón, zapatillas y cancha con canasta"
+    },
+    "fr": {
+      "name": "Basket-ball",
+      "description": "Travaillez le dribble et le tir au panier, ou jouez en équipe.",
+      "step": "Essayez un pivot. Gardez un pied au sol, faites un pas de côté avec l’autre, puis changez de pied. Pour vous entraîner au tir, prenez un ballon et trouvez un terrain avec un panier.",
+      "kit": "Ballon de basket, chaussures de sport et terrain avec panier"
+    },
+    "de": {
+      "name": "Basketball",
+      "description": "Übe Dribbeln und Korbwürfe oder spiele im Team.",
+      "step": "Übe zu Hause einen Sternschritt. Lass einen Fuß stehen und setze den anderen seitlich auf. Wechsle dann das Standbein. Für Korbwürfe brauchst du einen Ball und einen Platz mit Korb.",
+      "kit": "Basketball, Sportschuhe und Platz mit Korb"
+    }
+  }
+}

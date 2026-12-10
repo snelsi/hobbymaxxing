@@ -1,0 +1,103 @@
+{
+  "order": 2360,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["collecting", "cataloguing"],
+  "categories": ["collect"],
+  "fit": "observe",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 10,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Collecting fruit stickers",
+      "description": "Save labels from fruit and compare their designs. A notebook makes it easy to group them by fruit, colour or shape.",
+      "step": "Peel the sticker off a piece of fruit and press it onto a notebook page. Write the fruit and date beside it. Leave space for another sticker from the same kind of fruit so you can compare them later.",
+      "kit": "A notebook or scrap paper, a pen and a sticker from a piece of fruit.",
+      "media": {
+        "cover": {
+          "alt": "Two rows of colourful fruit stickers in an open notebook with an apple and pear beside it."
+        }
+      }
+    },
+    "ru": {
+      "name": "Коллекция наклеек с фруктов",
+      "description": "Собирай наклейки с фруктов и сравнивай их рисунки. В блокноте их можно разложить по видам фруктов, цветам или форме.",
+      "step": "Сними наклейку с фрукта и приклей её в блокнот. Рядом напиши название фрукта и дату. Оставь место для другой наклейки с такого же фрукта, чтобы потом сравнить их.",
+      "kit": "Блокнот или ненужный лист бумаги, ручка и наклейка с фрукта.",
+      "media": {
+        "cover": {
+          "alt": "В раскрытом блокноте два ряда ярких наклеек с фруктов, рядом яблоко и груша."
+        }
+      }
+    },
+    "zh": {
+      "name": "收集水果贴纸",
+      "description": "把水果上的贴纸留下来，比较不同的图案。可以在本子上按水果种类、颜色或形状分组。",
+      "step": "从一颗水果上揭下贴纸，贴到笔记本里。在旁边写上水果名称和日期。留出一个位置，以后贴一张同类水果的贴纸做对比。",
+      "kit": "笔记本或废纸、一支笔和一张水果贴纸。",
+      "media": {
+        "cover": {
+          "alt": "摊开的本子里贴着两排彩色水果贴纸，旁边有苹果和梨。"
+        }
+      }
+    },
+    "ja": {
+      "name": "果物のシール集め",
+      "description": "果物に貼ってあるシールを集めて、デザインを見比べます。ノートなら果物の種類や色、形で分けて並べられます。",
+      "step": "果物のシールをはがしてノートに貼ります。隣に果物の名前と日付を書きましょう。同じ種類の果物のシールをあとで並べて比べられるよう、余白を残します。",
+      "kit": "ノートか余った紙、ペン、果物についていたシール。",
+      "media": {
+        "cover": {
+          "alt": "開いたノートに色とりどりの果物のシールが2列に並び、横にリンゴと洋ナシがある。"
+        }
+      }
+    },
+    "es": {
+      "name": "Coleccionar pegatinas de fruta",
+      "description": "Guarda las pegatinas de la fruta y compara sus diseños. En una libreta puedes agruparlas por tipo de fruta, color o forma.",
+      "step": "Despega la pegatina de una fruta y pégala en una libreta. Escribe al lado el nombre de la fruta y la fecha. Deja espacio para otra pegatina del mismo tipo de fruta y compáralas cuando la encuentres.",
+      "kit": "Una libreta o papel reutilizado, un bolígrafo y una pegatina de fruta.",
+      "media": {
+        "cover": {
+          "alt": "Dos filas de pegatinas de colores en una libreta abierta, junto a una manzana y una pera."
+        }
+      }
+    },
+    "fr": {
+      "name": "Collectionner les autocollants de fruits",
+      "description": "Gardez les autocollants des fruits et comparez leurs motifs. Un carnet permet de les regrouper par fruit, par couleur ou par forme.",
+      "step": "Décollez l’autocollant d’un fruit et collez-le dans un carnet. Notez le nom du fruit et la date à côté. Laissez de la place pour un autre autocollant du même type de fruit afin de les comparer plus tard.",
+      "kit": "Un carnet ou du papier de récupération, un stylo et un autocollant de fruit.",
+      "media": {
+        "cover": {
+          "alt": "Deux rangées d’autocollants de fruits colorés dans un carnet ouvert, à côté d’une pomme et d’une poire."
+        }
+      }
+    },
+    "de": {
+      "name": "Obstaufkleber sammeln",
+      "description": "Hebe Obstaufkleber auf und vergleiche ihre Motive. In einem Heft kannst du sie nach Obstsorte, Farbe oder Form sortieren.",
+      "step": "Ziehe den Aufkleber von einem Stück Obst ab und klebe ihn in ein Heft. Schreibe die Obstsorte und das Datum daneben. Lass Platz für einen weiteren Aufkleber derselben Obstsorte, damit du sie später vergleichen kannst.",
+      "kit": "Ein Heft oder Altpapier, ein Stift und ein Obstaufkleber.",
+      "media": {
+        "cover": {
+          "alt": "Zwei Reihen bunter Obstaufkleber in einem offenen Heft neben einem Apfel und einer Birne."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "order": 900,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["balance", "rhythmicMovement"],
+  "categories": ["move"],
+  "fit": "movement",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 15,
+  "usual": 35,
+  "ongoing": 0,
+  "energy": "activePace",
+  "places": ["home", "outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Hula hooping",
+      "description": "Keep a hoop turning with small rhythmic shifts of your weight.",
+      "step": "Stand with one foot forward and give the hoop a level spin. Count five rotations and try the other direction.",
+      "kit": "Adult-size hoop, clear space"
+    },
+    "ru": {
+      "name": "Хула-хуп",
+      "description": "Вращение обруча вокруг талии.",
+      "step": "Освободи место вокруг. Поставь одну ногу чуть вперёд и раскрути обруч вокруг талии параллельно полу.",
+      "kit": "Подходящий по размеру обруч, свободное место."
+    },
+    "zh": {
+      "name": "呼拉圈",
+      "description": "有节奏地轻轻移动重心，让呼啦圈一直转下去。",
+      "step": "一脚稍向前站好，让呼啦圈贴住腰部，水平拨动它，试着让它转五圈。再换个方向试试。",
+      "kit": "成人尺寸的呼啦圈，空间宽敞"
+    },
+    "ja": {
+      "name": "フラフープ",
+      "description": "リズムよく体重を移し、フラフープを回し続けます。",
+      "step": "片足を前に出して立ち、フープを水平に回転させます。 5 回転を数えて、反対方向に試してください。",
+      "kit": "大人サイズのフープ、クリアスペース"
+    },
+    "es": {
+      "name": "Hula hula",
+      "description": "Mantén el aro girando mientras desplazas el peso en pequeños movimientos rítmicos.",
+      "step": "Coloca un pie por delante del otro y da un impulso al aro para que empiece a girar. Cuenta cinco vueltas y prueba en el otro sentido.",
+      "kit": "Aro tamaño adulto, espacio libre"
+    },
+    "fr": {
+      "name": "Hula-hoop",
+      "description": "Faites tourner un cerceau avec de petits changements rythmiques de votre poids.",
+      "step": "Tenez-vous debout avec un pied en avant et faites tourner le cerceau. Comptez cinq rotations et essayez l’autre sens.",
+      "kit": "Cerceau taille adulte, espace dégagé"
+    },
+    "de": {
+      "name": "Hula-Hooping",
+      "description": "Halte einen Reifen mit kleinen rhythmischen Gewichtsverlagerungen in Drehung.",
+      "step": "Stelle dich mit einem Fuß nach vorne und drehe den Reifen gleichmäßig. Zähle fünf Umdrehungen und versuche es in die andere Richtung.",
+      "kit": "Reifen in Erwachsenengröße, freier Platz"
+    }
+  }
+}

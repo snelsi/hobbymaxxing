@@ -1,0 +1,69 @@
+{
+  "order": 1870,
+  "kind": "hobby",
+  "family": "photo-archives",
+  "formats": ["solo", "group"],
+  "tags": ["archives", "oralAccounts"],
+  "categories": ["collect"],
+  "fit": "observe",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 90,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home", "community"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Family history",
+      "description": "Connect family memories with dates, places and documents.",
+      "step": "Choose a family photo. Note names and places from the writing on the back. If a relative is available, ask about one detail and mark what still needs checking.",
+      "kit": "A labelled family photo and a notebook."
+    },
+    "ru": {
+      "name": "Семейная история",
+      "description": "Сбор семейных фотографий, документов и рассказов.",
+      "step": "Возьми одну семейную фотографию. Запиши то, что известно о людях и месте съёмки. Если кто-то из родных узнаёт снимок, уточни у него одну деталь.",
+      "kit": "Семейная фотография, бумага или заметки в телефоне."
+    },
+    "zh": {
+      "name": "家族史",
+      "description": "将家庭记忆与日期、地点和文件联系起来。",
+      "step": "找一张家庭照片，从背面的题字记下人名和地点。有机会可以向亲人核实一个细节，标出仍待确认的信息。",
+      "kit": "带题字的家庭照片和笔记本。"
+    },
+    "ja": {
+      "name": "家族の歴史を調べる",
+      "description": "家族の思い出を日付、場所、書類と結びつけます。",
+      "step": "家族写真を一枚選び、裏書きから名前と場所を書き出します。できれば家族に一つ尋ね、まだ確認が必要な点に印を付けます。",
+      "kit": "裏書きのある家族写真とノート。"
+    },
+    "es": {
+      "name": "Historia familiar",
+      "description": "Busca fechas, lugares y documentos que ayuden a situar los recuerdos familiares.",
+      "step": "Elige una foto familiar y anota los nombres y lugares del reverso. Si puedes, pregunta a un familiar por un detalle y marca lo que falta por confirmar.",
+      "kit": "Una foto familiar con anotaciones y una libreta."
+    },
+    "fr": {
+      "name": "Histoire familiale",
+      "description": "Reliez les souvenirs de famille avec des dates, des lieux et des documents.",
+      "step": "Prenez une photo de famille et relevez les noms et lieux inscrits au dos. Si possible, demandez un détail à un proche et notez ce qui reste à vérifier.",
+      "kit": "Une photo de famille annotée et un carnet."
+    },
+    "de": {
+      "name": "Familiengeschichte",
+      "description": "Verbinde Familienerinnerungen mit Daten, Orten und Dokumenten.",
+      "step": "Nimm ein Familienfoto und notiere Namen und Orte von der Rückseite. Frage, wenn möglich, bei Verwandten nach einem Detail und markiere offene Fragen.",
+      "kit": "Ein beschriftetes Familienfoto und ein Notizbuch."
+    }
+  }
+}

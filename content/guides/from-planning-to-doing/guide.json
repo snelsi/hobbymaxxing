@@ -1,0 +1,371 @@
+{
+  "order": 2,
+  "related": ["haiku", "urban-sketching"],
+  "cover": "cover.jpg",
+  "locales": {
+    "en": {
+      "title": "When preparation puts off the first step",
+      "description": "Spot when lists and tutorials are helping you put off a try, and interrupt the pattern with one rough attempt.",
+      "category": "Getting started",
+      "tags": ["Procrastination", "First attempts"],
+      "imageAlt": "A pencil beside a single curved line and a small stack of notes",
+      "explanation": {
+        "title": "When more planning stops helping",
+        "paragraphs": [
+          "A tutorial can answer a question you have. If you’ve opened several without taking a step, name what’s keeping you at the planning stage. You might need a tool, a time that works, or a way to make the first attempt feel less exposed.",
+          "Make the next action small enough to do with what’s available. Try one move, make a rough sample, or check a venue’s introductory session. Once you’ve done it, you’ll have a more specific question for your next search."
+        ]
+      },
+      "situations": {
+        "title": "What starting looks like in different situations",
+        "items": [
+          {
+            "title": "You don’t know where to begin",
+            "example": "‘Try sketching’ leaves the subject, materials, and timing undecided.",
+            "action": "Pick any pencil and draw the outline of your mug. Now you have a sketch that can show you what to try next."
+          },
+          {
+            "title": "You’re afraid it will turn out badly",
+            "example": "Before writing a line, you’re already imagining someone else reading it and judging it.",
+            "action": "Keep the draft just for you. Write one specific detail from your day and leave it as it is."
+          },
+          {
+            "title": "You really need something first",
+            "example": "You need a clear surface or a working tool before you can try.",
+            "action": "Name the missing resource. Clear room for one sheet of paper or send one message to ask to borrow what you need."
+          }
+        ]
+      },
+      "practice": {
+        "title": "Five minutes before another list",
+        "intro": "Commit to one try. An if-then plan ties the action to a moment you’ll recognize.",
+        "steps": [
+          {
+            "title": "Pick a moment and an action",
+            "text": "For example, after putting my cup in the sink, I’ll draw the outline of one object on the table."
+          },
+          {
+            "title": "Stop at the first result",
+            "text": "A line or a sentence is enough to see how the action feels. If you feel like continuing, go ahead."
+          },
+          {
+            "title": "Plan from what you learned",
+            "text": "Write one concrete obstacle or the next action. Choose another tutorial or buy something when you can tell how it would help with the activity itself."
+          }
+        ]
+      }
+    },
+    "ru": {
+      "title": "Когда подготовка откладывает первый шаг",
+      "description": "Почему ещё один урок иногда откладывает первую попытку и как начать с простого черновика.",
+      "category": "Первые шаги",
+      "tags": ["Прокрастинация", "Первая попытка"],
+      "imageAlt": "Карандаш, одна линия на листе и стопка заметок рядом",
+      "explanation": {
+        "title": "Когда подготовка перестаёт помогать",
+        "paragraphs": [
+          "Инструкция помогает ответить на конкретный вопрос. Если открыто уже несколько уроков, а до первой попытки так и не дошло, подумай, что тебя задерживает. Возможно, не хватает инструмента, удобного времени или возможности начать без зрителей.",
+          "Выбери шаг, который можно сделать с тем, что есть. Попробуй одно движение, сделай черновой образец или узнай о пробном занятии. После этого будет проще понять, что именно искать дальше."
+        ]
+      },
+      "situations": {
+        "title": "Как выглядит начало в разных ситуациях",
+        "items": [
+          {
+            "title": "Непонятно, с чего начать",
+            "example": "«Попробовать скетчинг» оставляет открытыми и сюжет, и материалы, и время.",
+            "action": "Возьми любой карандаш и нарисуй контур кружки. По первому рисунку будет проще понять, что хочется попробовать дальше."
+          },
+          {
+            "title": "Страшно, что выйдет плохо",
+            "example": "Ещё до первой строки могут появиться мысли о том, как текст прочитают и оценят другие.",
+            "action": "Сделай черновик только для себя. Запиши одну точную деталь сегодняшнего дня и оставь её как есть."
+          },
+          {
+            "title": "Чего-то действительно не хватает",
+            "example": "Для первого рисунка может не быть места на столе, а для занятия музыкой — исправного инструмента.",
+            "action": "Определи, чего именно не хватает. Освободи на столе место для листа или спроси знакомых, у кого можно одолжить инструмент."
+          }
+        ]
+      },
+      "practice": {
+        "title": "Пять минут до нового списка",
+        "intro": "Для начала достаточно одной попытки. Можно связать её с привычным действием, например с уборкой чашки после чая.",
+        "steps": [
+          {
+            "title": "Выбрать момент и действие",
+            "text": "Например: «После того как поставлю чашку в раковину, нарисую контур одного предмета на столе»."
+          },
+          {
+            "title": "Дойти до первого результата",
+            "text": "Одной линии или строки достаточно, чтобы понять, каково заниматься на практике. Если захочется, можно продолжить."
+          },
+          {
+            "title": "Наметить следующий шаг",
+            "text": "Запиши, что помешало начать или что стоит попробовать дальше. Следующий урок или покупку можно выбрать, когда понятно, с чем они помогут."
+          }
+        ]
+      }
+    },
+    "zh": {
+      "title": "准备了很久，为什么还没动手？",
+      "description": "看看自己是不是在用清单和教程拖延。选个能马上做的小练习，先试一遍。",
+      "category": "开始行动",
+      "tags": ["拖延", "第一次尝试"],
+      "imageAlt": "一支铅笔、一张只画了一道弧线的纸和一叠便签",
+      "explanation": {
+        "title": "什么时候该先停下准备",
+        "paragraphs": [
+          "教程可以回答手头的问题。如果已经打开好几个，却一步也没试过，想想是什么让你一直在准备。也许缺一个工具、合适的时间，或者需要一个不用被人看着的开头。",
+          "把下一步缩小到用现有条件就能做。试一个动作，做个粗略的样品，或者查一下场馆有没有体验课。做完这一步，下次搜索时就有更具体的问题。"
+        ]
+      },
+      "situations": {
+        "title": "不同情况下，可以这样开始",
+        "items": [
+          {
+            "title": "不知道从哪里动手",
+            "example": "“试试速写”还没决定画什么、用什么或什么时候开始。",
+            "action": "拿一支普通铅笔，画出杯子的轮廓。看到这张图之后，再决定想试什么。"
+          },
+          {
+            "title": "怕做出来不好",
+            "example": "第一个字还没写，就已经在想别人会怎么评价。",
+            "action": "写一份只给自己看的草稿。记下今天一个具体细节，先保持原样。"
+          },
+          {
+            "title": "确实缺少一样东西",
+            "example": "没有可用的工具，或者没地方摊开材料，尝试就确实过不去。",
+            "action": "说出缺的是什么。清出一张纸的空间，或者发一条消息借工具，约好试做的时间。"
+          }
+        ]
+      },
+      "practice": {
+        "title": "列下一张清单前，留五分钟",
+        "intro": "先试一次。选一个平时就会做的动作，比如把杯子放进水槽，做完它就开始练习。",
+        "steps": [
+          {
+            "title": "定一个时机和动作",
+            "text": "例如，杯子放进水槽后，就在纸上画桌面上一件物品的轮廓。"
+          },
+          {
+            "title": "做出第一个结果就可以停",
+            "text": "一条线或一句话就足以感受这个过程。如果还想继续，就接着做。"
+          },
+          {
+            "title": "用实际体验来做计划",
+            "text": "写下一个具体障碍或下一步。看新教程或买东西前，先确定它能解决尝试中的哪个问题。"
+          }
+        ]
+      }
+    },
+    "ja": {
+      "title": "準備を続けて、最初の一歩が遠のくとき",
+      "description": "リストや動画が先延ばしにつながる場面に気づき、一つの下書きで流れを変えます。",
+      "category": "始め方",
+      "tags": ["先延ばし", "最初の一歩"],
+      "imageAlt": "曲線が一本描かれた紙と鉛筆、その横に重ねたメモ",
+      "explanation": {
+        "title": "準備を続けても進まないとき",
+        "paragraphs": [
+          "手順を調べると、知りたいことが分かります。いくつも見たのにまだ試していないなら、何が引っかかっているのか考えてみましょう。足りない道具があるのか、都合のよい時間がないのか、人に見られずに最初の一歩を試したいのかもしれません。",
+          "今あるものでできるところまで、一歩を小さくします。動きを一つ試す、簡単な見本を作る、体験会があるか調べるなどです。一つやってみると、次に何を調べればよいかが具体的になります。"
+        ]
+      },
+      "situations": {
+        "title": "場面に合わせた始め方",
+        "items": [
+          {
+            "title": "何から手を付けるか分からない",
+            "example": "「スケッチする」だけでは、題材も道具も時間も決まっていません。",
+            "action": "鉛筆を一本取り、カップの輪郭を描きます。絵が一つあると、次に何を試したいか考えやすくなります。"
+          },
+          {
+            "title": "下手にできたら怖い",
+            "example": "一行書く前に、もう誰かが読んで評価する場面を想像しています。",
+            "action": "自分だけの下書きにします。今日の具体的なことを一つ書き、そのまま置いておきます。"
+          },
+          {
+            "title": "本当に足りないものがある",
+            "example": "机が空いていない、道具が使えないなど、実際に試すうえでの障害があります。",
+            "action": "足りない物を一つ決めます。紙一枚分の場所を空けるか、借りたい道具についてメッセージを一通送ります。"
+          }
+        ]
+      },
+      "practice": {
+        "title": "次のリストの前に五分だけ",
+        "intro": "一度だけやってみると決めます。「これが起きたら、この動作をする」と分かりやすいきっかけを選びます。",
+        "steps": [
+          {
+            "title": "きっかけと動作を組にする",
+            "text": "例えば、カップを流しに置いたあと、机にある物の輪郭を一つ描きます。"
+          },
+          {
+            "title": "形になったところで止めてよい",
+            "text": "線一本や一文でも、その作業がどう感じられるか分かります。続けたいなら、そのまま続けます。"
+          },
+          {
+            "title": "試して分かったことから計画する",
+            "text": "障害か次の一手を一つ書きます。動画を追加で見たり道具を買ったりするのは、何を解決するか分かってからにします。"
+          }
+        ]
+      }
+    },
+    "es": {
+      "title": "Cuando tanta preparación te impide empezar",
+      "description": "Fíjate en cuándo las listas y los tutoriales te sirven para aplazar el primer intento. Prueba a hacer un boceto o un borrador rápido.",
+      "category": "Cómo empezar",
+      "tags": ["Procrastinación", "Primer intento"],
+      "imageAlt": "Un lápiz junto a una línea curva y un pequeño montón de notas",
+      "explanation": {
+        "title": "Cuando seguir preparando deja de ayudar",
+        "paragraphs": [
+          "Un tutorial puede resolver una duda. Si has abierto varios y todavía no has dado un paso, piensa qué te frena. Quizá te falte un utensilio, un momento que te venga bien o una forma de probar sin sentirte observado.",
+          "Elige una acción que puedas hacer con lo que tienes. Prueba un movimiento, haz un boceto o consulta si un centro organiza una sesión de iniciación. Después tendrás una pregunta más concreta para la siguiente búsqueda."
+        ]
+      },
+      "situations": {
+        "title": "Cómo empezar en situaciones distintas",
+        "items": [
+          {
+            "title": "No sabes por dónde empezar",
+            "example": "«Probar el dibujo» deja sin decidir el motivo, el material y el momento.",
+            "action": "Elige cualquier lápiz y dibuja el contorno de tu taza. Ese dibujo puede mostrarte qué quieres probar después."
+          },
+          {
+            "title": "Te preocupa que salga mal",
+            "example": "Antes de escribir una frase ya te imaginas a alguien leyéndola y juzgándola.",
+            "action": "Haz un borrador para ti. Escribe un detalle concreto del día y déjalo así."
+          },
+          {
+            "title": "Te falta algo imprescindible",
+            "example": "Sin sitio donde trabajar o una herramienta que funcione, hay un obstáculo real.",
+            "action": "Identifica lo que falta. Deja sitio para una hoja o envía un mensaje para pedir prestado lo necesario."
+          }
+        ]
+      },
+      "practice": {
+        "title": "Cinco minutos antes de otra lista",
+        "intro": "Plantéate hacer una sola prueba. Elige un momento fácil de reconocer y decide de antemano qué harás al llegar a él.",
+        "steps": [
+          {
+            "title": "Elige el momento y la acción",
+            "text": "Por ejemplo, cuando deje mi taza en el fregadero, dibujaré el contorno de un objeto de la mesa."
+          },
+          {
+            "title": "Para al conseguir el primer resultado",
+            "text": "Con una línea o una frase basta para sentir cómo es la actividad. Si quieres continuar, sigue."
+          },
+          {
+            "title": "Planifica con lo que has descubierto",
+            "text": "Anota un obstáculo concreto o el próximo paso. Busca otro tutorial o compra algo cuando sepas cómo te ayudará al hacerlo."
+          }
+        ]
+      }
+    },
+    "fr": {
+      "title": "Quand se préparer retarde le premier pas",
+      "description": "Repérez quand les listes et les tutoriels vous font reporter l’essai, puis changez de rythme avec un premier brouillon.",
+      "category": "Se lancer",
+      "tags": ["Procrastination", "Premier essai"],
+      "imageAlt": "Un crayon près d’une ligne courbe et d’une petite pile de notes",
+      "explanation": {
+        "title": "Quand la préparation cesse de vous aider",
+        "paragraphs": [
+          "Un tutoriel peut répondre à une question. Si vous en avez ouvert plusieurs sans rien essayer, demandez-vous ce qui vous retient. Il vous manque peut-être un outil, un moment calme ou la possibilité de faire un essai à l’abri des regards.",
+          "Choisissez une action possible avec ce que vous avez. Essayez un geste, faites un brouillon ou renseignez-vous sur une séance d’initiation. Vous saurez ensuite quelle question poser."
+        ]
+      },
+      "situations": {
+        "title": "Comment commencer selon la situation",
+        "items": [
+          {
+            "title": "Vous ne savez pas par où commencer",
+            "example": "« Faire du croquis » laisse le sujet, le matériel et le moment en suspens.",
+            "action": "Prenez n’importe quel crayon et tracez le contour de votre tasse. Ce dessin peut vous indiquer ce que vous avez envie d’essayer ensuite."
+          },
+          {
+            "title": "Vous craignez un mauvais résultat",
+            "example": "Avant d’écrire une ligne, vous imaginez déjà quelqu’un en train de lire et de juger.",
+            "action": "Gardez le brouillon pour vous. Notez un détail précis de la journée et laissez-le tel quel."
+          },
+          {
+            "title": "Il manque vraiment quelque chose",
+            "example": "Sans surface libre ou outil en état de marche, l’obstacle est concret.",
+            "action": "Nommez ce qui manque. Libérez la place d’une feuille ou envoyez un message pour emprunter le matériel nécessaire."
+          }
+        ]
+      },
+      "practice": {
+        "title": "Cinq minutes avant une nouvelle liste",
+        "intro": "Prévoyez un seul essai. Rattachez-le à un geste familier pour savoir quand vous lancer.",
+        "steps": [
+          {
+            "title": "Choisissez le moment et le geste",
+            "text": "Par exemple, quand je pose la tasse dans l’évier, je trace le contour d’un objet sur la table."
+          },
+          {
+            "title": "Arrêtez-vous au premier résultat",
+            "text": "Un trait ou une ligne suffit pour voir comment le geste se passe. Si vous avez envie de poursuivre, continuez."
+          },
+          {
+            "title": "Préparez la suite à partir de l’essai",
+            "text": "Notez un obstacle précis ou la prochaine action. Cherchez un autre tutoriel ou achetez du matériel si vous savez à quoi cela vous servira en pratiquant."
+          }
+        ]
+      }
+    },
+    "de": {
+      "title": "Wenn die Vorbereitung den Anfang verzögert",
+      "description": "Merkst du, dass du mit Listen und Tutorials den ersten Versuch immer weiter aufschiebst? Probiere es mit einer kleinen Skizze oder einem anderen ersten Entwurf.",
+      "category": "Anfangen",
+      "tags": ["Aufschieben", "Erster Versuch"],
+      "imageAlt": "Ein Bleistift neben einer geschwungenen Linie und einem kleinen Stapel Notizen",
+      "explanation": {
+        "title": "Wenn mehr Vorbereitung nicht weiterhilft",
+        "paragraphs": [
+          "Eine Anleitung kann eine Frage beantworten. Wenn du mehrere geöffnet und noch nichts ausprobiert hast, überleg, was dich aufhält. Vielleicht fehlt ein Werkzeug, ein passender Zeitpunkt oder die Gelegenheit, in Ruhe etwas zu versuchen.",
+          "Wähle einen Schritt, der mit dem möglich ist, was du hast. Probiere eine Bewegung, mach einen Entwurf oder erkundige dich nach einem Schnuppertermin. Danach kannst du gezielter weitersuchen."
+        ]
+      },
+      "situations": {
+        "title": "Wie der Einstieg in verschiedenen Situationen aussieht",
+        "items": [
+          {
+            "title": "Du weißt nicht, wo du anfangen sollst",
+            "example": "Bei „Skizzieren ausprobieren“ bleiben Motiv, Werkzeug und Zeitpunkt offen.",
+            "action": "Nimm einen Bleistift und zeichne den Umriss deiner Tasse. Die Skizze gibt dir etwas Konkretes, an dem du weiterarbeiten kannst."
+          },
+          {
+            "title": "Du hast Angst vor einem schlechten Ergebnis",
+            "example": "Vor dem ersten Satz stellst du dir schon vor, wie jemand ihn liest und beurteilt.",
+            "action": "Schreib einen Entwurf nur für dich. Notier eine konkrete Kleinigkeit aus deinem Tag und lass sie so stehen."
+          },
+          {
+            "title": "Es fehlt wirklich etwas",
+            "example": "Ohne eine freie Fläche oder ein funktionierendes Werkzeug kommst du gerade schwer weiter.",
+            "action": "Benenne das fehlende Mittel. Schaff Platz für ein Blatt Papier oder schick eine Nachricht, um dir das Werkzeug auszuleihen."
+          }
+        ]
+      },
+      "practice": {
+        "title": "Fünf Minuten vor der nächsten Liste",
+        "intro": "Nimm dir einen Versuch vor. Hänge ihn an etwas, das du ohnehin tust. So weißt du, wann du loslegst.",
+        "steps": [
+          {
+            "title": "Wähle den Moment und den Handgriff",
+            "text": "Zum Beispiel zeichne ich den Umriss eines Gegenstands, nachdem ich meine Tasse in die Spüle gestellt habe."
+          },
+          {
+            "title": "Hör beim ersten Ergebnis auf",
+            "text": "Ein Strich oder eine Zeile reicht, um zu merken, wie sich die Handlung anfühlt. Wenn du weitermachen möchtest, mach weiter."
+          },
+          {
+            "title": "Plane aus dem Versuch heraus",
+            "text": "Schreib ein konkretes Hindernis oder den nächsten Handgriff auf. Such erst ein neues Tutorial oder kauf etwas, wenn du weißt, wie es beim Üben helfen wird."
+          }
+        ]
+      }
+    }
+  }
+}

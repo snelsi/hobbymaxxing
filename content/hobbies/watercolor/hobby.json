@@ -1,0 +1,75 @@
+{
+  "order": 450,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["painting", "colourLayering", "brushwork"],
+  "categories": ["art"],
+  "fit": "colour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 15,
+  "usual": 60,
+  "ongoing": 2,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Watercolor paint and watercolor paper",
+      "name": "Watercolor",
+      "description": "Let transparent washes flow together on textured paper.",
+      "step": "Wet a postcard-sized sheet. Paint a pale sky, let it dry, then add a darker line of hills.",
+      "kit": "Watercolours, round brush, thick paper, water"
+    },
+    "ru": {
+      "sessionCostNote": "Акварель и акварельная бумага",
+      "name": "Акварель",
+      "description": "Рисование прозрачными слоями краски, которую разводят водой.",
+      "step": "Смочи бумагу размером с открытку и нанеси светлый слой краски для неба. Когда он высохнет, добавь тёмный силуэт холмов.",
+      "kit": "Акварель, круглая кисть, плотная акварельная бумага, вода."
+    },
+    "zh": {
+      "sessionCostNote": "水彩颜料和水彩纸",
+      "name": "水彩",
+      "description": "让透明的色层在纸上交叠，用深浅变化画出远近。",
+      "step": "润湿一张明信片大小的水彩纸，铺一层淡淡的天空色。晾干后，再用深色画一排山丘。",
+      "kit": "水彩颜料、圆头画笔、水彩纸、水。"
+    },
+    "ja": {
+      "sessionCostNote": "水彩絵の具と水彩紙",
+      "name": "水彩",
+      "description": "水で溶いた二つの色を紙の上でつなげ、にじんで混ざる様子を観察します。",
+      "step": "はがきサイズのシートを濡らします。淡い空を描いて乾燥させてから、濃い色の丘の線を追加します。",
+      "kit": "水彩絵の具、丸筆、厚紙、水"
+    },
+    "es": {
+      "sessionCostNote": "Acuarela y papel para acuarela",
+      "name": "Acuarela",
+      "description": "Deja que dos capas de acuarela se encuentren y observa cómo se mezclan en el papel.",
+      "step": "Moja una hoja del tamaño de una postal. Pinta un cielo pálido, déjalo secar y luego agrega una línea más oscura de colinas.",
+      "kit": "Acuarelas, pincel redondo, papel grueso, agua."
+    },
+    "fr": {
+      "sessionCostNote": "Peinture et papier pour aquarelle",
+      "name": "Aquarelle",
+      "description": "Faites se rencontrer deux lavis d’aquarelle et observez comment ils se fondent sur le papier.",
+      "step": "Mouillez une feuille au format carte postale. Peignez un ciel pâle, laissez-le sécher, puis ajoutez une ligne de collines plus sombre.",
+      "kit": "Aquarelles, pinceau rond, papier épais, eau"
+    },
+    "de": {
+      "sessionCostNote": "Aquarellfarbe und Aquarellpapier",
+      "name": "Aquarell",
+      "description": "Lass zwei wässrige Farbflächen auf dem Papier ineinanderlaufen und beobachte, wie sie sich mischen.",
+      "step": "Befeuchte ein Blatt im Postkartenformat. Male einen blassen Himmel, lasse ihn trocknen und füge dann eine dunklere Hügellinie hinzu.",
+      "kit": "Wasserfarben, Rundpinsel, dickes Papier, Wasser"
+    }
+  }
+}

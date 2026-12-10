@@ -1,0 +1,75 @@
+{
+  "order": 850,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["growing", "ediblePlants"],
+  "categories": ["nature"],
+  "fit": "observe",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 9,
+  "usual": 15,
+  "ongoing": 3,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Seeds and growing medium for one sowing",
+      "name": "Microgreens",
+      "description": "Grow a short crop of edible seedlings on a sunny sill.",
+      "step": "Scatter radish microgreen seeds over moist growing mix in a clean tray. Label it and watch for the first leaves.",
+      "kit": "Food-grade seeds, clean tray, growing mix, water"
+    },
+    "ru": {
+      "sessionCostNote": "Семена и субстрат на один посев",
+      "name": "Микрозелень",
+      "description": "Выращивание молодых побегов съедобных растений дома.",
+      "step": "Разложи семена редиса для микрозелени по влажному субстрату в чистом лотке. Следуй инструкции на упаковке по поливу и освещению и отметь дату посева.",
+      "kit": "Семена для микрозелени, чистый лоток, субстрат, вода."
+    },
+    "zh": {
+      "sessionCostNote": "一次播种用的种子和基质",
+      "name": "种植芽苗菜",
+      "description": "在有阳光的窗台上种一小盘可以吃的嫩芽。",
+      "step": "在干净的育苗盘里铺湿润的基质，撒上种萝卜芽苗菜用的种子。记下播种日期，按包装上的说明浇水和给光。",
+      "kit": "适合种芽苗菜的种子、干净的育苗盘、基质和水。"
+    },
+    "ja": {
+      "sessionCostNote": "1回の種まき分の種と培地",
+      "name": "スプラウト栽培",
+      "description": "日当たりのよい窓辺で、食べられる若芽を少し育てます。",
+      "step": "清潔なトレーに湿らせた培土を入れ、マイクログリーン用のラディッシュの種をまきます。種をまいた日を記録し、水やりと光の当て方は袋の説明に従います。",
+      "kit": "マイクログリーン栽培用の種、清潔なトレー、培土、水。"
+    },
+    "es": {
+      "sessionCostNote": "Semillas y sustrato para una siembra",
+      "name": "Cultivo de microbrotes",
+      "description": "Cultiva un puñado de brotes comestibles en un alféizar soleado.",
+      "step": "Reparte semillas de rábano para microbrotes sobre sustrato húmedo en una bandeja limpia. Apunta la fecha de siembra y sigue las indicaciones del paquete sobre el riego y la luz.",
+      "kit": "Semillas de calidad alimentaria, bandeja limpia, mezcla de cultivo y agua."
+    },
+    "fr": {
+      "sessionCostNote": "Graines et substrat pour un semis",
+      "name": "Culture de micropousses",
+      "description": "Faites pousser quelques jeunes pousses comestibles sur un rebord de fenêtre ensoleillé.",
+      "step": "Répartissez des graines de radis pour micropousses sur du terreau humide dans un bac propre. Notez la date du semis et suivez les indications du sachet pour la lumière et l’arrosage.",
+      "kit": "Semences de qualité alimentaire, plateau propre, mélange de culture, eau"
+    },
+    "de": {
+      "sessionCostNote": "Samen und Substrat für eine Aussaat",
+      "name": "Microgreens ziehen",
+      "description": "Zieh eine kleine Portion essbare Keimlinge auf einem sonnigen Fensterbrett.",
+      "step": "Streue Radieschensamen für Microgreens in einer sauberen Schale auf feuchte Anzuchterde. Notiere das Aussaatdatum. Halte dich beim Gießen und beim Standort an die Packung.",
+      "kit": "Samen in Lebensmittelqualität, saubere Schale, Anzuchtmischung, Wasser"
+    }
+  }
+}

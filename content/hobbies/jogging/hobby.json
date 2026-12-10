@@ -1,0 +1,68 @@
+{
+  "order": 880,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["endurance", "footwork"],
+  "categories": ["move"],
+  "fit": "movement",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 40,
+  "ongoing": 0,
+  "energy": "activePace",
+  "places": ["outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Jogging",
+      "description": "Mix easy running and walking at a pace that lets you talk.",
+      "step": "Pick a flat route. Jog gently for one minute, then walk until you can talk comfortably. Repeat up to four times if it feels comfortable.",
+      "kit": "Comfortable running shoes, timer"
+    },
+    "ru": {
+      "name": "Бег трусцой",
+      "description": "Бег в спокойном темпе.",
+      "step": "Выбери ровную дорожку. Пробеги минуту в спокойном темпе, потом пройдись. Если комфортно, повтори.",
+      "kit": "Удобные кроссовки и таймер на телефоне."
+    },
+    "zh": {
+      "name": "慢跑",
+      "description": "将轻松的跑步和步行结合起来，以可以说话的速度进行。",
+      "step": "选一段平坦的路。轻松慢跑一分钟，然后步行到能自如说话为止。如果感觉舒服，可以这样交替做四次。",
+      "kit": "舒适的跑鞋、计时器"
+    },
+    "ja": {
+      "name": "ジョギング",
+      "description": "楽なランニングとウォーキングを、会話ができるペースで組み合わせましょう。",
+      "step": "平らな道を選びます。ゆっくり1分走り、楽に話せるようになるまで歩きましょう。無理がなければ、この組み合わせを4回まで繰り返します。",
+      "kit": "快適なランニング シューズ、タイマー"
+    },
+    "es": {
+      "name": "Trotar",
+      "description": "Combina correr y caminar suavemente a un ritmo que te permita hablar.",
+      "step": "Elige un recorrido llano. Trota un minuto a un ritmo suave y luego camina hasta poder hablar cómodamente. Repite la secuencia si te encuentras bien.",
+      "kit": "Zapatos cómodos para correr, cronómetro."
+    },
+    "fr": {
+      "name": "Faire du footing",
+      "description": "Mélangez course facile et marche à un rythme qui vous permet de parler.",
+      "step": "Choisissez un parcours plat. Trottinez une minute, puis marchez jusqu’à pouvoir parler sans effort. Si vous êtes à l’aise, répétez jusqu’à quatre fois.",
+      "kit": "Chaussures de course confortables, minuterie"
+    },
+    "de": {
+      "name": "Joggen",
+      "description": "Wechsle zwischen lockerem Laufen und Gehen. Halte ein Tempo, bei dem du noch reden kannst.",
+      "step": "Such dir eine flache Strecke. Jogge eine Minute locker und geh danach ein Stück, bis du wieder bequem reden kannst. Wiederhole die Folge, wenn du dich dabei wohlfühlst.",
+      "kit": "Bequeme Laufschuhe, Timer"
+    }
+  }
+}

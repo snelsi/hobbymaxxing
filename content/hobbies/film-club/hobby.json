@@ -1,0 +1,68 @@
+{
+  "order": 1990,
+  "kind": "hobby",
+  "formats": ["group"],
+  "tags": ["discussion", "visualStorytelling"],
+  "categories": ["social", "art", "photo"],
+  "fit": "people",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 120,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home", "community"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Film club",
+      "description": "Watch a film with others and compare how you read a scene.",
+      "step": "Watch a short film at home. Note the time of one scene and write a question about it for a later discussion.",
+      "kit": "A short film and somewhere to take notes. A discussion takes other viewers."
+    },
+    "ru": {
+      "name": "Киноклуб",
+      "description": "Совместный просмотр и обсуждение фильмов.",
+      "step": "Посмотри короткометражный фильм дома. Отметь время одной сцены и запиши вопрос о ней для будущего обсуждения.",
+      "kit": "Короткометражный фильм и заметки. Для обсуждения нужны другие зрители."
+    },
+    "zh": {
+      "name": "电影俱乐部",
+      "description": "和别人一起看一部电影，再聊聊同一场戏在各自眼里是什么意思。",
+      "step": "在家看一部短片。记下一个场景的播放时间，再写一个留待讨论的问题。",
+      "kit": "短片和笔记。讨论需要其他观众。"
+    },
+    "ja": {
+      "name": "映画クラブ",
+      "description": "他の人と一緒に映画を見て、シーンの読み方を比較してください。",
+      "step": "家で短編映画を見ます。一場面の再生時間をメモして、後で話し合いたい質問を一つ書きます。",
+      "kit": "短編映画とメモ。話し合うときにはほかの視聴者が必要です。"
+    },
+    "es": {
+      "name": "Club de cine",
+      "description": "Mira una película con otros y compara cómo lees una escena.",
+      "step": "Mira un cortometraje en casa. Apunta en qué minuto aparece una escena y escribe una pregunta para comentarla más adelante.",
+      "kit": "Un cortometraje y notas. Para comentarlo hacen falta otros espectadores."
+    },
+    "fr": {
+      "name": "Ciné-club",
+      "description": "Regardez un film avec d’autres et comparez votre façon de lire une scène.",
+      "step": "Regardez un court métrage chez vous. Notez le minutage d’une scène et écrivez une question à discuter plus tard.",
+      "kit": "Un court métrage et de quoi prendre des notes. Pour en discuter, il faudra d’autres spectateurs."
+    },
+    "de": {
+      "name": "Filmclub",
+      "description": "Schau einen Film mit anderen und vergleicht, wie ihr dieselbe Szene verstanden habt.",
+      "step": "Schau zu Hause einen Kurzfilm. Notiere den Zeitpunkt einer Szene und schreibe eine Frage dazu für das spätere Gespräch.",
+      "kit": "Ein Kurzfilm und etwas für Notizen. Für das Gespräch brauchst du weitere Zuschauende."
+    }
+  }
+}

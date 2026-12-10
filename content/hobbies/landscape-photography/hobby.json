@@ -1,0 +1,68 @@
+{
+  "order": 770,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["framing", "lightImages"],
+  "categories": ["photo", "nature", "art"],
+  "fit": "observe",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 90,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Landscape photography",
+      "description": "Arrange foreground, distance and sky into a photograph with depth.",
+      "step": "Return to one viewpoint and take a frame with a foreground detail, then another without it. Compare the depth.",
+      "kit": "Phone or camera, accessible viewpoint"
+    },
+    "ru": {
+      "name": "Пейзажная фотография",
+      "description": "Съёмка пейзажей с выбором точки обзора и композиции.",
+      "step": "Сними один вид дважды. При первом снимке включи в кадр близкий предмет, например камень. При втором сними вид без него. Сравни снимки.",
+      "kit": "Телефон или фотоаппарат, точка обзора."
+    },
+    "zh": {
+      "name": "风景摄影",
+      "description": "将前景、距离和天空排列成一张有深度的照片。",
+      "step": "返回一个视点并拍摄一个具有前景细节的帧，然后拍摄另一个没有前景细节的帧。比较深度。",
+      "kit": "手机或相机，以及一处方便到达的观景点"
+    },
+    "ja": {
+      "name": "風景写真",
+      "description": "前景、遠景、空を配置して奥行きのある写真に仕上げます。",
+      "step": "1 つの視点に戻り、前景の詳細を含むフレームを撮影し、次に前景の詳細を含まない別のフレームを撮影します。奥行きを比較してみます。",
+      "kit": "スマートフォンかカメラと、無理なく行ける見晴らしのよい場所"
+    },
+    "es": {
+      "name": "Fotografía de paisaje",
+      "description": "Combina lo que está cerca, el fondo y el cielo para dar profundidad a una foto.",
+      "step": "Regrese a un punto de vista y tome un cuadro con un detalle de primer plano y luego otro sin él. Compara la profundidad.",
+      "kit": "Teléfono o cámara, mirador accesible."
+    },
+    "fr": {
+      "name": "Photographie de paysage",
+      "description": "Organisez le premier plan, la distance et le ciel dans une photographie avec de la profondeur.",
+      "step": "Revenez à un point de vue et prenez une image avec un détail au premier plan, puis une autre sans celui-ci. Comparez la profondeur.",
+      "kit": "Téléphone ou appareil photo, point de vue accessible"
+    },
+    "de": {
+      "name": "Landschaftsfotografie",
+      "description": "Ordne Vordergrund, Entfernung und Himmel zu einem Foto mit Tiefe an.",
+      "step": "Kehre zu einem Standpunkt zurück und nimm ein Bild mit einem Vordergrunddetail auf, dann ein anderes ohne. Vergleiche die Tiefe.",
+      "kit": "Telefon oder Kamera, zugänglicher Aussichtspunkt"
+    }
+  }
+}

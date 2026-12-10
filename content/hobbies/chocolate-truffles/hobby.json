@@ -1,0 +1,68 @@
+{
+  "order": 1280,
+  "kind": "oneOff",
+  "formats": ["solo"],
+  "tags": ["sweets", "flavourPairing"],
+  "categories": ["food"],
+  "fit": "flavour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 10,
+  "usual": 75,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Chocolate truffles",
+      "description": "Shape chilled ganache into bite-sized sweets with different coatings.",
+      "step": "Follow a small-batch ganache recipe, chill until firm, then roll six portions in cocoa. Allow extra chilling time.",
+      "kit": "Chocolate, cream, cocoa, bowl, fridge"
+    },
+    "ru": {
+      "name": "Шоколадные трюфели",
+      "description": "Конфеты из шоколада и сливок в какао.",
+      "step": "По рецепту трюфелей смешай шоколад с горячими сливками. Охлади смесь, пока она не начнёт держать форму, затем скатай один шарик и обваляй его в какао.",
+      "kit": "Шоколад, сливки, какао, миска, холодильник."
+    },
+    "zh": {
+      "name": "松露巧克力",
+      "description": "把冷藏后的甘纳许搓成一口一个的小球，裹上不同的配料。",
+      "step": "按照小批量甘纳许配方，冷却至变硬，然后将六份放入可可中。留出额外的冷却时间。",
+      "kit": "巧克力，奶油，可可，碗，冰箱"
+    },
+    "ja": {
+      "name": "トリュフチョコレート",
+      "description": "冷やしたガナッシュを一口大に丸め、表面にココアなどをまぶします。",
+      "step": "少量のガナッシュのレシピに従い、固まるまで冷やし、6 回分をココアで丸めます。余分な冷却時間をとってください。",
+      "kit": "チョコレート、クリーム、ココア、ボウル、冷蔵庫"
+    },
+    "es": {
+      "name": "Trufas de chocolate",
+      "description": "Forma bolitas de ganache fría y rebózalas con distintos ingredientes.",
+      "step": "Sigue una receta para preparar un poco de ganache. Deja que se enfríe hasta que esté firme. Forma seis bolitas y rebózalas en cacao.",
+      "kit": "Chocolate, nata, cacao, bol, nevera."
+    },
+    "fr": {
+      "name": "Truffes au chocolat",
+      "description": "Roulez la ganache froide en petites boules et essayez différents enrobages.",
+      "step": "Suivez une recette de ganache en petites quantités, réfrigérez jusqu'à ce qu'elle soit ferme, puis roulez six portions dans le cacao. Prévoyez un temps de refroidissement supplémentaire.",
+      "kit": "Chocolat, crème, cacao, bol, réfrigérateur"
+    },
+    "de": {
+      "name": "Schokoladentrüffel",
+      "description": "Forme aus gekühlter Ganache kleine Kugeln und wälze sie in verschiedenen Zutaten.",
+      "step": "Folge einem Ganache-Rezept für kleine Mengen, kühle es ab, bis es fest ist, und wälze dann sechs Portionen in Kakao. Plane zusätzliche Abkühlzeit ein.",
+      "kit": "Schokolade, Sahne, Kakao, Schüssel, Kühlschrank"
+    }
+  }
+}

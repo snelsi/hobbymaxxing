@@ -1,0 +1,68 @@
+{
+  "order": 2070,
+  "kind": "hobby",
+  "formats": ["group"],
+  "tags": ["tossAndCatch", "teamPlay"],
+  "categories": ["sports", "social"],
+  "fit": "movement",
+  "difficulty": "easy",
+  "competition": true,
+  "budget": 10,
+  "usual": 90,
+  "ongoing": 0,
+  "energy": "activePace",
+  "places": ["outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Ultimate frisbee",
+      "description": "Pass a flying disc between moving teammates to reach an end zone.",
+      "step": "On clear ground, pick a mark and try to land the disc near it. Start with a close target. You’ll need a second player for passes and two teams for a match.",
+      "kit": "A flying disc and a clear area. Two teams for a match."
+    },
+    "ru": {
+      "name": "Алтимат фрисби",
+      "description": "Командная игра с летающим диском. Очко получают за передачу, пойманную в зоне соперника.",
+      "step": "На свободной площадке выбери отметку на земле и попробуй бросить диск рядом с ней. Начни с близкой отметки. Для передачи нужен второй игрок, для матча две команды.",
+      "kit": "Летающий диск и свободная площадка. Для матча нужны две команды."
+    },
+    "zh": {
+      "name": "极限飞盘",
+      "description": "在移动的队友之间传递飞盘以到达达阵区。",
+      "step": "在空旷处选个地面标记，试着把飞盘扔到附近。先从距离近的目标开始。传接需要第二位玩家，比赛需要两队。",
+      "kit": "飞盘和空地。比赛需要两支队伍。"
+    },
+    "ja": {
+      "name": "アルティメット",
+      "description": "移動するチームメイトの間でフライング ディスクをパスして、エンド ゾーンに到達します。",
+      "step": "広い場所で地面の目印を選び、近くにディスクを落とせるように投げます。まずは近い目印から。パスには相手、試合には二チームが必要です。",
+      "kit": "フライングディスクと広い場所。試合には二チームが必要です。"
+    },
+    "es": {
+      "name": "Ultimate frisbee",
+      "description": "Pasa un disco volador entre compañeros de equipo en movimiento para llegar a una zona de anotación.",
+      "step": "En un lugar despejado, elige una marca y trata de lanzar el disco cerca. Empieza con un objetivo cercano. Para hacer pases necesitas otra persona y para jugar un partido, dos equipos.",
+      "kit": "Un disco volador y espacio libre. Dos equipos para un partido."
+    },
+    "fr": {
+      "name": "Ultimate frisbee",
+      "description": "Passez un disque volant entre des coéquipiers en mouvement pour atteindre une zone d'en-but.",
+      "step": "Sur un espace dégagé, choisissez un repère au sol et essayez de faire atterrir le disque tout près. Commencez à courte distance. Il faut une autre personne pour les passes et deux équipes pour un match.",
+      "kit": "Un disque volant et un espace dégagé. Deux équipes pour un match."
+    },
+    "de": {
+      "name": "Ultimate Frisbee",
+      "description": "Gib eine Flugscheibe zwischen sich bewegenden Teamkollegen weiter, um eine Endzone zu erreichen.",
+      "step": "Wähle draußen eine Bodenmarkierung und versuche, die Scheibe in ihrer Nähe landen zu lassen. Starte aus kurzer Entfernung. Für Pässe brauchst du eine weitere Person, für ein Spiel zwei Teams.",
+      "kit": "Eine Wurfscheibe und freie Fläche. Zwei Teams für ein Spiel."
+    }
+  }
+}

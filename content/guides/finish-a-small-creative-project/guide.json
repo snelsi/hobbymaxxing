@@ -1,0 +1,371 @@
+{
+  "order": 8,
+  "related": ["zine-making", "flipbook-animation"],
+  "cover": "cover.jpg",
+  "locales": {
+    "en": {
+      "title": "Finish a small creative project",
+      "description": "Pick a result you can point to at the end of one session, then make it using what you have.",
+      "category": "Making things",
+      "tags": ["Small projects", "Finishing"],
+      "imageAlt": "A folded booklet with pencil drawings of a mug, a spoon, and a teabag",
+      "explanation": {
+        "title": "Decide what finished looks like",
+        "paragraphs": [
+          "Choose something you can point to at the end of one session, such as a booklet with three drawings, a short recording, or a photo of a finished repair. Write down what has to be in place for you to call it done.",
+          "If the project starts to grow, keep the part you wanted to try and reduce its size. Edit one photo from a series or play one section of a song. Put ideas for a bigger version on a separate list."
+        ]
+      },
+      "situations": {
+        "title": "When the project starts to grow",
+        "items": [
+          {
+            "title": "The subject keeps getting bigger",
+            "example": "A booklet about your kitchen turns into a tour of the whole house.",
+            "action": "Draw three things you use to make tea. Put the rest of the house in a second booklet if you still feel like drawing it."
+          },
+          {
+            "title": "You keep redoing the first part",
+            "example": "You’ve recorded the opening line three times and still have nothing after it.",
+            "action": "Record the rest once. Listen to the piece all the way through before deciding what needs another take."
+          },
+          {
+            "title": "A new idea interrupts the one you’re making",
+            "example": "Halfway through mending a tote bag, you decide it would look good with embroidered flowers.",
+            "action": "Write the idea down. Finish the repair and decide later whether you still want to decorate it."
+          }
+        ]
+      },
+      "practice": {
+        "title": "A finish line for one sitting",
+        "intro": "Pick a hobby you can work on with what you have. Set aside fifteen minutes for a result that fits that time.",
+        "steps": [
+          {
+            "title": "Name the result",
+            "text": "Write down what you’ll have at the end, such as one folded card or a recording of one verse."
+          },
+          {
+            "title": "Make the simplest version",
+            "text": "Fold the card and add one drawing, or record the verse once from start to finish. If time is tight, reduce the size of the result while keeping the part you wanted to make."
+          },
+          {
+            "title": "Check it and stop",
+            "text": "Look at or listen to what you made. If it does what you planned, put it away or save it. Write down one idea you could use next time."
+          }
+        ]
+      }
+    },
+    "ru": {
+      "title": "Как закончить небольшой творческий проект",
+      "description": "Выбери, что хочешь получить за одно занятие, и сделай это из того, что уже есть.",
+      "category": "Творчество",
+      "tags": ["Небольшие проекты", "Завершение работы"],
+      "imageAlt": "Сложенный буклет с карандашными рисунками кружки, ложки и чайного пакетика",
+      "explanation": {
+        "title": "Реши, как будет выглядеть готовая работа",
+        "paragraphs": [
+          "Выбери результат, который можно увидеть или услышать за одно занятие. Например, буклет с тремя рисунками, короткая запись или фотография вещи после ремонта. Запиши, что именно должно быть готово к концу занятия.",
+          "Если проект разрастается, сократи объём и оставь то, что хочется попробовать. Обработай один снимок из серии или сыграй отрывок песни. Идеи для более сложной версии запиши отдельно."
+        ]
+      },
+      "situations": {
+        "title": "Если проект начинает расти",
+        "items": [
+          {
+            "title": "Тема становится всё шире",
+            "example": "Буклет про кухню превращается в экскурсию по всему дому.",
+            "action": "Нарисуй три вещи, которыми пользуешься, когда завариваешь чай. Остальное можно оставить для второго буклета, если захочется ещё порисовать."
+          },
+          {
+            "title": "Ты всё время переделываешь начало",
+            "example": "У первой фразы уже три дубля, а продолжения пока нет.",
+            "action": "Сделай одну запись до конца. Прослушай её целиком, прежде чем решать, какой кусок перезаписать."
+          },
+          {
+            "title": "Новая идея отвлекает от текущей",
+            "example": "Пока зашиваешь сумку, тебе приходит в голову вышить на ней цветы.",
+            "action": "Запиши идею. Закончи ремонт и реши позже, хочется ли ещё украшать сумку."
+          }
+        ]
+      },
+      "practice": {
+        "title": "Что можно закончить за одно занятие",
+        "intro": "Выбери хобби, для которого всё нужное уже есть. Отведи 15 минут на результат, который успеешь получить за это время.",
+        "steps": [
+          {
+            "title": "Назови результат",
+            "text": "Запиши, что у тебя будет в конце. Например, одна сложенная открытка или запись одного куплета."
+          },
+          {
+            "title": "Сделай самый простой вариант",
+            "text": "Сложи открытку и добавь рисунок или запиши куплет целиком один раз. Если времени мало, сократи объём и оставь то, что хотелось сделать."
+          },
+          {
+            "title": "Проверь результат и остановись",
+            "text": "Посмотри или послушай, что получилось. Если результат совпадает с планом, убери работу или сохрани запись. Запиши одну идею на следующий раз."
+          }
+        ]
+      }
+    },
+    "zh": {
+      "title": "动手完成一件小作品",
+      "description": "先想好这一次要做出什么，再用手边的东西把它做出来。",
+      "category": "动手创作",
+      "tags": ["小项目", "收尾"],
+      "imageAlt": "一本折好的小册子，里面有杯子、勺子和茶包的铅笔画",
+      "explanation": {
+        "title": "想清楚做到哪一步就算完成",
+        "paragraphs": [
+          "选一个一次就能看到或听到的结果，比如一本有三幅画的小册子、一段短录音，或者一张东西修好后的照片。写下做到哪一步就能收工。",
+          "如果计划越来越大，就缩小范围，留下你最想试的部分。可以只编辑一组照片里的一张，或者只演奏一段歌。把大版本的点子单独记下来。"
+        ]
+      },
+      "situations": {
+        "title": "当项目越做越大",
+        "items": [
+          {
+            "title": "主题越扩越大",
+            "example": "原本想画厨房，最后想把整间屋子都画进去。",
+            "action": "先画三件泡茶时会用的东西。如果还想画，可以再做一本来画屋里其他地方。"
+          },
+          {
+            "title": "一直在重做第一部分",
+            "example": "开头一句已经录了三遍，后面还是空着。",
+            "action": "先把后面的内容录完一遍。听完完整的一段，再决定哪里需要重录。"
+          },
+          {
+            "title": "新点子打断了手头的事",
+            "example": "补布袋补到一半，你想在上面绣几朵花。",
+            "action": "把点子记下来。先把布袋补好，晚点再决定要不要装饰。"
+          }
+        ]
+      },
+      "practice": {
+        "title": "给一次活动定个终点",
+        "intro": "选一个用手边东西就能做的爱好。留出十五分钟，做一个这段时间内能完成的东西。",
+        "steps": [
+          {
+            "title": "说清楚要做出什么",
+            "text": "写下结束时手上会有什么，比如一张折好的卡片，或者一段主歌的录音。"
+          },
+          {
+            "title": "先做最简单的版本",
+            "text": "折好卡片，添一幅画，或者把一段主歌从头到尾录一遍。如果时间紧，就缩小范围，留下最想做的部分。"
+          },
+          {
+            "title": "看看成果，然后收工",
+            "text": "看看或听听做出来的东西。如果达到了原先的目标，就把作品收好或保存下来。再记下一个下次可以用的点子。"
+          }
+        ]
+      }
+    },
+    "ja": {
+      "title": "小さな作品を一つ仕上げる",
+      "description": "一回で形にできるものを決めて、手元にある道具で作ってみましょう。",
+      "category": "ものづくり",
+      "tags": ["小さな作品", "仕上げ"],
+      "imageAlt": "マグカップ、スプーン、ティーバッグを鉛筆で描いた手作りの小冊子",
+      "explanation": {
+        "title": "どこまでできたら完成か決める",
+        "paragraphs": [
+          "絵が３つ載った小冊子、短い録音、修理し終えたものの写真など、一回で形にできるものを選びます。どこまでできたら完成とするか、書き留めておきましょう。",
+          "作るものが増えてきたら、試したいところを残して範囲を狭めます。写真なら１枚だけ編集する、曲なら一部分だけ弾く、といった具合です。大きな作品のアイデアは別に書き留めます。"
+        ]
+      },
+      "situations": {
+        "title": "作るものが増えてきたら",
+        "items": [
+          {
+            "title": "題材がどんどん広がる",
+            "example": "台所の小冊子を作るつもりが、家じゅうを紹介したくなりました。",
+            "action": "お茶をいれるときに使うものを３つ描きます。まだ描きたければ、家のほかの場所は２冊目に回しましょう。"
+          },
+          {
+            "title": "最初のところをやり直し続けている",
+            "example": "出だしを３回録音したのに、その先はまだ録れていません。",
+            "action": "まず残りを一度録ります。最初から最後まで聞いてから、録り直すところを決めましょう。"
+          },
+          {
+            "title": "途中で別のことを思いつく",
+            "example": "布のバッグを繕っている途中で、花を刺しゅうしたくなりました。",
+            "action": "思いついたことをメモします。まず修理を終えて、飾りをつけたいかはあとで考えましょう。"
+          }
+        ]
+      },
+      "practice": {
+        "title": "一回で完成させる範囲を決める",
+        "intro": "手元にあるものでできる趣味を選びます。１５分ほど取り、その時間で形にできるものを作りましょう。",
+        "steps": [
+          {
+            "title": "何を作るか書く",
+            "text": "折りたたみのカード１枚、歌の１番だけを録音するなど、終わったときに手元にあるものを書き出します。"
+          },
+          {
+            "title": "いちばん簡単な形で作る",
+            "text": "カードを折って絵を一つ描くか、歌の１番を最初から最後まで一度録音します。時間が足りなければ、やりたかった部分を残して範囲を狭めます。"
+          },
+          {
+            "title": "確かめたら終わりにする",
+            "text": "作ったものを見たり聞いたりします。予定どおりのものができたら、片づけたり保存したりしましょう。次に試したいことを一つメモします。"
+          }
+        ]
+      }
+    },
+    "es": {
+      "title": "Termina un pequeño proyecto creativo",
+      "description": "Elige algo que puedas tener listo en una sesión y hazlo con lo que ya tienes.",
+      "category": "Crear",
+      "tags": ["Proyectos pequeños", "Acabar un proyecto"],
+      "imageAlt": "Un cuadernillo doblado con dibujos a lápiz de una taza, una cuchara y una bolsita de té",
+      "explanation": {
+        "title": "Decide cómo sabrás que está terminado",
+        "paragraphs": [
+          "Elige algo que puedas ver u oír al final de una sesión, como un cuadernillo con tres dibujos, una grabación corta o una foto de un arreglo terminado. Anota qué tiene que estar listo para darlo por acabado.",
+          "Si el proyecto empieza a crecer, reduce su tamaño y conserva la parte que querías probar. Edita una foto de una serie o toca un fragmento de una canción. Apunta aparte las ideas para una versión más grande."
+        ]
+      },
+      "situations": {
+        "title": "Cuando el proyecto empieza a crecer",
+        "items": [
+          {
+            "title": "El tema se amplía cada vez más",
+            "example": "Un cuadernillo sobre la cocina se convierte en un recorrido por toda la casa.",
+            "action": "Dibuja tres cosas que uses para preparar té. Si te apetece seguir dibujando, deja el resto de la casa para otro cuadernillo."
+          },
+          {
+            "title": "Repites la primera parte una y otra vez",
+            "example": "Has grabado la primera frase tres veces y todavía no tienes nada después.",
+            "action": "Graba el resto una vez. Escúchalo todo antes de decidir qué parte merece otra toma."
+          },
+          {
+            "title": "Una idea nueva te interrumpe",
+            "example": "A mitad de arreglar una bolsa de tela, se te ocurre que quedaría bien con unas flores bordadas.",
+            "action": "Apunta la idea. Termina el arreglo y decide más tarde si todavía quieres adornarla."
+          }
+        ]
+      },
+      "practice": {
+        "title": "Una meta para una sesión",
+        "intro": "Elige una afición que puedas practicar con lo que tienes. Reserva quince minutos para algo que puedas terminar en ese tiempo.",
+        "steps": [
+          {
+            "title": "Define el resultado",
+            "text": "Escribe qué tendrás al final, como una tarjeta doblada o una grabación de una estrofa."
+          },
+          {
+            "title": "Haz la versión más sencilla",
+            "text": "Dobla la tarjeta y añade un dibujo, o graba la estrofa una vez de principio a fin. Si vas justo de tiempo, reduce el tamaño del proyecto y conserva la parte que querías hacer."
+          },
+          {
+            "title": "Comprueba el resultado y para",
+            "text": "Mira o escucha lo que has hecho. Si cumple lo que tenías previsto, guárdalo. Apunta una idea para la próxima vez."
+          }
+        ]
+      }
+    },
+    "fr": {
+      "title": "Comment terminer un petit projet créatif",
+      "description": "Choisissez ce que vous aimeriez avoir en main à la fin de la séance et réalisez-le avec ce que vous avez.",
+      "category": "Créer",
+      "tags": ["Petits projets", "Aller au bout"],
+      "imageAlt": "Un livret plié avec des dessins au crayon d’une tasse, d’une cuillère et d’un sachet de thé",
+      "explanation": {
+        "title": "Décidez à quoi ressemblera le résultat",
+        "paragraphs": [
+          "Choisissez quelque chose que vous pourrez voir ou entendre au bout d’une séance, comme un livret avec trois dessins, un court enregistrement ou la photo d’un objet réparé. Notez à quoi vous reconnaîtrez que le projet est terminé.",
+          "Si le projet prend de l’ampleur, gardez la partie que vous vouliez essayer. Retouchez une seule photo ou jouez un passage du morceau. Notez les idées pour une version plus ambitieuse sur une liste à part."
+        ]
+      },
+      "situations": {
+        "title": "Quand le projet prend de l’ampleur",
+        "items": [
+          {
+            "title": "Le sujet s’élargit",
+            "example": "Le livret sur la cuisine se transforme en visite de toute la maison.",
+            "action": "Dessinez trois objets dont vous vous servez pour préparer le thé. Si vous avez encore envie de dessiner, le reste de la maison pourra faire l’objet d’un deuxième livret."
+          },
+          {
+            "title": "Vous recommencez plusieurs fois le début",
+            "example": "Vous avez enregistré la première phrase trois fois et la suite manque encore.",
+            "action": "Enregistrez la suite une fois. Écoutez le morceau du début à la fin avant de décider s’il faut refaire une prise."
+          },
+          {
+            "title": "Une nouvelle idée interrompt votre travail",
+            "example": "En réparant un sac en toile, vous vous dites qu’il serait joli avec des fleurs brodées.",
+            "action": "Notez l’idée. Terminez la réparation, puis décidez si vous avez encore envie de décorer le sac."
+          }
+        ]
+      },
+      "practice": {
+        "title": "Un objectif pour une séance",
+        "intro": "Choisissez un loisir que vous pouvez pratiquer avec ce que vous avez. Prévoyez quinze minutes pour une réalisation que vous pourrez terminer dans ce délai.",
+        "steps": [
+          {
+            "title": "Décrivez le résultat",
+            "text": "Notez ce que vous voulez avoir à la fin, comme une carte pliée ou l’enregistrement d’un couplet."
+          },
+          {
+            "title": "Réalisez la version la plus simple",
+            "text": "Pliez la carte et ajoutez un dessin, ou enregistrez le couplet une fois en entier. Si le temps manque, réduisez le projet en gardant la partie qui vous intéressait."
+          },
+          {
+            "title": "Regardez le résultat et arrêtez-vous",
+            "text": "Regardez ou écoutez ce que vous avez fait. Si cela correspond à ce que vous aviez prévu, rangez ou enregistrez votre travail. Notez une idée pour la prochaine fois."
+          }
+        ]
+      }
+    },
+    "de": {
+      "title": "Bring ein kleines kreatives Projekt zu Ende",
+      "description": "Such dir etwas aus, das du in einem Durchgang fertigstellen kannst, und nutze, was du schon hast.",
+      "category": "Selber machen",
+      "tags": ["Kleine Projekte", "Fertig werden"],
+      "imageAlt": "Ein gefaltetes Heft mit Bleistiftzeichnungen einer Tasse, eines Löffels und eines Teebeutels",
+      "explanation": {
+        "title": "Leg fest, woran du erkennst, dass du fertig bist",
+        "paragraphs": [
+          "Such dir etwas aus, das du nach einer Sitzung sehen oder hören kannst. Das kann ein Heft mit drei Zeichnungen, eine kurze Aufnahme oder das Foto einer fertigen Reparatur sein. Schreib auf, was fertig sein muss, damit du aufhören kannst.",
+          "Wenn das Projekt wächst, mach es kleiner und behalte den Teil, den du ausprobieren wolltest. Bearbeite ein Foto aus einer Reihe oder spiel einen Abschnitt eines Lieds. Ideen für eine größere Version kannst du gesondert notieren."
+        ]
+      },
+      "situations": {
+        "title": "Wenn das Projekt immer größer wird",
+        "items": [
+          {
+            "title": "Das Thema wird immer umfangreicher",
+            "example": "Aus einem Heft über deine Küche wird ein Rundgang durchs ganze Haus.",
+            "action": "Zeichne drei Dinge, die du zum Teekochen benutzt. Den Rest des Hauses kannst du in einem zweiten Heft zeichnen, wenn du noch Lust hast."
+          },
+          {
+            "title": "Du machst den Anfang immer wieder neu",
+            "example": "Du hast die erste Zeile schon dreimal aufgenommen und bist noch nicht weitergekommen.",
+            "action": "Nimm den Rest einmal auf. Hör dir die Aufnahme von Anfang bis Ende an, bevor du entscheidest, was du neu aufnehmen willst."
+          },
+          {
+            "title": "Eine neue Idee lenkt dich ab",
+            "example": "Beim Flicken einer Stofftasche fällt dir ein, dass bestickte Blumen gut aussehen würden.",
+            "action": "Schreib die Idee auf. Bring die Reparatur zu Ende und entscheide später, ob du die Tasche noch verzieren willst."
+          }
+        ]
+      },
+      "practice": {
+        "title": "Ein Ergebnis für eine Sitzung",
+        "intro": "Wähle ein Hobby, das du mit dem, was du schon hast, ausüben kannst. Plane fünfzehn Minuten für etwas ein, das in diese Zeit passt.",
+        "steps": [
+          {
+            "title": "Beschreib das Ergebnis",
+            "text": "Schreib auf, was du am Ende haben willst, zum Beispiel eine gefaltete Karte oder die Aufnahme einer Strophe."
+          },
+          {
+            "title": "Mach die einfachste Version",
+            "text": "Falte die Karte und zeichne etwas darauf oder nimm die Strophe einmal von Anfang bis Ende auf. Wenn die Zeit knapp wird, mach das Ergebnis kleiner und behalte den Teil, den du machen wolltest."
+          },
+          {
+            "title": "Schau es dir an und hör auf",
+            "text": "Sieh dir an oder hör dir an, was du gemacht hast. Wenn es deinen Plan erfüllt, leg es weg oder speichere es ab. Notiere eine Idee für das nächste Mal."
+          }
+        ]
+      }
+    }
+  }
+}

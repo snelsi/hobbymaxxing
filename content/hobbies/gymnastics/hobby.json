@@ -1,0 +1,75 @@
+{
+  "order": 2560,
+  "kind": "hobby",
+  "formats": ["guided"],
+  "tags": ["balance", "coordination", "footwork"],
+  "categories": ["sports"],
+  "fit": "movement",
+  "difficulty": "guided",
+  "competition": true,
+  "budget": 20,
+  "usual": 60,
+  "ongoing": 15,
+  "energy": "activePace",
+  "places": ["studio"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Artistic gymnastics",
+      "description": "Learn controlled balances and landings on the floor and on apparatus in a gymnastics hall.",
+      "step": "Put down a line of tape and walk it heel to toe, looking ahead. Then look for a beginner class to learn floor moves and use apparatus with a coach.",
+      "kit": "Tape and clear floor to start. For class, comfortable sports clothes and a gym with mats and a coach.",
+      "sessionCostNote": "Beginner gymnastics class"
+    },
+    "ru": {
+      "name": "Спортивная гимнастика",
+      "description": "Учись держать равновесие и приземляться на полу и гимнастических снарядах.",
+      "step": "Наклей полоску ленты на пол и пройди по ней, ставя пятку к носку и глядя вперёд. Затем найди группу для новичков, чтобы заниматься на полу и снарядах с тренером.",
+      "kit": "Для начала хватит ленты и свободного пола. Для занятия нужны удобная спортивная одежда и зал с матами и тренером.",
+      "sessionCostNote": "Занятие гимнастикой для новичков"
+    },
+    "zh": {
+      "name": "竞技体操",
+      "description": "在体操馆练习自由体操和器械上的平衡与落地。",
+      "step": "在地上贴一条胶带，目视前方，脚跟对着脚尖走过这条线。再找初学者课程，跟教练学地面动作和器械。",
+      "kit": "入门用胶带和空地。上课需要舒适的运动服、有垫子的体操馆和教练。",
+      "sessionCostNote": "体操入门课"
+    },
+    "ja": {
+      "name": "体操競技",
+      "description": "体操場で、床や器具の上でバランスを取り、着地を練習します。",
+      "step": "床にテープで線を引き、前を見ながらかかとをつま先につけるように歩きます。床運動や器具はコーチのいる入門クラスで試します。",
+      "kit": "はじめはテープと空いた床。教室には動きやすい服、マットのある体操場、コーチが必要です。",
+      "sessionCostNote": "体操入門クラスの受講料"
+    },
+    "es": {
+      "name": "Gimnasia artística",
+      "description": "Practica equilibrios y aterrizajes en suelo y en aparatos de gimnasia.",
+      "step": "Coloca una línea de cinta en el suelo y camina sobre ella juntando talón y punta, con la mirada al frente. Busca después una clase inicial para aprender movimientos de suelo y usar aparatos con un entrenador.",
+      "kit": "Cinta y suelo despejado para empezar. Para clase, ropa deportiva cómoda y gimnasio con colchonetas y entrenador.",
+      "sessionCostNote": "Clase de iniciación a la gimnasia"
+    },
+    "fr": {
+      "name": "Gymnastique artistique",
+      "description": "Travaillez les équilibres et les réceptions au sol et sur les agrès.",
+      "step": "Collez une bande de ruban au sol et marchez dessus, talon contre pointe, en regardant devant vous. Cherchez ensuite un cours débutant pour essayer des mouvements au sol et les agrès avec un entraîneur.",
+      "kit": "Du ruban adhésif et un sol dégagé pour commencer. Pour le cours, une tenue de sport et une salle avec tapis et entraîneur.",
+      "sessionCostNote": "Cours de gymnastique pour débutants"
+    },
+    "de": {
+      "name": "Gerätturnen",
+      "description": "Übe Gleichgewicht und Landungen am Boden und an Turngeräten.",
+      "step": "Kleb einen Streifen auf den Boden und geh darauf entlang, Ferse an Fußspitze, mit Blick nach vorne. Such danach einen Anfängerkurs, um Bodenübungen und Geräte mit Anleitung auszuprobieren.",
+      "kit": "Klebeband und freie Bodenfläche zum Einstieg. Für den Kurs bequeme Sportkleidung und eine Halle mit Matten und Trainer.",
+      "sessionCostNote": "Anfängerkurs im Gerätturnen"
+    }
+  }
+}

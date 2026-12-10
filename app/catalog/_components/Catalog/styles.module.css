@@ -1,0 +1,129 @@
+@reference "../../../styles.css";
+
+.resultLine button:hover {
+  @apply underline underline-offset-4;
+}
+
+.filterPanel {
+  @apply grid gap-4 items-end py-5 px-0 border-y border-y-line;
+}
+
+.searchbox {
+  @apply flex cursor-text gap-2 items-center px-3 border border-line bg-white rounded-lg min-h-11;
+}
+
+.searchbox > svg {
+  @apply size-4.5 text-muted;
+}
+
+.searchbox input {
+  @apply w-full min-w-0 border-0 py-2 bg-transparent;
+  font-size: var(--text-body);
+}
+
+.searchbox:not([data-pointer-focus]):has(input:focus-visible) {
+  @apply outline-2 outline-forest outline-offset-1;
+}
+
+.searchbox input:focus-visible {
+  outline: 0;
+}
+
+.searchbox input::placeholder {
+  @apply text-muted;
+  opacity: 1;
+}
+
+.searchbox:has(input:not(:placeholder-shown)) {
+  @apply pr-11;
+}
+
+.clearSearch {
+  @apply absolute inset-y-0 right-0 grid w-11 place-items-center rounded-lg text-muted hover:text-forest;
+}
+
+.filterToggle {
+  @apply hidden;
+}
+
+.filters {
+  @apply grid grid-cols-3 gap-3 xl:grid-cols-5;
+}
+
+.filterSelect {
+  @apply flex items-center justify-between gap-2 w-full min-h-11 py-2 px-3 border border-line rounded-lg bg-white text-left text-sm;
+}
+
+.filterSelect:not([data-value=""]),
+.filterToggle[aria-expanded="true"] {
+  @apply border-forest text-forest;
+}
+
+.categoryLabel {
+  @apply flex items-center;
+}
+
+.categoryRemove {
+  @apply flex w-0 shrink-0 overflow-hidden opacity-0;
+  @apply motion-safe:transition-[width,opacity] motion-safe:duration-200 ease-out;
+}
+
+.categoryRemove svg {
+  @apply ms-2;
+}
+
+[aria-pressed="true"] .categoryRemove {
+  @apply w-6.5 opacity-100;
+}
+
+.resultLine {
+  @apply min-h-15 flex justify-between items-center gap-3 text-muted;
+  font-size: var(--text-sm);
+}
+
+.resultLine strong {
+  @apply ml-1 text-ink tabular-nums;
+}
+
+.resultLine button {
+  @apply min-h-11 inline-flex gap-1 items-center text-forest font-semibold;
+  font-size: var(--text-caption);
+}
+
+@media (width >= theme(--breakpoint-xl)) {
+  .filterPanel {
+    grid-template-columns: minmax(--spacing(60), 1.55fr) 5fr;
+  }
+}
+
+@media (width < theme(--breakpoint-md)) {
+  .filterPanel {
+    @apply py-3 gap-0;
+  }
+
+  .filterToggle {
+    @apply inline-flex items-center justify-center gap-1.5 min-h-11 px-3 border border-line rounded-lg;
+    font-size: var(--text-sm);
+  }
+
+  .filterToggle strong {
+    @apply text-forest tabular-nums;
+  }
+
+  .searchRow {
+    @apply grid gap-2;
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .filters {
+    @apply hidden grid-cols-2;
+  }
+
+  .filters[data-open] {
+    @apply grid pt-4;
+  }
+
+  .resultLine {
+    @apply min-h-12;
+  }
+}

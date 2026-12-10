@@ -1,0 +1,203 @@
+@reference "../../app/styles.css";
+
+.headerInner {
+  @apply min-h-18 grid items-center gap-5;
+  grid-template-columns: 1fr auto 1fr;
+}
+
+.brand,
+.brandSm {
+  @apply inline-flex items-center gap-2 w-max font-bold;
+}
+
+.brand {
+  @apply tracking-tighter leading-none;
+  font-size: var(--text-2xl);
+}
+
+.brand .brandIcon {
+  @apply rounded-lg;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .brandFlower {
+    transform-origin: center;
+    transition: transform 160ms ease-out;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    :is(.brand, .brandSm):hover .brandFlower {
+      transform: rotate(-7deg) scale(1.06);
+    }
+  }
+
+  :is(.brand, .brandSm):active .brandFlower {
+    transform: scale(0.97);
+    transition-duration: 80ms;
+  }
+}
+
+.nav {
+  @apply flex gap-2 items-center;
+}
+
+.nav a,
+.lang {
+  @apply inline-flex items-center justify-center gap-2 min-h-11 px-3 rounded-lg font-semibold text-muted;
+  @apply transition-colors ease-out;
+  font-size: var(--text-sm);
+}
+
+.nav a svg {
+  @apply size-4.5;
+  @apply motion-safe:transition-transform duration-150 ease-out;
+}
+
+.nav a[aria-current="page"] {
+  @apply bg-soft text-forest;
+}
+
+.nav a[aria-current="page"] svg {
+  @apply scale-110;
+}
+
+.lang {
+  @apply relative justify-self-end px-2 text-ink;
+}
+
+.footer {
+  @apply mt-auto flex items-center gap-6 py-6 border-t border-t-line text-muted;
+  font-size: var(--text-caption);
+}
+
+.footerLinks {
+  @apply flex flex-wrap items-center gap-x-6 gap-y-2;
+}
+
+.brandSm {
+  @apply mr-auto text-ink tracking-heading;
+  font-size: var(--text-body);
+}
+
+.footerLinks a:hover {
+  @apply underline underline-offset-4;
+}
+
+.nav a:hover,
+.lang:hover {
+  @apply bg-soft;
+}
+
+@media (width >= theme(--breakpoint-md)) and (hover: hover) and (pointer: fine) {
+  @supports (left: anchor(--header-tab left)) {
+    .nav {
+      @apply relative isolate;
+    }
+
+    .nav a:is(:hover, [aria-current="page"]) {
+      @apply bg-transparent;
+    }
+
+    /* Return to keyboard focus or the current page when the pointer leaves. */
+    .nav a:hover,
+    .nav:not(:has(a:hover)) a:focus-visible,
+    .nav:not(:has(a:is(:hover, :focus-visible))) a[aria-current="page"] {
+      anchor-name: --header-tab;
+    }
+
+    .nav:has(a:is(:hover, :focus-visible, [aria-current="page"]))::after {
+      @apply pointer-events-none absolute inset-y-0 -z-1 rounded-lg bg-soft shadow-sm shadow-forest/10;
+      @apply motion-safe:transition-[left,right] duration-200 ease-out;
+      content: "";
+      left: anchor(--header-tab left);
+      right: anchor(--header-tab right);
+    }
+
+    /* Give the pointer time to cross the gap between links. */
+    .nav:not(:has(a:hover))::after {
+      @apply motion-safe:delay-75;
+    }
+  }
+}
+
+@media (theme(--breakpoint-md) <= width < theme(--breakpoint-lg)) {
+  .nav {
+    @apply gap-0;
+  }
+
+  .nav a {
+    @apply px-2;
+  }
+
+  .headerInner {
+    @apply gap-2;
+    grid-template-columns: auto 1fr auto;
+  }
+
+  .nav {
+    @apply justify-self-center;
+  }
+
+  .nav a svg {
+    @apply hidden;
+  }
+}
+
+@media (width < theme(--breakpoint-md)) {
+  .headerInner {
+    @apply flex justify-between min-h-14;
+  }
+
+  .brand {
+    font-size: var(--text-xl);
+  }
+
+  .brand .brandIcon {
+    @apply size-8;
+  }
+
+  .nav {
+    --nav-padding: --spacing(1);
+    @apply fixed z-5 mx-auto grid max-w-sm grid-cols-4 items-stretch gap-0 rounded-3xl border border-line/85 bg-canvas shadow-md shadow-shade/12;
+    bottom: calc(--spacing(2) + env(safe-area-inset-bottom));
+    left: max(--spacing(5), env(safe-area-inset-left));
+    right: max(--spacing(5), env(safe-area-inset-right));
+    padding: var(--nav-padding);
+  }
+
+  @supports (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px)) {
+    .nav {
+      @apply bg-canvas/90 backdrop-blur-md;
+    }
+  }
+
+  @media (prefers-reduced-transparency: reduce) {
+    .nav {
+      @apply bg-canvas backdrop-filter-none;
+    }
+  }
+
+  .nav a {
+    @apply min-h-12 flex-col gap-0.5 px-0.5 py-0 text-center leading-tight focus-visible:-outline-offset-3;
+    border-radius: calc(var(--radius-3xl) - var(--nav-padding));
+    font-size: var(--text-xs);
+  }
+
+  .nav a[aria-current="page"] {
+    @apply bg-forest text-white;
+  }
+
+  .footer {
+    @apply gap-4 py-5;
+  }
+
+  .footerLinks {
+    @apply gap-x-4;
+  }
+}
+
+@media (width < theme(--breakpoint-sm)) {
+  .footer {
+    @apply flex-wrap;
+  }
+}

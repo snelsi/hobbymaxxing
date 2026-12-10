@@ -1,0 +1,46 @@
+{
+  "name": "hobby-maxxing",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@12.26.0",
+  "scripts": {
+    "dev": "node scripts/build-content.mjs && next dev",
+    "build": "node scripts/build-content.mjs && next build",
+    "start": "next start",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint": "eslint . --max-warnings=0",
+    "check": "node scripts/build-content.mjs && node scripts/check.mjs && next typegen && tsc --noEmit",
+    "smoke": "node scripts/smoke.mjs",
+    "smoke:webkit": "node scripts/webkit-navigation.mjs",
+    "content:build": "node scripts/build-content.mjs"
+  },
+  "dependencies": {
+    "@base-ui/react": "^1.9.0",
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@fontsource-variable/noto-sans-jp": "^5.3.2",
+    "@fontsource-variable/noto-sans-sc": "^5.3.2",
+    "@mantine/hooks": "^9.9.0",
+    "@tabler/icons-react": "^3.56.0",
+    "@tanstack/react-query": "^5.108.6",
+    "next": "16.5.1",
+    "next-intl": "^4.17.1",
+    "next-seo": "^7.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sharp": "^0.35.6",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@hobby-maxxing/eslint-config": "workspace:*",
+    "@tailwindcss/turbopack": "4.3.5",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^10.16.0",
+    "playwright": "^1.65.2",
+    "prettier": "^3.10.2",
+    "tailwindcss": "4.3.5",
+    "typescript": "^7.0.2"
+  }
+}

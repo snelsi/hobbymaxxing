@@ -1,0 +1,75 @@
+{
+  "order": 2440,
+  "kind": "hobby",
+  "formats": ["solo", "guided"],
+  "tags": ["footwork", "endurance", "coordination"],
+  "categories": ["sports"],
+  "fit": "movement",
+  "difficulty": "guided",
+  "competition": true,
+  "budget": 20,
+  "usual": 45,
+  "ongoing": 15,
+  "energy": "activePace",
+  "places": ["home", "studio"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Boxing",
+      "description": "Practise footwork and rhythm in a boxing gym, starting with a non-contact class.",
+      "step": "Clear a space at home and put a rolled towel on the floor as a marker. Walk around it in both directions at an easy pace. Then look for a beginner class that teaches movement and non-contact drills.",
+      "kit": "A towel and clear floor to start. Ask the gym about shoes, wraps and borrowed gloves for class.",
+      "sessionCostNote": "Beginner boxing class"
+    },
+    "ru": {
+      "name": "Бокс",
+      "description": "Тренируй работу ног и ритм в боксёрском зале. Начни с занятия без контакта.",
+      "step": "Освободи место дома и положи на пол свёрнутое полотенце как ориентир. Обойди его в обе стороны в спокойном темпе. Затем поищи занятие для новичков, где учат движениям и упражнениям без контакта.",
+      "kit": "Для начала хватит полотенца и свободного места. Уточни в зале, какая нужна обувь и можно ли взять перчатки и бинты.",
+      "sessionCostNote": "Занятие боксом для новичков"
+    },
+    "zh": {
+      "name": "拳击",
+      "description": "从无接触的拳击课开始，在拳馆练习步法和节奏。",
+      "step": "在家腾出一块空地，把卷起的毛巾放在地上当标记。以轻松的步速分别向两个方向绕一圈。再找一节教步法和无接触练习的初学者课程。",
+      "kit": "入门需要毛巾和空地。上课前问拳馆需要什么鞋，能否借手带和拳套。",
+      "sessionCostNote": "拳击入门课"
+    },
+    "ja": {
+      "name": "ボクシング",
+      "description": "対人接触のない入門クラスから始め、ジムで足運びとリズムを練習します。",
+      "step": "家で床を片付け、丸めたタオルを目印に置きます。無理のない速さで両方向に回ってみましょう。その後、動き方や接触のない練習を教える入門クラスを探します。",
+      "kit": "はじめはタオルと空いた床。教室には靴、バンデージ、貸しグローブについて確認しましょう。",
+      "sessionCostNote": "ボクシング入門クラスの受講料"
+    },
+    "es": {
+      "name": "Boxeo",
+      "description": "Trabaja los desplazamientos y el ritmo en un gimnasio de boxeo, empezando con una clase sin contacto.",
+      "step": "Despeja un espacio en casa y coloca una toalla enrollada como referencia. Camina alrededor de ella en ambos sentidos, a un ritmo tranquilo. Después busca una clase para principiantes con ejercicios de movimiento sin contacto.",
+      "kit": "Una toalla y suelo despejado para empezar. Pregunta en el gimnasio por el calzado, las vendas y los guantes prestados.",
+      "sessionCostNote": "Clase de iniciación al boxeo"
+    },
+    "fr": {
+      "name": "Boxe",
+      "description": "Travaillez les déplacements et le rythme en salle de boxe en commençant par un cours sans contact.",
+      "step": "Dégagez un coin chez vous et posez une serviette roulée au sol comme repère. Faites le tour dans les deux sens en marchant tranquillement. Cherchez ensuite un cours débutant axé sur les déplacements et les exercices sans contact.",
+      "kit": "Une serviette et un espace dégagé pour commencer. Renseignez-vous sur les chaussures, les bandes et le prêt de gants.",
+      "sessionCostNote": "Cours de boxe pour débutants"
+    },
+    "de": {
+      "name": "Boxen",
+      "description": "Übe Beinarbeit und Rhythmus im Boxstudio und beginne mit einem Kurs ohne Körperkontakt.",
+      "step": "Mach zu Hause Platz und leg ein gerolltes Handtuch als Markierung auf den Boden. Geh in gemütlichem Tempo in beide Richtungen darum herum. Such dir danach einen Anfängerkurs mit Bewegungsübungen ohne Körperkontakt.",
+      "kit": "Ein Handtuch und freie Bodenfläche zum Einstieg. Frag im Studio nach Schuhen, Bandagen und Leihhandschuhen.",
+      "sessionCostNote": "Boxkurs für Anfänger"
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "order": 250,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["weaving", "fibres"],
+  "categories": ["craft"],
+  "fit": "texture",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 18,
+  "usual": 120,
+  "ongoing": 4,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Heavy paper for the strips",
+      "name": "Basket weaving",
+      "description": "Bend flexible strips around upright spokes to give a basket its shape.",
+      "step": "Interlace wide paper strips into a square base. Fold up the spokes and weave three rows for a shallow tray.",
+      "kit": "Sturdy paper strips, clips, glue"
+    },
+    "ru": {
+      "sessionCostNote": "Плотная бумага для полос",
+      "name": "Плетение корзин",
+      "description": "Плетение корзин из лозы, ротанга или бумажных полос.",
+      "step": "Переплети широкие бумажные полосы крест-накрест, чтобы получилось дно. Загни свободные концы вверх и пропусти между ними одну полоску по кругу.",
+      "kit": "Плотные бумажные полосы. Зажимы помогут удержать края."
+    },
+    "zh": {
+      "sessionCostNote": "编织纸条用的厚纸",
+      "name": "篮子编织",
+      "description": "把柔韧的篾条交替穿过竖起的骨架，编出篮子的形状。",
+      "step": "将宽纸条交织成方形底座。将辐条折叠起来，编织三排，形成一个浅托盘。",
+      "kit": "坚固的纸条、夹子、胶水"
+    },
+    "ja": {
+      "sessionCostNote": "編みひも用の厚紙",
+      "name": "かご編み",
+      "description": "縦の骨組みにしなやかなひもを交互に通し、かごの形を作ります。",
+      "step": "幅の広い紙片を交差させて正方形のベースにします。スポークを折りたたんで3列に編み込み、浅いトレイにします。",
+      "kit": "丈夫な紙片、クリップ、接着剤"
+    },
+    "es": {
+      "sessionCostNote": "Papel grueso para las tiras",
+      "name": "Tejido de cestas",
+      "description": "Entrelaza tiras flexibles entre las varillas para dar forma a una cesta.",
+      "step": "Entrelaza tiras anchas de papel formando una base cuadrada. Dobla los radios y teje tres filas para obtener una bandeja poco profunda.",
+      "kit": "Tiras de papel resistentes, clips y pegamento."
+    },
+    "fr": {
+      "sessionCostNote": "Papier épais pour les bandes",
+      "name": "Vannerie",
+      "description": "Entrelacez des bandes souples autour de montants pour donner sa forme au panier.",
+      "step": "Entrelacez de larges bandes de papier dans une base carrée. Repliez les rayons et tissez trois rangées pour obtenir un plateau peu profond.",
+      "kit": "Bandes de papier solides, clips, colle"
+    },
+    "de": {
+      "sessionCostNote": "Festes Papier für die Streifen",
+      "name": "Korbflechten",
+      "description": "Flechte biegsame Streifen um die aufrechten Stäbe, bis ein Korb entsteht.",
+      "step": "Verflechte breite Papierstreifen zu einer quadratischen Grundfläche. Falte die Streifen am Rand nach oben und webe drei Reihen für ein flaches Körbchen.",
+      "kit": "Stabile Papierstreifen, Klammern, Kleber"
+    }
+  }
+}

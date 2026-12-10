@@ -1,0 +1,75 @@
+{
+  "order": 2590,
+  "kind": "hobby",
+  "formats": ["guided"],
+  "tags": ["balance", "coordination", "footwork"],
+  "categories": ["sports"],
+  "fit": "movement",
+  "difficulty": "guided",
+  "competition": true,
+  "budget": 40,
+  "usual": 90,
+  "ongoing": 40,
+  "energy": "activePace",
+  "places": ["outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Surfing",
+      "description": "Learn to read small waves and ride the whitewater on a soft beginner board.",
+      "step": "Watch a beginner lesson clip and pick out the line of foam the instructor uses. Book a coached first lesson at a beach with a beginner area and ask whether board and wetsuit hire are included.",
+      "kit": "A clip to start. For a lesson, a soft board, leash, wetsuit and an instructor.",
+      "sessionCostNote": "Group surf lesson with board and wetsuit hire"
+    },
+    "ru": {
+      "name": "Сёрфинг",
+      "description": "Учись замечать небольшие волны и скользить по пене на мягкой доске для новичков.",
+      "step": "Посмотри фрагмент вводного урока и найди полосу пены, которую выбирает инструктор. Запишись на занятие на пляже с зоной для новичков и уточни, входят ли доска и гидрокостюм в стоимость.",
+      "kit": "Для знакомства хватит видео. Для урока нужны мягкая доска, лиш, гидрокостюм и инструктор.",
+      "sessionCostNote": "Групповой урок, прокат доски и гидрокостюма"
+    },
+    "zh": {
+      "name": "冲浪",
+      "description": "学会观察小浪，用初学者软板在白浪上滑行。",
+      "step": "看一段入门课视频，找出教练选中的那条白色浪花。预约有新手区的海滩课程，问清是否包含冲浪板和防寒服租赁。",
+      "kit": "入门先看视频。上课需要软板、脚绳、防寒服和教练。",
+      "sessionCostNote": "冲浪集体课、板和防寒服租赁"
+    },
+    "ja": {
+      "name": "サーフィン",
+      "description": "小さな波を見極め、初心者用の柔らかい板で白波に乗ります。",
+      "step": "入門レッスンの動画を見て、インストラクターが選ぶ白波を探します。初心者向けの場所があるビーチで教室を予約し、ボードとウェットスーツのレンタルが付くか確認しましょう。",
+      "kit": "予習には動画。教室ではソフトボード、リーシュコード、ウェットスーツ、インストラクターが必要です。",
+      "sessionCostNote": "グループレッスンとボード・ウェットスーツのレンタル"
+    },
+    "es": {
+      "name": "Surf",
+      "description": "Aprende a leer olas pequeñas y deslízate sobre la espuma con una tabla blanda de iniciación.",
+      "step": "Mira un vídeo de una clase inicial e identifica la línea de espuma que elige el instructor. Reserva una clase en una playa con zona de iniciación y pregunta si incluye tabla y neopreno.",
+      "kit": "Un vídeo para empezar. Para la clase, tabla blanda, invento, neopreno e instructor.",
+      "sessionCostNote": "Clase de surf en grupo con alquiler de tabla y neopreno"
+    },
+    "fr": {
+      "name": "Surf",
+      "description": "Apprenez à lire les petites vagues et à glisser dans la mousse sur une planche souple.",
+      "step": "Regardez un extrait de cours débutant et repérez la ligne de mousse choisie par le moniteur. Réservez un cours sur une plage avec une zone d’initiation et vérifiez si la planche et la combinaison sont incluses.",
+      "kit": "Une vidéo pour commencer. Pour le cours, une planche souple, un leash, une combinaison et un moniteur.",
+      "sessionCostNote": "Cours collectif de surf avec location de planche et combinaison"
+    },
+    "de": {
+      "name": "Surfen",
+      "description": "Lerne kleine Wellen zu lesen und auf einem weichen Anfängerbrett im Weißwasser zu gleiten.",
+      "step": "Schau in ein Anfängerlehrvideo und achte darauf, welche Schaumlinie der Lehrer auswählt. Buch einen Kurs an einem Strand mit Anfängerbereich und frag, ob Leihbrett und Neoprenanzug inbegriffen sind.",
+      "kit": "Ein Video zum Einstieg. Für den Kurs ein Softboard, eine Leash, ein Neoprenanzug und ein Surflehrer.",
+      "sessionCostNote": "Surfkurs in der Gruppe mit Leihbrett und Neoprenanzug"
+    }
+  }
+}

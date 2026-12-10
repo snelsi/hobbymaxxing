@@ -1,0 +1,75 @@
+{
+  "order": 1340,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["fillings", "handRolling"],
+  "categories": ["food"],
+  "fit": "flavour",
+  "difficulty": "careful",
+  "competition": false,
+  "budget": 12,
+  "usual": 75,
+  "ongoing": 5,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Rice, nori and filling",
+      "name": "Sushi rolling",
+      "description": "Roll seasoned rice and crisp vegetables inside a sheet of nori.",
+      "step": "Spread cooled sushi rice over half a nori sheet. Add cucumber strips, roll tightly and slice six pieces.",
+      "kit": "Sushi rice, vinegar, nori, cucumber, rolling mat"
+    },
+    "ru": {
+      "sessionCostNote": "Рис, нори и начинка",
+      "name": "Домашние роллы",
+      "description": "Приготовление роллов из риса, нори и начинки.",
+      "step": "Разложи остывший рис для суши по половине листа нори, оставив свободным дальний край. Положи полоски огурца и сверни лист с помощью бамбукового коврика. Нарежь рулет.",
+      "kit": "Рис для суши, рисовый уксус, нори, огурец, бамбуковый коврик, нож."
+    },
+    "zh": {
+      "sessionCostNote": "米饭、海苔和馅料",
+      "name": "寿司卷",
+      "description": "将调味米饭和脆蔬菜卷入海苔片中。",
+      "step": "将冷却的寿司饭铺在半张紫菜片上。加入黄瓜条，紧紧卷起来，切成六片。",
+      "kit": "寿司米、醋、海苔、黄瓜、卷垫"
+    },
+    "ja": {
+      "sessionCostNote": "米、のり、具材",
+      "name": "巻き寿司",
+      "description": "味付けご飯とシャキシャキ野菜を海苔で包みます。",
+      "step": "冷めたすし飯を海苔半枚の上に広げます。キュウリの細切りを加え、しっかりと巻き、6本にスライスします。",
+      "kit": "すし飯、酢、海苔、キュウリ、巻きマット"
+    },
+    "es": {
+      "sessionCostNote": "Arroz, nori y relleno",
+      "name": "Enrollado de sushi",
+      "description": "Enrolla arroz sazonado y verduras crujientes dentro de una hoja de nori.",
+      "step": "Extiende arroz de sushi ya frío sobre media hoja de nori. Añade tiras de pepino, enrolla la hoja y corta el rollo en seis piezas.",
+      "kit": "Arroz para sushi, vinagre, nori, pepino, estera para enrollar"
+    },
+    "fr": {
+      "sessionCostNote": "Riz, nori et garniture",
+      "name": "Rouler des sushis",
+      "description": "Rouler le riz assaisonné et les légumes croquants dans une feuille de nori.",
+      "step": "Étalez du riz à sushi refroidi sur une demi-feuille de nori. Ajouter les lanières de concombre, rouler fermement et trancher en six morceaux.",
+      "kit": "Riz à sushi, vinaigre, nori, concombre, tapis à rouler"
+    },
+    "de": {
+      "sessionCostNote": "Reis, Nori und Füllung",
+      "name": "Sushi rollen",
+      "description": "Rolle gewürzten Reis und knackiges Gemüse in ein Nori-Blatt.",
+      "step": "Den abgekühlten Sushi-Reis auf einem halben Nori-Blatt verteilen. Gurkenstreifen hinzufügen, fest aufrollen und sechs Stücke in Scheiben schneiden.",
+      "kit": "Sushi-Reis, Essig, Nori, Gurke, Rollmatte"
+    }
+  }
+}

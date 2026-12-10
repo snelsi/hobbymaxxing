@@ -1,0 +1,371 @@
+{
+  "order": 4,
+  "related": ["jigsaw-puzzles", "origami"],
+  "cover": "cover.jpg",
+  "locales": {
+    "en": {
+      "title": "Take a piece of your evening back from the feed",
+      "description": "Find out what you want from your downtime and free up one familiar moment for it.",
+      "category": "Digital habits",
+      "tags": ["Screen time", "Evening routines"],
+      "imageAlt": "Hands assembling a wooden tangram beside a face-down phone",
+      "explanation": {
+        "title": "What did you want before you picked up the phone?",
+        "paragraphs": [
+          "You pick up your phone to check one message and catch yourself scrolling ten minutes later. Before you unlock it, decide what you want to do. If you’re waiting to hear back from a friend, open that chat first.",
+          "Look at one evening. If you wanted a break after work, did checking your feed give you one? Rest, company, and curiosity can call for different things, including activities for which the phone is genuinely useful."
+        ]
+      },
+      "situations": {
+        "title": "What are you reaching for in that moment?",
+        "items": [
+          {
+            "title": "You want a quiet pause",
+            "example": "The app is already open and you haven’t thought about what you need.",
+            "action": "After dinner, put a cup of tea or a few puzzle pieces within reach. Give yourself ten quiet minutes and see how you feel."
+          },
+          {
+            "title": "You want to hear from someone",
+            "example": "Checking messages slides into looking through your feed.",
+            "action": "Open a specific conversation and send a question to the person you were thinking of."
+          },
+          {
+            "title": "You need the phone for the activity",
+            "example": "You’re following a route, playing a song, or looking at instructions, and it’s easy to switch to the feed.",
+            "action": "Open the map, track, or instructions before you start. Use full screen or a paper copy if either makes it easier to stay with what you chose."
+          }
+        ]
+      },
+      "practice": {
+        "title": "Three evenings with one change",
+        "intro": "Choose a moment when you often start scrolling. On three evenings, give yourself up to fifteen minutes for something you’d like from the break.",
+        "steps": [
+          {
+            "title": "Name what you want",
+            "text": "Maybe you want quiet, company, a change of scene, or something to make with your hands. Pick one thing for this break."
+          },
+          {
+            "title": "Make the choice easy to reach",
+            "text": "Choose an action that fits. Set out a puzzle, put on your shoes for a walk, or open a conversation with someone you want to hear from. Keep calls and messages you need available."
+          },
+          {
+            "title": "Check how the break felt",
+            "text": "After each try, ask whether you got what you were looking for. If you wanted company and a solo activity felt flat, use the next try to reach out to someone."
+          }
+        ]
+      }
+    },
+    "ru": {
+      "title": "Как освободить часть вечера от ленты",
+      "description": "Как понять, чего не хватает в свободный вечер, и найти на это время вместо привычной прокрутки ленты.",
+      "category": "Цифровые привычки",
+      "tags": ["Экранное время", "Свободный вечер"],
+      "imageAlt": "На столе собирают деревянный танграм, рядом телефон экраном вниз",
+      "explanation": {
+        "title": "Зачем обычно нужен телефон в конце дня",
+        "paragraphs": [
+          "Проверка одного сообщения легко превращается в десять минут в ленте. Перед тем как разблокировать экран, полезно решить, зачем нужен телефон. Если цель — прочитать ответ друга, можно сразу открыть нужный чат.",
+          "Для начала достаточно вспомнить один вечер. Если после работы хотелось переключиться, помогла ли лента? Для отдыха, общения и любопытства подходят разные занятия. Некоторые из них удобнее с телефоном."
+        ]
+      },
+      "situations": {
+        "title": "Что хочется получить от паузы",
+        "items": [
+          {
+            "title": "Хочется дать голове паузу",
+            "example": "Лента уже открыта, хотя искать в ней ничего не хотелось.",
+            "action": "После ужина попробуй выпить чашку чая или десять минут пособирать пазл. После паузы обрати внимание на самочувствие."
+          },
+          {
+            "title": "Хочется узнать, как дела у близких",
+            "example": "Проверка сообщений незаметно продолжается просмотром ленты.",
+            "action": "Открой чат с человеком, с которым хочется пообщаться, и спроси, как у него дела."
+          },
+          {
+            "title": "Телефон нужен для занятия",
+            "example": "Ты смотришь маршрут, включаешь песню или читаешь инструкцию, а потом незаметно переключаешься на ленту.",
+            "action": "Заранее открой карту, песню или инструкцию. Если так проще сосредоточиться, разверни нужное на весь экран или возьми бумажную копию."
+          }
+        ]
+      },
+      "practice": {
+        "title": "Три вечера с одним изменением",
+        "intro": "Выбери момент, когда обычно открываешь ленту. В любые три вечера удели до 15 минут тому, чего тебе хочется от перерыва.",
+        "steps": [
+          {
+            "title": "Определи, чего хочется",
+            "text": "Может быть, тишины, компании, смены обстановки или возможности что-то сделать руками. Выбери что-то одно на этот перерыв."
+          },
+          {
+            "title": "Упрости первый шаг",
+            "text": "Подбери подходящее действие. Разложи пазл, надень обувь для прогулки или открой переписку с человеком, с которым хочется поговорить. Оставь доступными нужные звонки и сообщения."
+          },
+          {
+            "title": "Оцени, как прошёл перерыв",
+            "text": "После каждой попытки спроси себя, дал ли перерыв то, чего хотелось. Если не хватило компании, в следующий раз попробуй написать кому-нибудь или позвонить."
+          }
+        ]
+      }
+    },
+    "zh": {
+      "title": "少刷一会儿手机，给自己留点晚上的时间",
+      "description": "想想晚上怎么过才舒服，再从平时刷手机的时间里留出一小段来试试。",
+      "category": "数字习惯",
+      "tags": ["屏幕时间", "晚间安排"],
+      "imageAlt": "桌上有人在拼木制七巧板，手机屏幕朝下放在一旁",
+      "explanation": {
+        "title": "拿起手机前，你本来想做什么？",
+        "paragraphs": [
+          "本来只想看一条消息，十分钟后还在刷动态。解锁前先想好拿手机要做什么。如果在等朋友回复，就先打开你们的聊天。",
+          "回想一个具体的晚上。如果下班后只是想缓一缓，刷动态有没有帮到你？休息、联系别人和满足好奇心需要的活动可能不同，其中一些确实离不开手机。"
+        ]
+      },
+      "situations": {
+        "title": "这个时候，你在找什么？",
+        "items": [
+          {
+            "title": "想安静一会儿",
+            "example": "还没想清楚自己需要什么，应用已经点开了。",
+            "action": "晚饭后在手边放杯茶或几块拼图。给自己十分钟的安静，看看感觉如何。"
+          },
+          {
+            "title": "想知道某个人近况如何",
+            "example": "看消息渐渐变成了刷动态。",
+            "action": "打开具体的聊天窗口，问问你想起的人过得怎么样。"
+          },
+          {
+            "title": "活动本身需要手机",
+            "example": "你在看路线、放歌或查步骤，很容易顺手点回信息流。",
+            "action": "开始前先打开地图、曲目或说明。如果全屏显示或换用纸质版本能帮你专心，就试试。"
+          }
+        ]
+      },
+      "practice": {
+        "title": "三个晚上，只改一件事",
+        "intro": "选一个你经常开始刷手机的时刻。试三个晚上，每次留出最多十五分钟，做一件符合你当时所需的事。",
+        "steps": [
+          {
+            "title": "想想你想要什么",
+            "text": "也许是安静一会儿、找人聊聊、换换环境，或者动手做点东西。这一次先选一样。"
+          },
+          {
+            "title": "让第一步容易做到",
+            "text": "选个合适的动作。把拼图摆出来、穿鞋出去走走，或者打开和朋友的聊天窗口。让重要的来电和消息仍然能提醒你。"
+          },
+          {
+            "title": "回想一下这次休息",
+            "text": "每次试完，问自己得到了原本想要的东西吗。如果想有人陪，独自做事却没什么意思，下次试着找个人聊聊。"
+          }
+        ]
+      }
+    },
+    "ja": {
+      "title": "フィードに消える夜のひとときを取り戻す",
+      "description": "自由な時間をどんなふうに過ごしたいか考え、いつもSNSを見ている時間の一部を使って試してみましょう。",
+      "category": "デジタル習慣",
+      "tags": ["スマホ時間", "夜の過ごし方"],
+      "imageAlt": "木のタングラムを並べる手と、伏せて置いたスマートフォン",
+      "explanation": {
+        "title": "スマホを手に取る前、何をしたかった？",
+        "paragraphs": [
+          "メッセージを一件見るつもりが、気づくと十分も投稿を眺めている。ロックを解除する前に、何をするか決めてみましょう。友達の返事を待っているなら、その人とのチャットをまず開きます。",
+          "ある一晩を思い出します。仕事のあとに気分を切り替えたかったなら、フィードを見てその時間を過ごせたでしょうか。休息、人とのやりとり、好奇心には異なる行動が合うことがあります。スマホが役立つ場面もあります。"
+        ]
+      },
+      "situations": {
+        "title": "そのとき、何を求めている？",
+        "items": [
+          {
+            "title": "少し静かに過ごしたい",
+            "example": "何が必要か考える前に、もうアプリが開いています。",
+            "action": "夕食後にお茶やパズルのピースを手元に置き、10分静かに過ごしたあとで気分を見ます。"
+          },
+          {
+            "title": "身近な人の近況を知りたい",
+            "example": "メッセージを確認するつもりが、そのままフィードを眺めています。",
+            "action": "気になった相手のトークを開いて、近況を尋ねます。"
+          },
+          {
+            "title": "活動にスマートフォンが必要",
+            "example": "道順を見たり、曲を流したり、手順を確認したりしていると、そのままフィードを開きがちです。",
+            "action": "地図や曲、手順を先に開いておきます。全画面表示や紙の控えがあると集中しやすければ、試してみましょう。"
+          }
+        ]
+      },
+      "practice": {
+        "title": "３晩、一つだけ変えてみる",
+        "intro": "ついフィードを見始める時間を一つ選びます。３晩、休憩で欲しいことに１５分まで使ってみましょう。",
+        "steps": [
+          {
+            "title": "何をしたいか考える",
+            "text": "静かにしたい、誰かと話したい、場所を変えたい、手を動かしたい。その休憩で欲しいものを一つ選びます。"
+          },
+          {
+            "title": "すぐに始められるようにする",
+            "text": "気分に合う行動を選びます。パズルを出す、散歩に行けるよう靴を履く、話したい人とのチャットを開くなどです。必要な電話やメッセージは受け取れるようにしておきます。"
+          },
+          {
+            "title": "休憩を振り返る",
+            "text": "毎回、欲しかったものが得られたかを考えます。誰かと話したかったのに一人の活動では物足りなかったら、次は誰かに連絡してみましょう。"
+          }
+        ]
+      }
+    },
+    "es": {
+      "title": "Cómo recuperar un rato de la tarde que se te va en las redes",
+      "description": "Piensa qué esperas de tu tiempo libre y reserva para ello un momento que se repita.",
+      "category": "Hábitos digitales",
+      "tags": ["Tiempo de pantalla", "Rutinas nocturnas"],
+      "imageAlt": "Unas manos montan un tangram de madera junto a un móvil boca abajo",
+      "explanation": {
+        "title": "¿Qué querías hacer antes de coger el teléfono?",
+        "paragraphs": [
+          "Coges el móvil para mirar un mensaje y diez minutos después sigues viendo publicaciones. Antes de desbloquearlo, decide qué quieres hacer. Si esperas la respuesta de un amigo, abre directamente ese chat.",
+          "Piensa en una tarde concreta. Si buscabas desconectar del trabajo, ¿te ayudó mirar el feed? Descansar, hablar con alguien o saciar la curiosidad pueden requerir cosas distintas. Para algunas el móvil es útil."
+        ]
+      },
+      "situations": {
+        "title": "¿Qué buscas en ese momento?",
+        "items": [
+          {
+            "title": "Quieres un descanso tranquilo",
+            "example": "La aplicación ya está abierta antes de que pienses qué necesitas.",
+            "action": "Después de cenar, deja cerca un té o unas piezas de un rompecabezas. Date diez minutos de calma y fíjate en cómo te sientes."
+          },
+          {
+            "title": "Quieres saber de alguien",
+            "example": "Entras a ver los mensajes y acabas recorriendo el feed.",
+            "action": "Abre una conversación concreta y envía una pregunta a la persona en la que pensaste."
+          },
+          {
+            "title": "Necesitas el móvil para la actividad",
+            "example": "Estás siguiendo una ruta, poniendo una canción o consultando instrucciones, y es fácil volver al contenido que sueles mirar.",
+            "action": "Abre el mapa, la canción o las instrucciones antes de empezar. Usa la pantalla completa o una copia en papel si eso te ayuda a seguir con lo que elegiste."
+          }
+        ]
+      },
+      "practice": {
+        "title": "Tres noches con un cambio",
+        "intro": "Elige un momento en que suelas empezar a mirar el móvil. Durante tres noches, dedica hasta quince minutos a algo que te apetezca hacer en ese descanso.",
+        "steps": [
+          {
+            "title": "Decide qué buscas",
+            "text": "Quizá quieras silencio, compañía, cambiar de aires o hacer algo con las manos. Elige una cosa para ese descanso."
+          },
+          {
+            "title": "Déjalo a mano",
+            "text": "Elige una acción que encaje. Saca un puzle, ponte los zapatos para salir a caminar o abre el chat con alguien de quien te apetezca saber. Deja disponibles las llamadas y los mensajes que necesites."
+          },
+          {
+            "title": "Fíjate en cómo fue la pausa",
+            "text": "Después de cada intento, pregúntate si conseguiste lo que buscabas. Si querías compañía y la actividad en solitario te dejó indiferente, prueba a escribirle a alguien la próxima vez."
+          }
+        ]
+      }
+    },
+    "fr": {
+      "title": "Comment passer moins de temps sur les réseaux le soir",
+      "description": "Identifiez ce que vous cherchez dans votre temps libre et libérez un moment familier pour cela.",
+      "category": "Habitudes numériques",
+      "tags": ["Temps d’écran", "Soirée"],
+      "imageAlt": "Des mains assemblent un tangram en bois près d’un téléphone posé face contre table",
+      "explanation": {
+        "title": "Que vouliez-vous faire avant de prendre le téléphone ?",
+        "paragraphs": [
+          "Vous prenez votre téléphone pour lire un message et, dix minutes plus tard, vous faites encore défiler le fil. Avant de le déverrouiller, décidez de ce que vous voulez faire. Si vous attendez la réponse d’un ami, ouvrez directement votre conversation.",
+          "Repensez à une soirée précise. Si vous vouliez souffler après le travail, le fil vous y a-t-il aidé ? Le repos, les échanges et la curiosité peuvent appeler des activités différentes, dont certaines se font très bien sur le téléphone."
+        ]
+      },
+      "situations": {
+        "title": "Que cherchez-vous dans ce moment ?",
+        "items": [
+          {
+            "title": "Vous voulez un instant calme",
+            "example": "L’application est ouverte avant que vous réalisiez ce dont vous avez besoin.",
+            "action": "Après le dîner, mettez du thé ou quelques pièces de puzzle à portée. Prenez dix minutes de calme et voyez comment vous vous sentez."
+          },
+          {
+            "title": "Vous voulez prendre des nouvelles",
+            "example": "En regardant vos messages, vous passez au fil sans y penser.",
+            "action": "Ouvrez une conversation précise et posez une question à la personne à laquelle vous pensiez."
+          },
+          {
+            "title": "Vous avez besoin du téléphone pour l’activité",
+            "example": "Vous suivez un itinéraire, écoutez un morceau ou consultez des instructions et vous vous retrouvez vite sur le fil.",
+            "action": "Ouvrez la carte, le morceau ou les instructions avant de commencer. Si cela vous aide à rester dans l’activité, passez en plein écran ou prenez une copie papier."
+          }
+        ]
+      },
+      "practice": {
+        "title": "Trois soirs avec un changement",
+        "intro": "Choisissez un moment où vous commencez souvent à faire défiler votre fil. Trois soirs de votre choix, consacrez jusqu’à quinze minutes à ce qui vous ferait du bien pendant cette pause.",
+        "steps": [
+          {
+            "title": "Demandez-vous de quoi vous avez envie",
+            "text": "Du calme, de la compagnie, un changement de décor ou quelque chose à faire de vos mains ? Choisissez une seule chose pour cette pause."
+          },
+          {
+            "title": "Facilitez le premier geste",
+            "text": "Sortez un puzzle, enfilez vos chaussures pour une promenade ou ouvrez la conversation avec la personne dont vous aimeriez avoir des nouvelles. Restez joignable pour les appels et les messages importants."
+          },
+          {
+            "title": "Faites le point sur votre pause",
+            "text": "Après chaque essai, demandez-vous si vous avez trouvé ce que vous cherchiez. Si vous aviez envie de compagnie et qu’une activité en solo ne vous a pas suffi, essayez de contacter quelqu’un la prochaine fois."
+          }
+        ]
+      }
+    },
+    "de": {
+      "title": "So holst du dir einen Teil deines Abends vom Scrollen zurück",
+      "description": "Finde heraus, was du von der freien Zeit möchtest, und reserviere dafür einen vertrauten Moment.",
+      "category": "Digitale Gewohnheiten",
+      "tags": ["Bildschirmzeit", "Abendgestaltung"],
+      "imageAlt": "Hände legen ein Holztangram neben einem umgedrehten Smartphone",
+      "explanation": {
+        "title": "Was wolltest du tun, bevor du zum Handy gegriffen hast?",
+        "paragraphs": [
+          "Du greifst zum Handy, um eine Nachricht zu lesen, und zehn Minuten später scrollst du immer noch. Entscheide vor dem Entsperren, was du tun möchtest. Wenn du auf die Antwort eines Freundes wartest, öffne gleich den entsprechenden Chat.",
+          "Denk an einen bestimmten Abend. Wenn du dich nach der Arbeit erholen wolltest, hat dir der Feed diese Pause gegeben? Erholung, Kontakt und Neugier können verschiedene Aktivitäten brauchen, bei manchen ist das Handy sinnvoll."
+        ]
+      },
+      "situations": {
+        "title": "Was suchst du in diesem Moment?",
+        "items": [
+          {
+            "title": "Du willst kurz Ruhe",
+            "example": "Die App ist schon offen, bevor du dir überlegst, was du brauchst.",
+            "action": "Stell nach dem Essen Tee oder ein paar Puzzleteile bereit. Nimm dir zehn ruhige Minuten und achte darauf, wie es dir danach geht."
+          },
+          {
+            "title": "Du willst von jemandem hören",
+            "example": "Beim Nachsehen der Nachrichten landest du schnell im Feed.",
+            "action": "Öffne eine konkrete Unterhaltung und schreib der Person, an die du gedacht hast."
+          },
+          {
+            "title": "Du brauchst das Handy für die Aktivität",
+            "example": "Du schaust auf eine Route, spielst ein Lied ab oder liest eine Anleitung und wechselst leicht wieder zum Feed.",
+            "action": "Öffne die Karte, das Lied oder die Anleitung, bevor du anfängst. Nutze den Vollbildmodus oder eine Kopie auf Papier, wenn du so besser bei der Sache bleibst."
+          }
+        ]
+      },
+      "practice": {
+        "title": "Drei Abende mit einer Änderung",
+        "intro": "Wähle einen Moment, in dem du oft anfängst zu scrollen. Nimm dir an drei Abenden bis zu fünfzehn Minuten für etwas, das du dir von der Pause wünschst.",
+        "steps": [
+          {
+            "title": "Sag dir, was dir gerade guttun würde",
+            "text": "Vielleicht möchtest du Ruhe, Gesellschaft, einen Ortswechsel oder etwas mit den Händen machen. Such dir eines davon für diese Pause aus."
+          },
+          {
+            "title": "Mach den Einstieg einfach",
+            "text": "Such dir eine passende Handlung aus. Leg ein Puzzle bereit, zieh die Schuhe für einen Spaziergang an oder öffne den Chat mit jemandem, von dem du gern hören würdest. Bleib für Anrufe und Nachrichten erreichbar, die du brauchst."
+          },
+          {
+            "title": "Schau, wie sich die Pause angefühlt hat",
+            "text": "Frag dich nach jedem Versuch, ob du bekommen hast, was du wolltest. Wenn du Gesellschaft wolltest und allein wenig Freude daran hattest, such beim nächsten Mal den Kontakt zu jemandem."
+          }
+        ]
+      }
+    }
+  }
+}

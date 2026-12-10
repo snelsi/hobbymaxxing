@@ -1,0 +1,68 @@
+{
+  "order": 700,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["speciesID", "botany", "natureObservation"],
+  "categories": ["nature"],
+  "fit": "observe",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Tree identification",
+      "description": "Read leaf shapes, bark patterns and branching habits like clues.",
+      "step": "Photograph bark and one leaf on the same tree. Compare both with a regional guide and record a tentative name.",
+      "kit": "Phone or notebook, regional tree guide"
+    },
+    "ru": {
+      "name": "Определение деревьев",
+      "description": "Определение деревьев по листьям, коре и другим признакам.",
+      "step": "Сфотографируй лист и кору одного дерева. Сравни оба признака с местным определителем и запиши вероятный вид.",
+      "kit": "Телефон или блокнот, определитель деревьев вашего региона."
+    },
+    "zh": {
+      "name": "树木识别",
+      "description": "将叶子形状、树皮图案和分枝习惯视为线索。",
+      "step": "拍下同一棵树的树皮和一片叶子。翻当地的树木图鉴，记下最相似的树名。",
+      "kit": "手机或笔记本，以及当地的树木图鉴。"
+    },
+    "ja": {
+      "name": "木の識別",
+      "description": "葉の形、樹皮のパターン、枝分かれの習性を手がかりとして読み取ります。",
+      "step": "同じ木の樹皮と葉を撮ります。地域の樹木図鑑と見比べ、いちばん似ている木の名前をメモします。",
+      "kit": "スマホかノートと、地域の樹木図鑑。"
+    },
+    "es": {
+      "name": "Identificación de árboles",
+      "description": "Usa la forma de las hojas, el dibujo de la corteza y la disposición de las ramas para reconocer árboles.",
+      "step": "Fotografía la corteza y una hoja del mismo árbol. Compáralas con las de una guía de árboles de tu zona y apunta la especie que más se parezca.",
+      "kit": "Teléfono o notebook, guía regional de árboles"
+    },
+    "fr": {
+      "name": "Identification des arbres",
+      "description": "Lisez les formes des feuilles, les motifs de l'écorce et les habitudes de ramification comme des indices.",
+      "step": "Photographiez l’écorce et une feuille du même arbre. Comparez les deux avec un guide régional et notez un nom provisoire.",
+      "kit": "Téléphone ou carnet, guide régional des arbres"
+    },
+    "de": {
+      "name": "Baumidentifikation",
+      "description": "Lies Blattformen, Rindenmuster und Verzweigungsgewohnheiten wie Hinweise.",
+      "step": "Fotografiere die Rinde und ein Blatt desselben Baums. Vergleiche beides mit einem Bestimmungsbuch für deine Gegend und notiere, welche Art am besten passt.",
+      "kit": "Handy oder Notizbuch, regionaler Baumführer"
+    }
+  }
+}

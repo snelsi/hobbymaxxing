@@ -1,0 +1,75 @@
+{
+  "order": 420,
+  "kind": "hobby",
+  "formats": ["guided"],
+  "tags": ["yarn", "loops", "textilePatterns"],
+  "categories": ["craft", "art"],
+  "fit": "texture",
+  "difficulty": "guided",
+  "competition": false,
+  "budget": 150,
+  "usual": 240,
+  "ongoing": 100,
+  "energy": "focused",
+  "places": ["studio"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Tufting studio session, yarn and backing fabric",
+      "name": "Rug tufting",
+      "description": "Guide a tufting gun across taut fabric to draw in thick yarn.",
+      "step": "Sketch a rug on paper. Divide it into two large colour areas and mark the direction of the rows you’ll use to fill the design. You can fill the design with yarn once you have a frame, cloth and tool.",
+      "kit": "Paper and two colours to sketch. A frame, backing cloth, yarn and a tufting tool for the rug."
+    },
+    "ru": {
+      "sessionCostNote": "Занятие в студии, пряжа и ткань для основы",
+      "name": "Тафтинг",
+      "description": "Изготовление ковров из пряжи на натянутой ткани с помощью специального инструмента.",
+      "step": "Нарисуй на бумаге шаблон коврика. Раздели его на две крупные цветные области и отметь направление рядов, которыми будешь заполнять рисунок. Заполнять такой рисунок пряжей можно, когда будут рама, ткань и инструмент.",
+      "kit": "Бумага и два цвета для эскиза. Для работы по ткани нужны рама, ткань, пряжа и тафтинговый инструмент."
+    },
+    "zh": {
+      "sessionCostNote": "工作室课程、毛线和底布",
+      "name": "手工簇绒地毯",
+      "description": "在绷紧的底布上用簇绒枪一行行植入毛线，做出蓬松的小毯子。",
+      "step": "在纸上画一张地毯草图，分成两个大的色块。标出填充每块的走向。备齐绷框、底布和工具后，就能用纱线填充图案。",
+      "kit": "纸和两种颜色用于画草图。做地毯需要绷框、底布、纱线和簇绒工具。"
+    },
+    "ja": {
+      "sessionCostNote": "工房での作業料、毛糸、土台の布",
+      "name": "タフティングラグ作り",
+      "description": "ピンと張った布に専用の道具で毛糸を打ち込み、小さなラグを作ります。",
+      "step": "紙にラグの下絵を描き、大きな二つの色面に分けます。糸で埋める列の向きを書き込みます。枠、布、道具がそろったら糸で模様を埋められます。",
+      "kit": "下絵には紙と二色。ラグ作りには枠、基布、毛糸、タフティングの道具が必要です。"
+    },
+    "es": {
+      "sessionCostNote": "Sesión en el taller, lana y tela de base",
+      "name": "Tufting de alfombras",
+      "description": "Dibuja con lana sobre una tela tensada para crear una pequeña alfombra con relieve.",
+      "step": "Dibuja en papel el diseño de una alfombra. Divídelo en dos zonas de color amplias y marca en qué dirección rellenarías las filas. Podrás rellenarlo con hilo cuando tengas marco, tela y herramienta.",
+      "kit": "Papel y dos colores para el boceto. Marco, tela base, hilo y herramienta de tufting para la alfombra."
+    },
+    "fr": {
+      "sessionCostNote": "Séance en atelier, fil et toile de fond",
+      "name": "Tuftage de tapis",
+      "description": "Guidez un pistolet à tufter sur une toile tendue pour dessiner un motif en laine épaisse.",
+      "step": "Dessinez un tapis sur papier. Divisez-le en deux grandes zones colorées et indiquez le sens des rangées qui rempliront les zones. Une fois le cadre, la toile et l’outil réunis, vous pourrez remplir le dessin avec du fil.",
+      "kit": "Du papier et deux couleurs pour le croquis. Un cadre, une toile de fond, du fil et un outil de tufting pour le tapis."
+    },
+    "de": {
+      "sessionCostNote": "Werkstatttermin, Garn und Trägerstoff",
+      "name": "Teppiche tuften",
+      "description": "Führe eine Tuftingpistole über den gespannten Stoff und fülle eine Fläche mit dichtem Garn.",
+      "step": "Skizziere einen Teppich auf Papier. Teile ihn in zwei große Farbflächen und zeichne ein, in welcher Richtung die Reihen verlaufen sollen. Mit Rahmen, Stoff und Werkzeug kannst du das Muster später mit Garn ausfüllen.",
+      "kit": "Papier und zwei Farben für die Skizze. Rahmen, Trägerstoff, Garn und Tuftingwerkzeug für den Teppich."
+    }
+  }
+}

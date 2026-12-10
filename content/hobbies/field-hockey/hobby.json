@@ -1,0 +1,68 @@
+{
+  "order": 2490,
+  "kind": "hobby",
+  "formats": ["group", "guided"],
+  "tags": ["ballGames", "teamPlay", "coordination"],
+  "categories": ["sports"],
+  "fit": "movement",
+  "difficulty": "careful",
+  "competition": true,
+  "budget": 25,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "activePace",
+  "places": ["outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Field hockey",
+      "description": "Guide a ball along the turf with a curved stick and pass it between teammates.",
+      "step": "Watch a short clip and follow the ball during a ground pass. Then ask a club about a beginner session with loan sticks and try short passes on the pitch.",
+      "kit": "A clip to start. On the pitch, use a field hockey stick, ball, shin guards and mouthguard."
+    },
+    "ru": {
+      "name": "Хоккей на траве",
+      "description": "Веди мяч клюшкой по покрытию и передавай его партнёрам.",
+      "step": "Посмотри короткое видео и проследи за мячом при передаче низом. Затем узнай в клубе о вводном занятии с прокатом клюшек и попробуй короткие передачи на поле.",
+      "kit": "Для начала хватит видео. На поле нужны клюшка для хоккея на траве, мяч, щитки и капа."
+    },
+    "zh": {
+      "name": "曲棍球",
+      "description": "用弯头球杆在草地球场控球，并把球传给队友。",
+      "step": "看一段短视频，留意地滚球是怎么传出去的。然后到俱乐部问问有没有可以借球杆的入门训练，在场上试试短传。",
+      "kit": "入门先看视频。上场需要曲棍球杆、球、护腿板和护齿。"
+    },
+    "ja": {
+      "name": "フィールドホッケー",
+      "description": "先の曲がったスティックで芝の上のボールを運び、味方へパスします。",
+      "step": "短い動画を見て、地面を転がるパスを目で追います。クラブにスティックを借りられる入門練習があるか聞き、コートで短いパスを試します。",
+      "kit": "予習には動画。フィールドでは専用スティック、ボール、すね当て、マウスガードを使います。"
+    },
+    "es": {
+      "name": "Hockey sobre hierba",
+      "description": "Conduce la pelota por el césped con un palo curvo y pásala a tus compañeros.",
+      "step": "Mira un vídeo corto y sigue la pelota durante un pase raso. Pregunta en un club por una sesión inicial con palos de préstamo y prueba los pases cortos en el campo.",
+      "kit": "Un vídeo para empezar. En el campo, palo de hockey sobre hierba, pelota, espinilleras y protector bucal."
+    },
+    "fr": {
+      "name": "Hockey sur gazon",
+      "description": "Conduisez la balle sur le terrain avec une crosse courbée et passez-la à vos coéquipiers.",
+      "step": "Regardez une courte vidéo et suivez la balle pendant une passe au sol. Demandez ensuite à un club s’il propose une initiation avec prêt de crosses, puis essayez des passes courtes sur le terrain.",
+      "kit": "Une vidéo pour commencer. Sur le terrain, une crosse de hockey sur gazon, une balle, des protège-tibias et un protège-dents."
+    },
+    "de": {
+      "name": "Feldhockey",
+      "description": "Führe den Ball mit einem gebogenen Schläger über den Rasen und pass ihn im Team weiter.",
+      "step": "Schau einen kurzen Clip und verfolge den Ball bei einem flachen Pass. Frag dann bei einem Verein nach einer Schnupperstunde mit Leihschlägern und probiere kurze Pässe auf dem Platz aus.",
+      "kit": "Zum Einstieg ein Video. Auf dem Feld brauchst du einen Feldhockeyschläger, einen Ball, Schienbeinschoner und Mundschutz."
+    }
+  }
+}

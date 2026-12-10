@@ -1,0 +1,68 @@
+{
+  "order": 2060,
+  "kind": "hobby",
+  "formats": ["group"],
+  "tags": ["racketSports", "footwork"],
+  "categories": ["sports"],
+  "fit": "movement",
+  "difficulty": "easy",
+  "competition": true,
+  "budget": 18,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "activePace",
+  "places": ["studio", "outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Badminton",
+      "description": "Time light racket strokes to keep a shuttle flying between players.",
+      "step": "Practise serving on your own in a clear space. Drop the shuttle in front of you and hit it gently underhand towards a mark.",
+      "kit": "A racket, shuttlecock and clear space for practice. A second racket and player for a match."
+    },
+    "ru": {
+      "name": "Бадминтон",
+      "description": "Игра с ракетками и воланом на площадке.",
+      "step": "Потренируй подачу в одиночку на свободной площадке. Отпусти волан перед собой и подбей ракеткой снизу в сторону выбранной отметки.",
+      "kit": "Для подачи нужны ракетка, волан и свободная площадка. Для матча нужна вторая ракетка и соперник."
+    },
+    "zh": {
+      "name": "羽毛球",
+      "description": "用球拍轻击羽毛球，和对手尽量多打几个来回。",
+      "step": "在空旷处独自练习发球。在身前松开羽毛球，用球拍从下方向标记处轻轻击球。",
+      "kit": "练习需要球拍、羽毛球和空地。比赛还需要另一副球拍和一名对手。"
+    },
+    "ja": {
+      "name": "バドミントン",
+      "description": "ラケットでシャトルを軽く打ち、相手と打ち合いを続けます。",
+      "step": "周りに何もない場所で一人でサーブを練習します。体の前でシャトルを離し、下からラケットで目印に向けて軽く打ちます。",
+      "kit": "練習にはラケット、シャトル、広い場所。試合には相手ともう一本のラケットが必要です。"
+    },
+    "es": {
+      "name": "Bádminton",
+      "description": "Golpea el volante con suavidad y busca mantener el intercambio con la otra persona.",
+      "step": "Practica el saque a solas en un espacio despejado. Suelta el volante delante de ti y golpea suavemente desde abajo hacia una marca.",
+      "kit": "Raqueta, volante y espacio libre para practicar. Para un partido, otra raqueta y un rival."
+    },
+    "fr": {
+      "name": "Badminton",
+      "description": "Dosez vos coups de raquette pour garder le volant en jeu avec l’autre personne.",
+      "step": "Entraînez-vous seul à servir dans un espace dégagé. Lâchez le volant devant vous et frappez-le doucement par-dessous vers un repère.",
+      "kit": "Une raquette, un volant et de la place pour l’exercice. Une autre raquette et un adversaire pour un match."
+    },
+    "de": {
+      "name": "Badminton",
+      "description": "Spiele den Federball mit leichten Schlägen hin und her und versuche, den Ballwechsel am Laufen zu halten.",
+      "step": "Übe den Aufschlag allein auf einer freien Fläche. Lass den Federball vor dir fallen und schlage ihn sanft von unten in Richtung einer Markierung.",
+      "kit": "Schläger, Federball und Platz zum Üben. Für ein Spiel brauchst du eine zweite Person mit Schläger."
+    }
+  }
+}

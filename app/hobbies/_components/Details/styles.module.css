@@ -1,0 +1,211 @@
+@reference "../../../styles.css";
+
+.detailCopy > p {
+  @apply text-muted;
+}
+
+.dialog {
+  @apply fixed inset-0 z-20 m-auto h-fit overflow-clip rounded-2xl border-0 bg-white p-0 text-ink;
+  width: min(--spacing(150), calc(100% - --spacing(8)));
+}
+
+.dialogViewport {
+  @apply overflow-auto overscroll-contain -outline-offset-2;
+  max-height: 88dvh;
+}
+
+.coverButton {
+  @apply absolute top-3 grid size-11 touch-manipulation place-items-center rounded-full border border-line bg-white shadow-sm;
+  @apply enabled:hover:bg-soft motion-safe:transition-[background-color,scale] motion-safe:ease-out motion-safe:enabled:active:scale-95;
+}
+
+.dialogClose {
+  @apply start-3 z-3 text-ink;
+}
+
+.bookmarkAnchor {
+  @apply relative z-1 h-0;
+}
+
+.dialog .bookmarkAnchor {
+  @apply sticky top-0;
+}
+
+.bookmark {
+  @apply end-3 text-yellow-600;
+}
+
+.bookmark[aria-pressed="true"] {
+  @apply bg-yellow-50;
+}
+
+.backdrop {
+  @apply fixed inset-0 z-10 bg-shade/62;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .dialog:not([data-ending-style]) {
+    animation: modal-enter 220ms ease-out;
+  }
+
+  .backdrop:not([data-ending-style]) {
+    animation: modal-fade 200ms ease-out;
+  }
+
+  .dialog[data-ending-style] {
+    @apply opacity-0 transition-[opacity,transform] duration-150 ease-in;
+    transform: translateY(--spacing(1.5));
+  }
+
+  .backdrop[data-ending-style] {
+    @apply opacity-0 transition-opacity duration-150 ease-in;
+  }
+}
+
+@keyframes modal-enter {
+  from {
+    opacity: 0;
+    transform: translateY(0.75rem) scale(0.98);
+  }
+}
+
+@keyframes modal-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+.detailImage {
+  @apply relative h-44 bg-soft max-sm:h-34;
+}
+
+.dialog .detailImage {
+  @apply h-auto aspect-hobby max-sm:aspect-hobby-mobile;
+}
+
+.detailCopy {
+  @apply py-6 px-8;
+}
+
+.detailCopy > :is(h1, h2) {
+  @apply mt-1 mx-0 mb-2 leading-display wrap-anywhere;
+  font-size: var(--text-4xl);
+}
+
+.detailCopy h3 {
+  font-size: var(--text-xl);
+  margin: --spacing(6) 0 --spacing(2);
+}
+
+.detailMetrics {
+  @apply flex flex-wrap gap-y-4 gap-x-8 my-4 py-3 border-y border-y-line;
+}
+
+.detailMetrics span {
+  @apply grid items-center gap-x-2 text-muted;
+  grid-template-columns: auto 1fr;
+  font-size: var(--text-caption);
+}
+
+.detailMetrics svg {
+  @apply size-4.5 row-span-2 text-forest;
+}
+
+.detailMetrics strong {
+  @apply text-ink tabular-nums;
+  font-size: var(--text-base);
+}
+
+.stepBox {
+  @apply py-4 px-5 mb-4 border-l-3 border-l-forest bg-soft;
+}
+
+.stepBox h3 {
+  margin: 0 0 --spacing(2);
+}
+
+.stepBox h4 {
+  margin: --spacing(4) 0 --spacing(1);
+  font-size: var(--text-sm);
+}
+
+.factsGrid,
+.factsSummary {
+  @apply grid gap-2;
+}
+
+.factsSummary {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+}
+
+.factBlock {
+  @apply min-w-0 rounded-xl bg-soft px-3.5 py-2.5 wrap-anywhere;
+}
+
+.factBlock h4 {
+  @apply mb-1.5 text-caption leading-snug font-medium text-muted;
+}
+
+.factBlock dd {
+  @apply text-body leading-snug font-semibold text-ink;
+}
+
+.factBlock svg {
+  @apply size-4 shrink-0 text-forest;
+}
+
+.paceFacts {
+  @apply flex flex-wrap gap-y-0.5 gap-x-1.5;
+}
+
+.paceFacts dd {
+  @apply flex items-start gap-1.5;
+}
+
+.settingFacts {
+  @apply grid gap-1;
+}
+
+.settingFacts > div {
+  @apply min-w-0;
+}
+
+.factOptions {
+  @apply flex flex-wrap gap-y-1 gap-x-1.5;
+}
+
+.factSeparator {
+  @apply shrink-0 self-start font-normal text-muted;
+}
+
+.factWithIcon,
+.factOptions > li {
+  @apply flex items-center gap-1.5;
+}
+
+.dialog [role="group"] button {
+  @apply flex-col gap-1;
+}
+
+@media (width < theme(--breakpoint-sm)) {
+  .dialog {
+    @apply rounded-xl;
+    width: calc(100% - --spacing(4));
+  }
+
+  .dialogViewport {
+    max-height: 94dvh;
+  }
+
+  .detailCopy {
+    @apply p-4;
+  }
+
+  .detailCopy :is(h1, h2) {
+    font-size: var(--text-3xl);
+  }
+
+  .stepBox {
+    @apply py-3 px-4;
+  }
+}

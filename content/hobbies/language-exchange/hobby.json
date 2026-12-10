@@ -1,0 +1,68 @@
+{
+  "order": 1910,
+  "kind": "hobby",
+  "formats": ["group"],
+  "tags": ["conversation", "exchange"],
+  "categories": ["social"],
+  "fit": "people",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["community", "home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Language exchange",
+      "description": "Trade short conversations with someone learning your language.",
+      "step": "Pick a topic, such as a favourite dish. Write three short sentences and one question about it in the language you’re learning. Record yourself or save the lines for a later message.",
+      "kit": "A phone or paper to prepare. A partner for the exchange."
+    },
+    "ru": {
+      "name": "Языковой обмен",
+      "description": "Разговорная практика, в которой собеседники по очереди говорят на двух языках.",
+      "step": "Выбери тему, например любимое блюдо. Запиши на изучаемом языке три короткие фразы о нём и один вопрос. Запиши себя на диктофон или используй заготовку в будущей переписке.",
+      "kit": "Телефон или бумага для подготовки. Для обмена нужен собеседник."
+    },
+    "zh": {
+      "name": "语言交换",
+      "description": "和正在学你母语的人聊几句，再换成你正在学的语言。",
+      "step": "选一个话题，比如最喜欢的菜。用正在学的语言写三句介绍和一个问题。录下来，或留到以后交流时发出。",
+      "kit": "准备需要手机或纸。语言交流需要搭档。"
+    },
+    "ja": {
+      "name": "言語交換",
+      "description": "あなたの言語を学習している人と短い会話を交わしましょう。",
+      "step": "好きな料理など、話題を一つ選びます。学んでいる言葉で短い文を三つと質問を一つ書きます。録音するか、後で送れるように取っておきます。",
+      "kit": "準備にはスマートフォンか紙。交流するには相手が必要です。"
+    },
+    "es": {
+      "name": "Intercambio de idiomas",
+      "description": "Habla un rato con alguien que esté aprendiendo tu idioma y después cambia al que tú estás aprendiendo.",
+      "step": "Elige un tema, como tu plato favorito. Escribe tres frases breves y una pregunta en el idioma que estudias. Grábate o guarda el texto para un futuro mensaje.",
+      "kit": "Teléfono o papel para prepararte. Para el intercambio hace falta otra persona."
+    },
+    "fr": {
+      "name": "Échange linguistique",
+      "description": "Échangez de courtes conversations avec quelqu'un qui apprend votre langue.",
+      "step": "Choisissez un sujet, par exemple votre plat préféré. Écrivez trois phrases courtes et une question dans la langue que vous apprenez. Enregistrez-vous ou gardez le texte pour un futur message.",
+      "kit": "Un téléphone ou du papier pour préparer. Un interlocuteur pour l’échange."
+    },
+    "de": {
+      "name": "Sprachaustausch",
+      "description": "Führe kurze Gespräche mit jemandem, der deine Sprache lernt.",
+      "step": "Wähle ein Thema, etwa dein Lieblingsgericht. Schreibe drei kurze Sätze und eine Frage in der Sprache, die du lernst. Nimm dich auf oder speichere den Text für eine spätere Nachricht.",
+      "kit": "Handy oder Papier zur Vorbereitung. Für den Austausch brauchst du ein Gegenüber."
+    }
+  }
+}

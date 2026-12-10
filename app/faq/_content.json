@@ -1,0 +1,1031 @@
+{
+  "en": {
+    "title": "How to choose a hobby and get started",
+    "description": "Find an activity that fits you, make it easier to start, and figure out what to do when your interest fades.",
+    "topicsLabel": "On this page",
+    "sourcesLabel": "Sources",
+    "choose": {
+      "title": "Choosing an activity",
+      "questions": [
+        {
+          "question": "How can I tell whether a hobby suits me?",
+          "answer": "Start with what you want from the activity. If you feel restless after work, try a drop-in dance class. If you want quiet, sketch something nearby. If you want company, try a photo walk with a friend. Afterwards, ask whether you liked the activity itself and how hard it was to get started.",
+          "references": ["activity"]
+        },
+        {
+          "question": "Nothing comes to mind. Where can I find ideas?",
+          "answer": "Recall one moment in the past week when you wanted to linger. Maybe you liked looking at shop signs on a walk or choosing music for dinner. On your next walk, collect three examples of lettering you like, or make a five-song playlist for a mood. That gives you something concrete to try.",
+          "references": ["activity", "motivation"]
+        },
+        {
+          "question": "I’m interested in ten things at once. How do I pick one?",
+          "answer": "Pick two and try a small version of each. Take three photos of the same window, or sew a few stitches on scrap fabric. After each try, note what drew you in, what got in the way, and whether you’d do it again. Choose based on how it felt to do the activity.",
+          "references": ["activity", "coaching"]
+        },
+        {
+          "question": "Do I want to do the hobby, or just be good at it?",
+          "answer": "Try an ordinary piece of practice. If you want to play piano beautifully, learn two bars and repeat the change between chords. Afterwards, ask if figuring out that change interested you. If listening and selecting music was the best part, try curating playlists or picking out details in favourite recordings.",
+          "references": ["motivation"]
+        },
+        {
+          "question": "How do I find a hobby when I’m exhausted by evening?",
+          "answer": "Picture an ordinary evening. If travel, noise, and setup feel like too much, choose something you can start and stop where you are. A notebook and pencil beside your usual chair might be enough. An instructor-led session can be an option on days when you have more energy.",
+          "references": ["environment"]
+        },
+        {
+          "question": "I start more easily with someone else. Should I join a group?",
+          "answer": "Try one session with a clear start and finish. If company helps but conversation distracts you, ask a friend to work alongside you on separate projects for half an hour. If a demonstration would help more, try a guided session. Notice which setting makes it easier to join in.",
+          "references": ["activity", "coaching"]
+        }
+      ]
+    },
+    "start": {
+      "title": "Getting started",
+      "questions": [
+        {
+          "question": "I want to do my hobby but never seem to start. What can I try?",
+          "answer": "Coach Lisa Joy Tuttle suggests making the first step a concrete action. Find the step where you get stuck. ‘Draw something’ might mean finding a notebook, clearing the table, and picking a subject. Decide on one action ahead of time. Leave paper and a pencil out, then sketch your mug after tea. You can decide whether to continue after the first line.",
+          "references": ["cbt", "coaching"]
+        },
+        {
+          "question": "I keep researching gear. How can I get to the activity itself?",
+          "answer": "Put one trial before the purchase. Play two chords on a borrowed guitar or print one photo from your phone. Hold off buying until you can name something that actually got in the way during the trial. If nothing got in the way, use what you have for your next try.",
+          "references": ["coaching"]
+        },
+        {
+          "question": "My first mistake makes me want to quit. How can I make trying easier?",
+          "answer": "Make a sample you can throw away. With watercolours, try three strokes on scrap paper and see how the paint spreads. If the instructions are overwhelming, find a demonstration of one motion and practise just that. Ask what the attempt taught you, such as which paper felt easier to work with.",
+          "references": ["cbt"]
+        },
+        {
+          "question": "What if I lose the thread after ten minutes?",
+          "answer": "Match the activity to a stretch of time you can comfortably focus on. Read a page, play one passage, or sew one row. Write down where to resume before taking a break, and move around if that helps. Remove a specific distraction, such as notifications or a television playing nearby.",
+          "references": ["environment", "cbt"]
+        },
+        {
+          "question": "I’m self-conscious about being a beginner around other people. How can I try anyway?",
+          "answer": "Pick a one-off beginner session and ask the instructor what happens in the first ten minutes. Arrive a little early if you’d like to see where the materials are. Give yourself one purpose for the session, such as asking to see the grip and trying it once.",
+          "references": ["coaching", "cbt"]
+        }
+      ]
+    },
+    "routine": {
+      "title": "Making room for hobbies",
+      "questions": [
+        {
+          "question": "How do I make time when my schedule changes every week?",
+          "answer": "Anchor the activity to something that happens even when shifts change. Try one sketch after the first unhurried breakfast of the week. Have a shorter version ready if there’s less time than expected. If you miss the opportunity, pick it up at the next ordinary cue.",
+          "references": ["planning"]
+        },
+        {
+          "question": "What if I don’t have room to spread out at home?",
+          "answer": "Think about how much space you need while working and what needs to stay out afterwards. For a small project, try a tray or folder you can put away in one go. For a big or noisy project, try a drop-in workshop. Compare the setup and cleanup each option requires.",
+          "references": ["environment"]
+        },
+        {
+          "question": "My hobby feels like another obligation. What can I do?",
+          "answer": "Drop one rule you set yourself for a couple of sessions. Knit without a deadline for the scarf, or draw in a notebook you’ll keep private. Think about what you originally wanted from that time and bring back the part that gave you that.",
+          "references": ["motivation"]
+        },
+        {
+          "question": "How do I make time for several hobbies without overcommitting?",
+          "answer": "Work out which activity needs a booking or a dedicated space and which can fit into any spare moment. For example, keep a regular choir rehearsal and switch between drawing and reading at home depending on your mood. Revisit the plan after a couple of weeks if it fills every free evening.",
+          "references": ["planning", "coaching"]
+        }
+      ]
+    },
+    "return": {
+      "title": "Continuing or coming back",
+      "questions": [
+        {
+          "question": "I’m hooked for a week and then get bored. What can I do?",
+          "answer": "Think about which part drew you in. If you liked noticing details on a walk but lost interest in editing hundreds of photos, keep the walk and pick just one photo. If the walk itself has lost its appeal, take a break or try something else. A hobby can be seasonal.",
+          "references": ["activity"]
+        },
+        {
+          "question": "I get so absorbed that I miss meals or stay up late. How do I stop on time?",
+          "answer": "Choose a stopping point before you start. One alarm can prompt you to save your work and write down the next step. A second can cue you to shut down and eat. If you often dismiss the alarm and carry on, ask someone to check in.",
+          "references": ["planning", "coaching"]
+        },
+        {
+          "question": "How do I get back to a hobby after a long break?",
+          "answer": "Choose one familiar action you can finish in a short session. Play a chorus you remember or take one new photo. Leave older projects to one side for now. Before putting your materials away, leave a short note that tells you where to start next time.",
+          "references": ["coaching", "cbt"]
+        },
+        {
+          "question": "I feel like I’m making no progress. What could I track?",
+          "answer": "Choose one skill you actually want to learn. If you play an instrument, record the same short passage now and again in a couple of weeks. Compare something specific, such as whether there are fewer pauses between chords. Small changes are easier to spot when you compare similar attempts.",
+          "references": ["progress"]
+        },
+        {
+          "question": "When is it worth getting support?",
+          "answer": "If you want help making a plan and following through, a coach can help you break a first try into steps and agree on a check-in. If anxiety, harsh self-criticism, or a loss of interest in things you used to enjoy regularly disrupts daily life, discuss it with a mental health professional.",
+          "references": ["support", "coaching"]
+        }
+      ]
+    },
+    "tips": {
+      "title": "Try this in one session",
+      "items": [
+        {
+          "title": "Notice where you got stuck",
+          "text": "Separate getting started from doing the activity. If you liked working with clay but hated covering the table each time, change the setup first."
+        },
+        {
+          "title": "Use an action you already take",
+          "text": "Try ‘after tea, one sketch.’ Leave what you need for that first action where you’ll use it."
+        },
+        {
+          "title": "Plan a smaller version",
+          "text": "Keep a version for low-energy days. Take a single photo from the window if going out with the camera feels like too much."
+        },
+        {
+          "title": "Leave yourself a cue",
+          "text": "Take a picture of where you stopped or write down the next action. Keep the cue next to your tools."
+        }
+      ]
+    }
+  },
+  "ru": {
+    "title": "Как выбрать хобби и с чего начать",
+    "description": "Как понять, что тебе подходит, начать без долгой подготовки и вернуться к занятию, если интерес угас.",
+    "topicsLabel": "На этой странице",
+    "sourcesLabel": "Источники",
+    "choose": {
+      "title": "Как выбрать занятие",
+      "questions": [
+        {
+          "question": "Как понять, подходит ли мне хобби?",
+          "answer": "Начни с того, чего тебе сейчас не хватает. Если после работы хочется движения, попробуй разовое занятие танцами. Если хочется тишины, зарисуй предмет рядом. Если нужен контакт, договорись с другом о прогулке с фото. После пробы спроси себя, понравилось ли само занятие и насколько трудно было начать.",
+          "references": ["activity"]
+        },
+        {
+          "question": "Ничего не приходит в голову. Где искать идеи?",
+          "answer": "Вспомни один момент за последнюю неделю, когда тебе хотелось задержаться подольше. Может быть, на прогулке ты разглядывал вывески или с удовольствием подбирал музыку к ужину. На следующей прогулке собери три примера интересных надписей или сделай плейлист из пяти песен под конкретное настроение. Так можно проверить интерес на практике.",
+          "references": ["activity", "motivation"]
+        },
+        {
+          "question": "Мне интересно сразу десять вещей. Как выбрать одну?",
+          "answer": "Возьми две идеи и придумай для каждой маленькую пробу. Для фотографии это может быть серия из трёх снимков одного окна. Для вышивки — несколько стежков на обрезке ткани. После каждой пробы запиши, что увлекло, что мешало и хочется ли повторить. Выбирай по своему опыту, а не по тому, как красиво выглядит готовая работа.",
+          "references": ["activity", "coaching"]
+        },
+        {
+          "question": "Как отличить «хочу этим заниматься» от «хочу это уметь»?",
+          "answer": "Попробуй обычный кусочек процесса. Если хочется красиво играть на пианино, разучи два такта и несколько раз повтори переход между аккордами. Потом спроси себя, было ли любопытно разбираться с переходом. Если больше всего нравится слушать и подбирать музыку, можно попробовать вести музыкальные подборки или разбирать любимые записи на слух.",
+          "references": ["motivation"]
+        },
+        {
+          "question": "Как найти хобби, если к вечеру ни на что нет сил?",
+          "answer": "Представь свой обычный вечер. Если на дорогу, шум и сборы уже нет сил, выбери занятие, которое можно начать и закончить на месте. Например, оставь блокнот и карандаш там, где обычно садишься отдыхать. В другой день можно выбраться на занятие с инструктором. Одной идеи на все дни не требуется.",
+          "references": ["environment"]
+        },
+        {
+          "question": "Мне легче начать с кем-то. Стоит записываться в группу?",
+          "answer": "Попробуй одну встречу с понятным началом и концом. Если тебе помогает присутствие другого человека, но мешают разговоры, договорись с другом полчаса делать каждый своё. Если с незнакомой задачей проще, когда кто-то показывает первый шаг, попробуй занятие с инструктором. Сравни, где меньше сил уходит на то, чтобы включиться.",
+          "references": ["activity", "coaching"]
+        }
+      ]
+    },
+    "start": {
+      "title": "Как начать",
+      "questions": [
+        {
+          "question": "Я хочу заняться хобби, но никак не начинаю. Что попробовать?",
+          "answer": "Коуч Лиза Джой Таттл предлагает формулировать первый шаг как конкретное действие. Выясни, на каком шаге застреваешь. «Порисовать» может означать найти блокнот, освободить стол и решить, что рисовать. Сделай один шаг понятным заранее. Например, оставь лист и карандаш на столе и после чая зарисуй кружку. После первой линии можно решить, продолжать ли.",
+          "references": ["cbt", "coaching"]
+        },
+        {
+          "question": "Я всё время выбираю инструменты и материалы. Как дойти до самого занятия?",
+          "answer": "Поставь пробу перед покупкой. Сыграй два аккорда на одолженной гитаре или распечатай один снимок с телефона. Отложи покупку до момента, когда сможешь назвать, чего именно не хватило в процессе. Если ничего не мешало, на следующую пробу уже есть всё нужное.",
+          "references": ["coaching"]
+        },
+        {
+          "question": "После первой ошибки хочется всё бросить. Как сделать пробу легче?",
+          "answer": "Сделай образец, который можно выбросить. Для акварели это полоска бумаги с тремя мазками, где можно посмотреть, как растекается краска. Если инструкция перегружает, найди показ одного движения и повтори его отдельно. В конце запиши, что выяснилось. Может быть, на плотной бумаге тебе проще работать.",
+          "references": ["cbt"]
+        },
+        {
+          "question": "Что делать, если через десять минут теряю нить?",
+          "answer": "Подстрой занятие под то время, в течение которого тебе удобно удерживать внимание. Прочитай одну страницу, сыграй один фрагмент или дошей один ряд. Перед перерывом запиши, с чего продолжить, и немного подвигайся, если тебе это помогает. Убери один конкретный отвлекающий стимул, например уведомления или звук телевизора.",
+          "references": ["environment", "cbt"]
+        },
+        {
+          "question": "Я стесняюсь быть новичком при других. Как попробовать?",
+          "answer": "Выбери разовое занятие для начинающих и заранее спроси ведущего, что предстоит делать в первые десять минут. Можно прийти пораньше и посмотреть, где лежат материалы. Поставь себе одну задачу на встречу, например попросить показать хват и повторить его один раз.",
+          "references": ["coaching", "cbt"]
+        }
+      ]
+    },
+    "routine": {
+      "title": "Как вписать хобби в жизнь",
+      "questions": [
+        {
+          "question": "У меня плавающий график. Как находить время на хобби?",
+          "answer": "Привяжи занятие к событию, которое случается даже в разные смены. Например, после первого свободного завтрака за неделю сделай одну зарисовку. Держи короткий вариант на случай, когда времени меньше, чем ожидалось. Если момент пропущен, дождись следующего обычного повода.",
+          "references": ["planning"]
+        },
+        {
+          "question": "Что делать, если дома негде разложить материалы?",
+          "answer": "Подумай, сколько места нужно во время занятия и что должно остаться после него. Для маленьких проектов попробуй поднос или папку, куда всё убирается за один раз. Для большого или шумного проекта подойдёт мастерская с разовым посещением. Сравни, сколько времени занимают подготовка и уборка в каждом варианте.",
+          "references": ["environment"]
+        },
+        {
+          "question": "Хобби превращается в ещё одну обязанность. Что сделать?",
+          "answer": "На пару занятий убери одно правило, которое сам себе придумал. Разреши себе вязать без плана закончить шарф к сроку или рисуй в блокноте, который никто не увидит. Вспомни, что изначально хотелось получить от этого времени, и верни то, что помогало этому.",
+          "references": ["motivation"]
+        },
+        {
+          "question": "Как заниматься несколькими хобби и не перегружаться?",
+          "answer": "Реши, какое занятие требует места или записи, а какое можно подхватить в любой момент. Например, оставь одну постоянную встречу для хора и чередуй дома рисунок и чтение по настроению. Пересмотри план через пару недель, если он начал занимать все свободные вечера.",
+          "references": ["planning", "coaching"]
+        }
+      ]
+    },
+    "return": {
+      "title": "Как продолжить или вернуться",
+      "questions": [
+        {
+          "question": "На первой неделе я горю идеей, а потом становится скучно. Что с этим делать?",
+          "answer": "Вспомни, какая часть увлекала вначале. Если нравилось замечать детали на прогулке, но надоело редактировать сотни фотографий, оставь прогулку и выбирай один кадр. Если сама прогулка перестала радовать, можно сделать паузу или попробовать другое занятие. Увлечение может быть сезонным.",
+          "references": ["activity"]
+        },
+        {
+          "question": "Я так увлекаюсь, что пропускаю еду или откладываю сон. Как вовремя остановиться?",
+          "answer": "Выбери точку остановки до начала. Первый сигнал напомнит сохранить работу и записать следующий шаг. Второй — закрыть программу и пойти ужинать. Если ты часто отключаешь сигнал и продолжаешь, договорись с кем-нибудь о напоминании.",
+          "references": ["planning", "coaching"]
+        },
+        {
+          "question": "Как вернуться к хобби после долгого перерыва?",
+          "answer": "Выбери знакомое действие, которое можно закончить за один короткий подход. Сыграй припев, который помнишь, или сделай один новый снимок. Старые незаконченные проекты подождут. Перед тем как убрать материалы, оставь себе одну короткую подсказку на следующий раз.",
+          "references": ["coaching", "cbt"]
+        },
+        {
+          "question": "Мне кажется, что я совсем не продвигаюсь. Что отслеживать?",
+          "answer": "Выбери один навык, который действительно хочешь освоить. Если учишься играть, запиши один и тот же короткий фрагмент сейчас и через пару недель. Сравни что-то конкретное, например стало ли меньше пауз при смене аккорда. Небольшое изменение легче заметить, если сравнивать похожие попытки.",
+          "references": ["progress"]
+        },
+        {
+          "question": "Когда стоит обратиться за поддержкой?",
+          "answer": "Если тебе трудно выстроить план и придерживаться его, коуч может помочь разбить первую пробу на шаги и договориться, когда обсудить результат. Если тревога, сильная самокритика или потеря интереса к привычным занятиям регулярно мешают повседневной жизни, обсуди это со специалистом по психическому здоровью.",
+          "references": ["support", "coaching"]
+        }
+      ]
+    },
+    "tips": {
+      "title": "Практика на одну пробу",
+      "items": [
+        {
+          "title": "Заметь, где застреваешь",
+          "text": "Отметь отдельно, что мешало начать и что происходило в процессе. Если нравилось лепить, но утомляло каждый раз застилать стол, сначала упрости подготовку."
+        },
+        {
+          "title": "Привяжи начало к знакомому действию",
+          "text": "Попробуй связку «после чая — один набросок». Оставь то, что нужно для первого движения, там, где оно пригодится."
+        },
+        {
+          "title": "Придумай запасной вариант",
+          "text": "На день с меньшим запасом сил оставь короткую версию того же занятия. Например, один кадр из окна вместо прогулки с камерой."
+        },
+        {
+          "title": "Закончи с подсказкой",
+          "text": "Сфотографируй, где остановился, или запиши одно следующее действие. Оставь подсказку рядом с инструментами."
+        }
+      ]
+    }
+  },
+  "zh": {
+    "title": "怎么选一个爱好，又该从哪儿开始？",
+    "description": "找一个适合自己的活动，试试怎么把第一步变简单。如果后来没了兴致，也可以看看怎么重新开始。",
+    "topicsLabel": "本页导航",
+    "sourcesLabel": "参考资料",
+    "choose": {
+      "title": "选择适合的活动",
+      "questions": [
+        {
+          "question": "怎么判断一个爱好适不适合自己？",
+          "answer": "先想想现在想从活动中获得什么。下班后想动一动，可以试一节舞蹈课。想安静一会儿，可以画手边的一件东西。想有人陪，可以约朋友散步拍照。试完后想一想，过程本身有趣吗，开始起来费力吗？",
+          "references": ["activity"]
+        },
+        {
+          "question": "想不到有什么可做，哪里能找到灵感？",
+          "answer": "回想过去一周里，有没有哪一刻想多停留一会儿。也许散步时喜欢看街边招牌，或是享受给晚饭选音乐。下次出去时找三个有趣的字体，或者为某个心情挑五首歌做成歌单。这样就有件具体的小事可以试了。",
+          "references": ["activity", "motivation"]
+        },
+        {
+          "question": "同时对好多事感兴趣，怎么选？",
+          "answer": "先挑两个，各做一次很小的尝试。比如对着同一扇窗拍三张照片，或者在一块边角布上缝几针。每次记下什么吸引你、什么让你为难、还想不想再试。用做过的感受来决定。",
+          "references": ["activity", "coaching"]
+        },
+        {
+          "question": "我想做的是这件事，还是只想拥有这项技能？",
+          "answer": "试试一段普通的练习。如果想弹好钢琴，可以学两个小节，多练几次和弦之间的转换。然后问自己，弄明白这个转换有意思吗？如果更喜欢听音乐和挑歌，也可以做歌单，或听听喜欢的录音里有哪些细节。",
+          "references": ["motivation"]
+        },
+        {
+          "question": "晚上已经没力气了，怎么找到能做的爱好？",
+          "answer": "想象一个普通的晚上。如果出门、噪声和准备工作都让你觉得累，就选一件能在原地开始、随时停下的事。比如在平时休息的椅子旁放一本本子和一支笔。精力好一点时再约一节有人带的课。",
+          "references": ["environment"]
+        },
+        {
+          "question": "有人陪就更容易开始，要不要报名参加小组？",
+          "answer": "先试一次起止时间明确的活动。如果有人陪会轻松些，但聊天容易让你分心，可以约朋友并排各做各的半小时。如果有人示范第一步更有帮助，可以试一节指导课。看看哪种环境让你更容易参与进去。",
+          "references": ["activity", "coaching"]
+        }
+      ]
+    },
+    "start": {
+      "title": "开始动手",
+      "questions": [
+        {
+          "question": "明明想做，却一直没开始，可以试什么？",
+          "answer": "教练莉萨·乔伊·塔特尔建议把第一步说成一个具体动作。找出卡住的具体步骤。说要画画，可能意味着找本子、腾出桌面，还要决定画什么。事先选定一个动作。比如把纸和笔放在桌上，喝完茶就画自己的杯子。画完第一条线再决定要不要继续。",
+          "references": ["cbt", "coaching"]
+        },
+        {
+          "question": "我总在挑装备，怎么才能真的开始做？",
+          "answer": "把试做放在购物前。用借来的吉他弹两个和弦，或把手机里的照片打印一张。等到你能具体说出试做时缺了什么，再考虑购买。现有东西够用的话，下次就用同样的材料。",
+          "references": ["coaching"]
+        },
+        {
+          "question": "刚出一点错就想放弃，怎么降低第一次的压力？",
+          "answer": "做一个可以丢掉的样品。比如在废纸上刷三笔水彩，看看颜色怎么晕开。如果整套说明太难跟，找一个动作的示范，只练那个动作。结束后记一件刚刚弄明白的事。",
+          "references": ["cbt"]
+        },
+        {
+          "question": "做了十分钟就走神，怎么办？",
+          "answer": "把活动缩到自己能舒服集中注意力的一段时间，读一页、弹一小段，或缝完一行。休息前记下回来要做哪一步，觉得有帮助的话就起来动一动。再试着去掉一个具体的干扰，比如手机通知或电视声音。",
+          "references": ["environment", "cbt"]
+        },
+        {
+          "question": "我是新手，当着别人的面尝试有点不好意思，怎么办？",
+          "answer": "选一次面向初学者的体验，提前问问老师开头十分钟会做什么。想看看材料放在哪儿的话，可以早一点到。给这次体验定一个小任务，比如请老师示范怎么握工具，再自己试一次。",
+          "references": ["coaching", "cbt"]
+        }
+      ]
+    },
+    "routine": {
+      "title": "给爱好留点时间和空间",
+      "questions": [
+        {
+          "question": "每周作息都不一样，怎样找到时间？",
+          "answer": "把活动接在一个即使换班也会发生的事情后面，比如一周中第一次从容吃完早饭后画一小幅草图。提前想好时间不够时可以做的短版本。错过了这次，就等下一个合适的机会。",
+          "references": ["planning"]
+        },
+        {
+          "question": "家里没地方摊开材料，怎么办？",
+          "answer": "想想动手时需要多大的桌面，以及结束后有什么必须留在外面。小项目可以用一个托盘或文件夹，一次收好。占地方或声音大的项目，可以试试开放给临时使用的工作室。比较不同做法要花多少时间准备和收拾。",
+          "references": ["environment"]
+        },
+        {
+          "question": "爱好变成了另一项任务，怎么办？",
+          "answer": "试着在接下来两次活动里放下自己定的一条规则。织围巾可以不设完成日期，画画可以只画给自己看。回想一开始想从这段时间里得到什么，把能带来这种感受的部分找回来。",
+          "references": ["motivation"]
+        },
+        {
+          "question": "怎样同时有几个爱好又不把自己排得太满？",
+          "answer": "区分哪些活动要预约或用到专门场地，哪些活动有空就能做。比如保留固定的合唱排练，在家按当天的心情轮换画画和阅读。如果两周后发现每个空闲的晚上都排满了，就回来调整一下。",
+          "references": ["planning", "coaching"]
+        }
+      ]
+    },
+    "return": {
+      "title": "继续或重新开始",
+      "questions": [
+        {
+          "question": "第一周特别有兴致，后来就觉得无聊了，怎么办？",
+          "answer": "回想起初喜欢的是哪一部分。如果喜欢散步时留意细节，却厌倦整理上百张照片，可以保留散步，只挑一张照片。如果散步本身也不再吸引你，可以暂停或换个活动。爱好也可以只陪你一段时间。",
+          "references": ["activity"]
+        },
+        {
+          "question": "我太投入了，会忘记吃饭或拖到很晚才睡，怎样按时停下来？",
+          "answer": "在开始前定好收尾点。第一个提醒用来保存进度、写下下一步，第二个提醒用来关掉程序去吃饭。如果你常常顺手关掉闹钟又继续做，可以请别人提醒。",
+          "references": ["planning", "coaching"]
+        },
+        {
+          "question": "停了很久，怎样重新拾起一个爱好？",
+          "answer": "找一个熟悉、能在短时间做完的动作。弹一段记得的副歌，或重新拍一张照片。以前没完成的作品可以先放一放。收起材料前，写下下次从哪一步开始。",
+          "references": ["coaching", "cbt"]
+        },
+        {
+          "question": "感觉自己一点进步都没有，该观察什么？",
+          "answer": "选一个自己确实想学会的动作。如果在学乐器，现在录一小段，两周后再录同一段。比较一个具体的地方，比如换和弦时停顿有没有变少。条件相近的两次尝试更容易看出细微变化。",
+          "references": ["progress"]
+        },
+        {
+          "question": "什么时候可以考虑寻求支持？",
+          "answer": "如果你需要帮忙制定并执行计划，可以请教练把第一次尝试拆成具体步骤，再约个时间回顾。如果焦虑、强烈的自我批评，或对过去喜欢的活动失去兴趣，经常影响日常生活，可以和心理健康专业人员谈谈。",
+          "references": ["support", "coaching"]
+        }
+      ]
+    },
+    "tips": {
+      "title": "做一次就能试的方法",
+      "items": [
+        {
+          "title": "看看难在哪一步",
+          "text": "把开始前和动手后的感受分开。如果喜欢捏陶泥却讨厌每次铺桌面，就先简化准备工作。"
+        },
+        {
+          "title": "接在熟悉的动作后面",
+          "text": "试试喝完茶画一小张草图。把第一步需要的东西放在要用的地方。"
+        },
+        {
+          "title": "准备一个缩小版",
+          "text": "给精力少的日子留个简单版本。比如站在窗边拍一张照片，替代带着相机出门。"
+        },
+        {
+          "title": "给下一次留提示",
+          "text": "拍下上次做到哪儿，或写下接下来的一步。把提示和工具放在一起。"
+        }
+      ]
+    }
+  },
+  "ja": {
+    "title": "趣味の選び方と、始めるための工夫",
+    "description": "自分に合う趣味の見つけ方、最初の一歩を踏み出しやすくする工夫、しばらく休んだ後の再開の仕方を紹介します。",
+    "topicsLabel": "このページの目次",
+    "sourcesLabel": "参考資料",
+    "choose": {
+      "title": "活動を選ぶ",
+      "questions": [
+        {
+          "question": "自分に合う趣味かどうか、どう判断しますか？",
+          "answer": "今、何をしたいかから考えてみましょう。体を動かしたいなら単発のダンス教室、静かに過ごしたいなら身近な物のスケッチ、人と過ごしたいなら友人との写真散歩。試したあと、活動そのものが楽しかったか、始めるのにどれくらい手間がかかったかを振り返ります。",
+          "references": ["activity"]
+        },
+        {
+          "question": "やってみたいことが思いつきません。どこから探せばいいですか？",
+          "answer": "この一週間で、もう少し続けていたかった瞬間を思い出します。散歩中に店の看板を眺めたり、夕食の音楽を選ぶのが楽しかったりしたかもしれません。次の散歩で気になる文字を三つ探す、ある気分に合う曲を五つ選ぶなど、小さく試してみましょう。",
+          "references": ["activity", "motivation"]
+        },
+        {
+          "question": "気になることが多すぎます。どう選べばいいですか？",
+          "answer": "二つ選び、それぞれ小さく試します。同じ窓を三枚撮る、はぎれに数針縫ってみる、といった程度で十分です。面白かった点、やりにくかった点、またやってみたいかをメモします。実際に手を動かした感覚を手がかりに選びましょう。",
+          "references": ["activity", "coaching"]
+        },
+        {
+          "question": "その趣味をやりたいのか、上手になった自分に憧れているのか、どう分かりますか？",
+          "answer": "普段の練習に近い手順を一つ試します。ピアノなら二小節を練習して、コードを切り替える箇所を繰り返します。切り替え方を工夫するのが面白かったかを考えましょう。聴くことや曲を選ぶことが楽しいなら、プレイリスト作りや好きな録音の聴き比べを試せます。",
+          "references": ["motivation"]
+        },
+        {
+          "question": "夜にはくたくたです。続けられそうな趣味はどう探しますか？",
+          "answer": "普段の夜を思い浮かべてください。移動や騒音、準備が負担なら、その場で始めてすぐ片づけられる活動を選びます。いつもの椅子のそばにノートと鉛筆を置くだけで始められることもあります。習い事の体験は、余力のある日に試せます。",
+          "references": ["environment"]
+        },
+        {
+          "question": "一人より誰かといる方が始めやすいです。グループに入るべきですか？",
+          "answer": "まずは開始と終了がはっきりした一回の体験を試します。人がいると始めやすく、話すと気が散るなら、友人と30分だけ隣で別々の作業をしてみましょう。見本があるとやりやすいなら、指導者のいる体験会も選択肢です。どちらの状況で取りかかりやすいか確かめます。",
+          "references": ["activity", "coaching"]
+        }
+      ]
+    },
+    "start": {
+      "title": "最初の一歩",
+      "questions": [
+        {
+          "question": "やりたい気持ちはあるのに、なかなか始められません。何を試せますか？",
+          "answer": "コーチのリサ・ジョイ・タトルは、最初の一歩を具体的な動作にすることを勧めています。止まっている手順を見つけましょう。「絵を描く」には、ノートを探す、机を空ける、題材を決めるといった手順が含まれます。紙と鉛筆を机に置き、お茶のあとにカップを描くなど、最初の行動を一つ決めます。線を一本描いてから続けるか決めても構いません。",
+          "references": ["cbt", "coaching"]
+        },
+        {
+          "question": "道具選びに時間を使ってしまいます。実際に始めるには？",
+          "answer": "買い物の前に一度試します。借りたギターでコードを二つ鳴らす、スマホの写真を一枚印刷する、といった形です。作業中に何が足りなかったか具体的に言えるまで、買うのを待ちます。困らなかったなら、次も手元のもので始められます。",
+          "references": ["coaching"]
+        },
+        {
+          "question": "一度失敗するとやめたくなります。どう試せば楽になりますか？",
+          "answer": "捨ててもよい見本を作ります。水彩なら、裏紙に三回筆を置いて色のにじみ方を見ます。説明が多すぎるときは、動き一つ分の実演を探し、その部分だけ練習します。終わったら試して分かったことを一つメモしましょう。",
+          "references": ["cbt"]
+        },
+        {
+          "question": "10分ほどで集中が切れます。どうしたらいいですか？",
+          "answer": "無理なく集中できる長さに合わせます。一ページ読む、曲の一節を弾く、一段だけ縫うなどです。休む前に戻る場所をメモし、役立ちそうなら少し体を動かします。通知やテレビなど、気が散る要因を一つ減らしてみましょう。",
+          "references": ["environment", "cbt"]
+        },
+        {
+          "question": "人前で初めてのことをするのが恥ずかしいです。どう試せばいいですか？",
+          "answer": "初心者向けの単発体験を選び、最初の10分に何をするか講師に尋ねておきます。道具の場所を知りたければ少し早く着いてもいいでしょう。「道具の持ち方を見せてもらって、一度まねする」くらいの目的を一つ決めます。",
+          "references": ["coaching", "cbt"]
+        }
+      ]
+    },
+    "routine": {
+      "title": "日々の暮らしに趣味を取り入れる",
+      "questions": [
+        {
+          "question": "予定が毎週変わるとき、どう時間を作りますか？",
+          "answer": "シフトが変わっても起こることと結びつけます。例えば、一週間で最初にゆっくり朝食を取れた日に、食後に小さなスケッチをします。時間が足りない日の短い版も用意します。機会を逃したら、次のきっかけで再開します。",
+          "references": ["planning"]
+        },
+        {
+          "question": "家で材料を広げる場所がありません。どうしたらいいですか？",
+          "answer": "作業中に使う場所と、作業後も置いておく物を分けて考えます。小さな作品なら、まとめて片づけられるトレーやファイルを試します。大きな物や音の出る作業なら、単発で使える工房を候補にします。準備と片づけにかかる時間を比べてみましょう。",
+          "references": ["environment"]
+        },
+        {
+          "question": "趣味がもう一つの義務のように感じます。何を変えればいいですか？",
+          "answer": "自分で決めたルールを、次の二回だけ一つ外してみましょう。マフラーの完成期限を決めずに編む、人に見せないノートに描く、などです。もともとその時間に求めていたことを思い出し、それを感じられる部分に戻ります。",
+          "references": ["motivation"]
+        },
+        {
+          "question": "趣味をいくつか続けたいのですが、予定を詰めすぎない方法はありますか？",
+          "answer": "予約や専用の場所が必要な活動と、空いた時間にできる活動を分けます。合唱は決まった練習日に参加し、家では気分に合わせて絵を描くか本を読む、といった組み合わせです。自由な夜がすべて埋まるようなら、二週間ほどして予定を見直します。",
+          "references": ["planning", "coaching"]
+        }
+      ]
+    },
+    "return": {
+      "title": "続ける・再開する",
+      "questions": [
+        {
+          "question": "最初の一週間は夢中なのに、すぐ飽きます。どうすればいいですか？",
+          "answer": "最初の何が面白かったかを振り返りましょう。散歩で細かい物を見つけるのは楽しいけど写真を何百枚も編集するのは飽きたなら、散歩を続け、写真は一枚だけ選びます。散歩にも興味が向かなくなったら、休んだり別の活動を試したりしても構いません。",
+          "references": ["activity"]
+        },
+        {
+          "question": "夢中になると食事や睡眠が後回しになります。どう切り上げればいいですか？",
+          "answer": "始める前に終わる時点を決めます。最初のアラームで作業を保存し、次の手順をメモします。次のアラームで終了して食事へ。通知を消して続けてしまうことが多いなら、人に声かけを頼む方法もあります。",
+          "references": ["planning", "coaching"]
+        },
+        {
+          "question": "長く休んだ趣味にどう戻ればいいですか？",
+          "answer": "短時間で終わる、慣れた動きを一つ選びます。覚えているサビを弾く、写真を一枚撮るなどです。前に終わらなかった作品は、いったん脇に置きます。片づける前に、次回どこから始めるかを一言メモしておきましょう。",
+          "references": ["coaching", "cbt"]
+        },
+        {
+          "question": "上達していない気がします。何を見ればいいですか？",
+          "answer": "本当に身に付けたい動きを一つ選びます。楽器なら、同じ短いフレーズを今日と二週間後に録音します。コードを変える間の止まり方など、具体的な一点を比べます。似た条件の二回なら、小さな違いに気づきやすくなります。",
+          "references": ["progress"]
+        },
+        {
+          "question": "どんなときに誰かに相談するといいですか？",
+          "answer": "計画を立てて実行に移すところで助けが欲しいときは、コーチと一緒に最初の体験を手順に分け、振り返る日を決める方法があります。不安、強い自己批判、以前楽しめた活動への興味の低下が繰り返し生活に影響するなら、メンタルヘルスの専門家に相談しましょう。",
+          "references": ["support", "coaching"]
+        }
+      ]
+    },
+    "tips": {
+      "title": "一回の体験でできる工夫",
+      "items": [
+        {
+          "title": "つまずく場面を見つける",
+          "text": "始める前と作業中を分けて振り返ります。粘土は楽しいけれど机にシートを敷くのが面倒なら、まず準備を簡単にします。"
+        },
+        {
+          "title": "いつもの行動をきっかけにする",
+          "text": "お茶のあとにスケッチを一枚。最初の動きに必要な物を、使う場所に置いておきます。"
+        },
+        {
+          "title": "短い版を用意する",
+          "text": "元気が少ない日は、カメラを持って出かける代わりに窓から一枚だけ撮るなど、短くできる形を残します。"
+        },
+        {
+          "title": "次回の目印を残す",
+          "text": "途中の状態を写真に撮るか、次の一手をメモします。その目印を道具のそばに置いておきましょう。"
+        }
+      ]
+    }
+  },
+  "es": {
+    "title": "Cómo elegir una afición y empezar",
+    "description": "Descubre qué actividad encaja contigo, cómo facilitar el primer paso y qué hacer cuando se va el interés.",
+    "topicsLabel": "En esta página",
+    "sourcesLabel": "Fuentes",
+    "choose": {
+      "title": "Elegir una actividad",
+      "questions": [
+        {
+          "question": "¿Cómo sé si una afición encaja conmigo?",
+          "answer": "Empieza por lo que te apetece sacar de la experiencia. Si necesitas moverte, prueba una clase suelta de baile. Si buscas calma, dibuja un objeto cercano. Si te apetece compañía, sal a hacer fotos con alguien. Después, fíjate en si disfrutaste de la actividad y cuánto te costó empezar.",
+          "references": ["activity"]
+        },
+        {
+          "question": "No se me ocurre nada. ¿Dónde busco ideas?",
+          "answer": "Recuerda un momento de la última semana en el que te apeteció quedarte un poco más. Tal vez te gustó mirar los rótulos de las tiendas o elegir música para la cena. En tu próxima salida, recoge tres ejemplos de letras que te llamen la atención o prepara una lista de cinco canciones para un estado de ánimo.",
+          "references": ["activity", "motivation"]
+        },
+        {
+          "question": "Me interesan diez cosas a la vez. ¿Cómo elijo una?",
+          "answer": "Escoge dos ideas y prueba una versión corta de cada una. Saca tres fotos de la misma ventana o da unas puntadas en un retal. Después, apunta qué te gustó, qué te frenó y si lo repetirías.",
+          "references": ["activity", "coaching"]
+        },
+        {
+          "question": "¿Quiero practicar esta afición o solo me gusta la idea de dominarla?",
+          "answer": "Prueba una parte habitual de la práctica. Si quieres tocar bien el piano, aprende dos compases y repite el cambio entre acordes. Pregúntate si te gustó resolver ese paso. Si te interesó más escuchar y escoger música, prueba a preparar listas o a buscar detalles en tus grabaciones favoritas.",
+          "references": ["motivation"]
+        },
+        {
+          "question": "¿Y si a última hora del día no tengo energía?",
+          "answer": "Piensa en una tarde normal. Si salir, el ruido y la preparación te agotan, elige algo que puedas empezar y acabar donde ya estás. Deja un cuaderno y un lápiz junto a tu asiento habitual. Una clase guiada puede quedar para un día con más energía.",
+          "references": ["environment"]
+        },
+        {
+          "question": "Me cuesta menos empezar con alguien. ¿Me apunto a un grupo?",
+          "answer": "Prueba una sesión que tenga una hora clara de inicio y final. Si la compañía ayuda y hablar te distrae, prueba a quedar media hora para que cada cual haga lo suyo. Si te sirve que te enseñen el primer paso, prueba una clase guiada. Observa en qué contexto te resulta más fácil participar.",
+          "references": ["activity", "coaching"]
+        }
+      ]
+    },
+    "start": {
+      "title": "Dar el primer paso",
+      "questions": [
+        {
+          "question": "Quiero hacer algo, pero nunca empiezo. ¿Qué puedo probar?",
+          "answer": "La coach Lisa Joy Tuttle propone definir el primer paso como una acción concreta. Localiza el paso que te frena. «Dibujar» puede implicar buscar el cuaderno, despejar la mesa y elegir un tema. Decide de antemano una acción concreta. Por ejemplo, deja papel y lápiz a mano y dibuja tu taza después del té. Tras la primera línea puedes decidir si quieres seguir.",
+          "references": ["cbt", "coaching"]
+        },
+        {
+          "question": "Siempre acabo mirando equipo. ¿Cómo paso a la actividad?",
+          "answer": "Haz una prueba antes de comprar. Toca dos acordes con una guitarra prestada o imprime una foto de tu móvil. Aplaza la compra hasta poder decir qué te faltó al hacer la actividad. Si nada te impidió hacerla, usa lo que tienes en la próxima sesión.",
+          "references": ["coaching"]
+        },
+        {
+          "question": "¿Cómo sigo si quiero dejarlo al primer error?",
+          "answer": "Haz una muestra que puedas desechar. Prueba tres pinceladas en un trozo de papel y observa cómo se extiende la acuarela. Si las instrucciones te abruman, busca una demostración de un solo movimiento y practica ese paso. Al terminar, anota algo que hayas descubierto.",
+          "references": ["cbt"]
+        },
+        {
+          "question": "¿Qué hago si pierdo el hilo a los diez minutos?",
+          "answer": "Adapta la sesión a un rato en el que puedas concentrarte con comodidad. Lee una página, toca un fragmento o cose una fila. Apunta por dónde seguir antes de hacer una pausa. Si te ayuda, muévete un poco. Quita una distracción concreta, como las notificaciones o la televisión de fondo.",
+          "references": ["environment", "cbt"]
+        },
+        {
+          "question": "Me da vergüenza empezar delante de otras personas. ¿Cómo puedo probar?",
+          "answer": "Escoge una sesión suelta para principiantes y pregunta a quien la imparte qué se hace en los primeros diez minutos. Llega antes si quieres saber dónde se guarda el material. Ponte una sola tarea para la sesión, como pedir que te enseñen a sujetar una herramienta y probarlo una vez.",
+          "references": ["coaching", "cbt"]
+        }
+      ]
+    },
+    "routine": {
+      "title": "Hacer espacio para las aficiones",
+      "questions": [
+        {
+          "question": "¿Cómo encuentro tiempo si mi horario cambia cada semana?",
+          "answer": "Vincula la actividad a algo que ocurre aunque cambien tus turnos. Por ejemplo, haz un boceto después del primer desayuno tranquilo de la semana. Ten preparada una versión más corta por si tienes menos tiempo del previsto. Si dejas pasar el momento, retómalo cuando surja la siguiente ocasión.",
+          "references": ["planning"]
+        },
+        {
+          "question": "¿Y si en casa no tengo espacio para desplegar el material?",
+          "answer": "Piensa en el espacio necesario mientras trabajas y en lo que quedará fuera después. Para un proyecto pequeño, prueba una bandeja o carpeta que puedas guardar de una vez. Si el proyecto es grande o ruidoso, busca un taller de uso puntual. Compara cuánto tardas en preparar y recoger en cada caso.",
+          "references": ["environment"]
+        },
+        {
+          "question": "Mi afición se está convirtiendo en otra obligación. ¿Qué puedo hacer?",
+          "answer": "Deja de lado una regla que te impusiste durante un par de sesiones. Teje sin fecha para acabar la bufanda o dibuja en un cuaderno que no tengas que mostrar. Recuerda qué querías obtener de ese rato y recupera lo que te daba esa sensación.",
+          "references": ["motivation"]
+        },
+        {
+          "question": "¿Cómo reparto el tiempo entre varias aficiones sin sobrecargarme?",
+          "answer": "Decide cuál necesita una reserva o un espacio particular y cuál cabe en cualquier rato libre. Puedes mantener un ensayo de coro fijo y alternar en casa entre dibujo y lectura según te apetezca. Revisa el plan en un par de semanas si empieza a ocupar todas tus tardes libres.",
+          "references": ["planning", "coaching"]
+        }
+      ]
+    },
+    "return": {
+      "title": "Continuar o retomar",
+      "questions": [
+        {
+          "question": "La primera semana me entusiasma y luego me aburro. ¿Qué hago?",
+          "answer": "Recuerda qué te atrajo al principio. Si te gustaba observar detalles al pasear y te aburre editar cientos de fotos, conserva el paseo y elige una foto. Si tampoco te apetece el paseo, puedes descansar o probar otra cosa. Algunas aficiones van por temporadas.",
+          "references": ["activity"]
+        },
+        {
+          "question": "Me concentro tanto que me salto comidas o me acuesto tarde. ¿Cómo paro a tiempo?",
+          "answer": "Elige un momento para terminar antes de empezar. Usa un aviso para guardar lo hecho y anotar el siguiente paso, y otro para cerrar y cenar. Si sueles apagar los avisos y seguir, pide a alguien que te lo recuerde.",
+          "references": ["planning", "coaching"]
+        },
+        {
+          "question": "¿Cómo retomo una afición tras una pausa larga?",
+          "answer": "Elige una acción conocida que puedas terminar en una sesión corta, como tocar un estribillo que recuerdes o hacer una foto nueva. Deja en pausa los proyectos antiguos. Antes de guardar el material, deja una nota con el punto de partida para la próxima vez.",
+          "references": ["coaching", "cbt"]
+        },
+        {
+          "question": "Siento que no avanzo. ¿Qué puedo observar?",
+          "answer": "Escoge una habilidad que quieras aprender. Si tocas un instrumento, graba un fragmento corto y vuelve a grabar el mismo un par de semanas después. Compara algo concreto, como las pausas al cambiar de acorde. Los cambios pequeños se ven mejor entre dos intentos parecidos.",
+          "references": ["progress"]
+        },
+        {
+          "question": "¿Cuándo conviene pedir apoyo?",
+          "answer": "Si necesitas ayuda para preparar y seguir un plan, un coach puede ayudarte a dividir el primer intento en pasos y acordar un seguimiento. Si la ansiedad, la autocrítica intensa o la pérdida de interés por actividades que antes disfrutabas afectan con frecuencia a tu vida diaria, coméntalo con un profesional de salud mental.",
+          "references": ["support", "coaching"]
+        }
+      ]
+    },
+    "tips": {
+      "title": "Para probar en una sesión",
+      "items": [
+        {
+          "title": "Fíjate en dónde te atascas",
+          "text": "Distingue entre empezar y continuar. Si disfrutaste con la arcilla pero te cansó cubrir la mesa, simplifica primero la preparación."
+        },
+        {
+          "title": "Asocia el inicio a una rutina",
+          "text": "Prueba un boceto después del té. Deja a mano lo que necesitas para ese primer gesto."
+        },
+        {
+          "title": "Prepara una versión más corta",
+          "text": "Para un día de poca energía, elige algo pequeño, como una foto desde la ventana en lugar de salir con la cámara."
+        },
+        {
+          "title": "Déjate una pista",
+          "text": "Fotografía por dónde vas o anota la próxima acción. Pon el recordatorio junto al material."
+        }
+      ]
+    }
+  },
+  "fr": {
+    "title": "Comment choisir un loisir et se lancer",
+    "description": "Trouvez une activité qui vous convient, un premier geste facile à essayer et des idées pour reprendre si l’envie retombe.",
+    "topicsLabel": "Sur cette page",
+    "sourcesLabel": "Sources",
+    "choose": {
+      "title": "Choisir une activité",
+      "questions": [
+        {
+          "question": "Comment savoir si un loisir me convient ?",
+          "answer": "Partez de ce que vous cherchez. Pour bouger après le travail, testez un cours de danse à l’unité. Pour un moment calme, dessinez un objet près de vous. Pour voir quelqu’un, proposez une balade photo. Après l’essai, demandez-vous si l’activité vous a plu et si le démarrage vous a coûté beaucoup d’efforts.",
+          "references": ["activity"]
+        },
+        {
+          "question": "Rien ne me vient à l’esprit. Où trouver des idées ?",
+          "answer": "Repensez à un moment de la semaine où vous auriez aimé vous attarder. Vous avez peut-être observé des enseignes en marchant ou pris plaisir à choisir la musique du dîner. À la prochaine balade, repérez trois lettrages qui vous plaisent, ou assemblez cinq morceaux pour une ambiance précise.",
+          "references": ["activity", "motivation"]
+        },
+        {
+          "question": "Dix idées m’attirent en même temps. Comment en choisir une ?",
+          "answer": "Essayez deux idées en petit format. Prenez trois photos de la même fenêtre ou faites quelques points sur une chute de tissu. Notez ce qui vous a intéressé, ce qui vous a freiné et si vous avez envie de recommencer. Fiez-vous à ce que vous avez ressenti pendant l’activité.",
+          "references": ["activity", "coaching"]
+        },
+        {
+          "question": "Est-ce l’activité qui m’attire ou l’idée de savoir la faire ?",
+          "answer": "Essayez un geste ordinaire de la pratique. Si vous rêvez de jouer du piano, apprenez deux mesures et répétez le passage entre les accords. Demandez-vous si travailler ce passage vous a intéressé. Si vous avez surtout aimé écouter et choisir les morceaux, essayez de composer des playlists ou de repérer des détails dans vos enregistrements préférés.",
+          "references": ["motivation"]
+        },
+        {
+          "question": "Comment trouver un loisir si je suis à plat le soir ?",
+          "answer": "Pensez à une soirée ordinaire. Si le déplacement, le bruit et la préparation vous demandent trop, préférez quelque chose que vous pouvez lancer et arrêter sur place. Laissez un carnet et un crayon près de votre fauteuil. Gardez une séance avec un professeur pour un jour où vous avez plus d’énergie.",
+          "references": ["environment"]
+        },
+        {
+          "question": "Je démarre plus facilement avec quelqu’un. Faut-il rejoindre un groupe ?",
+          "answer": "Essayez une seule séance avec des horaires clairs. Si la présence d’une personne vous aide mais que la conversation vous distrait, proposez à un proche de pratiquer chacun de son côté pendant une demi-heure. Si une démonstration vous serait plus utile, essayez une séance encadrée. Observez ce qui vous aide à vous lancer.",
+          "references": ["activity", "coaching"]
+        }
+      ]
+    },
+    "start": {
+      "title": "Passer à l’action",
+      "questions": [
+        {
+          "question": "J’ai envie de m’y mettre, mais je ne commence jamais. Que faire ?",
+          "answer": "La coach Lisa Joy Tuttle propose de décrire le premier pas comme une action concrète. Repérez le point de blocage. « Dessiner » peut vouloir dire trouver un carnet, dégager la table et choisir un sujet. Décidez d’un geste précis à l’avance. Par exemple, laissez une feuille et un crayon sur la table et dessinez votre tasse après le thé. Après le premier trait, voyez si vous souhaitez continuer.",
+          "references": ["cbt", "coaching"]
+        },
+        {
+          "question": "Je passe mon temps à comparer le matériel. Comment passer à la pratique ?",
+          "answer": "Faites un essai avant d’acheter. Jouez deux accords sur une guitare empruntée ou imprimez une photo de votre téléphone. Reportez l’achat jusqu’à pouvoir nommer ce qui vous a vraiment manqué pendant l’essai. Si rien ne vous a bloqué, réutilisez ce que vous avez.",
+          "references": ["coaching"]
+        },
+        {
+          "question": "La première erreur me donne envie d’arrêter. Comment rendre l’essai plus facile ?",
+          "answer": "Faites un échantillon que vous pourrez jeter. Essayez trois coups de pinceau sur un brouillon et observez comment l’aquarelle s’étale. Si les consignes vous submergent, regardez la démonstration d’un seul geste et reprenez ce geste. Notez ensuite ce que l’essai vous a appris.",
+          "references": ["cbt"]
+        },
+        {
+          "question": "Que faire si je perds le fil au bout de dix minutes ?",
+          "answer": "Adaptez l’activité au temps pendant lequel vous vous sentez à l’aise. Lisez une page, jouez un passage ou cousez une rangée. Marquez où reprendre avant la pause, puis bougez un peu si cela vous aide. Retirez une distraction précise, comme les notifications ou la télévision.",
+          "references": ["environment", "cbt"]
+        },
+        {
+          "question": "Ça me gêne de débuter devant les autres. Comment essayer quand même ?",
+          "answer": "Choisissez une séance unique destinée aux débutants et demandez ce qui est prévu dans les dix premières minutes. Vous pouvez arriver un peu en avance pour repérer le matériel. Donnez-vous un seul objectif, par exemple demander comment tenir l’outil et essayer une fois.",
+          "references": ["coaching", "cbt"]
+        }
+      ]
+    },
+    "routine": {
+      "title": "Faire une place aux loisirs",
+      "questions": [
+        {
+          "question": "Comment trouver du temps avec un emploi du temps irrégulier ?",
+          "answer": "Reliez le loisir à un événement qui se produit même quand vos horaires changent. Essayez un dessin après le premier petit déjeuner tranquille de la semaine. Prévoyez une version courte si vous disposez de moins de temps. Si vous manquez ce moment, reprenez à la prochaine occasion.",
+          "references": ["planning"]
+        },
+        {
+          "question": "Que faire si je n’ai pas la place de sortir le matériel chez moi ?",
+          "answer": "Pensez à la place nécessaire pendant l’activité et à ce qui doit rester sorti ensuite. Pour un petit projet, utilisez un plateau ou une pochette que vous pouvez ranger d’un coup. Pour un projet volumineux ou bruyant, essayez un atelier en accès ponctuel. Comparez le temps de préparation et de rangement.",
+          "references": ["environment"]
+        },
+        {
+          "question": "Mon loisir devient une obligation de plus. Que faire ?",
+          "answer": "Pendant deux séances, retirez une règle que vous vous étiez fixée. Tricotez sans date limite pour l’écharpe ou dessinez dans un carnet que vous gardez pour vous. Rappelez-vous ce que vous cherchiez au départ et retrouvez une façon de pratiquer qui vous le procure.",
+          "references": ["motivation"]
+        },
+        {
+          "question": "Comment garder plusieurs loisirs sans trop en faire ?",
+          "answer": "Repérez ce qui demande une réservation ou un lieu dédié et ce que vous pouvez reprendre à tout moment. Gardez par exemple une répétition de chorale fixe et alternez dessin et lecture à la maison selon l’envie. Faites le point au bout de deux semaines si le programme remplit toutes vos soirées libres.",
+          "references": ["planning", "coaching"]
+        }
+      ]
+    },
+    "return": {
+      "title": "Continuer ou reprendre",
+      "questions": [
+        {
+          "question": "Je suis à fond la première semaine, puis je m’ennuie. Que faire ?",
+          "answer": "Identifiez ce qui vous plaisait au départ. Si vous aimiez repérer des détails en balade mais que trier des centaines de photos vous ennuie, gardez la balade et ne choisissez qu’une photo. Si même la balade ne vous attire plus, faites une pause ou changez d’activité. Certains loisirs reviennent par périodes.",
+          "references": ["activity"]
+        },
+        {
+          "question": "Je suis tellement pris par mon activité que je saute un repas ou que je me couche tard. Comment m’arrêter à temps ?",
+          "answer": "Fixez votre point d’arrêt avant de commencer. Une alarme peut signaler qu’il faut enregistrer votre travail et noter la suite. Une deuxième vous rappelle de fermer et d’aller manger. Si vous éteignez souvent l’alarme et continuez, demandez à quelqu’un de vous le rappeler.",
+          "references": ["planning", "coaching"]
+        },
+        {
+          "question": "Comment reprendre un loisir après une longue pause ?",
+          "answer": "Choisissez un geste familier que vous pouvez finir en peu de temps. Jouez le refrain dont vous vous souvenez ou prenez une photo. Les anciens projets peuvent attendre. Avant de ranger, laissez-vous une note indiquant où reprendre la prochaine fois.",
+          "references": ["coaching", "cbt"]
+        },
+        {
+          "question": "J’ai l’impression de ne pas progresser. Que regarder ?",
+          "answer": "Choisissez un geste que vous souhaitez vraiment apprendre. Si vous jouez d’un instrument, enregistrez un court passage aujourd’hui et refaites le même enregistrement dans deux semaines. Comparez un détail, comme la durée des pauses entre les accords. Les petits changements se voient mieux sur des essais comparables.",
+          "references": ["progress"]
+        },
+        {
+          "question": "Quand demander de l’aide ?",
+          "answer": "Si vous avez besoin d’aide pour suivre un plan, un coach peut vous aider à définir les étapes d’un essai et à prévoir un bilan. Si l’anxiété, l’autocritique marquée ou la perte d’intérêt pour vos activités habituelles vous gênent régulièrement au quotidien, parlez-en à un professionnel de santé mentale.",
+          "references": ["support", "coaching"]
+        }
+      ]
+    },
+    "tips": {
+      "title": "À essayer en une séance",
+      "items": [
+        {
+          "title": "Repérez le point de blocage",
+          "text": "Distinguez le démarrage de l’activité elle-même. Si l’argile vous plaît mais que protéger la table est fastidieux, simplifiez d’abord l’installation."
+        },
+        {
+          "title": "Appuyez-vous sur une habitude",
+          "text": "Essayez un croquis après le thé. Posez le nécessaire pour ce premier geste à l’endroit où vous allez l’utiliser."
+        },
+        {
+          "title": "Prévoyez une version courte",
+          "text": "Pour les jours de fatigue, gardez une version simple. Prenez par exemple une photo depuis la fenêtre au lieu de sortir avec votre appareil."
+        },
+        {
+          "title": "Laissez un repère",
+          "text": "Photographiez l’étape à laquelle vous vous êtes arrêté ou notez le prochain geste. Gardez ce repère près du matériel."
+        }
+      ]
+    }
+  },
+  "de": {
+    "title": "Wie du ein Hobby findest und anfängst",
+    "description": "Finde heraus, welches Hobby zu dir passt, wie du den ersten Schritt machst und wie du nach einer Pause wieder einsteigen kannst.",
+    "topicsLabel": "Auf dieser Seite",
+    "sourcesLabel": "Quellen",
+    "choose": {
+      "title": "Ein Hobby auswählen",
+      "questions": [
+        {
+          "question": "Woran merke ich, ob ein Hobby zu mir passt?",
+          "answer": "Überleg, was du gerade brauchst. Wenn du dich nach der Arbeit bewegen willst, probier eine einzelne Tanzstunde. Für Ruhe kannst du einen Gegenstand in deiner Nähe zeichnen. Für Gesellschaft verabrede dich zu einem Fotospaziergang. Frag dich danach, ob dir die Tätigkeit gefallen hat und wie leicht der Einstieg war.",
+          "references": ["activity"]
+        },
+        {
+          "question": "Mir fällt gar nichts ein. Wo finde ich Ideen?",
+          "answer": "Denk an einen Moment der letzten Woche, in dem du gern noch geblieben wärst. Vielleicht hast du beim Spazierengehen Ladenschilder betrachtet oder gern Musik fürs Abendessen ausgesucht. Sammle beim nächsten Spaziergang drei Schriftzüge, die dir gefallen, oder stell fünf Songs für eine bestimmte Stimmung zusammen.",
+          "references": ["activity", "motivation"]
+        },
+        {
+          "question": "Mich interessieren zehn Dinge gleichzeitig. Wie entscheide ich mich?",
+          "answer": "Probier zwei Ideen im Kleinen aus. Mach drei Fotos vom selben Fenster oder näh ein paar Stiche auf einem Stoffrest. Schreib danach auf, was dich gepackt hat, was dich gebremst hat und ob du es wiederholen möchtest. Entscheide danach, wie sich das Ausprobieren angefühlt hat.",
+          "references": ["activity", "coaching"]
+        },
+        {
+          "question": "Will ich das Hobby ausüben oder einfach nur gut darin sein?",
+          "answer": "Probier einen alltäglichen Teil der Übung. Wenn du gern Klavier spielen können würdest, lern zwei Takte und wiederhole den Wechsel zwischen den Akkorden. Hat es dich interessiert, den Wechsel herauszufinden? Falls du lieber hörst und Musik auswählst, probier eine Playlist oder hör in Lieblingsaufnahmen auf einzelne Details.",
+          "references": ["motivation"]
+        },
+        {
+          "question": "Wie finde ich ein Hobby, wenn ich abends erschöpft bin?",
+          "answer": "Stell dir einen gewöhnlichen Abend vor. Wenn Anfahrt, Lärm und Vorbereitung zu viel sind, wähle etwas, das du vor Ort anfangen und beenden kannst. Leg einen Block und einen Stift an deinen üblichen Sitzplatz. Eine angeleitete Stunde kannst du für einen Tag mit mehr Energie einplanen.",
+          "references": ["environment"]
+        },
+        {
+          "question": "Mit anderen fange ich leichter an. Soll ich mich in einer Gruppe anmelden?",
+          "answer": "Probier einen einzelnen Termin mit klarem Anfang und Ende. Wenn dir Gesellschaft hilft und Gespräche dich ablenken, frag jemanden, ob ihr eine halbe Stunde nebeneinander an eigenen Projekten arbeiten könnt. Wenn dir eine Vorführung mehr hilft, probier eine angeleitete Stunde. Achte darauf, wo du leichter einsteigen kannst.",
+          "references": ["activity", "coaching"]
+        }
+      ]
+    },
+    "start": {
+      "title": "Ins Tun kommen",
+      "questions": [
+        {
+          "question": "Ich möchte anfangen und komme doch nie dazu. Was kann ich probieren?",
+          "answer": "Coach Lisa Joy Tuttle empfiehlt, den ersten Schritt als konkrete Handlung zu formulieren. Finde heraus, an welchem Schritt du hängenbleibst. Zum Zeichnen musst du vielleicht einen Block finden, den Tisch freiräumen und ein Motiv wählen. Leg einen konkreten Schritt vorher fest. Lass Papier und Stift auf dem Tisch und zeichne nach dem Tee deine Tasse. Nach dem ersten Strich kannst du entscheiden, ob du weitermachst.",
+          "references": ["cbt", "coaching"]
+        },
+        {
+          "question": "Ich suche ständig nach Ausrüstung. Wie komme ich zum Hobby selbst?",
+          "answer": "Teste die Tätigkeit, bevor du etwas kaufst. Spiel zwei Akkorde auf einer geliehenen Gitarre oder druck ein Foto vom Handy aus. Warte mit einem Kauf, bis du benennen kannst, was dir beim Ausprobieren gefehlt hat. Wenn alles geklappt hat, probier es beim nächsten Mal mit denselben Sachen.",
+          "references": ["coaching"]
+        },
+        {
+          "question": "Nach dem ersten Fehler möchte ich aufgeben. Wie mache ich es mir leichter?",
+          "answer": "Mach ein Probestück, das du wegwerfen kannst. Setz drei Aquarellstriche auf altes Papier und beobachte, wie die Farbe verläuft. Wenn die Anleitung zu viel auf einmal ist, such eine Vorführung für einen einzelnen Handgriff. Halte danach fest, was du daraus gelernt hast.",
+          "references": ["cbt"]
+        },
+        {
+          "question": "Was mache ich, wenn ich nach zehn Minuten den Faden verliere?",
+          "answer": "Pass die Dauer der Tätigkeit an einen Zeitraum an, in dem du dich gut konzentrieren kannst. Lies eine Seite, spiel einen Abschnitt oder näh eine Reihe. Notier dir vor der Pause, wo du weitermachen willst. Beweg dich kurz, wenn dir das hilft, und schalte eine konkrete Ablenkung aus, etwa Benachrichtigungen oder den Fernseher.",
+          "references": ["environment", "cbt"]
+        },
+        {
+          "question": "Ich bin unsicher, wenn andere mir beim Anfangen zusehen. Wie kann ich es trotzdem versuchen?",
+          "answer": "Wähle einen einzelnen Termin für Anfänger und frag vorher, was in den ersten zehn Minuten passiert. Wenn du möchtest, komm etwas früher und schau, wo das Material liegt. Nimm dir für den Termin eine Sache vor, etwa dir einen Griff zeigen zu lassen und ihn einmal nachzumachen.",
+          "references": ["coaching", "cbt"]
+        }
+      ]
+    },
+    "routine": {
+      "title": "Platz für Hobbys im Alltag",
+      "questions": [
+        {
+          "question": "Wie finde ich Zeit, wenn sich mein Zeitplan jede Woche ändert?",
+          "answer": "Verknüpfe die Tätigkeit mit einem Ereignis, das auch bei wechselnden Schichten vorkommt. Mach etwa nach dem ersten Frühstück ohne Eile eine Skizze. Halte eine kurze Variante bereit, wenn du weniger Zeit hast als erwartet. Wenn du eine Gelegenheit verpasst, warte auf den nächsten passenden Moment.",
+          "references": ["planning"]
+        },
+        {
+          "question": "Was mache ich, wenn ich zu Hause keinen Platz fürs Material habe?",
+          "answer": "Überleg, wie viel Platz du beim Arbeiten brauchst und was danach liegen bleiben muss. Für ein kleines Projekt kann ein Tablett oder eine Mappe genügen, die du mit einem Handgriff wegräumst. Für große oder laute Vorhaben probier eine offene Werkstatt. Vergleiche, wie lange Vorbereitung und Aufräumen jeweils dauern.",
+          "references": ["environment"]
+        },
+        {
+          "question": "Mein Hobby fühlt sich wie eine weitere Pflicht an. Was kann ich tun?",
+          "answer": "Lass für zwei Versuche eine selbst gesetzte Regel weg. Strick ohne Frist für den Schal oder zeichne in einem Heft, das du niemandem zeigen musst. Überleg, was dir diese Zeit ursprünglich geben sollte, und hol dir den Teil davon zurück, der dir guttat.",
+          "references": ["motivation"]
+        },
+        {
+          "question": "Wie bringe ich mehrere Hobbys unter, ohne mich zu übernehmen?",
+          "answer": "Überleg, welche Tätigkeit einen festen Termin oder einen eigenen Ort braucht und welche in eine freie Viertelstunde passt. Behalte zum Beispiel eine feste Chorprobe bei und wechsle zu Hause je nach Lust zwischen Zeichnen und Lesen. Schau nach zwei Wochen noch einmal auf den Plan, wenn er alle freien Abende belegt.",
+          "references": ["planning", "coaching"]
+        }
+      ]
+    },
+    "return": {
+      "title": "Dranbleiben oder wieder anfangen",
+      "questions": [
+        {
+          "question": "Eine Woche lang bin ich begeistert, dann wird es langweilig. Was hilft?",
+          "answer": "Schau, welcher Teil dich anfangs gereizt hat. Wenn du gern beim Spaziergang Details bemerkst, aber keine Lust hast, Hunderte Fotos zu bearbeiten, behalte den Spaziergang bei und such nur ein Foto aus. Wenn dir auch der Spaziergang nichts mehr gibt, mach eine Pause oder probier etwas anderes. Hobbys dürfen phasenweise wechseln.",
+          "references": ["activity"]
+        },
+        {
+          "question": "Ich bin manchmal so vertieft, dass ich Mahlzeiten auslasse oder zu spät ins Bett gehe. Wie höre ich rechtzeitig auf?",
+          "answer": "Leg vor dem Start fest, wann du aufhörst. Ein Signal kann ans Speichern und an die Notiz für den nächsten Schritt erinnern. Ein zweites erinnert ans Schlussmachen und Essen. Wenn du Alarme oft wegdrückst und weitermachst, bitte jemanden, dich zu erinnern.",
+          "references": ["planning", "coaching"]
+        },
+        {
+          "question": "Wie steige ich nach einer langen Pause wieder ein?",
+          "answer": "Wähle eine vertraute Handlung, die du in kurzer Zeit abschließen kannst. Spiel einen Refrain, den du noch kannst, oder mach ein neues Foto. Alte Projekte können warten. Bevor du dein Material wegräumst, hinterlass dir einen Hinweis für den nächsten Einstieg.",
+          "references": ["coaching", "cbt"]
+        },
+        {
+          "question": "Ich habe das Gefühl, dass ich nicht besser werde. Was könnte ich beobachten?",
+          "answer": "Wähle eine Fertigkeit, die du wirklich lernen willst. Wenn du ein Instrument spielst, nimm dieselbe kurze Passage heute und in ein paar Wochen auf. Vergleiche etwas Konkretes, zum Beispiel die Pausen beim Akkordwechsel. Kleine Veränderungen erkennst du leichter an ähnlichen Versuchen.",
+          "references": ["progress"]
+        },
+        {
+          "question": "Wann ist es sinnvoll, sich Unterstützung zu holen?",
+          "answer": "Ein Coach kann dir helfen, einen ersten Versuch zu planen und danach Bilanz zu ziehen. Wenn Angst, starke Selbstkritik oder der Verlust von Interesse an vertrauten Aktivitäten deinen Alltag regelmäßig beeinträchtigen, besprich das mit einer psychologischen oder medizinischen Fachperson.",
+          "references": ["support", "coaching"]
+        }
+      ]
+    },
+    "tips": {
+      "title": "Übung für den ersten Versuch",
+      "items": [
+        {
+          "title": "Finde die Hürde",
+          "text": "Achte getrennt auf den Einstieg und auf die Tätigkeit selbst. Wenn dir das Töpfern Spaß macht, du aber den Tisch ungern abdeckst, ändere zuerst die Vorbereitung."
+        },
+        {
+          "title": "Nutz eine vertraute Handlung",
+          "text": "Probier nach dem Tee eine Skizze. Leg das Nötige für den ersten Handgriff dorthin, wo du es brauchst."
+        },
+        {
+          "title": "Plan eine kurze Variante",
+          "text": "Behalte eine kleine Version für Tage mit wenig Energie. Mach etwa ein Foto aus dem Fenster, wenn dir der Fotospaziergang zu viel ist."
+        },
+        {
+          "title": "Hinterlass dir einen Hinweis",
+          "text": "Fotografiere den Zwischenstand oder schreib den nächsten Handgriff auf. Leg den Hinweis zum Material."
+        }
+      ]
+    }
+  }
+}

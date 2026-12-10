@@ -1,0 +1,68 @@
+{
+  "order": 350,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["bookArts", "paperFolding", "pageDesign"],
+  "categories": ["craft", "art"],
+  "fit": "texture",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 3,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Zine making",
+      "description": "Fold a whole miniature publication from a single sheet.",
+      "step": "Make a one-sheet eight-page zine with a centre slit. Fill it with six drawings of things on your desk.",
+      "kit": "Paper, pen, scissors"
+    },
+    "ru": {
+      "name": "Самодельные журналы",
+      "description": "Изготовление и оформление небольших журналов своими руками.",
+      "step": "Найди схему восьмистраничной книжки из одного листа. Сложи лист и сделай надрез по схеме. На первой странице нарисуй предмет со стола.",
+      "kit": "Лист бумаги, ручка, ножницы."
+    },
+    "zh": {
+      "name": "制作独立小志",
+      "description": "用一张纸折叠整个微型出版物。",
+      "step": "制作一本带有中心狭缝的八页杂志。用六张你桌子上的东西的图画填满它。",
+      "kit": "纸、笔、剪刀"
+    },
+    "ja": {
+      "name": "ZINE作り",
+      "description": "ミニチュア出版物全体を 1 枚のシートから折ります。",
+      "step": "センタースリットのある1枚8ページのZINEを作ります。机の上にあるものを描いた 6 枚の絵を記入します。",
+      "kit": "紙、ペン、はさみ"
+    },
+    "es": {
+      "name": "Creación de fanzines",
+      "description": "Dobla una publicación completa en miniatura a partir de una sola hoja.",
+      "step": "Dobla y corta una sola hoja para hacer una revista de ocho páginas con una abertura central. Llena seis páginas con dibujos de cosas que tengas en la mesa.",
+      "kit": "Papel, bolígrafo, tijeras."
+    },
+    "fr": {
+      "name": "Création de fanzines",
+      "description": "Pliez une publication miniature entière à partir d’une seule feuille.",
+      "step": "Créez un zine d'une seule feuille de huit pages avec une fente centrale. Remplissez-le de six dessins d'objets sur votre bureau.",
+      "kit": "Papier, stylo, ciseaux"
+    },
+    "de": {
+      "name": "Zines gestalten",
+      "description": "Falte eine ganze Miniaturpublikation aus einem einzigen Blatt.",
+      "step": "Erstelle ein Zine mit einem Blatt und acht Seiten und einem Schlitz in der Mitte. Fülle es mit sechs Zeichnungen von Dingen auf deinem Schreibtisch.",
+      "kit": "Papier, Stift, Schere"
+    }
+  }
+}

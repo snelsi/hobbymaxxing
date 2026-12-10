@@ -1,0 +1,71 @@
+@reference "../../app/styles.css";
+
+.label {
+  @apply block mb-1 text-muted text-caption;
+}
+
+.positioner {
+  @apply z-10;
+}
+
+.popup {
+  @apply min-w-(--anchor-width) max-w-(--available-width) rounded-lg border border-line bg-white text-ink shadow-md;
+}
+
+.chevron {
+  @apply inline-flex transition-transform ease-out;
+}
+
+.chevron[data-popup-open] {
+  @apply rotate-180;
+}
+
+.field {
+  @apply relative;
+}
+
+.field > [data-clearable="true"] {
+  @apply pr-10;
+}
+
+.clear {
+  @apply absolute inset-y-1 right-1 grid w-7 place-items-center rounded-md text-muted hover:bg-soft hover:text-forest;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .popup {
+    @apply origin-(--transform-origin) transition-[opacity,scale] ease-out;
+  }
+
+  .popup:is([data-starting-style], [data-ending-style]) {
+    @apply opacity-0 scale-98;
+  }
+
+  .popup[data-ending-style] {
+    @apply duration-100 pointer-events-none;
+  }
+}
+
+.list {
+  @apply max-h-(--available-height) overflow-y-auto overscroll-contain p-1;
+}
+
+.item {
+  @apply flex min-h-11 cursor-pointer items-center justify-between gap-3 rounded-md px-3 text-sm;
+}
+
+.itemLabel {
+  @apply flex min-w-0 items-center gap-2;
+}
+
+.itemLabel svg {
+  @apply size-4.5 text-forest;
+}
+
+.item[data-highlighted] {
+  @apply bg-soft text-forest outline-none;
+}
+
+.item[data-selected] {
+  @apply font-semibold;
+}

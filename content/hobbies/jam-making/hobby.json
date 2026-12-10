@@ -1,0 +1,75 @@
+{
+  "order": 1420,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["fruitPreserves", "sweets"],
+  "categories": ["food"],
+  "fit": "flavour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 6,
+  "usual": 60,
+  "ongoing": 3,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Fruit, sugar and lemon",
+      "name": "Jam making",
+      "description": "Simmer fruit and sugar into a small spoonable preserve.",
+      "step": "Follow a refrigerator-jam recipe for one punnet of berries. Cool, label and refrigerate the jar for short-term use.",
+      "kit": "Berries, sugar, lemon, pan, clean jar"
+    },
+    "ru": {
+      "sessionCostNote": "Ягоды, сахар и лимон",
+      "name": "Домашний джем",
+      "description": "Варка ягод или фруктов с сахаром для джема.",
+      "step": "Найди рецепт джема для холодильника и свари одну небольшую порцию. Остуди, подпиши дату и храни столько, сколько указано в рецепте.",
+      "kit": "Ягоды, сахар, лимон, кастрюля, чистая банка."
+    },
+    "zh": {
+      "sessionCostNote": "莓果、糖和柠檬",
+      "name": "果酱制作",
+      "description": "把水果和糖小火熬煮，做一小碗能用勺子舀起来的果酱。",
+      "step": "找一份冷藏果酱的食谱，先做一小份。放凉后写上日期，放进冰箱，按食谱写的时间保存。",
+      "kit": "莓果、糖、柠檬、煮锅和干净的罐子。"
+    },
+    "ja": {
+      "sessionCostNote": "ベリー、砂糖、レモン",
+      "name": "ジャム作り",
+      "description": "果物と砂糖を煮詰め、スプーンですくえるくらいのジャムを作ります。",
+      "step": "冷蔵保存用のジャムのレシピで少量を作ります。冷まして日付を書き、レシピにある保存期間を目安に冷蔵庫に入れます。",
+      "kit": "ベリー、砂糖、レモン、鍋、きれいな瓶"
+    },
+    "es": {
+      "sessionCostNote": "Frutos rojos, azúcar y limón",
+      "name": "Hacer mermelada",
+      "description": "Cuece fruta con azúcar a fuego lento hasta que espese y puedas servirla con una cuchara.",
+      "step": "Sigue una receta de mermelada de nevera para preparar una porción pequeña. Deja que se enfríe, pon la fecha y guárdala en la nevera el tiempo que indique la receta.",
+      "kit": "Frutos rojos, azúcar, limón, un cazo y un tarro limpio."
+    },
+    "fr": {
+      "sessionCostNote": "Fruits rouges, sucre et citron",
+      "name": "Fabrication de confiture",
+      "description": "Faites cuire des fruits avec du sucre jusqu’à obtenir un peu de confiture à déguster à la cuillère.",
+      "step": "Suivez une recette de confiture à conserver au réfrigérateur et préparez-en une petite quantité. Laissez-la refroidir, datez le pot et respectez la durée de conservation de la recette.",
+      "kit": "Des petits fruits, du sucre, un citron, une casserole et un pot propre."
+    },
+    "de": {
+      "sessionCostNote": "Beeren, Zucker und Zitrone",
+      "name": "Marmeladenherstellung",
+      "description": "Koche Obst mit Zucker ein, bis du ein kleines Schälchen Konfitüre hast.",
+      "step": "Koche eine kleine Portion nach einem Rezept für Konfitüre aus dem Kühlschrank. Lass sie abkühlen, schreibe das Datum aufs Glas und richte dich bei der Aufbewahrung nach dem Rezept.",
+      "kit": "Beeren, Zucker, Zitrone, Topf und sauberes Glas."
+    }
+  }
+}

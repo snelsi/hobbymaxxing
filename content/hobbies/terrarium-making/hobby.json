@@ -1,0 +1,68 @@
+{
+  "order": 810,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["plantCare", "growing"],
+  "categories": ["nature"],
+  "fit": "observe",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 24,
+  "usual": 70,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Terrarium making",
+      "description": "Arrange miniature plants into a glass landscape.",
+      "step": "Place a humidity-loving nursery plant in terrarium substrate inside a jar. Add a little water and observe condensation.",
+      "kit": "Glass jar, terrarium soil, small fern, spoon"
+    },
+    "ru": {
+      "name": "Флорариумы",
+      "description": "Выращивание небольших растений в стеклянной ёмкости.",
+      "step": "Насыпь в банку грунт для флорариума. Сделай углубление ложкой, посади небольшой влаголюбивый папоротник и слегка увлажни грунт.",
+      "kit": "Стеклянная банка, грунт для флорариума, маленький папоротник, ложка."
+    },
+    "zh": {
+      "name": "制作玻璃生态瓶",
+      "description": "把小植物种在玻璃容器里，布置一处迷你景观。",
+      "step": "将喜湿的苗圃植物放入罐子内的玻璃容器基质中。加少量水并观察冷凝情况。",
+      "kit": "玻璃罐、玻璃容器土、小蕨类植物、勺子"
+    },
+    "ja": {
+      "name": "テラリウム作り",
+      "description": "ガラスの容器に小さな植物を並べ、ミニチュアの風景を作ります。",
+      "step": "湿気を好む苗木を瓶の中のテラリウム基材に置きます。水を少し加えて、結露を観察します。",
+      "kit": "ガラス瓶、テラリウム用土、小さなシダ、スプーン"
+    },
+    "es": {
+      "name": "Creación de terrarios",
+      "description": "Coloca plantas pequeñas en un recipiente de vidrio para crear un paisaje en miniatura.",
+      "step": "Pon una planta que prefiera la humedad en un frasco con sustrato para terrarios. Añade un poco de agua y observa cuándo aparecen gotas en el vidrio.",
+      "kit": "Frasco de vidrio, tierra de terrario, helecho pequeño, cuchara"
+    },
+    "fr": {
+      "name": "Création de terrariums",
+      "description": "Composez un paysage miniature avec de petites plantes dans un récipient en verre.",
+      "step": "Placez une plante de pépinière qui aime l'humidité dans un substrat de terrarium à l'intérieur d'un pot. Ajoutez un peu d'eau et observez la condensation.",
+      "kit": "Pot en verre, terre de terrarium, petite fougère, cuillère"
+    },
+    "de": {
+      "name": "Flaschengärten anlegen",
+      "description": "Gestalte mit kleinen Pflanzen eine Miniaturlandschaft in einem Glasgefäß.",
+      "step": "Platziere eine feuchtigkeitsliebende Baumschulpflanze im Terrariensubstrat in einem Glas. Gib etwas Wasser hinzu und beobachte die Kondensation.",
+      "kit": "Glasgefäß, Terrarienerde, kleiner Farn, Löffel"
+    }
+  }
+}

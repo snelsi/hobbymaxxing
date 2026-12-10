@@ -1,0 +1,34 @@
+{
+  "activity": {
+    "name": "Ek & Isaksson (2013)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23713791/"
+  },
+  "environment": {
+    "name": "NICE NG87",
+    "url": "https://www.nice.org.uk/guidance/ng87/chapter/recommendations#terms-used-in-this-guideline"
+  },
+  "coaching": {
+    "name": "Lisa Joy Tuttle, CHADD",
+    "url": "https://chadd.org/adhd-news/adhd-news-adults/evidence-based-coaching-for-adults-with-adhd/"
+  },
+  "cbt": {
+    "name": "Sprich et al.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3874265/"
+  },
+  "support": {
+    "name": "NHS",
+    "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/low-mood-sadness-depression/"
+  },
+  "planning": {
+    "name": "Gollwitzer & Sheeran (2006)",
+    "url": "https://www.socmot.uni-konstanz.de/publications/implementation-intentions-and-goal-achievement-meta-analysis-effects-and-processes"
+  },
+  "progress": {
+    "name": "Harkin et al. (2016)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26479070/"
+  },
+  "motivation": {
+    "name": "Ryan & Deci (2000)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11392867/"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "order": 440,
+  "kind": "hobby",
+  "formats": ["guided"],
+  "tags": ["printmaking", "lettering", "graphicInk"],
+  "categories": ["craft", "art"],
+  "fit": "texture",
+  "difficulty": "guided",
+  "competition": false,
+  "budget": 55,
+  "usual": 150,
+  "ongoing": 20,
+  "energy": "focused",
+  "places": ["studio"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Letterpress studio time, paper and ink",
+      "name": "Letterpress",
+      "description": "Arrange raised lettering in reverse and print crisp impressions.",
+      "step": "Try a print without a press. Draw a large letter on cardboard, cut it out and glue it to another piece of card. Dab on a little paint and press paper onto it. Look at how the letter is reversed.",
+      "kit": "Card, scissors, glue, paint and paper for the trial. Letterpress printing uses type and a press."
+    },
+    "ru": {
+      "sessionCostNote": "Работа на станке в мастерской, бумага и краска",
+      "name": "Высокая печать",
+      "description": "Печать на бумаге с выступающих букв и изображений.",
+      "step": "Сделай пробный оттиск без станка. Нарисуй на картонке крупную букву, вырежи её и приклей к другому куску картона. Нанеси немного краски и прижми бумагу. Посмотри, как буква отразилась.",
+      "kit": "Картон, ножницы, клей, краска и бумага для пробы. Для типографской печати нужны наборные буквы и станок."
+    },
+    "zh": {
+      "sessionCostNote": "工作室的印刷机使用费、纸和油墨",
+      "name": "活字凸版印刷",
+      "description": "把凸起的活字反着排好，上墨后印到纸上。",
+      "step": "不用印刷机试做一次印迹。在纸板上画一个大字母，剪下并贴到另一张纸板上。涂一点颜料，压上纸，看看印出的字母怎样左右反转。",
+      "kit": "练习需要纸板、剪刀、胶水、颜料和纸。活字凸版印刷需要字模和印刷机。"
+    },
+    "ja": {
+      "sessionCostNote": "工房の印刷機利用料、紙、インク",
+      "name": "活版印刷",
+      "description": "活字を鏡写しに並べ、インクをつけて紙に刷ります。",
+      "step": "印刷機を使わずに試し刷りをします。厚紙に大きな文字を描いて切り抜き、別の厚紙に貼ります。絵の具を少し付けて紙を押し当て、文字がどう反転したか確認します。",
+      "kit": "試し刷りには厚紙、はさみ、のり、絵の具、紙。活版印刷には活字と印刷機が必要です。"
+    },
+    "es": {
+      "sessionCostNote": "Uso de la prensa en el taller, papel y tinta",
+      "name": "Impresión tipográfica",
+      "description": "Coloca los tipos en relieve en espejo, entíntalos y estampa las letras sobre papel.",
+      "step": "Haz una prueba sin prensa. Dibuja una letra grande en cartón, recórtala y pégala a otro trozo. Pon un poco de pintura y presiona papel encima. Observa cómo se invierte la letra.",
+      "kit": "Cartón, tijeras, pegamento, pintura y papel para la prueba. Para la impresión tipográfica necesitas tipos y una prensa."
+    },
+    "fr": {
+      "sessionCostNote": "Utilisation de la presse en atelier, papier et encre",
+      "name": "Impression typographique",
+      "description": "Disposez les caractères en relief à l’envers, encrez-les et imprimez-les sur le papier.",
+      "step": "Essayez un tirage sans presse. Dessinez une grande lettre sur du carton, découpez-la et collez-la sur un autre morceau. Appliquez un peu de peinture et pressez le papier dessus. Observez la lettre inversée.",
+      "kit": "Carton, ciseaux, colle, peinture et papier pour l’essai. L’impression typographique demande des caractères et une presse."
+    },
+    "de": {
+      "sessionCostNote": "Nutzung der Druckpresse in der Werkstatt, Papier und Druckfarbe",
+      "name": "Buchdruck",
+      "description": "Ordne die erhabenen Lettern spiegelverkehrt an, färbe sie ein und drucke sie auf Papier.",
+      "step": "Probiere einen Abdruck ohne Presse. Zeichne einen großen Buchstaben auf Karton, schneide ihn aus und klebe ihn auf ein zweites Stück. Tupfe etwas Farbe darauf und drücke Papier an. Schau, wie der Buchstabe gespiegelt wird.",
+      "kit": "Karton, Schere, Kleber, Farbe und Papier für den Versuch. Für den Buchdruck braucht man Lettern und eine Presse."
+    }
+  }
+}

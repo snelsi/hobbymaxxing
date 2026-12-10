@@ -1,0 +1,75 @@
+{
+  "order": 80,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["yarn", "loops", "textilePatterns"],
+  "categories": ["craft"],
+  "fit": "texture",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 15,
+  "usual": 75,
+  "ongoing": 4,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Yarn for a small piece",
+      "name": "Knitting",
+      "description": "Make a soft fabric by moving loops of yarn between two needles.",
+      "step": "Cast on ten stitches and knit every row until you have a palm-sized square. Bind off the last row.",
+      "kit": "Two knitting needles, smooth light yarn"
+    },
+    "ru": {
+      "sessionCostNote": "Пряжа на небольшое изделие",
+      "name": "Вязание спицами",
+      "description": "Вязание полотна и изделий двумя спицами.",
+      "step": "По инструкции для начинающих набери десять петель и провяжи один ряд лицевыми.",
+      "kit": "Две спицы, гладкая светлая пряжа."
+    },
+    "zh": {
+      "sessionCostNote": "一件小作品所需的毛线",
+      "name": "针织",
+      "description": "通过在两根针之间移动纱线线圈来制作柔软的织物。",
+      "step": "缝十针，每一行编织，直到得到一个手掌大小的正方形。绑定最后一行。",
+      "kit": "两根织针，光滑的轻纱"
+    },
+    "ja": {
+      "sessionCostNote": "小物1点分の毛糸",
+      "name": "編み物",
+      "description": "2本の針の間で糸のループを動かし、柔らかい生地を作ります。",
+      "step": "手のひらサイズの正方形になるまで10目ずつ編みます。最後の行を綴じます。",
+      "kit": "2本の編み針、滑らかで軽い糸"
+    },
+    "es": {
+      "sessionCostNote": "Lana para una pieza pequeña",
+      "name": "Tejer",
+      "description": "Pasa lazadas de una aguja a otra hasta que se forme un trozo de tejido.",
+      "step": "Montar diez puntos y tejer cada hilera hasta tener un cuadrado del tamaño de la palma de la mano. Rematar la última fila.",
+      "kit": "Dos agujas de tejer, hilo liso y ligero."
+    },
+    "fr": {
+      "sessionCostNote": "Fil pour un petit ouvrage",
+      "name": "Tricot",
+      "description": "Réalisez un tissu doux en déplaçant des boucles de fil entre deux aiguilles.",
+      "step": "Montez dix mailles et tricotez chaque rang jusqu'à obtenir un carré de la taille d'une paume. Rabattez le dernier rang.",
+      "kit": "Deux aiguilles à tricoter, fil léger et lisse"
+    },
+    "de": {
+      "sessionCostNote": "Garn für ein kleines Stück",
+      "name": "Stricken",
+      "description": "Stricke ein Stück Stoff, indem du Maschen von einer Nadel auf die andere arbeitest.",
+      "step": "Schlage zehn Maschen an und stricke jede Reihe rechts, bis das Stück ungefähr quadratisch ist. Kette dann die Maschen ab.",
+      "kit": "Zwei Stricknadeln, glattes, leichtes Garn"
+    }
+  }
+}

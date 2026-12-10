@@ -1,0 +1,68 @@
+{
+  "order": 1430,
+  "kind": "hobby",
+  "formats": ["solo", "group"],
+  "tags": ["shapePuzzles", "tiledPatterns"],
+  "categories": ["games"],
+  "fit": "puzzle",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 10,
+  "usual": 90,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Jigsaw puzzles",
+      "description": "Fit printed shapes together by reading colour and edge patterns.",
+      "step": "Borrow a small puzzle, turn the pieces face up and finish the outer border before filling one patch of colour.",
+      "kit": "Small jigsaw, flat surface"
+    },
+    "ru": {
+      "name": "Пазлы",
+      "description": "Сборка изображения из фигурных деталей.",
+      "step": "Разложи детали небольшого пазла рисунком вверх. Найди углы и детали с прямым краем, чтобы начать собирать рамку.",
+      "kit": "Небольшой пазл, ровная поверхность."
+    },
+    "zh": {
+      "name": "拼图游戏",
+      "description": "根据边缘、色块和图案，把一块块拼片拼成完整画面。",
+      "step": "借一盒小拼图，把拼片正面朝上摆好。先拼外框，再填好一个同色区域。",
+      "kit": "小盒拼图、平坦桌面。"
+    },
+    "ja": {
+      "name": "ジグソーパズル",
+      "description": "色や形、縁の模様を手がかりに、ピースを組み合わせます。",
+      "step": "小さなパズルを借りて、絵柄を上に並べましょう。外枠を作り、色がまとまった部分を一つ完成させます。",
+      "kit": "小さなジグソーパズル、平らな作業面。"
+    },
+    "es": {
+      "name": "Rompecabezas",
+      "description": "Encaja piezas guiándote por sus bordes y por los colores de la imagen.",
+      "step": "Pide prestado un rompecabezas pequeño y pon las piezas boca arriba. Completa el marco y rellena una zona de color.",
+      "kit": "Rompecabezas pequeño, superficie plana."
+    },
+    "fr": {
+      "name": "Puzzles",
+      "description": "Reconstituez une image en repérant les couleurs, les motifs et les bords des pièces.",
+      "step": "Empruntez un petit puzzle. Retournez les pièces côté image, assemblez le cadre, puis complétez une zone de même couleur.",
+      "kit": "Petit puzzle, surface plane."
+    },
+    "de": {
+      "name": "Puzzles",
+      "description": "Setze ein Bild aus einzelnen Teilen zusammen und achte dabei auf Farben, Muster und Kanten.",
+      "step": "Leih dir ein kleines Puzzle, drehe die Teile mit dem Bild nach oben und lege zuerst den Rand. Ergänze danach eine gut erkennbare Farbfläche.",
+      "kit": "Kleines Legespiel, ebene Unterlage."
+    }
+  }
+}

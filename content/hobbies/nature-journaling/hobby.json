@@ -1,0 +1,68 @@
+{
+  "order": 680,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["fieldNotes", "natureObservation", "observationDrawing"],
+  "categories": ["nature", "art"],
+  "fit": "observe",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 3,
+  "usual": 50,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Nature journaling",
+      "description": "Collect small observations in sketches, dates and words.",
+      "step": "Sit beside one plant and fill a page with its outline, today's date and three details you had overlooked.",
+      "kit": "Notebook, pencil, outdoor seat"
+    },
+    "ru": {
+      "name": "Дневник природы",
+      "description": "Записи и зарисовки наблюдений за растениями, животными и погодой.",
+      "step": "Выбери одно растение. Нарисуй его контур, поставь дату и опиши одну заметную деталь, например форму края листа.",
+      "kit": "Блокнот, карандаш и растение, которое можно разглядеть вблизи."
+    },
+    "zh": {
+      "name": "自然观察日记",
+      "description": "把你在大自然里留意到的事写下来，记上日期，可以配几笔速写。",
+      "step": "坐在一株植物旁边，在一页纸上写下它的轮廓、今天的日期和你忽略的三个细节。",
+      "kit": "笔记本、铅笔、户外座椅"
+    },
+    "ja": {
+      "name": "自然観察日記",
+      "description": "自然の中で気づいたことを、日付と簡単な絵、短い言葉で残します。",
+      "step": "1 つの植物の横に座り、その概要、今日の日付、そして見落としていた 3 つの詳細をページに記入します。",
+      "kit": "ノート、鉛筆、屋外用シート"
+    },
+    "es": {
+      "name": "Diario de naturaleza",
+      "description": "Anota lo que ves en la naturaleza con la fecha, un dibujo rápido y unas palabras.",
+      "step": "Siéntate junto a una planta y llena una página con su esquema, la fecha de hoy y tres detalles que habías pasado por alto.",
+      "kit": "Cuaderno, lápiz, asiento al aire libre."
+    },
+    "fr": {
+      "name": "Carnet de nature",
+      "description": "Gardez une trace de vos observations dans la nature avec une date, un croquis et quelques mots.",
+      "step": "Asseyez-vous à côté d'une plante et remplissez une page avec son contour, la date du jour et trois détails que vous aviez négligés.",
+      "kit": "Carnet, crayon, siège extérieur"
+    },
+    "de": {
+      "name": "Naturtagebuch führen",
+      "description": "Halte fest, was dir draußen auffällt, mit Datum, einer Skizze und ein paar Worten.",
+      "step": "Setz dich neben eine Pflanze. Zeichne ihren Umriss, notiere das Datum und halte drei Details fest, die dir erst beim genauen Hinschauen auffallen.",
+      "kit": "Notizbuch, Bleistift, Sitzplatz im Freien"
+    }
+  }
+}

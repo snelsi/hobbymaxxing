@@ -1,0 +1,86 @@
+{
+  "en": {
+    "notFoundTitle": "Page not found",
+    "notFoundDescription": "The address may have changed.",
+    "notFoundSuggestion": "You can find hobby ideas in the catalog.",
+    "errorTitle": "Oops! Something went wrong",
+    "errorDescription": "We couldn’t load this page.",
+    "retry": "Try again",
+    "catalog": "Go to the catalog",
+    "notFoundArt": "A ginger cat peeks out upside down from the folds of a hiking map.",
+    "errorArt": "A worried black-and-white cat in a hard hat races toward an unplugged cable with a toolbox.",
+    "jellyAction": "Make the illustration wobble"
+  },
+  "ru": {
+    "notFoundTitle": "Страница не найдена",
+    "notFoundDescription": "Возможно, адрес изменился.",
+    "notFoundSuggestion": "Идеи для хобби можно найти в каталоге.",
+    "errorTitle": "Ой! Что-то сломалось",
+    "errorDescription": "Не удалось загрузить страницу.",
+    "retry": "Попробовать ещё раз",
+    "catalog": "Перейти в каталог",
+    "notFoundArt": "Рыжий кот выглядывает вверх ногами из складок походной карты.",
+    "errorArt": "Взволнованный чёрно-белый кот в каске бежит к разъединённому кабелю с ящиком инструментов.",
+    "jellyAction": "Качнуть иллюстрацию"
+  },
+  "zh": {
+    "notFoundTitle": "找不到页面",
+    "notFoundDescription": "这个页面可能换了地址。",
+    "notFoundSuggestion": "去爱好目录看看，说不定能找到想试的活动。",
+    "errorTitle": "哎呀！出故障了",
+    "errorDescription": "页面加载失败。",
+    "retry": "重试",
+    "catalog": "前往爱好目录",
+    "notFoundArt": "一只橘猫倒着从徒步地图的褶皱中探出头。",
+    "errorArt": "一只戴安全帽的黑白猫神情焦急，提着工具箱奔向断开的电线。",
+    "jellyAction": "让图片晃动"
+  },
+  "ja": {
+    "notFoundTitle": "ページが見つかりません",
+    "notFoundDescription": "ページのアドレスが変わった可能性があります。",
+    "notFoundSuggestion": "趣味のアイデアは一覧で探せます。",
+    "errorTitle": "おっと！不具合が起きました",
+    "errorDescription": "ページを読み込めませんでした。",
+    "retry": "もう一度試す",
+    "catalog": "趣味の一覧へ",
+    "notFoundArt": "茶トラの猫が登山地図の折り目から逆さまに顔を出しています。",
+    "errorArt": "ヘルメットをかぶった白黒の猫が、心配そうな顔で工具箱を持ち、外れたケーブルに向かって走っています。",
+    "jellyAction": "イラストを揺らす"
+  },
+  "es": {
+    "notFoundTitle": "No encontramos la página",
+    "notFoundDescription": "Es posible que la dirección haya cambiado.",
+    "notFoundSuggestion": "En el catálogo encontrarás ideas de aficiones.",
+    "errorTitle": "¡Vaya! Algo salió mal",
+    "errorDescription": "No pudimos cargar esta página.",
+    "retry": "Volver a intentar",
+    "catalog": "Ir al catálogo",
+    "notFoundArt": "Un gato naranja asoma la cabeza boca abajo entre los pliegues de un mapa de senderismo.",
+    "errorArt": "Un gato blanco y negro, con casco y caja de herramientas, corre preocupado hacia un cable desconectado.",
+    "jellyAction": "Balancear la ilustración"
+  },
+  "fr": {
+    "notFoundTitle": "Page introuvable",
+    "notFoundDescription": "L’adresse a peut-être changé.",
+    "notFoundSuggestion": "Retrouvez des idées de loisirs dans le catalogue.",
+    "errorTitle": "Oups ! Il y a eu un problème",
+    "errorDescription": "Impossible de charger cette page.",
+    "retry": "Réessayer",
+    "catalog": "Aller au catalogue",
+    "notFoundArt": "Un chat roux sort la tête à l’envers des plis d’une carte de randonnée.",
+    "errorArt": "Un chat noir et blanc en casque de chantier court, l’air inquiet, vers un câble débranché, une boîte à outils à la main.",
+    "jellyAction": "Faire bouger l’illustration"
+  },
+  "de": {
+    "notFoundTitle": "Seite nicht gefunden",
+    "notFoundDescription": "Die Adresse hat sich vielleicht geändert.",
+    "notFoundSuggestion": "Im Katalog findest du Ideen für Hobbys.",
+    "errorTitle": "Hoppla! Etwas ist schiefgelaufen",
+    "errorDescription": "Diese Seite konnte nicht geladen werden.",
+    "retry": "Erneut versuchen",
+    "catalog": "Zum Katalog",
+    "notFoundArt": "Ein roter Kater schaut kopfüber aus den Falten einer Wanderkarte.",
+    "errorArt": "Ein besorgter schwarz-weißer Kater mit Schutzhelm rennt mit einem Werkzeugkasten zu einem losen Kabel.",
+    "jellyAction": "Das Bild wackeln lassen"
+  }
+}

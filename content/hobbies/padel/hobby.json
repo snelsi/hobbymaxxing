@@ -1,0 +1,75 @@
+{
+  "order": 2410,
+  "kind": "hobby",
+  "formats": ["group", "guided"],
+  "tags": ["racketSports", "ballGames", "teamPlay"],
+  "categories": ["sports"],
+  "fit": "movement",
+  "difficulty": "careful",
+  "competition": true,
+  "budget": 15,
+  "usual": 60,
+  "ongoing": 15,
+  "energy": "activePace",
+  "places": ["studio", "outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Padel",
+      "description": "Play doubles on an enclosed court and return balls that rebound from the glass after a bounce.",
+      "step": "Watch a short rally and follow one ball as it bounces on the floor, hits the glass and comes back into play. For your first session, join a beginner group on a padel court and ask about racket rental.",
+      "kit": "A clip to get familiar. A padel court, padel rackets, balls and four players for a match.",
+      "sessionCostNote": "Share of court hire and racket rental"
+    },
+    "ru": {
+      "name": "Падел",
+      "description": "В падел играют парами на корте со стенами. Мяч может отскочить от стекла после удара о пол и остаться в игре.",
+      "step": "Посмотри короткий розыгрыш и проследи, как мяч отскакивает от пола, летит в стекло и возвращается на корт. На первую игру запишись в группу для новичков и уточни, есть ли прокат ракеток.",
+      "kit": "Для знакомства хватит видео. Для матча нужны корт для падела, ракетки, мячи и четыре игрока.",
+      "sessionCostNote": "Доля аренды корта и прокат ракетки"
+    },
+    "zh": {
+      "name": "板式网球",
+      "description": "在有围墙的球场打双打，把落地后从玻璃墙弹回的球打回对面。",
+      "step": "看一段短回合，跟着一个球看它怎样先落地、再碰玻璃墙、最后弹回场内。第一次上场可以报名参加初学者小组，提前问问能否租拍。",
+      "kit": "入门看一段视频即可。比赛需要板式网球场、球拍、球和四名球员。",
+      "sessionCostNote": "分摊场地费和租拍费"
+    },
+    "ja": {
+      "name": "パデル",
+      "description": "壁に囲まれたコートでダブルスをし、床で弾んでからガラスに当たった球を打ち返します。",
+      "step": "短いラリー動画を見て、球が床からガラスに当たり、コートに戻るまでを目で追います。初回は初心者グループに参加し、ラケットを借りられるか確認しましょう。",
+      "kit": "予習には動画。試合にはパデルコート、専用ラケット、ボール、4人のプレーヤーが必要です。",
+      "sessionCostNote": "コート代の分担とラケットレンタル"
+    },
+    "es": {
+      "name": "Pádel",
+      "description": "Juega dobles en una pista cerrada y devuelve pelotas que rebotan en el cristal después de botar en el suelo.",
+      "step": "Mira un intercambio corto y sigue una pelota desde el bote en el suelo hasta que toca el cristal y vuelve a la pista. Para tu primera sesión, apúntate a un grupo de iniciación y pregunta si alquilan palas.",
+      "kit": "Un vídeo para familiarizarte. Para un partido, pista de pádel, palas, pelotas y cuatro jugadores.",
+      "sessionCostNote": "Parte del alquiler de la pista y alquiler de la pala"
+    },
+    "fr": {
+      "name": "Padel",
+      "description": "Jouez en double sur un court fermé et renvoyez des balles qui reviennent de la vitre après un rebond au sol.",
+      "step": "Regardez un court échange et suivez une balle qui rebondit au sol, touche la vitre puis revient sur le court. Pour votre première séance, rejoignez un groupe débutant et renseignez-vous sur la location de raquettes.",
+      "kit": "Une vidéo pour découvrir le jeu. Pour un match, un court de padel, des raquettes, des balles et quatre joueurs.",
+      "sessionCostNote": "Part de la location du court et location de raquette"
+    },
+    "de": {
+      "name": "Padel",
+      "description": "Spiele Doppel auf einem umschlossenen Platz und spiele Bälle zurück, die nach einem Bodenkontakt von der Glaswand abprallen.",
+      "step": "Schau dir einen kurzen Ballwechsel an und verfolge, wie ein Ball aufspringt, die Glaswand trifft und zurück ins Feld kommt. Such dir für den Einstieg eine Anfängergruppe und frag nach Leihschlägern.",
+      "kit": "Ein Video zum Reinschauen. Für ein Spiel brauchst du einen Padelplatz, Padelschläger, Bälle und vier Personen.",
+      "sessionCostNote": "Anteil an der Platzmiete und Leihschläger"
+    }
+  }
+}

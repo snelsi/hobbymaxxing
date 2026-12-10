@@ -1,0 +1,68 @@
+{
+  "order": 1630,
+  "kind": "hobby",
+  "formats": ["solo", "group"],
+  "tags": ["cards", "performance"],
+  "categories": ["games"],
+  "fit": "people",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 5,
+  "usual": 45,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Card magic",
+      "description": "Use timing and a simple setup to give a spectator a surprise.",
+      "step": "Learn one self-working counting trick from a library book. Rehearse the deal and show it to a friend.",
+      "kit": "Deck of cards, beginner magic book"
+    },
+    "ru": {
+      "name": "Карточные фокусы",
+      "description": "Фокусы с игральными картами.",
+      "step": "Выбери в книге для новичков один фокус на счёте карт. Разложи карты по инструкции и повторяй фокус, пока не запомнишь порядок действий.",
+      "kit": "Колода карт, книга с фокусами для начинающих."
+    },
+    "zh": {
+      "name": "纸牌魔术",
+      "description": "准备一个纸牌小魔术，练习什么时候亮牌最能给人惊喜。",
+      "step": "从图书馆借一本纸牌魔术入门书，挑一个只靠数牌就能完成的小魔术。先自己练习发牌的顺序，再表演给朋友看。",
+      "kit": "一副扑克牌、纸牌魔术入门书"
+    },
+    "ja": {
+      "name": "カードマジック",
+      "description": "簡単なカードの手品を仕込み、意外な一枚を見せるタイミングを練習します。",
+      "step": "図書館でカードマジックの入門書を借り、枚数を数えてできる手品を一つ選びます。カードを配る順番を一人で練習してから、友達に披露してみましょう。",
+      "kit": "トランプ、カードマジックの入門書"
+    },
+    "es": {
+      "name": "Magia con cartas",
+      "description": "Prepara un truco de cartas y ensaya el momento de la revelación.",
+      "step": "Busca en un libro un truco sencillo de contar cartas. Ensaya cómo repartirlas antes de enseñarle el truco a alguien.",
+      "kit": "Baraja de cartas, libro de magia para principiantes."
+    },
+    "fr": {
+      "name": "Magie des cartes",
+      "description": "Préparez un tour de cartes et répétez le moment de la révélation.",
+      "step": "Dans un livre de magie de la bibliothèque, choisissez un tour basé sur le comptage des cartes. Entraînez-vous à les distribuer dans le bon ordre, puis montrez le tour à un ami.",
+      "kit": "Jeu de cartes, livre de magie débutant"
+    },
+    "de": {
+      "name": "Kartenmagie",
+      "description": "Bereite einen Kartentrick vor und übe den Moment, in dem du die Karte aufdeckst.",
+      "step": "Such in einem Buch einen einfachen Kartentrick, bei dem du Karten abzählst. Übe das Austeilen, bevor du den Trick jemandem zeigst.",
+      "kit": "Kartenspiel, Zauberbuch für Anfänger"
+    }
+  }
+}

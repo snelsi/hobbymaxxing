@@ -1,0 +1,69 @@
+{
+  "order": 2030,
+  "kind": "hobby",
+  "family": "photo-archives",
+  "formats": ["group"],
+  "tags": ["oralAccounts", "audioRecording", "archives"],
+  "categories": ["collect", "social"],
+  "fit": "people",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 90,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home", "community"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Interviewing",
+      "description": "Ask people about their experiences and follow up on what they tell you. For an oral history project, you could record someone's memories of a past event.",
+      "step": "Write three open questions about an experience, such as someone's first day at a new school. In the interview, pick one detail they mention and ask them to tell you more. If you want to record, ask permission and agree on how you'll use the recording.",
+      "kit": "Notes, someone who's happy to be interviewed, and a phone if you want to record."
+    },
+    "ru": {
+      "name": "Интервью",
+      "description": "Расспрашивай людей об их опыте и задавай уточняющие вопросы. Например, для проекта по устной истории можно записать чьи-то воспоминания о событии из прошлого.",
+      "step": "Напиши три вопроса, на которые нельзя ответить только «да» или «нет». Спроси, например, про первый день в новой школе. Во время интервью попроси собеседника подробнее рассказать об одной детали, которую он упомянет. Если хочешь записать разговор, спроси разрешения и договорись, как будешь использовать запись.",
+      "kit": "Заметки, собеседник, который согласен на интервью, и телефон, если хочешь записать разговор."
+    },
+    "zh": {
+      "name": "人物访谈",
+      "description": "请别人聊聊自己的经历，再根据对方说的内容追问。比如做口述历史项目时，可以录下一个人对某件往事的回忆。",
+      "step": "选一段经历，比如转到新学校的第一天，写三个不能只用「是」或「不是」回答的问题。访谈时，选一个对方提到的细节，请对方多讲一点。如果想录音，先征得对方同意，并商量好录音的用途。",
+      "kit": "笔记和一位愿意接受访谈的人。如果想录音，再准备一部手机。"
+    },
+    "ja": {
+      "name": "インタビュー",
+      "description": "相手の経験について話を聞き、気になったところを掘り下げます。たとえば、昔の出来事の思い出を録音するオーラルヒストリーにも取り組めます。",
+      "step": "新しい学校に通い始めた日のことなど、相手の経験を一つ選びます。「はい」「いいえ」だけでは答えられない質問を三つ書きましょう。話を聞くときは、相手が触れたことの一つについて、もう少し詳しく聞いてみます。録音したいときは、先に許可を取り、録音を何に使うかも話し合って決めます。",
+      "kit": "メモ、インタビューを引き受けてくれる人、録音するならスマートフォン。"
+    },
+    "es": {
+      "name": "Hacer entrevistas",
+      "description": "Pregunta a otras personas por sus experiencias y profundiza en lo que te cuenten. Para un proyecto de historia oral, puedes grabar cómo recuerda alguien un hecho del pasado.",
+      "step": "Escribe tres preguntas abiertas sobre una experiencia, como el primer día de alguien en un colegio nuevo. Durante la entrevista, pídele que te cuente un poco más sobre un detalle que mencione. Si quieres grabar, pídele permiso y acuerda con esa persona cómo usarás la grabación.",
+      "kit": "Notas, alguien que quiera participar en la entrevista y un teléfono si quieres grabar."
+    },
+    "fr": {
+      "name": "Mener des entretiens",
+      "description": "Posez des questions aux gens sur leurs expériences et rebondissez sur leurs réponses. Pour un projet d’histoire orale, vous pouvez enregistrer les souvenirs d’une personne à propos d’un événement passé.",
+      "step": "Écrivez trois questions ouvertes sur une expérience, comme le premier jour de quelqu’un dans une nouvelle école. Pendant l’entretien, demandez à la personne de vous en dire plus sur un détail qu’elle mentionne. Si vous souhaitez enregistrer l’entretien, demandez son accord et décidez ensemble de l’usage de l’enregistrement.",
+      "kit": "Des notes, une personne qui accepte de répondre à vos questions et un téléphone si vous souhaitez enregistrer l’entretien."
+    },
+    "de": {
+      "name": "Interviews führen",
+      "description": "Frag Menschen nach ihren Erlebnissen und geh auf ihre Antworten ein. Für ein Oral-History-Projekt kannst du zum Beispiel aufnehmen, wie sich jemand an ein früheres Ereignis erinnert.",
+      "step": "Schreib drei offene Fragen zu einem Erlebnis auf, etwa zum ersten Tag an einer neuen Schule. Greif im Gespräch ein Detail auf und bitte die Person, mehr darüber zu erzählen. Wenn du das Gespräch aufnehmen willst, frag um Erlaubnis und vereinbare mit der Person, wofür du die Aufnahme verwenden darfst.",
+      "kit": "Notizen, jemanden, der sich gern interviewen lässt, und ein Handy für eine mögliche Aufnahme."
+    }
+  }
+}

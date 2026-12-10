@@ -1,0 +1,68 @@
+{
+  "order": 670,
+  "kind": "hobby",
+  "formats": ["solo", "group"],
+  "tags": ["skyWatching", "natureObservation"],
+  "categories": ["nature"],
+  "fit": "observe",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Stargazing",
+      "description": "Connect bright points in the night sky into recognisable patterns.",
+      "step": "On a clear evening, use a sky chart to find one constellation. Sketch the spacing of its brightest stars.",
+      "kit": "Star chart, warm clothing, pencil and paper, a spot away from bright lights"
+    },
+    "ru": {
+      "name": "Наблюдение за звёздами",
+      "description": "Поиск звёзд и созвездий на ночном небе.",
+      "step": "В ясный вечер вдали от фонарей открой карту неба для своего места. На карте выбери видимое созвездие, а на небе найди его самые яркие звёзды.",
+      "kit": "Карта звёздного неба, тёплая одежда, место вдали от фонарей."
+    },
+    "zh": {
+      "name": "观星",
+      "description": "将夜空中的亮点连接成可识别的图案。",
+      "step": "选一个晴朗的夜晚，对照星图找一个星座。在纸上画点，记下其中几颗亮星的相对位置。",
+      "kit": "星图、保暖外套、纸笔和避开灯光的观测地点"
+    },
+    "ja": {
+      "name": "星空観察",
+      "description": "夜空の明るい点を認識可能なパターンに接続します。",
+      "step": "晴れた夜に星図を見ながら星座を一つ探します。明るい星の位置を点で描き、星と星の間隔を写し取ってみましょう。",
+      "kit": "星図、防寒着、紙と鉛筆、街灯の光が届きにくい場所"
+    },
+    "es": {
+      "name": "Observación de estrellas",
+      "description": "Une mentalmente los puntos brillantes del cielo nocturno para distinguir constelaciones.",
+      "step": "En una noche despejada, busca una constelación con un mapa del cielo. Dibuja sus estrellas más brillantes y fíjate en la distancia entre ellas.",
+      "kit": "Mapa del cielo, ropa de abrigo, papel, lápiz y un lugar alejado de las luces"
+    },
+    "fr": {
+      "name": "Observation des étoiles",
+      "description": "Connectez les points lumineux du ciel nocturne en motifs reconnaissables.",
+      "step": "Par une soirée claire, utilisez une carte du ciel pour trouver une constellation. Esquissez l’espacement de ses étoiles les plus brillantes.",
+      "kit": "Carte du ciel, vêtement chaud, papier, crayon et lieu à l’écart des lumières"
+    },
+    "de": {
+      "name": "Sterne beobachten",
+      "description": "Verbinde helle Punkte am Nachthimmel zu erkennbaren Mustern.",
+      "step": "Verwende an einem klaren Abend eine Himmelskarte, um eine Konstellation zu finden. Skizziere den Abstand der hellsten Sterne.",
+      "kit": "Sternkarte, warme Kleidung, Stift und Papier, ein dunkler Beobachtungsplatz"
+    }
+  }
+}

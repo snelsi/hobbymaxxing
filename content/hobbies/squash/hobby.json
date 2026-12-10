@@ -1,0 +1,75 @@
+{
+  "order": 2510,
+  "kind": "hobby",
+  "formats": ["solo", "group", "guided"],
+  "tags": ["racketSports", "footwork", "ballGames"],
+  "categories": ["sports"],
+  "fit": "movement",
+  "difficulty": "careful",
+  "competition": true,
+  "budget": 18,
+  "usual": 45,
+  "ongoing": 12,
+  "energy": "activePace",
+  "places": ["studio"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Squash",
+      "description": "Take turns hitting a small rubber ball against the front wall of an indoor court.",
+      "step": "Watch a short rally and notice where each player moves after a shot. On your first visit, borrow a racket and try to send a beginner ball to the same spot on the front wall three times.",
+      "kit": "A clip to get familiar. A squash court, racket, beginner ball, court shoes and protective eyewear for play.",
+      "sessionCostNote": "Share of court hire and equipment rental"
+    },
+    "ru": {
+      "name": "Сквош",
+      "description": "В сквоше два игрока по очереди отбивают маленький резиновый мяч в переднюю стену корта.",
+      "step": "Посмотри короткий розыгрыш и заметь, куда каждый игрок идёт после удара. На первой тренировке одолжи ракетку и попробуй трижды направить мяч для новичков в одну точку на стене.",
+      "kit": "Для начала хватит видео. Для игры нужны корт, ракетка, мяч для новичков, обувь для зала и защитные очки.",
+      "sessionCostNote": "Доля аренды корта и прокат инвентаря"
+    },
+    "zh": {
+      "name": "壁球",
+      "description": "在室内球场轮流把小橡胶球打向前墙。",
+      "step": "看一段短回合，留意球员每次击球后往哪里移动。第一次去球场时借一把球拍，用初学者用球试着连续三次打向前墙的同一处。",
+      "kit": "先看视频熟悉规则。上场需要壁球场、球拍、初学者用球、室内运动鞋和护目镜。",
+      "sessionCostNote": "分摊场地费和装备租赁费"
+    },
+    "ja": {
+      "name": "スカッシュ",
+      "description": "屋内コートで小さなゴムボールを前の壁に向けて交互に打ちます。",
+      "step": "短いラリーを見て、打った後に選手がどこへ動くか観察します。初回はラケットを借り、初心者用のボールで前の壁の同じ場所を3回狙います。",
+      "kit": "予習には動画。プレーには専用コート、ラケット、初心者用ボール、室内シューズ、保護メガネが必要です。",
+      "sessionCostNote": "コート代の分担と用具レンタル"
+    },
+    "es": {
+      "name": "Squash",
+      "description": "Golpea por turnos una pelota pequeña de goma contra la pared frontal de una pista cubierta.",
+      "step": "Mira un intercambio corto y fíjate en adónde va cada jugador después de golpear. En tu primera visita, pide una raqueta prestada e intenta mandar tres veces una pelota de iniciación al mismo punto de la pared delantera.",
+      "kit": "Un vídeo para familiarizarte. Para jugar, pista de squash, raqueta, pelota de iniciación, calzado de pista y gafas protectoras.",
+      "sessionCostNote": "Parte del alquiler de pista y alquiler del equipo"
+    },
+    "fr": {
+      "name": "Squash",
+      "description": "Frappez à tour de rôle une petite balle en caoutchouc contre le mur frontal d’un court couvert.",
+      "step": "Regardez un court échange et repérez où chacun se déplace après sa frappe. À votre première séance, empruntez une raquette et essayez de viser trois fois le même endroit du mur frontal avec une balle d’initiation.",
+      "kit": "Une vidéo pour commencer. Pour jouer, un court de squash, une raquette, une balle d’initiation, des chaussures de salle et des lunettes de protection.",
+      "sessionCostNote": "Part de la location du court et location du matériel"
+    },
+    "de": {
+      "name": "Squash",
+      "description": "Spielt abwechselnd einen kleinen Gummiball gegen die Vorderwand eines Hallencourts.",
+      "step": "Schau einen kurzen Ballwechsel an und beobachte, wohin sich die Spieler nach dem Schlag bewegen. Leih dir beim ersten Besuch einen Schläger und versuche, mit einem Anfängerball dreimal dieselbe Stelle an der Vorderwand zu treffen.",
+      "kit": "Ein Video zum Einstieg. Zum Spielen brauchst du einen Squashcourt, Schläger, Anfängerball, Hallenschuhe und Schutzbrille.",
+      "sessionCostNote": "Anteil an der Platzmiete und Leihausrüstung"
+    }
+  }
+}

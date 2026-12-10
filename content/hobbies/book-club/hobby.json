@@ -1,0 +1,68 @@
+{
+  "order": 1900,
+  "kind": "hobby",
+  "formats": ["group"],
+  "tags": ["reading", "discussion", "storytelling"],
+  "categories": ["social"],
+  "fit": "people",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 90,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["community", "home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Book club",
+      "description": "Compare what different readers noticed in the same story.",
+      "step": "Read a short story at home. Mark a passage and write one discussion question. Bring it to a meeting or share it in writing when you’re ready.",
+      "kit": "A short story and somewhere to take notes. A discussion takes another reader."
+    },
+    "ru": {
+      "name": "Книжный клуб",
+      "description": "Обсуждение прочитанного в группе.",
+      "step": "Прочитай дома короткий рассказ. Отметь один отрывок и запиши вопрос, который хотел бы обсудить. С ним можно прийти на встречу клуба или поделиться в переписке.",
+      "kit": "Короткий рассказ и заметки. Для обсуждения понадобится собеседник."
+    },
+    "zh": {
+      "name": "读书俱乐部",
+      "description": "比较不同读者在同一个故事中注意到的内容。",
+      "step": "在家读一篇短篇小说。标记一段文字，写下一个讨论问题。准备好后，可以在聚会上提出，也可以用文字分享。",
+      "kit": "短篇小说和笔记。讨论时需要另一位读者。"
+    },
+    "ja": {
+      "name": "読書クラブ",
+      "description": "同じストーリーでさまざまな読者が気づいたことを比較します。",
+      "step": "家で短編を読み、一節に印を付けて話し合いたい質問を一つ書きます。用意できたら読書会に持っていくか、文章で共有します。",
+      "kit": "短編とメモ。話し合うときには別の読者が必要です。"
+    },
+    "es": {
+      "name": "Club de lectura",
+      "description": "Compara lo que diferentes lectores notaron en la misma historia.",
+      "step": "Lee un cuento en casa. Marca un pasaje y escribe una pregunta. Cuando quieras, llévala a una reunión o compártela por escrito.",
+      "kit": "Un cuento y dónde tomar notas. Para comentarlo hace falta otro lector."
+    },
+    "fr": {
+      "name": "Club de lecture",
+      "description": "Comparez ce que différents lecteurs ont remarqué dans la même histoire.",
+      "step": "Lisez une nouvelle chez vous. Marquez un passage et notez une question. Vous pourrez l’apporter à une rencontre ou la partager par écrit.",
+      "kit": "Une nouvelle et de quoi prendre des notes. Pour en discuter, il faudra un autre lecteur."
+    },
+    "de": {
+      "name": "Buchclub",
+      "description": "Vergleiche, was verschiedenen Lesern in derselben Geschichte aufgefallen ist.",
+      "step": "Lies zu Hause eine Kurzgeschichte. Markiere eine Stelle und notiere eine Frage. Du kannst sie später zu einem Treffen mitbringen oder schriftlich teilen.",
+      "kit": "Eine Kurzgeschichte und etwas für Notizen. Für das Gespräch brauchst du eine weitere lesende Person."
+    }
+  }
+}

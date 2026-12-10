@@ -1,0 +1,110 @@
+{
+  "order": 460,
+  "kind": "hobby",
+  "family": "location-sketching",
+  "formats": ["solo", "group"],
+  "tags": ["drawing", "locationSketching", "observationDrawing", "walking"],
+  "categories": ["art", "social"],
+  "fit": "colour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 6,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home", "outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    },
+    {
+      "id": "neighbourhood-sketch-walk",
+      "type": "image",
+      "file": "neighbourhood-sketch-walk.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Urban sketching",
+      "description": "Capture the uneven lines of streets and buildings as you see them.",
+      "step": "Sit by a window and draw the roofline without a ruler. Add one darker doorway to anchor the sketch. On a neighbourhood sketch walk, try drawing the same corner as a friend and compare the details you each noticed.",
+      "kit": "Sketchbook, pencil or pen",
+      "media": {
+        "neighbourhood-sketch-walk": {
+          "alt": "Two sketchbooks show different views of the same neighbourhood."
+        }
+      }
+    },
+    "ru": {
+      "name": "Городской скетчинг",
+      "description": "Зарисовки улиц, домов и дворов с натуры.",
+      "step": "Выбери дом, который виден из окна или с улицы. Нарисуй его контур, затем добавь дверь и пару окон. На совместной прогулке с рисованием зарисуй с другом один и тот же угол улицы и сравни, какие детали заметил каждый.",
+      "kit": "Лист бумаги и карандаш или ручка.",
+      "media": {
+        "neighbourhood-sketch-walk": {
+          "alt": "В двух скетчбуках нарисованы разные виды одного района."
+        }
+      }
+    },
+    "zh": {
+      "name": "城市写生",
+      "description": "画下眼前的街道和建筑，保留那些歪歪斜斜的线条。",
+      "step": "坐在窗边，不用尺子画屋顶线。添加一处较暗的门口来固定草图。和朋友一起街区速写散步时，试着画同一个街角，看看各自留意到了哪些细节。",
+      "kit": "素描本、铅笔或钢笔",
+      "media": {
+        "neighbourhood-sketch-walk": {
+          "alt": "两个速写本画着同一街区的不同景色。"
+        }
+      }
+    },
+    "ja": {
+      "name": "都市スケッチ",
+      "description": "道路や建物の凹凸のあるラインを、見たままに捉えます。",
+      "step": "窓際に座って、定規を使わずに屋根のラインを描きます。スケッチを固定するために、暗い出入り口を 1 つ追加します。近所のスケッチ散歩では、友達と同じ街角を描き、どんなところに目が留まったか見比べます。",
+      "kit": "スケッチブック、鉛筆またはペン",
+      "media": {
+        "neighbourhood-sketch-walk": {
+          "alt": "同じ街並みを別々に描いた二冊のスケッチブック。"
+        }
+      }
+    },
+    "es": {
+      "name": "Boceto urbano",
+      "description": "Dibuja las calles y los edificios tal como los ves, con sus líneas rectas y torcidas.",
+      "step": "Siéntate junto a una ventana y dibuja la línea del techo sin regla. Agrega una puerta más oscura para anclar el boceto. En un paseo de dibujo por el barrio, dibuja la misma esquina que un amigo y comparad en qué detalles os habéis fijado.",
+      "kit": "Cuaderno de bocetos, lápiz o bolígrafo",
+      "media": {
+        "neighbourhood-sketch-walk": {
+          "alt": "Dos cuadernos muestran vistas distintas del mismo barrio."
+        }
+      }
+    },
+    "fr": {
+      "name": "Dessin urbain",
+      "description": "Capturez les lignes inégales des rues et des bâtiments tels que vous les voyez.",
+      "step": "Asseyez-vous près d’une fenêtre et dessinez la ligne du toit sans règle. Ajoutez une porte plus sombre pour ancrer le croquis. Pour un carnet de croquis du quartier, dessinez le même coin de rue qu’un ami, puis comparez les détails que chacun a remarqués.",
+      "kit": "Carnet de croquis, crayon ou stylo",
+      "media": {
+        "neighbourhood-sketch-walk": {
+          "alt": "Deux carnets montrent des vues différentes du même quartier."
+        }
+      }
+    },
+    "de": {
+      "name": "Urbanes Skizzieren",
+      "description": "Halte beim Zeichnen fest, wie Straßen und Häuser vor Ort aussehen, mit all ihren schiefen und unregelmäßigen Linien.",
+      "step": "Setze dich an ein Fenster und zeichne die Dachlinie ohne Lineal. Füge eine dunklere Tür hinzu, um die Skizze zu verankern. Zeichne bei einem Skizzenspaziergang durch die Nachbarschaft mit jemand anderem dieselbe Straßenecke. Vergleicht, welche Details euch aufgefallen sind.",
+      "kit": "Skizzenbuch, Bleistift oder Kugelschreiber",
+      "media": {
+        "neighbourhood-sketch-walk": {
+          "alt": "Zwei Skizzenbücher zeigen verschiedene Ansichten desselben Viertels."
+        }
+      }
+    }
+  }
+}

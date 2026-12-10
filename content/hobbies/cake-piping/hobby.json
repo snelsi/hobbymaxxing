@@ -1,0 +1,76 @@
+{
+  "order": 1310,
+  "kind": "hobby",
+  "family": "cake-decoration",
+  "formats": ["solo"],
+  "tags": ["piping", "foodDecoration"],
+  "categories": ["food", "art"],
+  "fit": "flavour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 12,
+  "usual": 60,
+  "ongoing": 4,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Frosting and a cupcake",
+      "name": "Cake piping",
+      "description": "Guide a piping nozzle to form stars, shells and rosettes.",
+      "step": "Fill a small bag with buttercream and pipe a row of stars on baking paper before decorating one cupcake.",
+      "kit": "Buttercream, piping bag, star tip, cupcake"
+    },
+    "ru": {
+      "sessionCostNote": "Крем и кекс",
+      "name": "Кремовый декор",
+      "description": "Украшение выпечки кремом через насадки разной формы.",
+      "step": "Выдави три звёздочки из крема на пергамент. Затем попробуй сделать такую же на кексе.",
+      "kit": "Масляный крем, кондитерский мешок, насадка-звёздочка, пергамент, кекс."
+    },
+    "zh": {
+      "sessionCostNote": "奶油霜和纸杯蛋糕",
+      "name": "蛋糕裱花",
+      "description": "用裱花袋把奶油挤成星星、贝壳和花朵的形状。",
+      "step": "给裱花袋装上星形花嘴，填入奶油霜。先在烘焙纸上挤三颗星星，再试着在纸杯蛋糕上挤一颗。",
+      "kit": "奶油霜、裱花袋、星形花嘴、烘焙纸、纸杯蛋糕。"
+    },
+    "ja": {
+      "sessionCostNote": "クリームとカップケーキ",
+      "name": "クリームの絞り飾り",
+      "description": "絞り袋でクリームを絞り、星や貝殻、バラの形を作ります。",
+      "step": "星形の口金をつけた絞り袋にバタークリームを入れます。オーブンシートに星を3つ絞り、次にカップケーキの上で試します。",
+      "kit": "バタークリーム、絞り袋、星形の口金、オーブンシート、カップケーキ。"
+    },
+    "es": {
+      "sessionCostNote": "Crema y una magdalena",
+      "name": "Decoración con manga pastelera",
+      "description": "Usa una manga pastelera para hacer estrellas, conchas y rosetas de crema.",
+      "step": "Llena una manga con crema de mantequilla y ponle una boquilla de estrella. Haz tres estrellas sobre papel de horno y luego prueba a hacer una en una magdalena.",
+      "kit": "Crema de mantequilla, manga pastelera, boquilla de estrella, papel de horno y una magdalena."
+    },
+    "fr": {
+      "sessionCostNote": "Crème et petit gâteau",
+      "name": "Décoration à la poche à douille",
+      "description": "Formez des étoiles, des coquilles et des rosaces de crème à l’aide d’une poche à douille.",
+      "step": "Mettez de la crème au beurre dans une poche munie d’une douille étoilée. Formez trois étoiles sur du papier cuisson, puis essayez d’en faire une sur un cupcake.",
+      "kit": "Crème au beurre, poche à douille, douille étoilée, papier cuisson et un cupcake."
+    },
+    "de": {
+      "sessionCostNote": "Creme und Cupcake",
+      "name": "Torten verzieren",
+      "description": "Forme Sterne, Muscheln und Rosetten aus Creme mit einem Spritzbeutel.",
+      "step": "Fülle einen Spritzbeutel mit Buttercreme und setze eine Sterntülle darauf. Spritze drei Sterne auf Backpapier und probiere es danach auf einem Cupcake.",
+      "kit": "Buttercreme, Spritzbeutel, Sterntülle, Backpapier und ein Cupcake."
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "order": 840,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["plantCare", "botany"],
+  "categories": ["nature"],
+  "fit": "observe",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 30,
+  "usual": 45,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home", "outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Bonsai",
+      "description": "Train a small tree over time by observing and shaping its branching structure.",
+      "step": "Pick a nursery tree suited to your climate. Sketch its trunk from three angles and select a front before pruning.",
+      "kit": "Nursery tree, care guide, notebook"
+    },
+    "ru": {
+      "name": "Бонсай",
+      "description": "Выращивание дерева в контейнере и формирование его кроны.",
+      "step": "Если дерево уже есть, узнай его вид и проверь, какие свет и полив ему нужны. Если дерева нет, начни с выбора вида для условий, в которых будешь его держать.",
+      "kit": "Дерево в контейнере и руководство по уходу за его видом."
+    },
+    "zh": {
+      "name": "盆景",
+      "description": "观察小树的枝条怎么长，再慢慢给它塑形。",
+      "step": "如果已经有一棵盆景，先认出树种，查查它需要多少光照、怎么浇水。如果还没有，先根据打算摆放的位置挑一种合适的树。",
+      "kit": "苗圃培育的树苗、对应树种的养护指南、笔记本"
+    },
+    "ja": {
+      "name": "盆栽",
+      "description": "小さな木の枝ぶりを観察し、時間をかけて形を整えます。",
+      "step": "気候に合わせて苗木を選びましょう。剪定する前に、幹を 3 つの角度からスケッチし、正面を選択します。",
+      "kit": "苗木、樹種に合う育て方の資料、ノート"
+    },
+    "es": {
+      "name": "Bonsái",
+      "description": "Observa cómo crecen las ramas de un arbolito y dale forma con el tiempo.",
+      "step": "Si ya tienes un árbol, averigua de qué especie es y cuánta luz y agua necesita. Si aún no tienes uno, busca una especie que encaje con las condiciones del sitio donde lo pondrías.",
+      "kit": "Árbol joven de vivero, guía de cuidados de la especie, cuaderno"
+    },
+    "fr": {
+      "name": "Bonsaï",
+      "description": "Observez les branches d’un petit arbre et donnez-lui peu à peu sa forme.",
+      "step": "Choisissez un arbre de pépinière adapté à votre climat. Dessinez son tronc sous trois angles et sélectionnez une façade avant la taille.",
+      "kit": "Jeune arbre de pépinière, guide de soins pour son espèce, carnet"
+    },
+    "de": {
+      "name": "Bonsai",
+      "description": "Beobachte, wie die Äste eines kleinen Baums wachsen, und bringe ihn nach und nach in Form.",
+      "step": "Finde bei einem vorhandenen Baum zuerst heraus, wie viel Licht und Wasser die Art braucht. Wenn du noch keinen hast, such eine Art aus, die zum geplanten Standort passt.",
+      "kit": "Jungbaum aus einer Baumschule, Pflegeanleitung für die Art, Notizbuch"
+    }
+  }
+}

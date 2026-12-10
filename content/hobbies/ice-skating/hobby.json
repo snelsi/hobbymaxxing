@@ -1,0 +1,76 @@
+{
+  "order": 940,
+  "kind": "hobby",
+  "family": "skating",
+  "formats": ["solo", "guided"],
+  "tags": ["gliding", "balance"],
+  "categories": ["sports"],
+  "fit": "movement",
+  "difficulty": "careful",
+  "competition": false,
+  "budget": 18,
+  "usual": 90,
+  "ongoing": 12,
+  "energy": "activePace",
+  "places": ["studio", "outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Rink admission at a paid rink",
+      "name": "Ice skating",
+      "description": "Glide across an ice rink and learn to control your edges.",
+      "step": "At home, watch a short lesson on stance and stopping on ice. Follow where the skater places their feet. Start with a beginner session when you get on the ice.",
+      "kit": "A video to get familiar. A rink, well-fitting skates and gloves to skate."
+    },
+    "ru": {
+      "sessionCostNote": "Вход на платный каток",
+      "name": "Катание на коньках",
+      "description": "На катке учишься скользить, поворачивать и тормозить.",
+      "step": "Дома посмотри короткий урок про стойку и остановку на льду. Обрати внимание на положение коньков. На льду начни с пробного занятия на катке.",
+      "kit": "Для знакомства хватит видео. Для катания нужны каток, коньки по размеру и перчатки."
+    },
+    "zh": {
+      "sessionCostNote": "收费冰场的入场费",
+      "name": "滑冰",
+      "description": "在冰场上练习滑行，学着用冰刀的内刃和外刃控制方向。",
+      "step": "在家先看一段冰上站姿和刹停的入门视频，注意滑冰者把脚放在哪里。第一次上冰可从冰场的入门课开始。",
+      "kit": "了解动作只需视频。滑冰需要冰场、合脚的冰鞋和手套。"
+    },
+    "ja": {
+      "sessionCostNote": "有料スケートリンクの入場料",
+      "name": "アイススケート",
+      "description": "リンクを滑りながら、ブレードの内側と外側の使い方を覚えます。",
+      "step": "家で氷上の姿勢と止まり方の入門動画を見て、足の位置を確認します。初めて氷に乗るときはリンクの初心者向けレッスンから始めます。",
+      "kit": "準備には動画。滑るにはリンク、足に合うスケート靴、手袋が必要です。"
+    },
+    "es": {
+      "sessionCostNote": "Entrada a una pista de pago",
+      "name": "Patinaje sobre hielo",
+      "description": "Deslízate por la pista y aprende a controlar los cantos de las cuchillas.",
+      "step": "Mira en casa una lección breve sobre la postura y cómo frenar en el hielo. Fíjate en la posición de los pies. Cuando vayas a la pista, empieza con una sesión para principiantes.",
+      "kit": "Un vídeo para familiarizarte. Para patinar, pista, patines de tu talla y guantes."
+    },
+    "fr": {
+      "sessionCostNote": "Entrée à une patinoire payante",
+      "name": "Patinage sur glace",
+      "description": "Glissez sur la patinoire et apprenez à contrôler les carres de vos patins.",
+      "step": "Regardez chez vous une vidéo sur la posture et l’arrêt sur la glace. Observez le placement des pieds. Sur la glace, commencez par une initiation à la patinoire.",
+      "kit": "Une vidéo pour découvrir. Pour patiner, une patinoire, des patins à votre taille et des gants."
+    },
+    "de": {
+      "sessionCostNote": "Eintritt in eine kostenpflichtige Eishalle",
+      "name": "Eislaufen",
+      "description": "Gleite übers Eis und lerne, die Kanten der Kufen gezielt einzusetzen.",
+      "step": "Sieh dir zu Hause ein kurzes Video zur Haltung und zum Bremsen auf dem Eis an. Achte auf die Fußstellung. Beginne auf dem Eis mit einer Einführung auf der Eisbahn.",
+      "kit": "Ein Video zum Einstieg. Zum Eislaufen brauchst du eine Eisbahn, passende Schlittschuhe und Handschuhe."
+    }
+  }
+}

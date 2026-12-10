@@ -1,0 +1,68 @@
+{
+  "order": 1070,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["windInstrument", "melody"],
+  "categories": ["music"],
+  "fit": "rhythm",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 16,
+  "usual": 40,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Harmonica",
+      "description": "Alternate blowing and drawing breath to make a melody.",
+      "step": "Find hole four on a C harmonica. Breathe out through it for one beat, then breathe in through the same hole for one beat. Repeat the pair.",
+      "kit": "C diatonic harmonica, clean cloth"
+    },
+    "ru": {
+      "name": "Губная гармоника",
+      "description": "Игра мелодий на губной гармонике.",
+      "step": "Найди четвёртое отверстие на диатонической гармонике в строе до. Сыграй одну ноту на выдохе, вторую на вдохе и повтори пару.",
+      "kit": "Диатоническая губная гармоника в строе до, чистая салфетка."
+    },
+    "zh": {
+      "name": "口琴",
+      "description": "交替吹气和吸气以形成旋律。",
+      "step": "找到 C 调口琴的第四孔。对准这一孔，吹气一拍，再吸气一拍，把这两个音重复一遍。",
+      "kit": "C 调十孔口琴、干净的软布"
+    },
+    "ja": {
+      "name": "ハーモニカ",
+      "description": "息を吹く音と吸う音を交互に鳴らして、短いメロディーを作ります。",
+      "step": "C調のハーモニカで4番の穴を探します。同じ穴で1拍吹いて1拍吸い、二つの音をもう一度繰り返します。",
+      "kit": "Cダイアトニックハーモニカ、きれいなクロス"
+    },
+    "es": {
+      "name": "Armónica",
+      "description": "Sopla y aspira por la armónica para probar una melodía.",
+      "step": "Busca el cuarto agujero de una armónica en do. Sopla por él durante un tiempo y aspira por el mismo agujero durante otro. Repite esas dos notas.",
+      "kit": "Armónica diatónica en do y un paño limpio"
+    },
+    "fr": {
+      "name": "Harmonica",
+      "description": "En soufflant puis en aspirant, vous pouvez jouer deux notes par trou.",
+      "step": "Repérez le quatrième trou sur un harmonica en do. Soufflez dans ce trou pendant un temps, puis aspirez pendant un temps. Rejouez ces deux notes.",
+      "kit": "Harmonica diatonique en do et chiffon propre"
+    },
+    "de": {
+      "name": "Mundharmonika",
+      "description": "Abwechselndes Blasen und Einatmen, um eine Melodie zu erzeugen.",
+      "step": "Suche auf einer C-Mundharmonika das vierte Loch. Blase und ziehe abwechselnd die Luft durch das Loch und probiere daraus eine kurze Tonfolge.",
+      "kit": "C diatonische Mundharmonika, sauberes Tuch"
+    }
+  }
+}

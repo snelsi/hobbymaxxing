@@ -1,0 +1,68 @@
+{
+  "order": 720,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["fieldListening", "walking", "soundscapes"],
+  "categories": ["nature"],
+  "fit": "observe",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 45,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Sound walking",
+      "description": "Follow your ears through a familiar place and map its layers of sound.",
+      "step": "Walk one block slowly. Stop three times and note the closest and most distant sounds at each stop.",
+      "kit": "Notebook or phone, comfortable route"
+    },
+    "ru": {
+      "name": "Звуковые прогулки",
+      "description": "Прогулка, во время которой прислушиваются к окружающим звукам.",
+      "step": "Пройди по знакомой улице. Остановись в двух местах и в каждом назови один близкий и один далёкий звук.",
+      "kit": "Блокнот с карандашом или телефон, удобный маршрут."
+    },
+    "zh": {
+      "name": "声音漫步",
+      "description": "在熟悉的地方走走，听听近处和远处的声音，再在地图上标出听到它们的位置。",
+      "step": "沿一小段街道慢慢走，在三个地方停下来听。每次记下最靠近你的声音，以及你能听到的最远的声音。",
+      "kit": "笔记本或手机，再选一段好走的路。"
+    },
+    "ja": {
+      "name": "音の散歩",
+      "description": "よく知っている場所を歩き、近くや遠くで聞こえた音を地図に書き込みます。",
+      "step": "近所の一区画をゆっくり歩きます。3か所で立ち止まり、一番近い音と一番遠くから聞こえる音をそれぞれ書き留めます。",
+      "kit": "メモ帳かスマホと、歩きやすい道。"
+    },
+    "es": {
+      "name": "Paseos sonoros",
+      "description": "Recorre un lugar conocido prestando atención a los sonidos cercanos y lejanos. Señala en un mapa dónde los oyes.",
+      "step": "Recorre despacio una manzana. Para tres veces y busca en cada parada el sonido más cercano y el más lejano.",
+      "kit": "Notebook o teléfono, ruta cómoda."
+    },
+    "fr": {
+      "name": "Promenades sonores",
+      "description": "Parcourez un lieu familier en écoutant les sons proches et lointains. Notez sur un plan où vous les entendez.",
+      "step": "Marchez lentement sur un pâté de maisons. Arrêtez-vous trois fois et notez les sons les plus proches et les plus éloignés à chaque arrêt.",
+      "kit": "Ordinateur portable ou téléphone, itinéraire confortable"
+    },
+    "de": {
+      "name": "Klangspaziergänge",
+      "description": "Geh an einem vertrauten Ort spazieren und zeichne ein, wo du nahe und ferne Geräusche hörst.",
+      "step": "Gehe einen Block langsam. Halte dreimal an und notiere bei jedem Stopp die nächsten und am weitesten entfernten Geräusche.",
+      "kit": "Notizbuch oder Handy, vertraute Strecke"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "order": 580,
+  "kind": "oneOff",
+  "formats": ["solo"],
+  "tags": ["lightImages", "framing"],
+  "categories": ["photo", "art", "tech"],
+  "fit": "colour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 5,
+  "usual": 75,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Make a pinhole viewer",
+      "description": "Project the view outside onto a translucent screen using a tiny opening.",
+      "step": "Cut a window in each end of a shoebox. Tape foil over one window and tracing paper over the other. Prick a single pinhole in the foil and close the lid. Point the hole at a sunlit building and shade the paper to see its upside-down image.",
+      "kit": "Shoebox with a lid, scissors, foil, pin, tracing paper, tape"
+    },
+    "ru": {
+      "name": "Сделать камеру-обскуру",
+      "description": "Сборка коробки, которая проецирует изображение через маленькое отверстие.",
+      "step": "Вырежи окно в одном торце коробки и закрой фольгой. Проколи фольгу булавкой. В противоположном торце сделай окно с экраном из кальки. Направь отверстие на освещённое здание и затени экран, чтобы рассмотреть изображение.",
+      "kit": "Коробка, ножницы, фольга, булавка, калька, клейкая лента."
+    },
+    "zh": {
+      "name": "做一个小孔成像观察盒",
+      "description": "使用一个小开口将外部视图投射到半透明屏幕上。",
+      "step": "在鞋盒两端各剪一个窗口。一端贴上铝箔，另一端贴上描图纸。用针在铝箔上扎一个小孔，盖好盒盖。让小孔朝向阳光照到的建筑，给纸屏遮光，看看倒立的影像。",
+      "kit": "带盖鞋盒、剪刀、铝箔、针、描图纸、胶带"
+    },
+    "ja": {
+      "name": "箱でピンホール観察器を作る",
+      "description": "小さな開口部を利用して、半透明のスクリーンに外の景色を投影します。",
+      "step": "靴箱の両端に窓を一つずつ切り抜き、片方にアルミホイル、もう片方にトレーシングペーパーを貼ります。ホイルに針で穴を一つ開けてふたを閉めます。穴を日の当たる建物に向け、紙の面に影を作ると逆さの像が見えます。",
+      "kit": "ふた付きの靴箱、はさみ、アルミホイル、針、トレーシングペーパー、テープ"
+    },
+    "es": {
+      "name": "Construir una cámara oscura",
+      "description": "Proyecta lo que hay fuera sobre una pantalla translúcida dejando pasar la luz por un orificio pequeño.",
+      "step": "Recorta una ventana en cada extremo de la caja. Cubre una con papel de aluminio y otra con papel vegetal. Haz un agujerito en el aluminio con un alfiler y cierra la tapa. Apunta el agujero hacia un edificio iluminado y da sombra al papel para ver la imagen invertida.",
+      "kit": "Caja de zapatos con tapa, tijeras, papel de aluminio, alfiler, papel vegetal y cinta adhesiva"
+    },
+    "fr": {
+      "name": "Fabriquer une chambre noire",
+      "description": "Projetez la vue extérieure sur un écran translucide à l’aide d’une petite ouverture.",
+      "step": "Découpez une fenêtre à chaque extrémité de la boîte. Couvrez l’une de papier aluminium et l’autre de papier calque. Percez l’aluminium avec une épingle et fermez la boîte. Orientez le petit trou vers un bâtiment éclairé et mettez le calque à l’ombre pour voir l’image renversée.",
+      "kit": "Boîte à chaussures avec couvercle, ciseaux, papier aluminium, épingle, papier calque, ruban adhésif"
+    },
+    "de": {
+      "name": "Eine Lochkamera zum Beobachten bauen",
+      "description": "Projiziere den Blick nach draußen mithilfe einer winzigen Öffnung auf eine durchscheinende Leinwand.",
+      "step": "Schneide in beide Stirnseiten eines Schuhkartons je ein Fenster. Klebe Alufolie über das eine und Transparentpapier über das andere. Stich mit einer Nadel ein Loch in die Folie und schließe den Deckel. Richte das Loch auf ein beleuchtetes Gebäude und beschatte das Papier, bis du das Bild auf dem Kopf siehst.",
+      "kit": "Schuhkarton mit Deckel, Schere, Alufolie, Nadel, Transparentpapier, Klebeband"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "order": 1930,
+  "kind": "oneOff",
+  "formats": ["solo", "group"],
+  "tags": ["volunteering", "walking"],
+  "categories": ["social", "nature"],
+  "fit": "people",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 4,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "activePace",
+  "places": ["outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Join a park cleanup",
+      "description": "Care for a shared stretch of path with neighbours.",
+      "step": "Take a bag and gloves on a short walk. Pick up a few safe items like paper scraps or empty plastic bottles. Leave glass, needles and unfamiliar items where they are.",
+      "kit": "A bag and gloves. A litter picker is handy if you already have one."
+    },
+    "ru": {
+      "name": "Выйти на уборку парка",
+      "description": "Сбор мусора в парке или другом общественном месте.",
+      "step": "Возьми пакет и перчатки на короткую прогулку. Собери несколько безопасных предметов, например бумажки или пустые пластиковые бутылки. Стекло, иглы и неизвестные предметы оставь на месте.",
+      "kit": "Пакет и перчатки. Захват для мусора пригодится, если он уже есть."
+    },
+    "zh": {
+      "name": "参加一次公园清洁活动",
+      "description": "在街坊常去的公园捡拾垃圾。",
+      "step": "短距离散步时带上袋子和手套。捡几件安全的垃圾，比如纸屑或空塑料瓶。不要碰玻璃、针头或不认识的物品。",
+      "kit": "袋子和手套。已有垃圾夹的话可以使用。"
+    },
+    "ja": {
+      "name": "公園の清掃に参加する",
+      "description": "近所の人も利用する公園で、落ちているごみを拾います。",
+      "step": "袋と手袋を持って短い散歩に出ます。紙くずや空のペットボトルなど、危険のない物を少し拾います。ガラス、針、何か分からない物には触れません。",
+      "kit": "袋と手袋。持っていればごみ拾い用トングも使えます。"
+    },
+    "es": {
+      "name": "Participar en una limpieza del parque",
+      "description": "Recoge residuos en un parque que compartes con tus vecinos.",
+      "step": "Lleva una bolsa y guantes a un paseo corto. Recoge algunos residuos seguros, como papeles o botellas de plástico vacías. Deja el vidrio, las agujas y los objetos desconocidos donde están.",
+      "kit": "Bolsa y guantes. Las pinzas para basura son útiles si ya tienes unas."
+    },
+    "fr": {
+      "name": "Participer au nettoyage d’un parc",
+      "description": "Ramassez des déchets dans un parc fréquenté par les gens du quartier.",
+      "step": "Prenez un sac et des gants pour une courte promenade. Ramassez quelques déchets sans danger, comme du papier ou des bouteilles en plastique vides. Laissez le verre, les aiguilles et les objets inconnus en place.",
+      "kit": "Un sac et des gants. Une pince peut servir si vous en avez déjà une."
+    },
+    "de": {
+      "name": "Bei einer Parkreinigung mithelfen",
+      "description": "Sammle Müll in einem Park auf, den du mit anderen aus der Nachbarschaft nutzt.",
+      "step": "Nimm einen Beutel und Handschuhe auf einen kurzen Spaziergang mit. Sammle etwas Ungefährliches auf, etwa Papier oder leere Plastikflaschen. Lass Glas, Nadeln und unbekannte Gegenstände liegen.",
+      "kit": "Beutel und Handschuhe. Eine Greifzange hilft, wenn du schon eine hast."
+    }
+  }
+}

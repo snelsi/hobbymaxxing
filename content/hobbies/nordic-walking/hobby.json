@@ -1,0 +1,68 @@
+{
+  "order": 860,
+  "kind": "hobby",
+  "formats": ["solo", "group"],
+  "tags": ["walking", "endurance"],
+  "categories": ["move"],
+  "fit": "movement",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 25,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "activePace",
+  "places": ["outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Nordic walking",
+      "description": "Walk with two poles and find a steady alternating rhythm.",
+      "step": "Walk on level ground without poles. Let your right arm swing forward with your left leg, then switch sides. You’ll use the same movement with poles.",
+      "kit": "Comfortable shoes for the exercise. For Nordic walking, add poles of the right length."
+    },
+    "ru": {
+      "name": "Скандинавская ходьба",
+      "description": "Ходьба со специальными палками.",
+      "step": "Пройдись по ровной дорожке без палок. Дай правой руке двигаться вперёд вместе с левой ногой, затем поменяй стороны. Это движение пригодится, когда возьмёшь палки.",
+      "kit": "Для пробы нужна удобная обувь. Для скандинавской ходьбы добавь палки подходящей длины."
+    },
+    "zh": {
+      "name": "北欧式健走",
+      "description": "用两根杖行走，找到稳定的交替节奏。",
+      "step": "先不拿杖，在平路上走。左脚迈出时摆动右手，再换边。有杖后也会用到同样的动作。",
+      "kit": "练习需要舒适的鞋。正式健走还需长度合适的手杖。"
+    },
+    "ja": {
+      "name": "ノルディックウォーキング",
+      "description": "2本のポールを使って歩き、安定した交互のリズムを見つけてください。",
+      "step": "ポールを使わず平らな場所を歩きます。左足と一緒に右腕を前に出し、次は反対側です。ポールを持っても同じ動きを使います。",
+      "kit": "練習には歩きやすい靴。ノルディックウォーキングには長さの合ったポールが必要です。"
+    },
+    "es": {
+      "name": "Marcha nórdica",
+      "description": "Camina con dos bastones y busca un ritmo constante al alternar brazos y piernas.",
+      "step": "Camina por terreno llano sin bastones. Deja que el brazo derecho avance con la pierna izquierda y luego cambia de lado. Usarás el mismo movimiento con los bastones.",
+      "kit": "Calzado cómodo para el ejercicio. Para la marcha nórdica, añade bastones de la longitud adecuada."
+    },
+    "fr": {
+      "name": "Marche nordique",
+      "description": "Marchez avec deux bâtons et trouvez un rythme alterné régulier.",
+      "step": "Marchez sur un terrain plat sans bâtons. Avancez le bras droit avec la jambe gauche, puis inversez. Vous retrouverez ce mouvement avec les bâtons.",
+      "kit": "Des chaussures confortables pour l’exercice. Pour la marche nordique, ajoutez des bâtons de la bonne longueur."
+    },
+    "de": {
+      "name": "Nordic Walking",
+      "description": "Gehe mit zwei Stöcken und finde einen gleichmäßigen Wechselrhythmus.",
+      "step": "Geh ohne Stöcke auf ebenem Boden. Lass den rechten Arm mit dem linken Bein nach vorn schwingen und wechsle dann die Seite. Diese Bewegung nutzt du später mit Stöcken.",
+      "kit": "Bequeme Schuhe für die Übung. Für Nordic Walking brauchst du außerdem passende Stöcke."
+    }
+  }
+}

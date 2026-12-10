@@ -1,0 +1,68 @@
+{
+  "order": 1580,
+  "kind": "hobby",
+  "formats": ["solo", "group"],
+  "tags": ["tileGames", "strategy"],
+  "categories": ["games"],
+  "fit": "puzzle",
+  "difficulty": "easy",
+  "competition": true,
+  "budget": 0,
+  "usual": 120,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Mahjong",
+      "description": "Draw and discard tiles while assembling sets in your hand.",
+      "step": "Use a beginner table or teaching app to sort one hand by suit. Identify a pair and one possible sequence.",
+      "kit": "Loan set or teaching app, introductory rules"
+    },
+    "ru": {
+      "name": "Маджонг",
+      "description": "Игра, в которой участники собирают комбинации из костей с символами.",
+      "step": "Открой обучающий раунд маджонга. Найди две одинаковые кости, затем три кости одной масти с числами подряд.",
+      "kit": "Набор для маджонга или обучающее приложение, памятка с правилами."
+    },
+    "zh": {
+      "name": "麻将",
+      "description": "一边摸牌、打牌，一边用手里的牌凑出牌组。",
+      "step": "打开麻将应用里的教学局。先找两张一样的牌，再找三张同花色、数字相连的牌。",
+      "kit": "借来的麻将牌或教学应用、入门规则"
+    },
+    "ja": {
+      "name": "麻雀",
+      "description": "牌を引いたり捨てたりしながら、手牌の組み合わせをそろえます。",
+      "step": "麻雀アプリの練習モードを開きます。同じ牌を2枚見つけ、次に同じ種類で数字が続く牌を3枚探します。",
+      "kit": "借りた麻雀牌または入門アプリ、ルール表"
+    },
+    "es": {
+      "name": "Mahjong",
+      "description": "Roba y descarta fichas para formar combinaciones con las que tienes en la mano.",
+      "step": "Abre una ronda de práctica en una aplicación de mahjong. Busca dos fichas iguales y luego tres fichas consecutivas del mismo palo.",
+      "kit": "Fichas de mahjong prestadas o aplicación didáctica, reglas básicas"
+    },
+    "fr": {
+      "name": "Mahjong",
+      "description": "Piochez et défaussez des tuiles pour former des combinaisons dans votre main.",
+      "step": "Ouvrez une manche d’initiation dans une application de mah-jong. Repérez deux tuiles identiques, puis trois tuiles qui se suivent dans la même couleur.",
+      "kit": "Jeu de mah-jong emprunté ou application d’apprentissage, règles de base"
+    },
+    "de": {
+      "name": "Mahjong",
+      "description": "Ziehe Spielsteine und wirf andere ab, um Kombinationen zu bilden.",
+      "step": "Öffne eine Übungsrunde in einer Mahjong-App. Suche zwei gleiche Steine und dann drei aufeinanderfolgende Steine derselben Farbe.",
+      "kit": "Geliehenes Mahjong-Set oder Lern-App, Kurzanleitung"
+    }
+  }
+}

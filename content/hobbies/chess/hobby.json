@@ -1,0 +1,68 @@
+{
+  "order": 1540,
+  "kind": "hobby",
+  "formats": ["solo", "group"],
+  "tags": ["strategy", "boardTactics"],
+  "categories": ["games"],
+  "fit": "puzzle",
+  "difficulty": "easy",
+  "competition": true,
+  "budget": 0,
+  "usual": 75,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home", "community"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Chess",
+      "description": "Look for strong moves in puzzles, play the computer or meet an opponent online or across a board.",
+      "step": "Open a mate-in-one puzzle. Find the move that leaves the king in check with no escape. Then play a short game against a beginner-level computer.",
+      "kit": "A free chess app or website. For over-the-board play, a board and pieces."
+    },
+    "ru": {
+      "name": "Шахматы",
+      "description": "Настольная игра, в которой нужно поставить мат королю соперника.",
+      "step": "Открой задачу «мат в один ход». Попробуй поставить шах так, чтобы у короля соперника не было ни одного способа спастись.",
+      "kit": "Шахматный сайт или приложение. Для игры за столом подойдут доска и фигуры."
+    },
+    "zh": {
+      "name": "国际象棋",
+      "description": "可以自己做棋题、与电脑对弈，也可以在线上或棋盘两侧与人交手。",
+      "step": "打开一道一步杀棋题，找出让对方的王无法解围的一步，然后与初级电脑下盘棋。",
+      "kit": "免费的国际象棋应用或网站；面对面对弈时用棋盘和棋子。"
+    },
+    "ja": {
+      "name": "チェス",
+      "description": "詰めの問題でよい手を探したり、コンピューターやオンラインの相手と対局したり、盤を挟んで遊んだりできます。",
+      "step": "1手詰めの問題を開き、相手のキングがチェックを逃れられない手を探します。次に初級のコンピューターと一局指してみましょう。",
+      "kit": "無料のチェスアプリやサイト。対面で指すなら盤と駒。"
+    },
+    "es": {
+      "name": "Ajedrez",
+      "description": "Busca buenas jugadas en problemas, juega contra el ordenador o enfréntate a otra persona en línea o ante el tablero.",
+      "step": "Abre un problema de mate en una jugada. Busca el movimiento que deja al rey en jaque sin salida. Después, juega contra el ordenador en el nivel inicial.",
+      "kit": "Una web o aplicación gratuita de ajedrez. Para jugar en mesa, un tablero y piezas."
+    },
+    "fr": {
+      "name": "Échecs",
+      "description": "Cherchez de bons coups dans des problèmes, jouez contre l’ordinateur ou affrontez une personne en ligne ou devant un échiquier.",
+      "step": "Ouvrez un problème de mat en un coup. Trouvez le coup qui met le roi en échec sans issue, puis jouez contre l’ordinateur au niveau débutant.",
+      "kit": "Un site ou une application d’échecs gratuite. Pour jouer sur table, un échiquier et des pièces."
+    },
+    "de": {
+      "name": "Schach",
+      "description": "Finde gute Züge in Schachaufgaben und spiele gegen den Computer oder gegen andere, online oder am Brett.",
+      "step": "Öffne eine Matt-in-eins-Aufgabe. Finde den Zug, der den König ohne Ausweg ins Schach setzt. Spiele danach gegen den Computer auf der leichtesten Stufe.",
+      "kit": "Eine kostenlose Schach-App oder Website. Für eine Partie am Tisch brauchst du Brett und Figuren."
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "order": 300,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["miniatures", "modelAssembly"],
+  "categories": ["craft"],
+  "fit": "texture",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 12,
+  "usual": 120,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Miniature rooms",
+      "description": "Build tiny furniture and arrange it inside a room that fits in your hands.",
+      "step": "Turn a small box into a reading nook with a folded card chair and a shelf of paper books.",
+      "kit": "Box, card, paper scraps, glue, ruler"
+    },
+    "ru": {
+      "name": "Кукольные миниатюры",
+      "description": "Изготовление маленьких моделей комнат и мебели.",
+      "step": "Возьми коробку из-под обуви. Вырежи прямоугольник из картона и согни его под прямым углом, чтобы получились сиденье и спинка кресла. Поставь его в коробку.",
+      "kit": "Коробка, тонкий картон, ножницы, линейка."
+    },
+    "zh": {
+      "name": "微型房间",
+      "description": "做几件小家具，把它们摆进一个两手就能捧起的迷你房间。",
+      "step": "将一个小盒子变成一个阅读角，里面有折叠的卡片椅和纸质书架。",
+      "kit": "盒子、卡片、纸屑、胶水、尺子"
+    },
+    "ja": {
+      "name": "ミニチュアの部屋",
+      "description": "小さな家具を作って、部屋の中に手に収まるサイズの家具を並べましょう。",
+      "step": "小さな箱を、折りたたんだカードチェアと紙の本の棚を備えた読書コーナーに変えます。",
+      "kit": "箱、カード、紙くず、のり、定規"
+    },
+    "es": {
+      "name": "Habitaciones en miniatura",
+      "description": "Construye muebles pequeños y colócalos dentro de una habitación que quepa en tus manos.",
+      "step": "Convierta una caja pequeña en un rincón de lectura con una silla de cartón plegada y un estante con libros de papel.",
+      "kit": "Caja, cartulina, trozos de papel, pegamento, regla."
+    },
+    "fr": {
+      "name": "Chambres miniatures",
+      "description": "Construisez de petits meubles et disposez-les dans une pièce qui tient dans vos mains.",
+      "step": "Transformez une petite boîte en coin lecture avec une chaise en carton pliée et une étagère remplie de livres papier.",
+      "kit": "Boîte, carte, chutes de papier, colle, règle"
+    },
+    "de": {
+      "name": "Miniaturzimmer",
+      "description": "Baue winzige Möbel und ordne sie in einem Raum an, der in deine Hände passt.",
+      "step": "Verwandle eine kleine Schachtel in eine Leseecke mit einem Stuhl aus gefaltetem Karton und einem Regal mit Papierbüchern.",
+      "kit": "Schachtel, Karton, Papierreste, Kleber, Lineal"
+    }
+  }
+}

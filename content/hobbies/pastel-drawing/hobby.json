@@ -1,0 +1,75 @@
+{
+  "order": 530,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["drawing", "shading", "colourLayering"],
+  "categories": ["art"],
+  "fit": "colour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 12,
+  "usual": 60,
+  "ongoing": 2,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Pastels and textured paper",
+      "name": "Pastel drawing",
+      "description": "Blend soft colour directly with the side and tip of a pastel stick.",
+      "step": "Draw a pear in three colours. Lay in its shadow with a fourth colour and leave a patch of paper for the highlight.",
+      "kit": "Soft pastels, textured paper, pear"
+    },
+    "ru": {
+      "sessionCostNote": "Пастель и фактурная бумага",
+      "name": "Пастель",
+      "description": "Рисование цветными мелками из спрессованного пигмента.",
+      "step": "Поставь грушу рядом с листом. Выбери три цвета: для светлой стороны, тёмной стороны и тени на столе. Нарисуй грушу крупными пятнами.",
+      "kit": "Мягкая пастель, фактурная бумага, груша."
+    },
+    "zh": {
+      "sessionCostNote": "粉彩和有纹理的纸",
+      "name": "粉彩画",
+      "description": "直接将柔和的颜色与粉彩棒的侧面和尖端混合。",
+      "step": "用三种颜色画一个梨，再用第四种颜色画阴影。梨上最亮的一小块留白，让纸的颜色透出来。",
+      "kit": "软粉彩棒、有纹理的画纸、一个梨"
+    },
+    "ja": {
+      "sessionCostNote": "パステルと目のある紙",
+      "name": "パステル画",
+      "description": "パステルスティックの側面と先端に柔らかいカラーを直接ブレンドします。",
+      "step": "3色のパステルで洋梨を描き、4色目で影を加えます。光が当たっていちばん明るく見えるところは塗らず、紙の色を残します。",
+      "kit": "ソフトパステル、表面に凹凸のある画用紙、洋梨"
+    },
+    "es": {
+      "sessionCostNote": "Pasteles y papel texturizado",
+      "name": "Dibujo al pastel",
+      "description": "Difumina el color suave directamente con el costado y la punta de una barra de pastel.",
+      "step": "Dibuja una pera con tres colores y usa un cuarto para la sombra. Deja sin pintar una pequeña zona donde la luz dé de lleno en la pera.",
+      "kit": "Pasteles suaves, papel texturizado, pera."
+    },
+    "fr": {
+      "sessionCostNote": "Pastels et papier texturé",
+      "name": "Dessin au pastel",
+      "description": "Mélangez les couleurs douces directement avec le côté et la pointe d'un bâtonnet de pastel.",
+      "step": "Dessinez une poire avec trois couleurs. Ajoutez son ombre avec une quatrième et laissez une petite zone de papier blanc à l’endroit où tombe la lumière.",
+      "kit": "Pastels tendres, papier texturé, poire"
+    },
+    "de": {
+      "sessionCostNote": "Pastellkreiden und strukturiertes Papier",
+      "name": "Pastellzeichnung",
+      "description": "Mische sanfte Farben direkt mit der Seite und der Spitze eines Pastellstifts.",
+      "step": "Zeichne eine Birne in drei Farben. Trage eine vierte Farbe in den Schatten auf und lasse ein Stück Papier für die Hervorhebung frei.",
+      "kit": "Weiche Pastellkreiden, strukturiertes Papier, eine Birne"
+    }
+  }
+}

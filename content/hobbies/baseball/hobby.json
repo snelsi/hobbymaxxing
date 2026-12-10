@@ -1,0 +1,68 @@
+{
+  "order": 2470,
+  "kind": "hobby",
+  "formats": ["solo", "group", "guided"],
+  "tags": ["ballGames", "teamPlay", "coordination"],
+  "categories": ["sports"],
+  "fit": "movement",
+  "difficulty": "careful",
+  "competition": true,
+  "budget": 25,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "activePace",
+  "places": ["outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Baseball",
+      "description": "Take turns batting, running bases and fielding for your team.",
+      "step": "Toss a pair of rolled socks gently upwards and catch it with two hands. Outdoors, try short catches with a soft practice ball and a partner. Ask a local club about a beginner session with loan gear.",
+      "kit": "Socks to start. A soft practice ball for catch. Bring a glove and use club bats, helmets and balls at a team session."
+    },
+    "ru": {
+      "name": "Бейсбол",
+      "description": "В бейсболе команды по очереди атакуют и защищаются. Отбив мяч, беги от базы к базе, пока соперники пытаются вернуть его в игру.",
+      "step": "Слегка подбрось свёрнутые носки и поймай двумя руками. На улице попробуй с партнёром короткие броски мягким тренировочным мячом. Узнай в клубе, есть ли занятие для новичков с прокатным инвентарём.",
+      "kit": "Для начала хватит носков, для бросков нужен мягкий мяч. На тренировку возьми перчатку, а биту, шлем и мячи уточни в клубе."
+    },
+    "zh": {
+      "name": "棒球",
+      "description": "和队友轮流击球、跑垒和守备。",
+      "step": "把袜子卷成球轻轻抛起，用双手接住。到室外和搭档用软球练短距离传接，再问当地俱乐部有没有提供器材的入门课。",
+      "kit": "入门用袜子，传接练习用软球。参加球队训练带上手套，球棒、头盔和球可向俱乐部借。"
+    },
+    "ja": {
+      "name": "野球",
+      "description": "チームで打つ、走塁する、守る役割を交代します。",
+      "step": "丸めた靴下を軽く上に投げ、両手で受けます。外では柔らかい練習球で相手と短いキャッチボールを。近くのクラブに道具を借りられる初心者練習があるか聞きましょう。",
+      "kit": "はじめは靴下。キャッチボールには練習球。チーム練習にはグローブと、クラブで借りるバット、ヘルメット、ボールを使います。"
+    },
+    "es": {
+      "name": "Béisbol",
+      "description": "Turnaos para batear, correr las bases y defender en equipo.",
+      "step": "Lanza suavemente un par de calcetines enrollados y atrápalo con las dos manos. Fuera, prueba pases cortos con una pelota blanda y otra persona. Pregunta en un club por una sesión inicial con material de préstamo.",
+      "kit": "Calcetines para empezar y una pelota blanda para lanzar. Para entrenar en equipo, lleva un guante y usa el bate, el casco y las pelotas del club."
+    },
+    "fr": {
+      "name": "Baseball",
+      "description": "Alternez les passages à la batte, les courses entre les bases et les phases de défense.",
+      "step": "Lancez doucement une paire de chaussettes roulée et rattrapez-la à deux mains. Dehors, faites des passes courtes avec une balle souple et un partenaire. Demandez à un club s’il prête du matériel pour ses séances d’initiation.",
+      "kit": "Des chaussettes pour commencer et une balle souple pour les passes. Pour la séance d’équipe, prenez un gant et utilisez les battes, casques et balles du club."
+    },
+    "de": {
+      "name": "Baseball",
+      "description": "Wechsle dich mit deinem Team beim Schlagen, Laufen zwischen den Bases und Verteidigen ab.",
+      "step": "Wirf ein Paar zusammengerollte Socken leicht hoch und fang es mit beiden Händen. Probier draußen mit einer zweiten Person kurze Würfe mit einem weichen Ball. Frag bei einem Verein nach Probetraining und Leihausrüstung.",
+      "kit": "Socken zum Einstieg, ein weicher Ball für die Fangübung. Fürs Teamtraining einen Handschuh und Schläger, Helm und Bälle vom Verein."
+    }
+  }
+}

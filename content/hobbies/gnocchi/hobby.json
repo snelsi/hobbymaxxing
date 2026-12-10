@@ -1,0 +1,69 @@
+{
+  "order": 1320,
+  "kind": "oneOff",
+  "family": "pasta",
+  "formats": ["solo"],
+  "tags": ["doughShaping", "handRolling"],
+  "categories": ["food"],
+  "fit": "flavour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 5,
+  "usual": 75,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Gnocchi",
+      "description": "Shape soft potato dough into little ridged dumplings.",
+      "step": "Use a cooked, cooled potato to make a small dough. Roll one rope, cut it into pillows and cook a test piece.",
+      "kit": "Cooked potato, flour, fork, pot"
+    },
+    "ru": {
+      "name": "Ньокки",
+      "description": "Приготовление небольших клёцок из картофельного теста.",
+      "step": "По рецепту смешай варёный картофель с мукой, скатай тесто в жгут и нарежь на кусочки. При желании прокати их по вилке для рельефа. Свари по рецепту.",
+      "kit": "Варёный картофель, мука, вилка, кастрюля."
+    },
+    "zh": {
+      "name": "做意式土豆团子",
+      "description": "把软软的土豆面团切成小块，再用叉子压出纹路。",
+      "step": "按食谱把煮熟的土豆和面粉拌成面团。搓成长条，切成小块，先煮一块试试。",
+      "kit": "煮熟的土豆、面粉、叉子、锅"
+    },
+    "ja": {
+      "name": "ニョッキ",
+      "description": "じゃがいものやわらかい生地を小さく切り、フォークで筋をつけます。",
+      "step": "レシピに沿って、ゆでたじゃがいもに小麦粉を混ぜます。棒状に伸ばして小さく切り、一つゆでて具合を確かめます。",
+      "kit": "調理したジャガイモ、小麦粉、フォーク、鍋"
+    },
+    "es": {
+      "name": "Ñoquis",
+      "description": "Da forma a pequeños ñoquis de patata y márcales surcos con un tenedor.",
+      "step": "Sigue una receta para mezclar patata cocida con harina. Forma un cilindro con la masa, córtalo en trocitos y cuece uno para probar.",
+      "kit": "Patata cocida, harina, tenedor, olla"
+    },
+    "fr": {
+      "name": "Gnocchis",
+      "description": "Façonnez de petits gnocchis de pomme de terre et striez-les à la fourchette.",
+      "step": "Suivez une recette pour mélanger une pomme de terre cuite avec de la farine. Roulez la pâte en boudin, découpez-la en petits morceaux et faites-en cuire un pour essayer.",
+      "kit": "Pomme de terre cuite, farine, fourchette, pot"
+    },
+    "de": {
+      "name": "Gnocchi",
+      "description": "Aus weichem Kartoffelteig kleine geriffelte Knödel formen.",
+      "step": "Mische gekochte Kartoffeln und Mehl nach einem Rezept. Rolle den Teig zu einem Strang, schneide ihn in kleine Stücke und koche eins zur Probe.",
+      "kit": "Gekochte Kartoffel, Mehl, Gabel, Topf"
+    }
+  }
+}

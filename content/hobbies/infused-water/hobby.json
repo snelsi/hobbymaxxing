@@ -1,0 +1,68 @@
+{
+  "order": 1370,
+  "kind": "oneOff",
+  "formats": ["solo"],
+  "tags": ["herbs", "flavourPairing"],
+  "categories": ["food"],
+  "fit": "flavour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 3,
+  "usual": 15,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Infused water",
+      "description": "Layer fresh herbs and fruit in chilled water and compare their aromas.",
+      "step": "Fill two glasses with water. Add mint to one and sliced cucumber to the other. Chill both, then compare their aromas and flavours.",
+      "kit": "Water, mint, cucumber, glasses, fridge"
+    },
+    "ru": {
+      "name": "Фруктовая вода",
+      "description": "Приготовление воды с фруктами, овощами или травами.",
+      "step": "Положи мяту в один стакан воды, а два ломтика огурца в другой. Охлади оба стакана и сравни вкус.",
+      "kit": "Вода, мята, огурец, два стакана, холодильник."
+    },
+    "zh": {
+      "name": "制作水果风味水",
+      "description": "将新鲜香草和水果分层放入冷水中并比较它们的香气。",
+      "step": "往两个杯子里倒入冷水。一杯加薄荷，另一杯加黄瓜片，一起放进冰箱冷藏。取出后比较香气和味道。",
+      "kit": "水、薄荷、黄瓜、两个水杯、冰箱"
+    },
+    "ja": {
+      "name": "フルーツウォーター作り",
+      "description": "新鮮なハーブやフルーツを冷水に入れて重ねて香りを比べてみましょう。",
+      "step": "二つのグラスに水を注ぎ、片方にミント、もう片方に薄切りのキュウリを入れます。冷蔵庫で冷やして香りを比べましょう。",
+      "kit": "水、ミント、キュウリ、グラス、冷蔵庫"
+    },
+    "es": {
+      "name": "Agua aromatizada",
+      "description": "Pon fruta fresca y hierbas en agua fría y compara los sabores que le dan.",
+      "step": "Sirve agua fría en dos vasos. Pon menta en uno y pepino en el otro. Déjalos enfriar y compara los sabores.",
+      "kit": "Agua, menta, pepino, vasos, nevera."
+    },
+    "fr": {
+      "name": "Eau aromatisée",
+      "description": "Disposez des herbes fraîches et des fruits dans de l'eau glacée et comparez leurs arômes.",
+      "step": "Versez de l’eau dans deux verres. Ajoutez de la menthe dans l’un et des rondelles de concombre dans l’autre. Placez les verres au frais, puis comparez les arômes.",
+      "kit": "Eau, menthe, concombre, verres, réfrigérateur"
+    },
+    "de": {
+      "name": "Aromatisiertes Wasser",
+      "description": "Lege frische Kräuter und Früchte in gekühltes Wasser und vergleiche deren Aromen.",
+      "step": "Fülle zwei Gläser mit kaltem Wasser. Gib in eins Minze und ins andere Gurke. Stell beide kalt und vergleiche dann den Geschmack.",
+      "kit": "Wasser, Minze, Gurke, Gläser, Kühlschrank"
+    }
+  }
+}

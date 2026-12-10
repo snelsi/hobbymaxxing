@@ -1,0 +1,68 @@
+{
+  "order": 1980,
+  "kind": "oneOff",
+  "formats": ["guided"],
+  "tags": ["repair", "volunteering"],
+  "categories": ["social", "craft"],
+  "fit": "people",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 120,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["community"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Repair cafe",
+      "description": "Work alongside volunteers to understand and mend an everyday item.",
+      "step": "Look at a split seam and see where the fabric edges should meet. Try three stitches on a scrap. If you want help with the item itself, you can bring it to a repair café.",
+      "kit": "A scrap, needle and thread to practise. An open repair café session for help with a repair."
+    },
+    "ru": {
+      "name": "Ремонтное кафе",
+      "description": "Открытые встречи, на которых участники чинят вещи с помощью добровольцев.",
+      "step": "Возьми вещь с разошедшимся швом и посмотри, где края ткани должны сходиться. На ненужном лоскуте попробуй три стежка. Если нужна помощь с самой вещью, её можно принести на встречу ремонтного кафе.",
+      "kit": "Лоскут, игла и нитка для пробы. Для совместного ремонта нужна открытая встреча."
+    },
+    "zh": {
+      "name": "修理咖啡馆",
+      "description": "与志愿者一起了解和修补日常用品。",
+      "step": "找一件开线的物品，看看布边原来在哪里相接。在废布上先试缝三针。如果需要帮忙修物品，可以带到开放的维修聚会。",
+      "kit": "练习需要废布、针和线。一起维修需要参加开放的维修活动。"
+    },
+    "ja": {
+      "name": "リペアカフェ",
+      "description": "ボランティアと一緒に日用品を理解して修理しましょう。",
+      "step": "ほつれた縫い目を見て、生地の端が合う位置を確認します。不要な布で三針試します。品物自体の修理に助けが必要なら、修理カフェに持参できます。",
+      "kit": "練習には端切れ、針、糸。手伝ってもらうには公開の修理会が必要です。"
+    },
+    "es": {
+      "name": "Café de reparación",
+      "description": "Trabaja con personas voluntarias para averiguar cómo funciona un objeto y repararlo.",
+      "step": "Mira una costura abierta y localiza dónde deberían juntarse los bordes. Haz tres puntadas en un retal. Si necesitas ayuda con el objeto, puedes llevarlo a un encuentro de reparación.",
+      "kit": "Retal, aguja e hilo para probar. Para reparar en grupo, un encuentro abierto."
+    },
+    "fr": {
+      "name": "Café de réparation",
+      "description": "Travaillez aux côtés de bénévoles pour comprendre et réparer un objet du quotidien.",
+      "step": "Observez une couture décousue et repérez où les bords se rejoignent. Faites trois points sur une chute. Si vous avez besoin d’aide pour l’objet, vous pourrez l’apporter à un atelier de réparation ouvert.",
+      "kit": "Une chute, une aiguille et du fil pour l’exercice. Une rencontre ouverte pour une réparation accompagnée."
+    },
+    "de": {
+      "name": "Reparaturcafé",
+      "description": "Arbeite mit Freiwilligen zusammen, um einen Alltagsgegenstand zu verstehen und zu reparieren.",
+      "step": "Schau dir eine offene Naht an und finde heraus, wo die Stoffkanten zusammengehören. Probiere drei Stiche auf einem Stoffrest. Wenn du beim Stück selbst Hilfe brauchst, kannst du es zum Repair-Café mitnehmen.",
+      "kit": "Stoffrest, Nadel und Faden zum Üben. Für die gemeinsame Reparatur ein offenes Treffen."
+    }
+  }
+}

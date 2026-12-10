@@ -1,0 +1,68 @@
+{
+  "order": 750,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["wildlife", "speciesID", "fieldNotes"],
+  "categories": ["nature"],
+  "fit": "observe",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Butterfly watching",
+      "description": "Watch a butterfly’s flight until it settles on a flower. A quick sketch of a stripe or an eyespot gives you something specific to look up after it flies away.",
+      "step": "Watch one sunny patch for ten minutes and draw the markings of the first butterfly that lands.",
+      "kit": "Field guide, notebook, pencil"
+    },
+    "ru": {
+      "name": "Наблюдение за бабочками",
+      "description": "Наблюдение за бабочками и определение их по рисунку на крыльях.",
+      "step": "Задержись у солнечной клумбы на десять минут. Когда бабочка сядет, заметь пару пятен на крыльях и сверься с определителем.",
+      "kit": "Местный определитель бабочек, блокнот, карандаш."
+    },
+    "zh": {
+      "name": "赏蝶",
+      "description": "目送蝴蝶停在花上，速写翅上的条纹或眼斑。即使它飞走了，你也能凭记录翻图鉴辨认。",
+      "step": "观察阳光明媚的地方十分钟，并画出第一只着陆的蝴蝶的标记。",
+      "kit": "现场指南、笔记本、铅笔"
+    },
+    "ja": {
+      "name": "蝶観察",
+      "description": "チョウが花にとまるまで、飛び方を目で追います。羽の筋や目玉模様を描き留めておくと、飛び去ったあとでも図鑑で調べられます。",
+      "step": "晴れた場所を 10 分間観察し、最初に着陸した蝶の模様を描きます。",
+      "kit": "フィールドガイド、ノート、鉛筆"
+    },
+    "es": {
+      "name": "Observación de mariposas",
+      "description": "Sigue el vuelo de una mariposa hasta que se pose en una flor. Dibuja una raya o un ocelo del ala para poder buscar la especie cuando se vaya.",
+      "step": "Observa una zona soleada durante diez minutos y dibuja las marcas de la primera mariposa que aterrice.",
+      "kit": "Guía de campo, cuaderno, lápiz."
+    },
+    "fr": {
+      "name": "Observation des papillons",
+      "description": "Suivez un papillon des yeux jusqu’à ce qu’il se pose. Croquez une rayure ou un ocelle pour pouvoir consulter le guide après son envol.",
+      "step": "Observez une zone ensoleillée pendant dix minutes et dessinez les marques du premier papillon qui atterrit.",
+      "kit": "Guide de terrain, cahier, crayon"
+    },
+    "de": {
+      "name": "Schmetterlingsbeobachtung",
+      "description": "Folge einem Schmetterling mit den Augen, bis er landet. Zeichne einen Streifen oder Augenfleck ab, damit du später im Bestimmungsbuch nachsehen kannst.",
+      "step": "Beobachte zehn Minuten lang einen sonnigen Fleck und zeichne die Markierungen des ersten Schmetterlings, der landet.",
+      "kit": "Schmetterlingsführer, Notizbuch, Bleistift"
+    }
+  }
+}

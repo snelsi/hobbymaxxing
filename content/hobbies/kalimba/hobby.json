@@ -1,0 +1,68 @@
+{
+  "order": 1060,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["pluckedNotes", "melody"],
+  "categories": ["music"],
+  "fit": "rhythm",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 22,
+  "usual": 45,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Kalimba",
+      "description": "Pluck metal tines with your thumbs to pick out a small melody.",
+      "step": "Find the middle note and the two notes beside it. Play a three-note phrase twice with a steady pulse.",
+      "kit": "Tuned kalimba, note chart"
+    },
+    "ru": {
+      "name": "Калимба",
+      "description": "Игра на небольшом инструменте с металлическими язычками.",
+      "step": "По очереди нажми большим пальцем на средний язычок и на два соседних. Запомни порядок и повтори его в том же ритме.",
+      "kit": "Настроенная калимба, схема нот."
+    },
+    "zh": {
+      "name": "卡林巴",
+      "description": "用拇指拨动金属音片，弹出一小段旋律。",
+      "step": "找到中间的音符和旁边的两个音符。以稳定的节奏演奏两次三音符乐句。",
+      "kit": "调音卡林巴琴，音符表"
+    },
+    "ja": {
+      "name": "カリンバ",
+      "description": "親指で金属の板をはじき、短いメロディーを弾きます。",
+      "step": "中央の音符とその隣の 2 つの音符を見つけます。安定したパルスで 3 音符のフレーズを 2 回演奏します。",
+      "kit": "チューニングされたカリンバ、ノートチャート"
+    },
+    "es": {
+      "name": "Kalimba",
+      "description": "Pulsa las láminas de metal con los pulgares para tocar una melodía corta.",
+      "step": "Busca la lámina del centro y las dos que tiene al lado. Tócalas en un orden que puedas recordar y repite la secuencia al mismo ritmo.",
+      "kit": "Kalimba afinada, tabla de notas."
+    },
+    "fr": {
+      "name": "Kalimba",
+      "description": "Pincez les lamelles métalliques avec les pouces pour jouer un petit air.",
+      "step": "Trouvez la note du milieu et les deux notes à côté. Jouez deux fois une phrase de trois notes avec une pulsation constante.",
+      "kit": "Kalimba accordée, tableau de notes"
+    },
+    "de": {
+      "name": "Kalimba",
+      "description": "Zupfe die Metallzungen mit den Daumen und spiele eine kurze Melodie.",
+      "step": "Suche die mittlere Note und die beiden Noten daneben. Spiele eine dreitönige Phrase zweimal mit gleichmäßigem Puls.",
+      "kit": "Gestimmte Kalimba, Notentabelle"
+    }
+  }
+}

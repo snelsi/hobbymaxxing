@@ -1,0 +1,68 @@
+{
+  "order": 790,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["botany", "specimens", "paperCraft"],
+  "categories": ["nature", "collect"],
+  "fit": "observe",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 3,
+  "usual": 30,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["outdoors", "home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Flower pressing",
+      "description": "Preserve flat flowers and leaves between sheets of absorbent paper.",
+      "step": "Place a fallen petal and two leaves inside folded paper under heavy books. Date the sheet and revisit after drying.",
+      "kit": "Fallen plant material, paper, books"
+    },
+    "ru": {
+      "name": "Гербарий",
+      "description": "Сушка и хранение растений в плоском виде.",
+      "step": "Положи опавший лист между двумя листами впитывающей бумаги и придави книгой. После высыхания подпиши место и дату находки.",
+      "kit": "Опавший лист, впитывающая бумага, тяжёлая книга."
+    },
+    "zh": {
+      "name": "压花",
+      "description": "将扁平的花朵和叶子放在吸水纸之间。",
+      "step": "将一片落下的花瓣和两片叶子放入折叠纸内，放在厚书下面。在纸上注明日期并在干燥后重新检查。",
+      "kit": "倒下的植物材料、纸张、书籍"
+    },
+    "ja": {
+      "name": "押し花",
+      "description": "平らな花や葉を吸収紙の間に挟んで保存します。",
+      "step": "落ちた花びらと2枚の葉を、折り畳んだ紙の中に入れ、重い本の下に置きます。シートに日付を記入し、乾燥後に再度確認します。",
+      "kit": "落ちた植物材料、紙、書籍"
+    },
+    "es": {
+      "name": "Prensado de flores",
+      "description": "Conserva las flores y hojas planas entre hojas de papel absorbente.",
+      "step": "Pon un pétalo caído y dos hojas entre dos caras de un papel doblado. Déjalo bajo unos libros pesados. Anota la fecha y comprueba el resultado cuando se hayan secado.",
+      "kit": "Material vegetal caído, papel, libros."
+    },
+    "fr": {
+      "name": "Pressage de fleurs",
+      "description": "Conservez les fleurs et les feuilles plates entre des feuilles de papier absorbant.",
+      "step": "Placez un pétale tombé et deux feuilles dans du papier plié sous des livres lourds. Datez la feuille et revisitez-la après séchage.",
+      "kit": "Matières végétales tombées, papier, livres"
+    },
+    "de": {
+      "name": "Blumenpressen",
+      "description": "Bewahre flache Blüten und Blätter zwischen saugfähigen Papierbögen auf.",
+      "step": "Lege ein abgefallenes Blütenblatt und zwei Blätter in gefaltetes Papier unter schwere Bücher. Datiere das Blatt und überprüfe es nach dem Trocknen noch einmal.",
+      "kit": "Herabgefallene Blätter und Blüten, saugfähiges Papier, Bücher"
+    }
+  }
+}

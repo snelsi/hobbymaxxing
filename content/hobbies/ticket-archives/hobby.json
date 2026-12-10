@@ -1,0 +1,68 @@
+{
+  "order": 1850,
+  "kind": "oneOff",
+  "formats": ["solo"],
+  "tags": ["archives", "collecting"],
+  "categories": ["collect"],
+  "fit": "observe",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 45,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Ticket archives",
+      "description": "Turn saved tickets into a small archive of places you have visited.",
+      "step": "Choose three tickets, note a memory for each and store them in date order in sleeves.",
+      "kit": "Old tickets, sleeves, paper labels"
+    },
+    "ru": {
+      "name": "Коллекционирование билетов",
+      "description": "Сбор и хранение билетов с поездок, концертов и выставок.",
+      "step": "Найди три билета. Подпиши дату и одну деталь, которая вспоминается, и сложи в прозрачные карманы.",
+      "kit": "Старые билеты, прозрачные карманы, бумажные этикетки."
+    },
+    "zh": {
+      "name": "整理门票",
+      "description": "把留下来的门票整理成一本小档案，记下你去过哪些地方。",
+      "step": "挑三张旧票，分别写下一段和它有关的回忆。按日期排列，把票和字条一起装进透明收纳袋。",
+      "kit": "旧票、透明收纳袋、纸标签"
+    },
+    "ja": {
+      "name": "チケットアーカイブ",
+      "description": "保存したチケットを、訪れた場所の小さなアーカイブに変えます。",
+      "step": "チケットを3枚選び、それぞれに思い出をメモし、日付順にスリーブに入れて保管します。",
+      "kit": "古いチケット、スリーブ、紙ラベル"
+    },
+    "es": {
+      "name": "Archivos de entradas",
+      "description": "Convierta las entradas guardadas en un pequeño archivo de los lugares que ha visitado.",
+      "step": "Elige tres entradas. Anota un recuerdo de cada una y ordénalas por fecha en fundas.",
+      "kit": "Billetes viejos, fundas, etiquetas de papel."
+    },
+    "fr": {
+      "name": "Archives de billets",
+      "description": "Transformez les billets enregistrés en une petite archive des lieux que vous avez visités.",
+      "step": "Choisissez trois billets, notez un souvenir pour chacun et rangez-les par ordre chronologique dans des pochettes.",
+      "kit": "Vieux billets, pochettes, étiquettes en papier"
+    },
+    "de": {
+      "name": "Ticketarchive",
+      "description": "Verwandle gespeicherte Tickets in ein kleines Archiv der von dir besuchten Orte.",
+      "step": "Wähle drei Tickets aus, notiere dir jeweils eine Erinnerung und bewahre sie in der Reihenfolge ihres Datums in Hüllen auf.",
+      "kit": "Alte Tickets, Hüllen, Papieretiketten"
+    }
+  }
+}

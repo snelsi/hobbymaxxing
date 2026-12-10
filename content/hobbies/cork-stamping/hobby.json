@@ -1,0 +1,69 @@
+{
+  "order": 260,
+  "kind": "oneOff",
+  "family": "stamp-prints",
+  "formats": ["solo"],
+  "tags": ["printmaking", "repeatingMotifs"],
+  "categories": ["craft"],
+  "fit": "texture",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 4,
+  "usual": 40,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Cork stamping",
+      "description": "Turn simple repeated prints into a border or a sheet of wrapping paper.",
+      "step": "Use cork ends as dots in two colours. Print them in offset rows across a strip of kraft paper.",
+      "kit": "Corks, washable paint, plate, paper"
+    },
+    "ru": {
+      "name": "Штампы из пробок",
+      "description": "Печать узоров пробкой, смоченной в краске.",
+      "step": "Обмакни торец пробки в краску и сделай несколько отпечатков на бумаге. Другой пробкой добавь отпечатки второго цвета.",
+      "kit": "Две пробки, смываемая краска, блюдце, бумага."
+    },
+    "zh": {
+      "name": "软木塞拓印",
+      "description": "用软木塞反复盖印，在纸边印一圈花纹，也可以印满一整张当包装纸。",
+      "step": "用软木塞的平面蘸两种颜色，在牛皮纸上盖出一排排错开的圆点。",
+      "kit": "软木塞、水洗颜料、调色用的盘子、纸"
+    },
+    "ja": {
+      "name": "コルクはんこ",
+      "description": "コルクのはんこを繰り返し押して、紙の縁を飾ったり包装紙を作ったりします。",
+      "step": "コルクの平らな面に絵の具をつけ、紙に押します。2色で、少しずつ位置をずらしながら点を並べます。",
+      "kit": "コルク、洗える塗料、皿、紙"
+    },
+    "es": {
+      "name": "Estampación con corchos",
+      "description": "Repite la marca de un tapón de corcho para decorar un borde o una hoja de papel de regalo.",
+      "step": "Moja los extremos planos de dos corchos en pinturas de distinto color. Estampa puntos en filas alternas sobre una tira de papel.",
+      "kit": "Corchos, pintura lavable, plato, papel."
+    },
+    "fr": {
+      "name": "Tampons en liège",
+      "description": "Répétez le motif d’un bouchon de liège pour décorer une bordure ou du papier cadeau.",
+      "step": "Utilisez les extrémités en liège comme points de deux couleurs. Imprimez-les en lignes décalées sur une bande de papier kraft.",
+      "kit": "Bouchons, peinture lavable, assiette, papier"
+    },
+    "de": {
+      "name": "Korkstempel",
+      "description": "Stemple dasselbe Motiv mit einem Korken mehrmals, bis eine Bordüre oder Geschenkpapier entsteht.",
+      "step": "Tupfe die flachen Enden von zwei Korken in unterschiedliche Farben. Stemple damit versetzte Punktreihen auf einen Streifen Papier.",
+      "kit": "Korken, abwaschbare Farbe, Teller, Papier"
+    }
+  }
+}

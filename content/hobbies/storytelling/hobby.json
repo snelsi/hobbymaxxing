@@ -1,0 +1,68 @@
+{
+  "order": 1950,
+  "kind": "hobby",
+  "formats": ["group"],
+  "tags": ["storytelling", "oralAccounts", "performance"],
+  "categories": ["social", "art"],
+  "fit": "people",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home", "community"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Storytelling",
+      "description": "Find the shape of a true anecdote and tell it aloud to a listener.",
+      "step": "Choose one small surprise from your week. Tell it in two minutes, with a scene, a change and a final image.",
+      "kit": "Listener, quiet spot, timer"
+    },
+    "ru": {
+      "name": "Устные истории",
+      "description": "Подготовка и рассказ коротких историй вслух.",
+      "step": "Вспомни неожиданное событие. За две минуты расскажи, где ты был, что случилось и чем всё закончилось. Можно записать рассказ на диктофон.",
+      "kit": "Диктофон или слушатель."
+    },
+    "zh": {
+      "name": "讲故事",
+      "description": "找出真实轶事的形式，并将其大声讲给听众听。",
+      "step": "从你的一周中选择一个小惊喜。用两分钟的时间讲述一个场景、一个变化和一个最终的形象。",
+      "kit": "聆听者、安静的地方、计时器"
+    },
+    "ja": {
+      "name": "ストーリーテリング",
+      "description": "本当の逸話の形を見つけて、それを聞き手に声に出して伝えます。",
+      "step": "あなたの週から小さなサプライズを 1 つ選んでください。シーン、変化、最後のイメージを含めて 2 分で説明します。",
+      "kit": "リスナー、静かな場所、タイマー"
+    },
+    "es": {
+      "name": "Contar historias",
+      "description": "Encuentra la forma de una anécdota verdadera y cuéntala en voz alta a un oyente.",
+      "step": "Elige una pequeña sorpresa de tu semana. Cuéntalo en dos minutos, con una escena, un cambio y una imagen final.",
+      "kit": "Oyente, lugar tranquilo, cronómetro"
+    },
+    "fr": {
+      "name": "Raconter des histoires",
+      "description": "Trouvez la forme d’une anecdote vraie et racontez-la à haute voix à un auditeur.",
+      "step": "Choisissez une petite surprise de votre semaine. Racontez-le en deux minutes, avec une scène, un changement et une image finale.",
+      "kit": "Auditeur, endroit calme, minuterie"
+    },
+    "de": {
+      "name": "Geschichtenerzählen",
+      "description": "Finde die Form einer wahren Anekdote und erzähle sie einem Zuhörer laut.",
+      "step": "Wähle eine kleine Überraschung aus deiner Woche. Erzähle in zwei Minuten, wo du warst, was sich plötzlich geändert hat und wie es ausging.",
+      "kit": "Zuhörer, ruhiger Ort, Timer"
+    }
+  }
+}

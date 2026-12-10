@@ -1,0 +1,75 @@
+{
+  "order": 1410,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["carving", "foodDecoration"],
+  "categories": ["food", "art"],
+  "fit": "flavour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 4,
+  "usual": 40,
+  "ongoing": 2,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Fruit to carve",
+      "name": "Fruit carving",
+      "description": "Cut a piece of fruit into simple decorative forms.",
+      "step": "Slice an apple into wedges on a stable board. Make shallow V cuts in the peel and fan three slices on a plate.",
+      "kit": "Apple, small kitchen knife, board, plate"
+    },
+    "ru": {
+      "sessionCostNote": "Фрукты для нарезки",
+      "name": "Карвинг из фруктов",
+      "description": "Декоративная нарезка фруктов.",
+      "step": "На устойчивой доске нарежь яблоко дольками. Выложи несколько долек веером и попробуй сделать край узора из тонких ломтиков.",
+      "kit": "Яблоко, маленький кухонный нож, доска, тарелка."
+    },
+    "zh": {
+      "sessionCostNote": "雕刻用的水果",
+      "name": "水果雕刻",
+      "description": "将一块水果切成简单的装饰形状。",
+      "step": "将苹果放在稳定的板上切成楔形。在果皮上切出浅 V 形切口，然后将三片扇形放在盘子上。",
+      "kit": "苹果、小菜刀、木板、盘子"
+    },
+    "ja": {
+      "sessionCostNote": "カービング用の果物",
+      "name": "フルーツカービング",
+      "description": "果物をシンプルな装飾的な形に切ります。",
+      "step": "安定した台の上でリンゴをくさび形に切ります。皮に浅いV字型の切り込みを入れ、皿に3枚扇状に並べます。",
+      "kit": "リンゴ、小包丁、板、皿"
+    },
+    "es": {
+      "sessionCostNote": "Fruta para tallar",
+      "name": "Talla de fruta",
+      "description": "Corta un trozo de fruta en formas decorativas sencillas.",
+      "step": "Corta una manzana en gajos sobre una tabla firme. Haz cortes poco profundos en forma de V en la piel y coloca tres gajos en abanico en un plato.",
+      "kit": "Manzana, cuchillo de cocina pequeño, tabla, plato."
+    },
+    "fr": {
+      "sessionCostNote": "Fruits à sculpter",
+      "name": "Sculpture sur fruits",
+      "description": "Coupez un morceau de fruit en formes décoratives simples.",
+      "step": "Coupez une pomme en quartiers sur une planche stable. Faites des coupes peu profondes en V dans la peau et répartissez trois tranches sur une assiette.",
+      "kit": "Pomme, petit couteau de cuisine, planche, assiette"
+    },
+    "de": {
+      "sessionCostNote": "Obst zum Schnitzen",
+      "name": "Obstschnitzen",
+      "description": "Schneide ein Stück Obst in einfache dekorative Formen.",
+      "step": "Schneide einen Apfel auf einem stabilen Brett in Spalten. Ritze flache V-Formen in die Schale und lege drei Spalten fächerförmig auf einen Teller.",
+      "kit": "Apfel, kleines Küchenmesser, Brett, Teller"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "order": 130,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["paperCraft", "assemblage"],
+  "categories": ["craft"],
+  "fit": "texture",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 7,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Paper quilling",
+      "description": "Roll narrow paper strips into coils and arrange them like tiny tiles.",
+      "step": "Roll five loose coils, pinch one side of each and glue the teardrops into a flower.",
+      "kit": "Paper strips, toothpick, white glue, card"
+    },
+    "ru": {
+      "name": "Квиллинг",
+      "description": "Создание узоров из свёрнутых бумажных полос.",
+      "step": "Накрути бумажную полоску на зубочистку. Сними, дай виткам немного разойтись и приклей свободный конец. Сожми одну сторону, чтобы получилась капля. Сделай несколько таких деталей и приклей их на картон.",
+      "kit": "Бумажные полоски, зубочистка, клей ПВА, картон."
+    },
+    "zh": {
+      "name": "衍纸",
+      "description": "将窄纸条卷成线圈，并将它们像小瓷砖一样排列。",
+      "step": "卷成五个松散的线圈，捏住每个线圈的一侧，然后将泪滴粘成一朵花。",
+      "kit": "纸条、牙签、白胶、卡片"
+    },
+    "ja": {
+      "name": "ペーパークイリング",
+      "description": "細い紙片をコイル状に巻き、小さなタイルのように並べます。",
+      "step": "5つの緩いコイルを巻き、それぞれの片側をつまみ、涙滴を花の形に接着します。",
+      "kit": "紙片、つまようじ、白い接着剤、カード"
+    },
+    "es": {
+      "name": "Quilling de papel",
+      "description": "Enrolla tiras finas de papel y combina las espirales para componer un dibujo.",
+      "step": "Enrolla cinco rollos sueltos, pellizca un lado de cada uno y pega las lágrimas formando una flor.",
+      "kit": "Tiras de papel, palillo, cola blanca, cartulina."
+    },
+    "fr": {
+      "name": "Papier quilling",
+      "description": "Roulez des bandes de papier étroites en bobines et disposez-les comme de minuscules carreaux.",
+      "step": "Roulez cinq bobines lâches, pincez un côté de chacune et collez les larmes dans une fleur.",
+      "kit": "Bandes de papier, cure-dent, colle blanche, carte"
+    },
+    "de": {
+      "name": "Quilling aus Papier",
+      "description": "Rolle schmale Papierstreifen zu Rollen und ordne sie wie kleine Fliesen an.",
+      "step": "Rolle fünf lose Windungen, kneife jeweils eine Seite zusammen und klebe die Tropfen zu einer Blume zusammen.",
+      "kit": "Papierstreifen, Zahnstocher, Weißkleber, Karton"
+    }
+  }
+}

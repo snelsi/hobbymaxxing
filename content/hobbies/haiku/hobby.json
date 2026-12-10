@@ -1,0 +1,68 @@
+{
+  "order": 620,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["poetry", "creativeWriting"],
+  "categories": ["art"],
+  "fit": "colour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 30,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Haiku",
+      "description": "Pair two small observations in a short poem with room for silence.",
+      "step": "Write down one sound and one seasonal detail from your window. Set them side by side in three short lines.",
+      "kit": "Notebook or notes app"
+    },
+    "ru": {
+      "name": "Хайку",
+      "description": "Написание коротких стихотворений о наблюдении или моменте.",
+      "step": "Прислушайся у окна. Запиши один звук и одну примету сезона, затем опиши эту сцену в трёх строках.",
+      "kit": "Блокнот или приложение для заметок."
+    },
+    "zh": {
+      "name": "俳句",
+      "description": "把看到或听到的两个小细节放在一起，写成一首短诗。",
+      "step": "写下窗外的一种声音和一种季节细节。将它们并排排成三短线。",
+      "kit": "笔记本或笔记应用程序"
+    },
+    "ja": {
+      "name": "俳句",
+      "description": "見たことや聞いたことを二つ並べて、短い詩にします。",
+      "step": "窓から聞こえる音と季節の情報を 1 つずつ書き留めます。短い 3 行に並べて配置します。",
+      "kit": "ノートやメモアプリ"
+    },
+    "es": {
+      "name": "Haikus",
+      "description": "Reúne dos detalles que hayas observado en un poema breve y deja que se relacionen entre sí.",
+      "step": "Escribe un sonido y un detalle estacional desde tu ventana. Colóquelos uno al lado del otro en tres líneas cortas.",
+      "kit": "Aplicación de cuaderno o notas"
+    },
+    "fr": {
+      "name": "Haïku",
+      "description": "Associez deux petites observations dans un court poème avec de la place pour le silence.",
+      "step": "Notez un son et un détail saisonnier provenant de votre fenêtre. Placez-les côte à côte en trois lignes courtes.",
+      "kit": "Application de bloc-notes ou de notes"
+    },
+    "de": {
+      "name": "Haiku",
+      "description": "Kombiniere zwei kleine Beobachtungen in einem kurzen Gedicht mit Raum für Stille.",
+      "step": "Notiere ein Geräusch, das du am Fenster hörst, und ein Detail, an dem du die Jahreszeit erkennst. Setze beides in drei kurzen Zeilen nebeneinander.",
+      "kit": "Notizbuch oder Notizen-App"
+    }
+  }
+}

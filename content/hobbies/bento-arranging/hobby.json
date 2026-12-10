@@ -1,0 +1,75 @@
+{
+  "order": 1400,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["foodDecoration", "foodAssembly"],
+  "categories": ["food"],
+  "fit": "flavour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 7,
+  "usual": 50,
+  "ongoing": 3,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Ingredients for one lunch box",
+      "name": "Bento arranging",
+      "description": "Fit a lunch into a compact box using contrasting colours and shapes.",
+      "step": "Pack rice, cooked vegetables and a cooked protein into three sections. Add a bright accent and keep the box chilled until lunch.",
+      "kit": "Lunch box, cooked rice, vegetables, cooked protein"
+    },
+    "ru": {
+      "sessionCostNote": "Продукты на один обед",
+      "name": "Бэнто",
+      "description": "Подбор и укладка блюд для обеда в коробке.",
+      "step": "Разложи готовый рис, овощи и варёное яйцо по отделениям контейнера. Закрой его и убери в холодильник до обеда.",
+      "kit": "Контейнер для еды, варёный рис, овощи, варёное яйцо."
+    },
+    "zh": {
+      "sessionCostNote": "一份便当的食材",
+      "name": "便当搭配",
+      "description": "使用对比色和形状将午餐放入紧凑的盒子中。",
+      "step": "把米饭、熟蔬菜和煮好的鸡蛋分别放进饭盒的三个区域。用一块不同颜色的蔬菜点缀，午饭前把饭盒冷藏。",
+      "kit": "饭盒、米饭、熟蔬菜、熟鸡蛋或豆腐"
+    },
+    "ja": {
+      "sessionCostNote": "弁当1食分の食材",
+      "name": "お弁当作り",
+      "description": "対照的な色と形を使って、コンパクトなボックスにお弁当を詰め込みます。",
+      "step": "弁当箱を三つの区画に分け、ご飯、加熱した野菜、ゆで卵などのおかずを詰めます。色の違う野菜を添え、昼食まで冷蔵します。",
+      "kit": "弁当箱、ご飯、加熱した野菜、ゆで卵などのおかず"
+    },
+    "es": {
+      "sessionCostNote": "Ingredientes para una fiambrera",
+      "name": "Preparación de bento",
+      "description": "Prepara un almuerzo en una fiambrera pequeña y combina colores y formas.",
+      "step": "Pon arroz, verduras cocidas y algo de proteína, como huevo, en tres partes de una fiambrera. Añade un ingrediente de otro color y guarda la fiambrera en frío hasta la comida.",
+      "kit": "Lonchera, arroz cocido, verduras, proteína cocida."
+    },
+    "fr": {
+      "sessionCostNote": "Ingrédients pour une boîte-repas",
+      "name": "Composition de bentos",
+      "description": "Placez un déjeuner dans une boîte compacte en utilisant des couleurs et des formes contrastées.",
+      "step": "Répartissez du riz, des légumes cuits et un œuf dur dans trois compartiments. Ajoutez un légume d’une autre couleur et gardez la boîte au frais jusqu’au déjeuner.",
+      "kit": "Boîte à repas, riz cuit, légumes cuits et œuf dur"
+    },
+    "de": {
+      "sessionCostNote": "Zutaten für eine Lunchbox",
+      "name": "Bento gestalten",
+      "description": "Packe ein Mittagessen in eine kompakte Box mit kontrastierenden Farben und Formen.",
+      "step": "Packe Reis, gegartes Gemüse und eine Eiweißquelle wie Ei in drei Bereiche einer Dose. Setz mit einer farbigen Zutat einen Akzent und bewahre die Dose bis zum Essen kühl auf.",
+      "kit": "Lunchbox, gekochter Reis, Gemüse, gekochtes Protein"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "order": 1600,
+  "kind": "oneOff",
+  "formats": ["solo", "group"],
+  "tags": ["ballGames", "aiming"],
+  "categories": ["games"],
+  "fit": "movement",
+  "difficulty": "easy",
+  "competition": true,
+  "budget": 5,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["community"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Table football",
+      "description": "Meet a friend for a quick game of foosball. Try trapping the ball under a figure, passing it across and scoring from the pass.",
+      "step": "Watch a short game of table football. Focus on one row of figures and see how a player stops the ball and passes it to another row. If you have a table, try one pass on your own.",
+      "kit": "A video to get familiar. A table and ball to practise, plus an opponent for a match."
+    },
+    "ru": {
+      "name": "Настольный футбол",
+      "description": "Игра на столе, в которой мяч перемещают фигурками, закреплёнными на стержнях с ручками.",
+      "step": "Посмотри короткую запись игры в настольный футбол. Выбери один ряд фигурок и проследи, как игрок останавливает мяч и передаёт его в другой ряд. Если есть стол, попробуй повторить одну передачу самостоятельно.",
+      "kit": "Для разбора хватит видео. Для практики нужны стол и мяч, для матча ещё и соперник."
+    },
+    "zh": {
+      "name": "桌上足球",
+      "description": "约个朋友打局桌上足球。试着用小人停球、传球，再接传球射门。",
+      "step": "看一段桌上足球视频。盯着一排球员，观察如何停球并传给另一排。如果手边有球桌，可以自己试传一次。",
+      "kit": "了解动作只需视频。练习需要球桌和球，比赛还需要对手。"
+    },
+    "ja": {
+      "name": "テーブルサッカー",
+      "description": "友達とテーブルサッカーを一試合。人形の足元でボールを止め、パスをつなぎ、その流れでシュートしてみます。",
+      "step": "テーブルサッカーの短い試合動画を見ます。一列の人形に注目し、ボールを止めて別の列へ送る動きを確認します。台があれば、一人でパスを一回試します。",
+      "kit": "予習には動画。練習には台とボール、対戦には相手も必要です。"
+    },
+    "es": {
+      "name": "Futbolín",
+      "description": "Queda con alguien para una partida breve de futbolín. Prueba a parar la bola bajo un muñeco, pasarla y marcar desde el pase.",
+      "step": "Mira un vídeo corto de futbolín. Fíjate en una fila y observa cómo paran la pelota y la pasan a otra. Si tienes mesa, prueba un pase a solas.",
+      "kit": "Un vídeo para familiarizarte. Mesa y pelota para practicar, y un rival para jugar un partido."
+    },
+    "fr": {
+      "name": "Baby-foot",
+      "description": "Retrouvez un ami pour une partie de baby-foot. Essayez de bloquer la balle sous un joueur, de la passer puis de marquer sur cette passe.",
+      "step": "Regardez une courte vidéo de baby-foot. Suivez une rangée et observez comment le joueur bloque la balle et la passe à une autre. Si vous avez une table, essayez une passe seul.",
+      "kit": "Une vidéo pour découvrir. Une table et une balle pour pratiquer, plus un adversaire pour une partie."
+    },
+    "de": {
+      "name": "Tischfußball",
+      "description": "Triff dich mit jemandem auf eine Runde Tischfußball. Klemme den Ball unter einer Figur ein, spiele einen Pass und schließe ihn mit einem Torschuss ab.",
+      "step": "Schau ein kurzes Tischfußballvideo. Achte auf eine Figurenreihe und darauf, wie der Ball gestoppt und zur nächsten Reihe gespielt wird. Wenn du einen Tisch hast, probiere allein einen Pass.",
+      "kit": "Ein Video zum Einstieg. Tisch und Ball zum Üben, zusätzlich eine Gegenpartei fürs Spiel."
+    }
+  }
+}

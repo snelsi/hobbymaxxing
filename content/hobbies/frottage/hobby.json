@@ -1,0 +1,68 @@
+{
+  "order": 550,
+  "kind": "oneOff",
+  "formats": ["solo"],
+  "tags": ["printmaking", "textures", "drawing"],
+  "categories": ["art", "craft"],
+  "fit": "colour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 2,
+  "usual": 40,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Frottage",
+      "description": "Collect the texture of objects through rubbings on paper.",
+      "step": "Lay paper over a coin, leaf and fabric. Rub sideways with a crayon and label the three textures.",
+      "kit": "Thin paper, crayon, textured objects"
+    },
+    "ru": {
+      "name": "Фроттаж",
+      "description": "Перенос рельефного узора на бумагу карандашом или мелком.",
+      "step": "Положи бумагу на монету. Проведи по бумаге боковой стороной воскового мелка, пока не проступит рисунок. Рядом попробуй сделать отпечаток с другой поверхности.",
+      "kit": "Тонкая бумага, восковой мелок, предметы с рельефной поверхностью."
+    },
+    "zh": {
+      "name": "纹理拓印",
+      "description": "通过纸上的拓片收集物体的纹理。",
+      "step": "在硬币上盖一张薄纸，用蜡笔的侧面涂，直到花纹显出来。再在旁边试着拓印另一种表面。",
+      "kit": "薄纸、蜡笔和几件表面有凹凸的物品。"
+    },
+    "ja": {
+      "name": "フロッタージュ",
+      "description": "紙を擦ることで物の質感を収集します。",
+      "step": "コインに薄い紙を重ね、クレヨンの側面でこすって模様を写します。隣に別の物の模様も写してみます。",
+      "kit": "薄い紙、クレヨン、凹凸のある物。"
+    },
+    "es": {
+      "name": "Frotado de texturas",
+      "description": "Recoger la textura de los objetos mediante calcos sobre papel.",
+      "step": "Pon papel fino sobre una moneda y frota con el lateral de una cera hasta que aparezca el relieve. Al lado, prueba con otra superficie.",
+      "kit": "Papel fino, una cera y objetos con relieve."
+    },
+    "fr": {
+      "name": "Frottage",
+      "description": "Recueillir la texture des objets en frottant sur du papier.",
+      "step": "Posez une feuille fine sur une pièce. Frottez avec le côté d’un crayon de cire jusqu’à voir le relief. Essayez une autre surface à côté.",
+      "kit": "Du papier fin, un crayon de cire et des objets en relief."
+    },
+    "de": {
+      "name": "Frottage",
+      "description": "Erfasse die Textur von Objekten durch Abreiben auf Papier.",
+      "step": "Lege dünnes Papier auf eine Münze. Reibe mit der Seite eines Wachsmalstifts darüber, bis das Muster sichtbar wird. Probiere daneben eine andere Oberfläche.",
+      "kit": "Dünnes Papier, Wachsmalstift und Gegenstände mit Struktur."
+    }
+  }
+}

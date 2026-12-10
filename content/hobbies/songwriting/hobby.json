@@ -1,0 +1,68 @@
+{
+  "order": 1120,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["composition", "chords", "creativeWriting"],
+  "categories": ["music"],
+  "fit": "rhythm",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 75,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Songwriting",
+      "description": "Match a phrase from everyday life to a short repeating melody.",
+      "step": "Choose one line you said today. Hum three versions of it, record your favourite and add an answering line.",
+      "kit": "Notebook, voice recorder"
+    },
+    "ru": {
+      "name": "Написание песен",
+      "description": "Создание слов и мелодий для песен.",
+      "step": "Запиши одну фразу, которую можно спеть. Напой её и сохрани запись. Придумай вторую строку и попробуй спеть обе подряд.",
+      "kit": "Блокнот, диктофон."
+    },
+    "zh": {
+      "name": "歌曲创作",
+      "description": "将日常生活中的短语与简短的重复旋律相匹配。",
+      "step": "选一句你今天说过的话，试着用三种调子哼出来。录下最喜欢的一种，再接一句词当作回应。",
+      "kit": "笔记本、录音机"
+    },
+    "ja": {
+      "name": "作詞作曲",
+      "description": "日常生活のフレーズを、繰り返される短いメロディーに合わせます。",
+      "step": "あなたが今日言ったセリフを 1 つ選んでください。 3 つのバージョンをハミングし、お気に入りを録音し、応答フレーズを追加します。",
+      "kit": "ノート、ボイスレコーダー"
+    },
+    "es": {
+      "name": "Componer canciones",
+      "description": "Relaciona una frase de la vida cotidiana con una melodía breve que se repite.",
+      "step": "Elige una línea que dijiste hoy. Tararea tres versiones, graba tu favorita y agrega una línea de respuesta.",
+      "kit": "Cuaderno, grabadora de voz."
+    },
+    "fr": {
+      "name": "Écriture de chansons",
+      "description": "Associez une phrase de la vie quotidienne à une courte mélodie répétitive.",
+      "step": "Choisissez une phrase que vous avez dite aujourd'hui. Fredonnez-en trois versions, enregistrez votre favori et ajoutez une ligne de réponse.",
+      "kit": "Carnet, enregistreur vocal"
+    },
+    "de": {
+      "name": "Songwriting",
+      "description": "Ordne einen Satz aus dem Alltag einer kurzen, sich wiederholenden Melodie zu.",
+      "step": "Wähle einen Satz, den du heute gesagt hast. Summe drei verschiedene Melodien dazu, nimm deine liebste auf und ergänze eine Antwortzeile.",
+      "kit": "Notizbuch, Diktiergerät"
+    }
+  }
+}

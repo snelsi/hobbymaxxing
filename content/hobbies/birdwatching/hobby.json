@@ -1,0 +1,68 @@
+{
+  "order": 650,
+  "kind": "hobby",
+  "formats": ["solo", "group"],
+  "tags": ["wildlife", "speciesID", "fieldListening", "fieldNotes"],
+  "categories": ["nature"],
+  "fit": "observe",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Birdwatching",
+      "description": "Listen for a call, then look for the bird that made it. Its silhouette, markings and way of moving give you clues to check against a field guide.",
+      "step": "Stay at one park bench for ten minutes. Note one bird's size, colour and behaviour, then compare with a local field guide.",
+      "kit": "Notebook, pencil, local bird guide"
+    },
+    "ru": {
+      "name": "Наблюдение за птицами",
+      "description": "Наблюдение за птицами и определение их по виду, голосу или поведению.",
+      "step": "Понаблюдай за одной птицей в парке. Запомни её размер, окраску и форму клюва. Сравни эти признаки с изображениями в определителе птиц своего региона.",
+      "kit": "Определитель птиц твоего региона. Бинокль пригодится для наблюдения издалека."
+    },
+    "zh": {
+      "name": "观鸟",
+      "description": "听到鸟鸣后，试着在枝头找到它。留意轮廓、羽色和动作，再翻开图鉴核对。",
+      "step": "在公园长椅上坐十分钟。记下一只鸟的体型、羽色和动作，再翻当地鸟类图鉴找找它。",
+      "kit": "笔记本、铅笔、当地鸟类图鉴。"
+    },
+    "ja": {
+      "name": "バードウォッチング",
+      "description": "鳴き声がしたら、枝の間にその鳥を探してみましょう。体の輪郭、羽の模様、動き方が図鑑を引く手がかりになります。",
+      "step": "公園のベンチに10分間留まってください。 1 羽の鳥の大きさ、色、行動を記録し、地元のフィールドガイドと比較してください。",
+      "kit": "ノート、鉛筆、地元の野鳥ガイド"
+    },
+    "es": {
+      "name": "Observación de aves",
+      "description": "Escucha un canto e intenta localizar al ave entre las ramas. Su silueta, sus marcas y su forma de moverse te dan pistas para consultar la guía de campo.",
+      "step": "Permanezca en un banco del parque durante diez minutos. Anota el tamaño, el color y el comportamiento de un ave y luego compáralo con una guía de campo local.",
+      "kit": "Cuaderno, lápiz, guía de aves locales."
+    },
+    "fr": {
+      "name": "Observation des oiseaux",
+      "description": "Repérez un chant puis cherchez l’oiseau dans les branches. Sa silhouette, son plumage et sa façon de bouger vous aideront à le retrouver dans un guide.",
+      "step": "Restez sur un banc de parc pendant dix minutes. Notez la taille, la couleur et le comportement d'un oiseau, puis comparez-le avec un guide de terrain local.",
+      "kit": "Carnet, crayon, guide des oiseaux locaux"
+    },
+    "de": {
+      "name": "Vogelbeobachtung",
+      "description": "Hör auf einen Ruf und suche den Vogel, von dem er kommt. Silhouette, Gefieder und Bewegungen verraten dir, worauf du im Bestimmungsbuch achten kannst.",
+      "step": "Setz dich zehn Minuten an einen Ort, an dem du Vögel beobachten kannst. Notiere Größe, Farbe und Verhalten eines Vogels. Schau dann in einem Bestimmungsbuch nach.",
+      "kit": "Notizbuch, Bleistift, lokaler Vogelführer"
+    }
+  }
+}

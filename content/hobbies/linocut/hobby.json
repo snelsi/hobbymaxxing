@@ -1,0 +1,112 @@
+{
+  "order": 10,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["printmaking", "graphicInk", "engraving", "carving"],
+  "categories": ["craft", "art"],
+  "fit": "texture",
+  "difficulty": "careful",
+  "competition": false,
+  "budget": 25,
+  "usual": 90,
+  "ongoing": 3,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    },
+    {
+      "id": "first-print",
+      "type": "image",
+      "file": "first-print.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Linoleum, printing ink and paper",
+      "name": "Linocut",
+      "description": "Cut away the parts of a block that should stay white, then roll ink over the raised shapes. Lift the paper to see your drawing in reverse and print another copy from the same block.",
+      "step": "Draw two leaves on a soft block. Cut away the background, working away from your hand, then press one print on scrap paper.",
+      "kit": "Soft lino, gouge, roller, water-based ink, paper",
+      "media": {
+        "first-print": {
+          "alt": "Two black leaves printed on paper beside the carved block."
+        }
+      }
+    },
+    "ru": {
+      "sessionCostNote": "Линолеум, печатная краска и бумага",
+      "name": "Линогравюра",
+      "description": "Печать рисунка с вырезанной линолеумной основы.",
+      "step": "Нарисуй простой лист на мягком линолеуме. Закрепи заготовку и вырежи линии жилок, ведя резец от себя и держа свободную руку позади лезвия. Покрой поверхность краской и прижми бумагу.",
+      "kit": "Мягкий линолеум, резец, валик, краска для линогравюры, бумага, нескользящая подложка.",
+      "media": {
+        "first-print": {
+          "alt": "Оттиск двух чёрных листьев рядом с вырезанной формой."
+        }
+      }
+    },
+    "zh": {
+      "sessionCostNote": "版画用亚麻油毡、油墨和纸",
+      "name": "油毡版画",
+      "description": "刻去油毡上需要留白的部分，用滚筒给凸面上墨。纸上的图案会左右翻转，同一块版还能印出多张作品。",
+      "step": "在软油毡上画两片叶子。刻去背景时刀口朝外，扶板的手放在刀刃后方。用滚筒上墨，再在草稿纸上压印一次。",
+      "kit": "软油毡、版画刻刀、滚筒、水性版画油墨、纸。",
+      "media": {
+        "first-print": { "alt": "刻好的版旁放着一张印有两片黑色叶子的纸。" }
+      }
+    },
+    "ja": {
+      "sessionCostNote": "版画用リノリウム、インク、紙",
+      "name": "リノ版画",
+      "description": "白く残したい部分をリノリウムから彫り取り、凸面にローラーでインクをのせます。紙には左右が反転した絵が写り、同じ版で何枚も刷れます。",
+      "step": "柔らかい版に葉を二枚描きます。支える手を刃より手前に置き、外に向かって背景を彫ります。ローラーでインクをのせ、不要な紙に一枚試し刷りします。",
+      "kit": "軟質リノリウム板、彫刻刀、ローラー、水性版画インク、紙。",
+      "media": {
+        "first-print": { "alt": "彫った版の横に、黒い葉を2枚刷った紙がある。" }
+      }
+    },
+    "es": {
+      "sessionCostNote": "Linóleo, tinta de estampar y papel",
+      "name": "Linograbado",
+      "description": "Retira del linóleo las zonas que quieras dejar blancas y entinta el relieve con un rodillo. El dibujo saldrá invertido en el papel y podrás repetir la estampa con la misma plancha.",
+      "step": "Dibuja dos hojas en un bloque blando. Retira el fondo con una gubia, tallando hacia fuera y manteniendo la otra mano detrás del filo. Entinta con el rodillo y haz una prueba en papel usado.",
+      "kit": "Linóleo blando, gubia, rodillo, tinta de grabado al agua y papel.",
+      "media": {
+        "first-print": {
+          "alt": "Dos hojas impresas en negro sobre papel junto a la plancha tallada."
+        }
+      }
+    },
+    "fr": {
+      "sessionCostNote": "Linoléum, encre d’impression et papier",
+      "name": "Linogravure",
+      "description": "Évidez les parties du lino qui doivent rester blanches et encrez les reliefs au rouleau. Sur le papier, le dessin apparaît inversé et la plaque peut servir à d’autres tirages.",
+      "step": "Dessinez deux feuilles sur une plaque souple. Évidez le fond en poussant la gouge vers l’extérieur et en gardant la main libre derrière la lame. Encrez au rouleau, puis tirez une épreuve sur du papier de brouillon.",
+      "kit": "Plaque de linoléum souple, gouge, rouleau, encre de linogravure à l’eau, papier.",
+      "media": {
+        "first-print": {
+          "alt": "Deux feuilles imprimées en noir sur le papier à côté de la plaque gravée."
+        }
+      }
+    },
+    "de": {
+      "sessionCostNote": "Linoleum, Druckfarbe und Papier",
+      "name": "Linolschnitt",
+      "description": "Schneide aus dem Linoleum die Stellen heraus, die weiß bleiben sollen, und walze Farbe auf die erhabenen Flächen. Das Motiv erscheint spiegelverkehrt auf dem Papier und lässt sich mehrfach drucken.",
+      "step": "Zeichne zwei Blätter auf weiches Linoleum. Schneide den Hintergrund vom Körper weg aus und halte die freie Hand hinter der Klinge. Rolle Farbe auf und ziehe einen Probedruck ab.",
+      "kit": "Weiches Linoleum, Hohleisen, Farbwalze, wasserbasierte Linoldruckfarbe, Papier.",
+      "media": {
+        "first-print": {
+          "alt": "Zwei schwarze Blätter auf einem Papierabzug neben der geschnitzten Druckplatte."
+        }
+      }
+    }
+  }
+}

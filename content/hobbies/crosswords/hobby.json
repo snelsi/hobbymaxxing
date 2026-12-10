@@ -1,0 +1,68 @@
+{
+  "order": 1450,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["wordPuzzles", "grids"],
+  "categories": ["games"],
+  "fit": "puzzle",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 45,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Crosswords",
+      "description": "Work between word clues and intersecting letters.",
+      "step": "Pick a mini crossword in your language. Fill three certain answers, then revisit the clues they cross.",
+      "kit": "Mini crossword, pen or app"
+    },
+    "ru": {
+      "name": "Кроссворды",
+      "description": "Разгадывание слов по подсказкам и буквам на пересечениях.",
+      "step": "Открой небольшой кроссворд. Впиши слова, в которых уверен, и используй общие буквы, чтобы отгадать следующее слово.",
+      "kit": "Мини-кроссворд и ручка или приложение."
+    },
+    "zh": {
+      "name": "填字游戏",
+      "description": "根据提示填词，再用交叉格里已有的字母猜下一个词。",
+      "step": "挑一个小填字谜，先填上有把握的答案，再利用交叉格里已有的字母解下一条提示。",
+      "kit": "迷你填字游戏、笔或应用程序"
+    },
+    "ja": {
+      "name": "クロスワード",
+      "description": "ヒントから言葉を考え、交差するマスの文字を手がかりに次の答えを探します。",
+      "step": "小さなクロスワードを一つ選び、分かる答えから埋めます。交差するマスに入った文字を使って、次のヒントを解いてみましょう。",
+      "kit": "ミニクロスワード、ペンまたはアプリ"
+    },
+    "es": {
+      "name": "Crucigramas",
+      "description": "Resuelve pistas y aprovecha las letras que se cruzan para encontrar las palabras que te faltan.",
+      "step": "Elige un crucigrama pequeño. Rellena primero las respuestas que sepas y usa las letras que se cruzan para resolver otra pista.",
+      "kit": "Mini crucigrama, bolígrafo o aplicación"
+    },
+    "fr": {
+      "name": "Mots croisés",
+      "description": "Résolvez les définitions et servez-vous des lettres communes pour trouver les mots qui manquent.",
+      "step": "Choisissez une petite grille de mots croisés. Inscrivez d’abord les réponses dont vous êtes sûr, puis servez-vous des lettres communes pour résoudre une autre définition.",
+      "kit": "Mini mots croisés, stylo ou application"
+    },
+    "de": {
+      "name": "Kreuzworträtsel",
+      "description": "Löse die Hinweise und nutze die Buchstaben an den Kreuzungen, um auf die nächsten Wörter zu kommen.",
+      "step": "Such dir ein kleines Kreuzworträtsel. Trage erst die Antworten ein, die du sicher weißt, und nutze die Buchstaben an den Kreuzungen, um den nächsten Hinweis zu lösen.",
+      "kit": "Mini-Kreuzworträtsel, Stift oder App"
+    }
+  }
+}

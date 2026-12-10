@@ -1,0 +1,14 @@
+@media (prefers-reduced-motion: no-preference) {
+  main {
+    animation: page-fade 110ms ease-out;
+  }
+}
+
+@keyframes page-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

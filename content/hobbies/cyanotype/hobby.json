@@ -1,0 +1,75 @@
+{
+  "order": 520,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["printmaking", "silhouettes", "lightImages"],
+  "categories": ["art", "craft", "photo"],
+  "fit": "colour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 16,
+  "usual": 60,
+  "ongoing": 3,
+  "energy": "gentle",
+  "places": ["home", "outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Cyanotype paper",
+      "name": "Cyanotype",
+      "description": "Use sunlight to make white silhouettes on deep blue paper.",
+      "step": "Arrange a fern on prepared cyanotype paper, expose it following the pack instructions and rinse to reveal its outline.",
+      "kit": "Prepared sun-print paper, leaf, clear sheet, water"
+    },
+    "ru": {
+      "sessionCostNote": "Бумага для цианотипии",
+      "name": "Цианотипия",
+      "description": "Получение синих отпечатков на светочувствительной бумаге.",
+      "step": "Положи лист растения на готовую бумагу для цианотипии и прижми прозрачной пластиной. Выдержи на солнце и промой водой по инструкции на упаковке.",
+      "kit": "Бумага для цианотипии, лист растения, прозрачная пластина, вода."
+    },
+    "zh": {
+      "sessionCostNote": "蓝晒纸",
+      "name": "蓝晒法",
+      "description": "利用阳光在深蓝色纸上做出白色剪影。",
+      "step": "将蕨类植物放在准备好的蓝晒纸上，按照包装说明将其暴露并冲洗以露出其轮廓。",
+      "kit": "准备好晒印纸、树叶、透明纸、水"
+    },
+    "ja": {
+      "sessionCostNote": "サイアノタイプ用の感光紙",
+      "name": "サイアノタイプ",
+      "description": "太陽光を使って深い青色の紙に白いシルエットを作ります。",
+      "step": "用意したシアノタイプ紙の上にシダを配置し、パックの説明書に従って露出させ、輪郭が現れるまで洗い流します。",
+      "kit": "準備したサンプリント紙、葉っぱ、透明シート、水"
+    },
+    "es": {
+      "sessionCostNote": "Papel para cianotipia",
+      "name": "Cianotipo",
+      "description": "Usa la luz del sol para dejar siluetas blancas sobre papel azul intenso.",
+      "step": "Pon un helecho sobre papel para cianotipia. Expón el papel a la luz y enjuágalo según las instrucciones del paquete para ver la silueta.",
+      "kit": "Papel preparado para imprimir el sol, hoja, hoja transparente, agua."
+    },
+    "fr": {
+      "sessionCostNote": "Papier pour cyanotype",
+      "name": "Cyanotype",
+      "description": "Utilisez la lumière du soleil pour créer des silhouettes blanches sur du papier bleu foncé.",
+      "step": "Disposez une fougère sur du papier cyanotype préparé, exposez-la en suivant les instructions de l'emballage et rincez pour révéler son contour.",
+      "kit": "Papier imprimé solaire préparé, feuille, feuille transparente, eau"
+    },
+    "de": {
+      "sessionCostNote": "Cyanotypiepapier",
+      "name": "Cyanotypie",
+      "description": "Verwende Sonnenlicht, um weiße Silhouetten auf tiefblauem Papier zu erstellen.",
+      "step": "Ordne einen Farn auf vorbereitetem Cyanotypiepapier an, belichte ihn gemäß den Packungsanweisungen und spüle ihn ab, um seine Umrisse freizulegen.",
+      "kit": "Vorbereitetes Sonnendruckpapier, Blatt, Klarsichtfolie, Wasser"
+    }
+  }
+}

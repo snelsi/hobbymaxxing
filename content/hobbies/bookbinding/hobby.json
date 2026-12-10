@@ -1,0 +1,76 @@
+{
+  "order": 30,
+  "kind": "hobby",
+  "family": "handmade-books",
+  "formats": ["solo"],
+  "tags": ["bookArts", "paperFolding", "stitching"],
+  "categories": ["craft"],
+  "fit": "texture",
+  "difficulty": "careful",
+  "competition": false,
+  "budget": 8,
+  "usual": 90,
+  "ongoing": 2,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Paper, card and binding thread",
+      "name": "Bookbinding",
+      "description": "Fold loose sheets into a booklet and sew a spine that opens flat.",
+      "step": "Fold six sheets inside a card cover. Pierce three holes along the crease and sew a simple pamphlet stitch.",
+      "kit": "Paper, card, awl, needle, thread"
+    },
+    "ru": {
+      "sessionCostNote": "Бумага, картон и нитки для переплёта",
+      "name": "Переплёт книг",
+      "description": "Соединение листов и обложки в блокнот или книгу.",
+      "step": "Сложи шесть листов и картон пополам. Сделай три отверстия вдоль сгиба на подложке. Изнутри выведи нить через среднее отверстие, верни через верхнее, выведи через нижнее и снова верни через среднее. Свяжи концы вокруг длинного стежка.",
+      "kit": "Бумага, тонкий картон, шило, подложка, толстая игла и нитка."
+    },
+    "zh": {
+      "sessionCostNote": "纸、卡纸和装订线",
+      "name": "书籍装订",
+      "description": "把纸对折，在折痕处缝起来，做一本能摊平的小册子。",
+      "step": "将六张纸折叠到卡片封面内。沿着折痕穿三个孔，然后缝一个简单的小册子针迹。",
+      "kit": "纸、卡片、锥子、针、线"
+    },
+    "ja": {
+      "sessionCostNote": "紙、厚紙、製本用の糸",
+      "name": "製本",
+      "description": "紙を折って背を糸でとじ、平らに開く小冊子を作ります。",
+      "step": "紙を6枚重ね、表紙用の厚紙と一緒に半分に折ります。折り目に等間隔で三つの穴を開け、中央の穴から針と糸を通して三つ目綴じにします。",
+      "kit": "紙、表紙用の厚紙、目打ち、針、糸"
+    },
+    "es": {
+      "sessionCostNote": "Papel, cartulina e hilo de encuadernación",
+      "name": "Encuadernación",
+      "description": "Dobla hojas y cóselas por el lomo para hacer un cuadernillo que se abra bien.",
+      "step": "Apila seis hojas sobre una cartulina que sirva de cubierta. Dobla el conjunto por la mitad, perfora el pliegue en tres puntos y cose el lomo pasando el hilo por los tres agujeros.",
+      "kit": "Papel, cartulina, punzón, aguja, hilo."
+    },
+    "fr": {
+      "sessionCostNote": "Papier, carton et fil de reliure",
+      "name": "Reliure",
+      "description": "Pliez des feuilles et cousez-les au dos pour former un livret qui s’ouvre à plat.",
+      "step": "Pliez six feuilles à l’intérieur d’une couverture cartonnée. Percez trois trous le long du pli et cousez un simple point de brochure.",
+      "kit": "Papier, carton, poinçon, aiguille, fil"
+    },
+    "de": {
+      "sessionCostNote": "Papier, Karton und Buchbindefaden",
+      "name": "Buchbinden",
+      "description": "Falte lose Blätter zu einem Heft und vernähe den Rücken so, dass es flach aufliegt.",
+      "step": "Lege sechs Blätter auf einen Bogen Karton für den Umschlag. Falte den Stapel in der Mitte, stich drei Löcher in den Falz und vernähe den Rücken durch diese Löcher.",
+      "kit": "Papier, Karton, Ahle, Nadel, Faden"
+    }
+  }
+}

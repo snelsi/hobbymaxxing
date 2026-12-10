@@ -1,0 +1,68 @@
+{
+  "order": 370,
+  "kind": "oneOff",
+  "formats": ["solo"],
+  "tags": ["clay", "sculpting", "beads", "jewellery"],
+  "categories": ["craft"],
+  "fit": "texture",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 8,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Clay bead jewellery",
+      "description": "Shape a handful of beads with fingerprints and different textures.",
+      "step": "Roll five air-dry clay beads, pierce each with a skewer and let them dry fully before threading.",
+      "kit": "Air-dry clay, skewer, cord"
+    },
+    "ru": {
+      "name": "Украшения из глины",
+      "description": "Лепка бусин из глины и сборка украшений.",
+      "step": "Скатай три бусины. Пока глина мягкая, сделай отверстия шпажкой и оставь сохнуть. Продень шнур, когда они высохнут.",
+      "kit": "Самозатвердевающая глина, шпажка, шнур."
+    },
+    "zh": {
+      "name": "粘土珠首饰",
+      "description": "塑造一把带有指纹和不同纹理的珠子。",
+      "step": "趁风干黏土还软，把它搓成五颗珠子。用竹签在每颗珠子中间穿一个孔。按包装说明晾到完全干透，再穿上绳子。",
+      "kit": "风干黏土、竹签、细绳"
+    },
+    "ja": {
+      "name": "クレイビーズジュエリー",
+      "description": "指紋とさまざまなテクスチャーを使用して、いくつかのビーズを形作ります。",
+      "step": "自然乾燥タイプの粘土が柔らかいうちに、丸いビーズを5個作ります。竹串で一つずつ穴を開け、完全に乾いてからひもを通します。",
+      "kit": "自然乾燥タイプの粘土、竹串、ひも"
+    },
+    "es": {
+      "name": "Joyas con cuentas de arcilla",
+      "description": "Forma un puñado de cuentas con huellas dactilares y diferentes texturas.",
+      "step": "Haz cinco bolitas de arcilla de secado al aire. Perfora cada una con una brocheta y déjalas secar por completo antes de ensartarlas.",
+      "kit": "Arcilla de secado al aire, brocheta y cordón"
+    },
+    "fr": {
+      "name": "Bijoux en perles d'argile",
+      "description": "Façonnez une poignée de perles avec des empreintes digitales et différentes textures.",
+      "step": "Façonnez cinq perles avec de l’argile autodurcissante encore souple. Percez chacune avec une pique en bois, puis laissez-les sécher complètement avant de passer le cordon.",
+      "kit": "Argile autodurcissante, pique en bois, cordon"
+    },
+    "de": {
+      "name": "Schmuck aus Tonperlen",
+      "description": "Forme eine Handvoll Perlen mit Fingerabdrücken und unterschiedlichen Texturen.",
+      "step": "Rolle fünf Perlen aus lufttrocknendem Ton. Stich mit einem Holzspieß ein Loch durch jede Perle. Lass sie ganz trocknen und fädle sie dann auf.",
+      "kit": "Lufttrockener Ton, Spieß, Schnur"
+    }
+  }
+}

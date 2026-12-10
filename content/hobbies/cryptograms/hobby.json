@@ -1,0 +1,68 @@
+{
+  "order": 1510,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["wordPuzzles", "deduction"],
+  "categories": ["games"],
+  "fit": "puzzle",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 45,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Cryptograms",
+      "description": "Decode short messages by spotting word lengths and repeating letters.",
+      "step": "Try a beginner substitution puzzle with a hint. Mark repeated three-letter words and test one possible letter.",
+      "kit": "Printed cryptogram, pencil"
+    },
+    "ru": {
+      "name": "Криптограммы",
+      "description": "Головоломки с текстом, в котором каждая буква заменена своим знаком.",
+      "step": "Возьми короткую криптограмму с подсказкой. Подставь известную букву во все места с её знаком. Попробуй по открывшимся буквам угадать короткое слово.",
+      "kit": "Криптограмма, карандаш."
+    },
+    "zh": {
+      "name": "解密码",
+      "description": "看看词有多长、哪些符号反复出现，用这些线索解开一段短密码。",
+      "step": "找一道带提示的短密码题。根据提示，把同一个符号都换成对应的字母。再试着用填好的字母猜一个短词。",
+      "kit": "纸上的密码题和铅笔。"
+    },
+    "ja": {
+      "name": "暗号解き",
+      "description": "単語の長さや何度も出てくる文字を手がかりに、短い暗号文を解きます。",
+      "step": "ヒントつきの短い暗号文を選びます。ヒントで分かった記号をすべて対応する文字に置き換え、短い単語を一つ解いてみましょう。",
+      "kit": "紙に印刷した暗号文と鉛筆。"
+    },
+    "es": {
+      "name": "Criptogramas",
+      "description": "Descifra mensajes breves fijándote en la longitud de las palabras y en las letras que se repiten.",
+      "step": "Busca un criptograma corto con una pista. Sustituye el símbolo de la pista por su letra en todos los lugares donde aparezca. Intenta completar una palabra corta.",
+      "kit": "Un criptograma en papel y un lápiz."
+    },
+    "fr": {
+      "name": "Cryptogrammes",
+      "description": "Déchiffrez un court message en repérant la longueur des mots et les lettres qui reviennent.",
+      "step": "Choisissez un cryptogramme court avec un indice. Remplacez le symbole indiqué par sa lettre partout où il revient. Essayez ensuite de deviner un mot court.",
+      "kit": "Un cryptogramme sur papier et un crayon."
+    },
+    "de": {
+      "name": "Kryptogramme",
+      "description": "Entschlüssle kurze Nachrichten anhand der Wortlängen und der Zeichen, die mehrfach vorkommen.",
+      "step": "Such dir ein kurzes Kryptogramm mit einem Hinweis. Setze den bekannten Buchstaben überall dort ein, wo sein Zeichen auftaucht. Versuche dann, ein kurzes Wort zu erraten.",
+      "kit": "Ein Kryptogramm auf Papier und ein Bleistift."
+    }
+  }
+}

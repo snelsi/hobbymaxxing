@@ -1,0 +1,75 @@
+{
+  "order": 870,
+  "kind": "hobby",
+  "formats": ["solo", "group"],
+  "tags": ["endurance", "trailRoutes"],
+  "categories": ["sports"],
+  "fit": "movement",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 12,
+  "usual": 90,
+  "ongoing": 12,
+  "energy": "activePace",
+  "places": ["outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Bike rental if you need it. Riding your own or a borrowed bike is free.",
+      "name": "Cycling",
+      "description": "Explore a familiar neighbourhood from the saddle.",
+      "step": "Choose a short traffic-free loop. Borrow a bike or rent one, put on a helmet and check the brakes before setting off.",
+      "kit": "Bicycle, helmet, water, route"
+    },
+    "ru": {
+      "sessionCostNote": "Аренда велосипеда. Если велосипед свой или взят у знакомых, за прокат платить не нужно.",
+      "name": "Велопрогулки",
+      "description": "Поездки на велосипеде по выбранному маршруту.",
+      "step": "Надень шлем, проверь тормоза и проедь короткий знакомый маршрут по велодорожке.",
+      "kit": "Велосипед, шлем, вода, маршрут."
+    },
+    "zh": {
+      "sessionCostNote": "租车费。骑自己的车或从朋友那里借车则无需这笔费用。",
+      "name": "骑自行车",
+      "description": "骑上自行车，换个角度看看熟悉的街区。",
+      "step": "戴上头盔，检查刹车，沿熟悉的自行车道骑一小段。",
+      "kit": "自行车、头盔、水、路线"
+    },
+    "ja": {
+      "sessionCostNote": "レンタサイクルの料金。自分の自転車や知人から借りた自転車ならかかりません。",
+      "name": "サイクリング",
+      "description": "見慣れた街を自転車で走り、いつもとは違う景色を楽しみます。",
+      "step": "ヘルメットをかぶり、ブレーキを確認してから、走り慣れた自転車道を短く走ってみます。",
+      "kit": "自転車、ヘルメット、水、ルート"
+    },
+    "es": {
+      "sessionCostNote": "Alquiler de la bicicleta. Si usas la tuya o te prestan una, no tienes ese gasto.",
+      "name": "Ciclismo",
+      "description": "Recorre en bici un barrio que ya conoces.",
+      "step": "Ponte el casco, revisa los frenos y haz un recorrido corto por un carril bici que conozcas.",
+      "kit": "Bicicleta, casco, agua, ruta."
+    },
+    "fr": {
+      "sessionCostNote": "Location du vélo. Ce coût disparaît si vous avez votre vélo ou si on vous en prête un.",
+      "name": "Cyclisme",
+      "description": "Redécouvrez un quartier familier à vélo.",
+      "step": "Mettez votre casque, vérifiez les freins et faites un petit trajet sur une piste cyclable que vous connaissez.",
+      "kit": "Vélo, casque, eau, itinéraire"
+    },
+    "de": {
+      "sessionCostNote": "Fahrradmiete. Mit einem eigenen oder privat geliehenen Rad entfällt sie.",
+      "name": "Radfahren",
+      "description": "Erkunde eine vertraute Gegend mit dem Fahrrad.",
+      "step": "Setz einen Helm auf und prüfe die Bremsen. Fahre eine kurze, vertraute Strecke auf einem Radweg.",
+      "kit": "Fahrrad, Helm, Wasser, Route"
+    }
+  }
+}

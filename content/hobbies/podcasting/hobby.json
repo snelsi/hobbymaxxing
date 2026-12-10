@@ -1,0 +1,68 @@
+{
+  "order": 2230,
+  "kind": "hobby",
+  "formats": ["solo", "group"],
+  "tags": ["audioRecording", "storytelling", "soundEditing"],
+  "categories": ["tech"],
+  "fit": "people",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 45,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Podcasting",
+      "description": "Plan, record and edit spoken episodes by yourself or with guests.",
+      "step": "Pick a subject you can talk about for a minute. Write three prompts, then record a take on your phone. Listen back and cut the silence at the beginning.",
+      "kit": "Phone with a voice recorder and headphones"
+    },
+    "ru": {
+      "name": "Запись подкастов",
+      "description": "Подготовка, запись и монтаж разговорных выпусков в одиночку или с гостями.",
+      "step": "Выбери тему, о которой можешь рассказать за минуту. Запиши три подсказки для себя и наговори пробный выпуск на телефон. Прослушай запись и обрежь тишину в начале.",
+      "kit": "Телефон с диктофоном и наушники."
+    },
+    "zh": {
+      "name": "录播客",
+      "description": "独自或和嘉宾一起策划、录制并剪辑音频节目。",
+      "step": "选一个能讲一分钟的话题。写下三个提示，用手机录一遍。回听录音，把开头的空白剪掉。",
+      "kit": "带录音功能的手机和耳机"
+    },
+    "ja": {
+      "name": "ポッドキャスト制作",
+      "description": "一人やゲストと一緒に、トーク番組を企画・収録・編集する。",
+      "step": "1分話せるテーマを選び、話す内容を3つメモする。スマートフォンで録音し、聴き返して冒頭の無音部分を切る。",
+      "kit": "録音できるスマートフォンとイヤホン"
+    },
+    "es": {
+      "name": "Creación de pódcast",
+      "description": "Prepara, graba y edita episodios hablados por tu cuenta o con invitados.",
+      "step": "Elige un tema del que puedas hablar durante un minuto. Anota tres ideas y graba una toma con el móvil. Escúchala y recorta el silencio del principio.",
+      "kit": "Móvil con grabadora y auriculares"
+    },
+    "fr": {
+      "name": "Création de podcasts",
+      "description": "Préparez, enregistrez et montez des épisodes parlés en solo ou avec des invités.",
+      "step": "Choisissez un sujet dont vous pouvez parler pendant une minute. Notez trois points et enregistrez un essai sur votre téléphone. Réécoutez-le et coupez le silence au début.",
+      "kit": "Téléphone avec dictaphone et écouteurs"
+    },
+    "de": {
+      "name": "Podcasts produzieren",
+      "description": "Plane, sprich und schneide Folgen allein oder mit Gästen.",
+      "step": "Wähle ein Thema, über das du eine Minute sprechen kannst. Notiere drei Stichpunkte und nimm einen Versuch mit dem Handy auf. Hör ihn dir an und schneide die Stille am Anfang weg.",
+      "kit": "Handy mit Aufnahmefunktion und Kopfhörer"
+    }
+  }
+}

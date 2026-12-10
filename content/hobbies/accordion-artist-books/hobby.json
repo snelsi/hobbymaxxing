@@ -1,0 +1,69 @@
+{
+  "order": 2120,
+  "kind": "oneOff",
+  "family": "handmade-books",
+  "formats": ["solo"],
+  "tags": ["bookArts", "paperFolding", "pageDesign"],
+  "categories": ["art", "craft"],
+  "fit": "colour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 4,
+  "usual": 75,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Accordion artist books",
+      "description": "Use a long folded strip to turn several images into one continuous scene.",
+      "step": "Accordion-fold a strip into six panels. Draw one winding road across the folds and add a building on each panel.",
+      "kit": "Long paper strip, pencil, coloured pens"
+    },
+    "ru": {
+      "name": "Книги-гармошки",
+      "description": "Книжки из полосы бумаги, сложенной гармошкой.",
+      "step": "Сложи полосу бумаги гармошкой. Разверни её, нарисуй дорогу через все сгибы и добавь по дому на двух страницах.",
+      "kit": "Полоса бумаги, карандаш или ручка."
+    },
+    "zh": {
+      "name": "手作经折装艺术书",
+      "description": "把长纸条折成手风琴的样子，让画面一格接一格地延伸。",
+      "step": "把纸条折成六格的手风琴。摊开纸，画一条穿过折痕的小路，再在路边添几座房子。",
+      "kit": "长纸条、铅笔、彩色笔"
+    },
+    "ja": {
+      "name": "蛇腹のアートブック作り",
+      "description": "紙をじゃばらに折り、折り目をまたいで一つの風景を描きます。",
+      "step": "細長い紙をじゃばらに折って、6つの面を作ります。紙を広げ、折り目をまたぐ道を描いて、ところどころに家を描き足します。",
+      "kit": "長い紙片、鉛筆、カラーペン"
+    },
+    "es": {
+      "name": "Libros de artista en acordeón",
+      "description": "Dobla una tira de papel en acordeón y dibuja una escena que siga de un pliegue a otro.",
+      "step": "Dobla una tira de papel en acordeón para hacer seis páginas. Despliégala, dibuja un camino que atraviese los pliegues y añade algunas casas.",
+      "kit": "Tira larga de papel, lápiz, bolígrafos de colores."
+    },
+    "fr": {
+      "name": "Livres d’artiste en accordéon",
+      "description": "Pliez une bande de papier en accordéon et faites se prolonger le dessin d’un volet à l’autre.",
+      "step": "Pliez une bande de papier en accordéon pour obtenir six volets. Dépliez-la, dessinez une route qui traverse les plis, puis ajoutez quelques maisons.",
+      "kit": "Longue bande de papier, crayon, stylos de couleur"
+    },
+    "de": {
+      "name": "Leporellos gestalten",
+      "description": "Falte einen Papierstreifen wie eine Ziehharmonika und lasse das Bild über die Faltkanten hinweg weiterlaufen.",
+      "step": "Falte einen Papierstreifen wie eine Ziehharmonika zu sechs Seiten. Falte ihn wieder auf, zeichne eine Straße über die Knicke hinweg und setze ein paar Häuser dazu.",
+      "kit": "Langer Papierstreifen, Bleistift, Buntstifte"
+    }
+  }
+}

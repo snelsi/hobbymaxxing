@@ -1,0 +1,68 @@
+{
+  "order": 1620,
+  "kind": "hobby",
+  "formats": ["group"],
+  "tags": ["teamPlay", "strategy", "sharedGames"],
+  "categories": ["games", "social"],
+  "fit": "people",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 90,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home", "community"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Cooperative board games",
+      "description": "Everyone at the table has the same objective. Plan your moves and decide how to spend shared resources before the game ends.",
+      "step": "Open the rules for a cooperative game and read the example turn. Write down the shared goal and choose what two players would do in the first round.",
+      "kit": "Rules with an example for practice. The game and other players for a group session."
+    },
+    "ru": {
+      "name": "Кооперативные настольные игры",
+      "description": "Настольные игры, в которых участники вместе выполняют общую задачу.",
+      "step": "Открой правила кооперативной игры и прочитай пример хода. Запиши общую цель и выбери, что сделают два игрока в первом раунде.",
+      "kit": "Для пробы хватит правил с примером. Для совместной партии нужны игра и другие участники."
+    },
+    "zh": {
+      "name": "合作桌游",
+      "description": "全桌玩家有一个共同目标。商量各自怎么走、公共资源怎么用，争取在游戏结束前完成任务。",
+      "step": "打开一款合作桌游的规则，读一遍示例回合。写下共同目标，再为两位玩家各选一个首轮行动。",
+      "kit": "练习需要带示例的规则。多人游戏需要桌游和其他玩家。"
+    },
+    "ja": {
+      "name": "協力型ボードゲーム",
+      "description": "全員で一つの目標を目指します。手番で誰がどこに動くか、共有の資源を何に使うか相談して、ゲームが終わるまでに課題を達成します。",
+      "step": "協力型ゲームのルールを開き、手番の例を読みます。共通の目標を書き出して、最初のラウンドで二人が何をするか決めます。",
+      "kit": "練習には例のあるルール。一緒に遊ぶにはゲームとほかの参加者が必要です。"
+    },
+    "es": {
+      "name": "Juegos de mesa cooperativos",
+      "description": "Todos comparten un objetivo. Acordad los movimientos y cómo gastar los recursos comunes antes de que termine la partida.",
+      "step": "Abre las reglas de un juego cooperativo y lee el turno de ejemplo. Anota el objetivo común y elige qué harían dos jugadores en la primera ronda.",
+      "kit": "Reglas con un ejemplo para practicar. Para una partida en grupo necesitas el juego y otros jugadores."
+    },
+    "fr": {
+      "name": "Jeux de société coopératifs",
+      "description": "Tout le monde poursuit le même objectif. Discutez des déplacements et des ressources à partager pour réussir la mission avant la fin de la partie.",
+      "step": "Ouvrez les règles d’un jeu coopératif et lisez l’exemple de tour. Notez le but commun et décidez ce que feraient deux joueurs au premier tour.",
+      "kit": "Des règles avec un exemple pour s’exercer. Le jeu et d’autres participants pour jouer ensemble."
+    },
+    "de": {
+      "name": "Kooperative Brettspiele",
+      "description": "Alle am Tisch haben dasselbe Ziel. Plant eure Züge und teilt die gemeinsamen Ressourcen ein, um die Aufgabe vor Spielende zu lösen.",
+      "step": "Lies in der Anleitung eines kooperativen Spiels einen Beispielzug. Notiere das gemeinsame Ziel und entscheide, was zwei Personen in der ersten Runde tun würden.",
+      "kit": "Eine Anleitung mit Beispiel zum Üben. Das Spiel und weitere Teilnehmende für eine gemeinsame Runde."
+    }
+  }
+}

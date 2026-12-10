@@ -1,0 +1,75 @@
+{
+  "order": 2090,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["printmaking", "graphicInk", "painting"],
+  "categories": ["art", "craft"],
+  "fit": "colour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 10,
+  "usual": 60,
+  "ongoing": 2,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Printing ink and paper",
+      "name": "Monotype printing",
+      "description": "Paint a smooth plate, then wipe away a few lines to let the paper show through. The first impression takes most of the ink, so each pull looks different.",
+      "step": "Roll a thin layer of water-based ink on a smooth sheet, wipe out a leaf shape and press a sheet of paper onto it.",
+      "kit": "Acrylic plate, water-based ink, paper, roller"
+    },
+    "ru": {
+      "sessionCostNote": "Печатная краска и бумага",
+      "name": "Монотипия",
+      "description": "Изготовление единичного оттиска с рисунка на гладкой пластине.",
+      "step": "Нанеси валиком тонкий слой краски на пластину. Убери немного краски в форме листа, прижми бумагу и аккуратно сними её.",
+      "kit": "Гладкая акриловая пластина, краска для печати на водной основе, бумага, валик."
+    },
+    "zh": {
+      "sessionCostNote": "版画油墨和纸",
+      "name": "单版画",
+      "description": "在平滑的版面上铺墨，再擦出几道线，让纸色透出来。第一张会带走大部分油墨，下一张的印痕就更淡。",
+      "step": "在光滑的纸上滚上一层薄薄的水性墨水，擦拭出叶子形状，然后在上面压一张纸。",
+      "kit": "亚克力板、水性油墨、纸张、滚筒"
+    },
+    "ja": {
+      "sessionCostNote": "版画インクと紙",
+      "name": "モノタイプ版画",
+      "description": "滑らかな板にインクをのせ、線を拭き取って紙の地色を残します。最初の一枚にインクの大半が移るので、次の一枚は淡い刷りになります。",
+      "step": "滑らかなシートの上に水性インクの薄い層を転がし、葉の形を拭き取り、その上に紙を押し付けます。",
+      "kit": "アクリル板、水性インク、紙、ローラー"
+    },
+    "es": {
+      "sessionCostNote": "Tinta de estampar y papel",
+      "name": "Monotipia",
+      "description": "Cubre de tinta una placa lisa y retira unas líneas para dejar asomar el papel. La primera estampa se lleva casi toda la tinta y la siguiente queda más tenue.",
+      "step": "Extiende una capa fina de tinta al agua sobre una placa lisa. Retira tinta con un paño para dibujar una hoja. Pon papel encima y presiona para transferir el dibujo.",
+      "kit": "Placa acrílica, tinta a base de agua, papel, rodillo."
+    },
+    "fr": {
+      "sessionCostNote": "Encre d’impression et papier",
+      "name": "Monotype",
+      "description": "Encrez une plaque lisse et essuyez quelques lignes pour laisser apparaître le papier. La première épreuve emporte l’essentiel de l’encre, la suivante est plus pâle.",
+      "step": "Roulez une fine couche d'encre à base d'eau sur une feuille lisse, essuyez une forme de feuille et appuyez dessus avec une feuille de papier.",
+      "kit": "Plaque acrylique, encre à base d'eau, papier, rouleau"
+    },
+    "de": {
+      "sessionCostNote": "Druckfarbe und Papier",
+      "name": "Monotypie",
+      "description": "Trage Farbe auf eine glatte Platte auf und wische einige Linien frei. Der erste Abzug nimmt den Großteil der Farbe auf, der nächste fällt blasser aus.",
+      "step": "Rolle eine dünne Schicht wasserbasierter Tinte auf ein glattes Blatt, wische eine Blattform aus und drücke ein Blatt Papier darauf.",
+      "kit": "Acrylplatte, Tinte auf Wasserbasis, Papier, Rolle"
+    }
+  }
+}

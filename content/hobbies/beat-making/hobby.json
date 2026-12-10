@@ -1,0 +1,116 @@
+{
+  "order": 1140,
+  "kind": "hobby",
+  "family": "sound-composition",
+  "formats": ["solo"],
+  "tags": [
+    "percussion",
+    "rhythmicPatterns",
+    "soundEditing",
+    "composition",
+    "audioRecording"
+  ],
+  "categories": ["music", "tech"],
+  "fit": "rhythm",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    },
+    {
+      "id": "sampling-sounds",
+      "type": "image",
+      "file": "sampling-sounds.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Beat making",
+      "description": "Layer kick, snare and hi-hat sounds in a repeating sequence.",
+      "step": "Open a free drum machine, place a snare on beats two and four and export one four-bar loop. To try sampling sounds, record a tap and a rustle, then repeat them in a ten-second rhythm in an audio editor.",
+      "kit": "Computer or phone, drum machine app, headphones. To sample sounds, use a phone recorder and a free audio editor.",
+      "media": {
+        "sampling-sounds": {
+          "alt": "A phone records a sound beside a laptop showing audio waveforms."
+        }
+      }
+    },
+    "ru": {
+      "name": "Создание битов",
+      "description": "Создание повторяющихся ритмов из записей барабанов и других звуков.",
+      "step": "Открой программу для создания барабанных ритмов. Поставь звук большого барабана на первый и третий счёт, малого на второй и четвёртый. Включи воспроизведение. Для звукового коллажа запиши стук и шорох. Повтори их в аудиоредакторе так, чтобы получился десятисекундный ритм.",
+      "kit": "Телефон или компьютер с программой для создания барабанных ритмов. Для записи звуков подойдут диктофон телефона и бесплатный аудиоредактор.",
+      "media": {
+        "sampling-sounds": {
+          "alt": "Телефон записывает звук, а на экране ноутбука видна звуковая дорожка."
+        }
+      }
+    },
+    "zh": {
+      "name": "制作节拍",
+      "description": "把底鼓、军鼓和踩镲的声音叠起来，做成一段循环节拍。",
+      "step": "打开一个免费的鼓机软件。把底鼓放在第一、第三拍，把军鼓放在第二、第四拍。点播放听听节奏。想试声音采样，就录下敲击声和沙沙声，在音频编辑器里重复排列，做出十秒钟的节奏。",
+      "kit": "手机或电脑、鼓机应用、耳机。采样可用手机录音和免费的音频编辑器。",
+      "media": {
+        "sampling-sounds": {
+          "alt": "手机正在录音，旁边的电脑屏幕上显示音频波形。"
+        }
+      }
+    },
+    "ja": {
+      "name": "ビートメイキング",
+      "description": "キック、スネア、ハイハットを重ね、繰り返し鳴るビートを作ります。",
+      "step": "無料のドラムマシンを開き、1拍目と3拍目にキック、2拍目と4拍目にスネアを置きます。再生して聴いてみましょう。音のサンプリングを試すなら、たたく音とこすれる音を録り、音声編集ソフトで繰り返し並べて10秒のリズムを作ります。",
+      "kit": "スマホかパソコン、ドラムマシンのアプリ、ヘッドホン。サンプリングにはスマートフォンの録音機能と無料の音声編集ソフトを使います。",
+      "media": {
+        "sampling-sounds": {
+          "alt": "波形を表示したノートパソコンの横で、スマートフォンで録音している。"
+        }
+      }
+    },
+    "es": {
+      "name": "Creación de ritmos",
+      "description": "Combina bombo, caja y charles para crear un ritmo que se repita.",
+      "step": "Abre una caja de ritmos gratuita. Pon el bombo en el primer y tercer tiempo, y la caja en el segundo y cuarto. Dale a reproducir. Para probar el muestreo de sonidos, graba un golpecito y un crujido. Repítelos en un editor de audio para hacer un ritmo de diez segundos.",
+      "kit": "Computadora o teléfono, aplicación de caja de ritmos, auriculares. Para el muestreo, usa la grabadora del móvil y un editor de audio gratuito.",
+      "media": {
+        "sampling-sounds": {
+          "alt": "Un móvil graba junto a un portátil que muestra ondas de audio."
+        }
+      }
+    },
+    "fr": {
+      "name": "Création de rythmes",
+      "description": "Superposez les sons de grosse caisse, de caisse claire et de charleston pour créer une boucle.",
+      "step": "Ouvrez une boîte à rythmes gratuite. Placez la grosse caisse sur les temps 1 et 3, puis la caisse claire sur les temps 2 et 4. Lancez la lecture. Pour essayer l’échantillonnage sonore, enregistrez un petit coup et un froissement. Répétez-les dans un éditeur audio pour créer un rythme de dix secondes.",
+      "kit": "Ordinateur ou téléphone, application de boîte à rythmes, écouteurs. Pour échantillonner des sons, utilisez le dictaphone de votre téléphone et un éditeur audio gratuit.",
+      "media": {
+        "sampling-sounds": {
+          "alt": "Un téléphone enregistre à côté d’un ordinateur affichant des formes d’onde."
+        }
+      }
+    },
+    "de": {
+      "name": "Beats produzieren",
+      "description": "Baue aus Kick, Snare und Hi-Hat einen Beat, der sich wiederholt.",
+      "step": "Öffne einen kostenlosen Drumcomputer. Setze die Kick auf Schlag 1 und 3 und die Snare auf 2 und 4. Spiel das Muster ab. Wenn du Sounds sampeln willst, nimm ein Klopfen und ein Rascheln auf. Wiederhole die Geräusche im Audioeditor, bis daraus ein zehnsekündiger Rhythmus entsteht.",
+      "kit": "Computer oder Telefon, Drum-Machine-App, Kopfhörer. Zum Sampeln brauchst du die Aufnahmefunktion deines Handys und einen kostenlosen Audioeditor.",
+      "media": {
+        "sampling-sounds": {
+          "alt": "Ein Handy nimmt auf, daneben zeigt ein Laptop Tonwellen."
+        }
+      }
+    }
+  }
+}

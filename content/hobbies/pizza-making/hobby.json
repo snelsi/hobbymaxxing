@@ -1,0 +1,75 @@
+{
+  "order": 1330,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["breadDough", "baking", "doughShaping", "sharedCooking"],
+  "categories": ["food"],
+  "fit": "flavour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 9,
+  "usual": 60,
+  "ongoing": 5,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Dough, sauce and cheese",
+      "name": "Pizza making",
+      "description": "Stretch a small round of dough and leave a rim for the crust. When cooking together, divide the dough so everyone can try a different combination of toppings.",
+      "step": "Start with ready dough. Stretch one small round, add a thin layer of sauce and cheese and bake as directed.",
+      "kit": "Pizza dough, tomato sauce, cheese, oven tray"
+    },
+    "ru": {
+      "sessionCostNote": "Тесто, соус и сыр",
+      "name": "Домашняя пицца",
+      "description": "Приготовление пиццы в домашней духовке, от формовки теста до выпечки.",
+      "step": "Растяни готовое тесто в небольшой круг. Добавь тонкий слой соуса и сыр, затем выпекай по инструкции к тесту.",
+      "kit": "Тесто для пиццы, томатный соус, сыр, противень, духовка."
+    },
+    "zh": {
+      "sessionCostNote": "面团、酱汁和奶酪",
+      "name": "披萨制作",
+      "description": "把面团拉成圆形，留出饼边。一起做时可以分成几份，每个人试一种配料，出炉后互相尝尝。",
+      "step": "从准备好的面团开始。拉伸一个小圆，加一层薄薄的酱汁和奶酪，然后按照指示烘烤。",
+      "kit": "披萨面团、番茄酱、奶酪、烤箱托盘"
+    },
+    "ja": {
+      "sessionCostNote": "生地、ソース、チーズ",
+      "name": "ピザ作り",
+      "description": "生地を丸く伸ばし、縁を少し厚く残します。何人かで作るなら生地を小分けにして、それぞれ好みの具を試せます。",
+      "step": "準備ができた生地から始めます。小さな丸型を1つ伸ばし、ソースとチーズを薄く塗り、指示どおりに焼きます。",
+      "kit": "ピザ生地、トマトソース、チーズ、オーブントレイ"
+    },
+    "es": {
+      "sessionCostNote": "Masa, salsa y queso",
+      "name": "Hacer pizza",
+      "description": "Estira la masa en círculos dejando un borde. Si cocináis en grupo, repartid la masa para que cada persona pruebe una combinación de ingredientes.",
+      "step": "Estira un trozo de masa de pizza ya preparada para formar un disco. Añade una capa fina de salsa y queso. Hornea como indique el paquete.",
+      "kit": "Masa de pizza, salsa de tomate, queso, bandeja para horno"
+    },
+    "fr": {
+      "sessionCostNote": "Pâte, sauce et fromage",
+      "name": "Fabrication de pizzas",
+      "description": "Étirez la pâte en disque en gardant un bord épais. À plusieurs, divisez-la en pâtons pour que chacun essaie sa propre garniture.",
+      "step": "Commencez avec la pâte prête. Étirez un petit rond, ajoutez une fine couche de sauce et de fromage et faites cuire comme indiqué.",
+      "kit": "Pâte à pizza, sauce tomate, fromage, plaque à four"
+    },
+    "de": {
+      "sessionCostNote": "Teig, Soße und Käse",
+      "name": "Pizza backen",
+      "description": "Ziehe den Teig zu einem Kreis und lass einen Rand stehen. Teilt den Teig beim gemeinsamen Kochen auf, damit jeder einen anderen Belag ausprobieren kann.",
+      "step": "Rolle eine kleine Portion fertigen Pizzateig rund aus. Gib dünn Soße und etwas Käse darauf und backe sie nach Packungsanleitung.",
+      "kit": "Pizzateig, Tomatensauce, Käse, Backblech"
+    }
+  }
+}

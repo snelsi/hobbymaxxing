@@ -1,0 +1,191 @@
+@reference "../styles.css";
+
+.masthead {
+  @apply flex flex-wrap items-end justify-between gap-x-8 gap-y-3 pb-6 md:pb-8;
+}
+
+.masthead h1 {
+  font-size: clamp(2.75rem, 5vw, 4.5rem);
+}
+
+.masthead p {
+  @apply max-w-112 text-base text-muted md:pb-1;
+}
+
+.guideList {
+  @apply border-b border-line;
+}
+
+.guideList > li {
+  @apply min-w-0 border-t border-line;
+}
+
+.guideCard {
+  @apply grid grid-cols-[5rem_minmax(0,1fr)] items-start gap-3 py-4 sm:grid-cols-[8rem_minmax(0,1fr)] sm:gap-5 md:grid-cols-[18rem_minmax(0,1fr)] md:items-center md:gap-8 md:py-6;
+}
+
+.cover,
+.guidePhoto {
+  @apply relative aspect-[1200/630] overflow-hidden rounded-lg bg-soft;
+}
+
+.cover img,
+.guidePhoto img {
+  @apply object-cover;
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .cover img {
+    @apply transition-transform duration-300 ease-out;
+  }
+
+  .guideCard:hover .cover img {
+    @apply scale-102;
+  }
+}
+
+.cardCopy {
+  @apply grid gap-2;
+}
+
+.cardCopy h2 {
+  font-size: clamp(1.375rem, 2.4vw, 2rem);
+}
+
+.cardCopy p {
+  @apply max-w-prose text-sm text-muted md:text-base;
+}
+
+.guideCard:is(:hover, :focus-visible) h2 {
+  @apply text-forest underline decoration-1 underline-offset-4;
+}
+
+.guideMeta {
+  @apply flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-muted tabular-nums;
+}
+
+.guideMeta > span {
+  @apply font-medium text-forest;
+}
+
+.guideMeta time {
+  @apply inline-flex items-center gap-2;
+}
+
+.guideMeta time::before {
+  @apply size-1 rounded-full bg-current;
+  content: "";
+}
+
+.readingWidth {
+  @apply mx-auto w-full max-w-[43rem];
+}
+
+.backLink {
+  @apply mb-4 inline-flex min-h-10 items-center gap-2 text-sm font-medium text-forest underline-offset-4 hover:underline md:mb-5;
+}
+
+.article {
+  @apply grid gap-8 md:gap-12;
+}
+
+.articleHero {
+  @apply grid gap-6 md:gap-8;
+}
+
+.articleHero h1 {
+  font-size: clamp(2.25rem, 5vw, 4.25rem);
+}
+
+.articleIntro {
+  @apply mt-3 max-w-prose text-lg text-muted md:mt-4 md:text-xl;
+}
+
+.articleTags {
+  @apply mb-4 flex flex-wrap gap-2 text-sm text-muted;
+}
+
+.articleTags li {
+  @apply rounded bg-soft px-2 py-1;
+}
+
+.articleBody {
+  @apply grid min-w-0 gap-8 md:gap-12;
+}
+
+.sectionTitle,
+.workbench h2 {
+  font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+}
+
+.sectionTitle {
+  @apply mb-4 md:mb-5;
+}
+
+.explanation,
+.situations,
+.workbench {
+  @apply text-base leading-relaxed md:text-[1.0625rem];
+}
+
+.explanation > div {
+  @apply grid gap-3;
+}
+
+.situations {
+  @apply divide-y divide-line border-y border-line;
+}
+
+.situations li {
+  @apply grid items-start gap-2 py-4 sm:grid-cols-2 sm:gap-x-8 md:py-5;
+}
+
+.situations h3,
+.steps h3 {
+  @apply text-base leading-snug tracking-normal md:text-lg;
+}
+
+.situations h3 {
+  @apply col-span-full;
+}
+
+.situations li > p:first-of-type,
+.workbench > div > p {
+  @apply text-muted;
+}
+
+.situationAction {
+  @apply grid grid-cols-[auto_minmax(0,1fr)] gap-x-4;
+}
+
+.situationAction svg {
+  @apply mt-1 text-forest;
+}
+
+.workbench {
+  @apply grid gap-4 rounded-lg bg-soft px-4 py-6 sm:px-8 sm:py-8;
+}
+
+.workbench > div > p {
+  @apply mt-2;
+}
+
+.steps {
+  @apply list-decimal ps-6;
+}
+
+.steps li {
+  @apply border-t border-line py-3 ps-2 last:pb-0;
+}
+
+.steps li::marker {
+  @apply font-semibold text-forest tabular-nums;
+}
+
+.steps p {
+  @apply mt-1;
+}
+
+.relatedGrid {
+  @apply grid grid-cols-2 gap-x-3 md:gap-x-5;
+}

@@ -1,0 +1,68 @@
+{
+  "order": 2520,
+  "kind": "hobby",
+  "formats": ["group"],
+  "tags": ["teamPlay", "ballGames", "footwork"],
+  "categories": ["sports"],
+  "fit": "movement",
+  "difficulty": "easy",
+  "competition": true,
+  "budget": 12,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "activePace",
+  "places": ["outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Tag rugby",
+      "description": "Run and pass in a version of rugby where pulling a belt tag stops the ball carrier in place of a tackle.",
+      "step": "Watch a short game and count how many passes go sideways or backwards. At a beginner session, practise with a partner standing slightly behind you before joining a team.",
+      "kit": "A video to start. A rugby ball, tag belts, a field and other players for a game."
+    },
+    "ru": {
+      "name": "Тег-регби",
+      "description": "В тэг-регби игроки бегут с мячом и отдают пасы. Чтобы остановить соперника с мячом, нужно снять ленту с его пояса.",
+      "step": "Посмотри короткую игру и посчитай передачи вбок или назад. На занятии для новичков сначала попробуй пас с партнёром, который стоит чуть позади, а потом присоединись к команде.",
+      "kit": "Для начала хватит видео. Для игры нужны мяч для регби, пояса с лентами, поле и другие игроки."
+    },
+    "zh": {
+      "name": "腰旗橄榄球",
+      "description": "跑动和传球，防守方靠扯下持球者腰带上的旗来阻止进攻。",
+      "step": "看一段短比赛，数数有多少次传球是向侧面或后方的。参加入门训练时，先和站在你斜后方的搭档练传球，再加入球队。",
+      "kit": "入门先看视频。比赛需要橄榄球、腰旗带、场地和其他球员。"
+    },
+    "ja": {
+      "name": "タグラグビー",
+      "description": "走ってパスをつなぎます。守備側はボールを持つ選手のベルトのタグを取って止めます。",
+      "step": "短い試合を見て、横や後ろへのパスを数えます。体験会では斜め後ろに立った相手にパスを出してから、チームに入ります。",
+      "kit": "予習には動画。試合にはラグビーボール、タグ付きベルト、グラウンド、一緒にプレーする人が必要です。"
+    },
+    "es": {
+      "name": "Rugby tag",
+      "description": "Corre y pasa el balón en una modalidad de rugby en la que se frena al portador quitándole una cinta del cinturón.",
+      "step": "Mira un partido corto y cuenta los pases hacia el lado o hacia atrás. En una sesión de iniciación, practica con alguien situado un poco detrás de ti antes de unirte al equipo.",
+      "kit": "Un vídeo para empezar. Para jugar, balón de rugby, cinturones con cintas, campo y otros jugadores."
+    },
+    "fr": {
+      "name": "Rugby à tags",
+      "description": "Courez et passez le ballon dans une variante du rugby où la défense arrête le porteur en lui retirant un tag de sa ceinture.",
+      "step": "Regardez un match court et comptez les passes sur le côté ou vers l’arrière. À l’initiation, entraînez-vous avec un partenaire placé un peu derrière vous avant de rejoindre l’équipe.",
+      "kit": "Une vidéo pour commencer. Pour jouer, un ballon de rugby, des ceintures à tags, un terrain et d’autres joueurs."
+    },
+    "de": {
+      "name": "Tag-Rugby",
+      "description": "Lauf und passe bei dieser Rugbyvariante, bei der die Verteidigung dem Ballträger ein Band vom Gürtel zieht.",
+      "step": "Schau ein kurzes Spiel und zähle die Pässe zur Seite oder nach hinten. Übe im Anfängertraining zuerst mit einer Person, die leicht hinter dir steht, bevor du dich einem Team anschließt.",
+      "kit": "Zum Einstieg ein Video. Für ein Spiel brauchst du einen Rugbyball, Tag-Gürtel, ein Feld und Mitspieler."
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "order": 1230,
+  "kind": "hobby",
+  "family": "pasta",
+  "formats": ["solo"],
+  "tags": ["doughShaping", "handRolling"],
+  "categories": ["food"],
+  "fit": "flavour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 6,
+  "usual": 90,
+  "ongoing": 3,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Flour and eggs",
+      "name": "Pasta making",
+      "description": "Roll a simple dough thin and slice it into ribbons.",
+      "step": "Knead flour and egg into a small dough. Rest it, roll it thin and cut one portion of tagliatelle to cook immediately.",
+      "kit": "Flour, egg, rolling pin, knife, pot"
+    },
+    "ru": {
+      "sessionCostNote": "Мука и яйца",
+      "name": "Домашняя паста",
+      "description": "Приготовление макарон или лапши из домашнего теста.",
+      "step": "Замеси маленькую порцию по рецепту, дай тесту отдохнуть и раскатай. Нарежь ленты и отвари до готовности.",
+      "kit": "Мука, яйцо, скалка, нож, кастрюля."
+    },
+    "zh": {
+      "sessionCostNote": "面粉和鸡蛋",
+      "name": "手工意面",
+      "description": "将简单的面团擀薄，然后切成丝带。",
+      "step": "将面粉和鸡蛋揉成一个小面团。静置，擀薄，切一份意大利面条，立即烹饪。",
+      "kit": "面粉、鸡蛋、擀面杖、刀、锅"
+    },
+    "ja": {
+      "sessionCostNote": "小麦粉と卵",
+      "name": "パスタ作り",
+      "description": "シンプルな生地を薄く伸ばし、リボン状にスライスします。",
+      "step": "レシピに沿って小麦粉と卵をこね、生地を休ませます。めん棒で薄くのばし、1人分を帯状に切ってゆでてみましょう。",
+      "kit": "小麦粉、卵、めん棒、ナイフ、鍋"
+    },
+    "es": {
+      "sessionCostNote": "Harina y huevos",
+      "name": "Hacer pasta",
+      "description": "Estira la masa con un rodillo hasta que quede fina y córtala en tiras.",
+      "step": "Sigue una receta de pasta al huevo para preparar una pequeña porción de masa. Déjala reposar, estírala con el rodillo hasta que quede fina y córtala en tiras. Cuece una ración.",
+      "kit": "Harina, huevo, rodillo, cuchillo, olla"
+    },
+    "fr": {
+      "sessionCostNote": "Farine et œufs",
+      "name": "Fabrication de pâtes",
+      "description": "Étalez une pâte simple et coupez-la en rubans.",
+      "step": "Suivez une recette de pâtes aux œufs pour préparer un peu de pâte. Laissez-la reposer, étalez-la finement au rouleau, puis coupez-la en lanières et faites-en cuire une portion.",
+      "kit": "Farine, œuf, rouleau à pâtisserie, couteau, casserole"
+    },
+    "de": {
+      "sessionCostNote": "Mehl und Eier",
+      "name": "Nudelherstellung",
+      "description": "Einen einfachen Teig dünn ausrollen und in Streifen schneiden.",
+      "step": "Verknete Mehl und Ei nach einem Rezept zu einem Teig. Lass ihn ruhen, rolle ihn dünn aus und schneide ihn in Streifen. Koche eine kleine Portion.",
+      "kit": "Mehl, Ei, Nudelholz, Messer, Topf"
+    }
+  }
+}

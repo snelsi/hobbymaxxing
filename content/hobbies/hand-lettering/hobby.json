@@ -1,0 +1,69 @@
+{
+  "order": 510,
+  "kind": "hobby",
+  "family": "lettering",
+  "formats": ["solo"],
+  "tags": ["lettering", "drawing", "pageDesign"],
+  "categories": ["art"],
+  "fit": "colour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 4,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Hand lettering",
+      "description": "Draw the shapes of letters one by one to fit a composition.",
+      "step": "Draw a short word in pencil, widen its downstrokes and fill the outlines with one ink colour.",
+      "kit": "Paper, pencil, fineliner"
+    },
+    "ru": {
+      "name": "Леттеринг",
+      "description": "Рисование букв от руки.",
+      "step": "Напиши короткое слово карандашом. Утолсти штрихи, которые идут вниз, и закрась их ручкой.",
+      "kit": "Бумага, карандаш, ручка."
+    },
+    "zh": {
+      "name": "手绘字体",
+      "description": "逐个绘制字母的形状以适合构图。",
+      "step": "用铅笔画一个简短的单词，加宽其下划线并用一种墨水颜色填充轮廓。",
+      "kit": "纸、铅笔、细线笔"
+    },
+    "ja": {
+      "name": "ハンドレタリング",
+      "description": "構図に合わせて文字の形を一つ一つ描きます。",
+      "step": "鉛筆で短い単語を描き、下筆の幅を広げ、輪郭を 1 色のインクで塗りつぶします。",
+      "kit": "紙、鉛筆、ファインライナー"
+    },
+    "es": {
+      "name": "Rotulación a mano",
+      "description": "Dibuja las formas de las letras una por una para que se ajusten a una composición.",
+      "step": "Dibuja una palabra corta a lápiz, amplía sus trazos y rellena los contornos con un color de tinta.",
+      "kit": "Papel, lápiz, rotulador"
+    },
+    "fr": {
+      "name": "Lettrage à la main",
+      "description": "Dessinez les formes des lettres une par une pour les adapter à une composition.",
+      "step": "Dessinez un mot court au crayon, élargissez ses traits et remplissez les contours avec une seule couleur d'encre.",
+      "kit": "Papier, crayon, feutre fin"
+    },
+    "de": {
+      "name": "Handlettering",
+      "description": "Zeichne die Formen der Buchstaben nacheinander, um sie an eine Komposition anzupassen.",
+      "step": "Zeichne ein kurzes Wort mit Bleistift, breite die Abstriche aus und fülle die Umrisse mit einer Tuschefarbe.",
+      "kit": "Papier, Bleistift, Fineliner"
+    }
+  }
+}

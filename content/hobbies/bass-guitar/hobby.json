@@ -1,0 +1,68 @@
+{
+  "order": 2220,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["pluckedNotes", "strings", "rhythmicPatterns"],
+  "categories": ["music"],
+  "fit": "rhythm",
+  "difficulty": "careful",
+  "competition": false,
+  "budget": 100,
+  "usual": 35,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Bass guitar",
+      "description": "Play low notes and build repeating lines that fit the rhythm of a song.",
+      "step": "Tap four even beats while counting to four. With a borrowed bass, pluck one open string on beats one to three. On beat four, touch the string to stop it ringing.",
+      "kit": "Bass guitar and tuner; practice amp or headphone amp for an electric bass"
+    },
+    "ru": {
+      "name": "Бас-гитара",
+      "description": "Игра низких партий, которые повторяются и держат ритм песни.",
+      "step": "Простучи четыре ровных удара, считая до четырёх. На бас-гитаре сыграй одну и ту же открытую струну на каждый из первых трёх ударов. На счёт «четыре» коснись струны пальцем, чтобы заглушить звук.",
+      "kit": "Бас-гитара и тюнер. Для электрического баса — усилитель или усилитель для наушников."
+    },
+    "zh": {
+      "name": "贝斯",
+      "description": "弹奏低音，用反复出现的贝斯线配合歌曲的节奏。",
+      "step": "数到四，同时均匀敲出四拍。借到贝斯后，前三拍各拨一次同一根空弦。第四拍用手指轻触琴弦，让声音停下来。",
+      "kit": "贝斯和调音器；电贝斯还需练习音箱或耳机放大器"
+    },
+    "ja": {
+      "name": "ベースギター",
+      "description": "低音を鳴らし、曲のリズムに合う繰り返しのフレーズを弾く。",
+      "step": "4つ数えながら均等に拍を刻む。ベースを借りたら、1〜3拍目は同じ開放弦を1回ずつ弾く。4拍目で弦に軽く触れ、音を止める。",
+      "kit": "ベースとチューナー。エレキベースには練習用アンプかヘッドホンアンプ"
+    },
+    "es": {
+      "name": "Bajo eléctrico",
+      "description": "Toca notas graves y crea líneas repetidas que encajen con el ritmo de una canción.",
+      "step": "Marca cuatro pulsos iguales contando hasta cuatro. Con un bajo prestado, pulsa una cuerda al aire en cada uno de los tres primeros pulsos. En el cuarto, toca la cuerda con un dedo para silenciarla.",
+      "kit": "Bajo y afinador; amplificador de práctica o de auriculares para un bajo eléctrico"
+    },
+    "fr": {
+      "name": "Guitare basse",
+      "description": "Jouez des notes graves et inventez des lignes de basse qui suivent le rythme d’un morceau.",
+      "step": "Tapez quatre temps réguliers en comptant jusqu’à quatre. Sur une basse empruntée, pincez la même corde à vide sur les trois premiers temps. Au quatrième, effleurez la corde pour couper le son.",
+      "kit": "Basse et accordeur; ampli de pratique ou ampli casque pour une basse électrique"
+    },
+    "de": {
+      "name": "Bassgitarre",
+      "description": "Spiele tiefe Töne und baue wiederkehrende Basslinien zum Rhythmus eines Stücks.",
+      "step": "Klopfe vier gleichmäßige Schläge und zähle mit. Zupfe auf einem geliehenen Bass bei den ersten drei Schlägen jeweils dieselbe leere Saite. Berühre die Saite auf Schlag vier, damit sie verstummt.",
+      "kit": "Bassgitarre und Stimmgerät; für einen E-Bass ein Übungs- oder Kopfhörerverstärker"
+    }
+  }
+}

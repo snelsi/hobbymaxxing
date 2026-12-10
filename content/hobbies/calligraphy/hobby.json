@@ -1,0 +1,69 @@
+{
+  "order": 500,
+  "kind": "hobby",
+  "family": "lettering",
+  "formats": ["solo"],
+  "tags": ["lettering", "graphicInk", "brushwork"],
+  "categories": ["art", "craft"],
+  "fit": "colour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 9,
+  "usual": 45,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Calligraphy",
+      "description": "Vary pressure to turn letters into a sequence of thick and thin strokes.",
+      "step": "Make ten light upstrokes and ten broad downstrokes with a brush pen. Use them to letter one name.",
+      "kit": "Brush pen, smooth paper, pencil"
+    },
+    "ru": {
+      "name": "Каллиграфия",
+      "description": "Написание букв пером или кистью с вниманием к форме и толщине штрихов.",
+      "step": "Кистью-фломастером сделай три тонких штриха вверх с лёгким нажимом и три толстых вниз с более сильным. Попробуй с таким нажимом написать одну букву.",
+      "kit": "Кисть-фломастер и гладкая бумага."
+    },
+    "zh": {
+      "name": "书法",
+      "description": "改变压力，将字母变成一系列粗细笔画。",
+      "step": "用毛笔轻柔地向上描画十次，向下描画十次。用它们来写一个名字。",
+      "kit": "毛笔、光滑纸、铅笔"
+    },
+    "ja": {
+      "name": "書道",
+      "description": "筆圧を変えて文字を太いストロークと細いストロークの連続に変えます。",
+      "step": "筆ペンで軽いアップストロークを 10 回、幅広のダウンストロークを 10 回描きます。 1 つの名前を文字化するために使用します。",
+      "kit": "筆ペン、滑らかな紙、鉛筆"
+    },
+    "es": {
+      "name": "Caligrafía",
+      "description": "Cambia la presión del trazo para combinar líneas gruesas y finas en las letras.",
+      "step": "Haz diez trazos ligeros ascendentes y diez amplios descendentes con un pincel. Úselos para escribir un nombre.",
+      "kit": "Pincel, papel liso, lápiz"
+    },
+    "fr": {
+      "name": "Calligraphie",
+      "description": "Variez la pression pour transformer les lettres en une séquence de traits épais et fins.",
+      "step": "Faites dix traits légers vers le haut et dix traits larges vers le bas avec un stylo pinceau. Utilisez-les pour écrire un nom.",
+      "kit": "Stylo pinceau, papier lisse, crayon"
+    },
+    "de": {
+      "name": "Kalligraphie",
+      "description": "Variiere den Druck, um die Buchstaben in eine Folge dicker und dünner Striche zu verwandeln.",
+      "step": "Mache mit einem Pinselstift zehn leichte Aufwärtsstriche und zehn breite Abwärtsstriche. Verwende sie, um einen Namen zu beschriften.",
+      "kit": "Pinselstift, glattes Papier, Bleistift"
+    }
+  }
+}

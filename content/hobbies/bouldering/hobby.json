@@ -1,0 +1,75 @@
+{
+  "order": 930,
+  "kind": "hobby",
+  "formats": ["guided"],
+  "tags": ["routeReading", "balance"],
+  "categories": ["sports"],
+  "fit": "movement",
+  "difficulty": "guided",
+  "competition": false,
+  "budget": 24,
+  "usual": 100,
+  "ongoing": 15,
+  "energy": "activePace",
+  "places": ["studio"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Climbing gym admission",
+      "name": "Bouldering",
+      "description": "Solve short climbing problems above padded floors in a climbing gym.",
+      "step": "Watch a video that explains a beginner route. Find the starting holds and follow the climber’s foot placements. To try it on a wall, start at a bouldering gym with a safety briefing on how to get down.",
+      "kit": "A video to get familiar. A gym with mats, climbing shoes and a safety briefing to climb."
+    },
+    "ru": {
+      "sessionCostNote": "Вход на скалодром",
+      "name": "Боулдеринг",
+      "description": "Лазание по коротким маршрутам на невысокой стене с матами внизу.",
+      "step": "Для знакомства посмотри видео разбора простого маршрута. Найди стартовые зацепы и проследи, куда лезущий ставит ноги. Для первой пробы на стене нужны скалодром и инструктаж по спуску.",
+      "kit": "Для разбора маршрута хватит видео. Для лазания нужны скалодром с матами, скальные туфли и инструктаж."
+    },
+    "zh": {
+      "sessionCostNote": "攀岩馆门票",
+      "name": "抱石",
+      "description": "在铺有软垫的抱石馆里，试着爬完一条短线路。",
+      "step": "先看一段讲解入门线路的视频。找出起步的岩点，看攀爬者把脚放在哪里。第一次上墙要去有软垫的抱石馆，并了解如何安全下墙。",
+      "kit": "入门可先看视频。攀爬需要配有软垫的抱石馆、攀岩鞋和安全指导。"
+    },
+    "ja": {
+      "sessionCostNote": "ボルダリングジムの利用料",
+      "name": "ボルダリング",
+      "description": "マットの敷かれた施設で、短いルートを登ります。",
+      "step": "入門ルートの解説動画で、スタートのホールドと足の置き方を確認します。初めて壁を登るときは、マットのある施設で安全な降り方の説明を受けます。",
+      "kit": "準備には解説動画。実際に登るにはマットのある施設、クライミングシューズ、安全説明が必要です。"
+    },
+    "es": {
+      "sessionCostNote": "Entrada al rocódromo",
+      "name": "Búlder",
+      "description": "Prueba recorridos cortos en una pared de escalada con colchonetas debajo.",
+      "step": "Mira un vídeo que explique una vía fácil. Identifica las presas de salida y dónde coloca los pies la persona que escala. Para probar en la pared, ve a un rocódromo con colchonetas y aprende allí cómo bajar.",
+      "kit": "Un vídeo para familiarizarte. Para escalar, un rocódromo con colchonetas, pies de gato e instrucciones de seguridad."
+    },
+    "fr": {
+      "sessionCostNote": "Entrée à la salle d’escalade",
+      "name": "Bloc",
+      "description": "Grimpez de courts parcours sur un mur de bloc, au-dessus de tapis.",
+      "step": "Regardez une vidéo qui explique un bloc facile. Repérez les prises de départ et les appuis des pieds. Pour grimper, commencez dans une salle avec des tapis et suivez les consignes pour redescendre.",
+      "kit": "Une vidéo pour découvrir. Pour grimper, une salle avec tapis, des chaussons et des consignes de sécurité."
+    },
+    "de": {
+      "sessionCostNote": "Eintritt in die Boulderhalle",
+      "name": "Bouldern",
+      "description": "Klettere in der Boulderhalle kurze Routen über Matten.",
+      "step": "Schau dir ein Video zu einer einfachen Route an. Suche die Startgriffe und achte darauf, wo die kletternde Person ihre Füße setzt. Für den ersten Versuch brauchst du eine Halle mit Matten und eine Einweisung zum Abklettern.",
+      "kit": "Ein Video zum Einstieg. Zum Klettern brauchst du eine Halle mit Matten, Kletterschuhe und eine Sicherheitseinweisung."
+    }
+  }
+}

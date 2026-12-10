@@ -1,0 +1,69 @@
+{
+  "order": 2010,
+  "kind": "hobby",
+  "family": "trail-walks",
+  "formats": ["group"],
+  "tags": ["walking", "conversation"],
+  "categories": ["social", "move"],
+  "fit": "people",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 90,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Walking group",
+      "description": "Discover a familiar route through conversation and shared observation.",
+      "step": "Plan a short loop along familiar streets and walk it at your own pace. Note the route length and a meeting spot if you want to share the walk later.",
+      "kit": "Comfortable shoes and a route. Another walker for a shared walk."
+    },
+    "ru": {
+      "name": "Прогулочный клуб",
+      "description": "Совместные прогулки по заранее выбранному маршруту.",
+      "step": "Наметь короткий круг по знакомым улицам и пройди его в своём темпе. Отметь длину маршрута и место, где можно встретиться, если потом захочешь пройти его с кем-то.",
+      "kit": "Удобная обувь и маршрут. Для совместной прогулки нужен попутчик."
+    },
+    "zh": {
+      "name": "结伴散步",
+      "description": "通过对话和共同观察发现熟悉的路线。",
+      "step": "在熟悉的街道上设计一条短环线，按自己的速度走一遍。记下路程和一个集合点，方便以后结伴走。",
+      "kit": "舒适的鞋和路线。结伴散步需要同伴。"
+    },
+    "ja": {
+      "name": "ウォーキンググループ",
+      "description": "会話や観察の共有を通じて、馴染みのあるルートを発見します。",
+      "step": "慣れた道で短い周回コースを作り、自分のペースで歩きます。あとで誰かと歩けるよう、距離と待ち合わせ場所をメモします。",
+      "kit": "歩きやすい靴とルート。一緒に歩くには相手が必要です。"
+    },
+    "es": {
+      "name": "Grupo de caminata",
+      "description": "Recorre una ruta conocida en compañía y fíjate en lo que otras personas ven y te cuentan.",
+      "step": "Traza un circuito corto por calles conocidas y recórrelo a tu ritmo. Apunta la distancia y un punto de encuentro por si después quieres compartir el paseo.",
+      "kit": "Calzado cómodo y una ruta. Para un paseo compartido hace falta otra persona."
+    },
+    "fr": {
+      "name": "Groupe de marche",
+      "description": "Découvrez un itinéraire familier à travers la conversation et l'observation partagée.",
+      "step": "Prévoyez une petite boucle dans des rues familières et parcourez-la à votre rythme. Notez la distance et un point de rendez-vous pour une éventuelle sortie à plusieurs.",
+      "kit": "Des chaussures confortables et un itinéraire. Une autre personne pour une sortie commune."
+    },
+    "de": {
+      "name": "Wandergruppe",
+      "description": "Entdecke einen vertrauten Weg durch Gespräche und gemeinsame Beobachtung.",
+      "step": "Plane eine kurze Runde durch vertraute Straßen und geh sie in deinem Tempo. Notiere die Strecke und einen Treffpunkt, falls du später zu zweit gehen möchtest.",
+      "kit": "Bequeme Schuhe und eine Strecke. Für einen gemeinsamen Spaziergang brauchst du eine weitere Person."
+    }
+  }
+}

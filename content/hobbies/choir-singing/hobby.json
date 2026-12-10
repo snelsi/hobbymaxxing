@@ -1,0 +1,68 @@
+{
+  "order": 1200,
+  "kind": "hobby",
+  "formats": ["group"],
+  "tags": ["vocalMusic", "musicalEar"],
+  "categories": ["music", "social"],
+  "fit": "people",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 12,
+  "usual": 90,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["studio"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Choir singing",
+      "description": "Blend your voice with other people on a shared melody.",
+      "step": "Play a recording of one part from a choral song and sing two lines along with it. Then listen to the full choir and try to pick out the same part.",
+      "kit": "A recording of the part and one of the full choir. To sing together, you’ll need a rehearsal."
+    },
+    "ru": {
+      "name": "Хоровое пение",
+      "description": "Пение в группе, где участники исполняют одну мелодию или разные партии.",
+      "step": "Включи запись одного голоса из хоровой песни и тихо спой за ним две строки. Затем включи запись всего хора и попробуй услышать тот же голос.",
+      "kit": "Запись партии и запись хора. Для совместного пения нужна репетиция."
+    },
+    "zh": {
+      "name": "合唱",
+      "description": "和其他人一起唱同一段旋律，听听自己的声音怎样融进合唱。",
+      "step": "播放一首合唱曲的单声部录音，跟唱两句。再听完整合唱，试着辨认同一个声部。",
+      "kit": "需要单声部和完整合唱的录音。合唱时需要参加排练。"
+    },
+    "ja": {
+      "name": "合唱",
+      "description": "共有のメロディーに合わせて自分の声を他の人とブレンドします。",
+      "step": "合唱曲の一つのパートの音源をかけて、二行分を小さな声で歌います。次に合唱全体を聴き、同じパートを探します。",
+      "kit": "パート音源と合唱全体の音源。一緒に歌うには練習会が必要です。"
+    },
+    "es": {
+      "name": "Canto coral",
+      "description": "Combina tu voz con la de otras personas en una melodía compartida.",
+      "step": "Escucha la grabación de una voz de una canción coral y canta dos líneas con ella. Después escucha el coro completo e intenta distinguir esa misma voz.",
+      "kit": "Una grabación de la voz y otra del coro completo. Para cantar en grupo hace falta un ensayo."
+    },
+    "fr": {
+      "name": "Chant choral",
+      "description": "Mélangez votre voix avec celle d'autres personnes sur une mélodie partagée.",
+      "step": "Écoutez l’enregistrement d’une voix d’un chant choral et chantez deux lignes avec elle. Écoutez ensuite le chœur entier et essayez de retrouver cette partie.",
+      "kit": "Un enregistrement de la partie seule et un du chœur complet. Pour chanter ensemble, il faut une répétition."
+    },
+    "de": {
+      "name": "Chorgesang",
+      "description": "Verschmelze deine Stimme mit der anderer Menschen zu einer gemeinsamen Melodie.",
+      "step": "Hör dir eine einzelne Stimme aus einem Chorlied an und sing zwei Zeilen mit. Hör dann den ganzen Chor und versuche, dieselbe Stimme herauszuhören.",
+      "kit": "Eine Aufnahme der Einzelstimme und eine des ganzen Chors. Zum gemeinsamen Singen braucht es eine Probe."
+    }
+  }
+}

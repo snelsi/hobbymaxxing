@@ -1,0 +1,68 @@
+{
+  "order": 2080,
+  "kind": "hobby",
+  "formats": ["group"],
+  "tags": ["racketSports", "ballGames"],
+  "categories": ["sports"],
+  "fit": "movement",
+  "difficulty": "easy",
+  "competition": true,
+  "budget": 10,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "activePace",
+  "places": ["studio", "outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Table tennis",
+      "description": "Read the bounce and return a small ball across a table.",
+      "step": "Practise ball control at home. If you have a paddle, tap a light ball upwards a few times, keeping it in front of you. Without a paddle, practise tossing and catching it with one hand. You’ll need another player for a game.",
+      "kit": "A light ball for the exercise. A table, table tennis ball, two paddles and an opponent for a game."
+    },
+    "ru": {
+      "name": "Настольный теннис",
+      "description": "Игра ракетками и лёгким мячом через сетку на столе.",
+      "step": "Начни с контроля мяча дома. Если есть ракетка, подбей лёгкий мяч несколько раз подряд, удерживая его перед собой. Без ракетки потренируй подброс и ловлю одной рукой. Для игры за столом нужен второй участник.",
+      "kit": "Лёгкий мяч для упражнения. Для игры нужны стол, мяч для настольного тенниса, две ракетки и соперник."
+    },
+    "zh": {
+      "name": "乒乓球",
+      "description": "看准球在桌上弹起的时机，用球拍把它打回对面。",
+      "step": "先在家练控球。有球拍就连续轻轻颠球几次，让球留在身前。没有球拍就练单手抛接轻球。正式打球需要另一位玩家。",
+      "kit": "练习需要轻球。对打需要球台、乒乓球、两块球拍和一名对手。"
+    },
+    "ja": {
+      "name": "卓球",
+      "description": "ボールの弾み方を見て、ラケットで台の向こう側へ打ち返します。",
+      "step": "家でボールの扱いを練習します。ラケットがあれば軽い球を前で何度か弾ませます。なければ片手で投げて受け取ります。試合には相手が必要です。",
+      "kit": "練習には軽い球。試合には台、卓球の球、ラケット二本、相手が必要です。"
+    },
+    "es": {
+      "name": "Tenis de mesa",
+      "description": "Fíjate en cómo bota la pelota y devuélvela con la pala al otro lado de la mesa.",
+      "step": "Practica el control en casa. Si tienes pala, da unos toques hacia arriba a una pelota ligera, manteniéndola delante. Si no, practica lanzar y coger con una mano. Para jugar en mesa hace falta otra persona.",
+      "kit": "Una pelota ligera para practicar. Para jugar, mesa, pelota de ping-pong, dos palas y un rival."
+    },
+    "fr": {
+      "name": "Tennis de table",
+      "description": "Observez le rebond de la balle et renvoyez-la de l’autre côté de la table.",
+      "step": "Travaillez le contrôle de balle chez vous. Avec une raquette, faites rebondir plusieurs fois une balle légère vers le haut, devant vous. Sans raquette, lancez-la et rattrapez-la d’une main. Pour jouer à la table, il faudra une autre personne.",
+      "kit": "Une balle légère pour l’exercice. Une table, une balle de ping-pong, deux raquettes et un adversaire pour jouer."
+    },
+    "de": {
+      "name": "Tischtennis",
+      "description": "Achte darauf, wie der Ball aufspringt, und spiele ihn mit dem Schläger auf die andere Tischseite zurück.",
+      "step": "Übe die Ballkontrolle zu Hause. Mit Schläger tippst du einen leichten Ball mehrmals vor dir nach oben. Ohne Schläger wirfst und fängst du ihn mit einer Hand. Für ein Spiel am Tisch brauchst du ein Gegenüber.",
+      "kit": "Ein leichter Ball für die Übung. Für ein Spiel brauchst du eine Platte, einen Tischtennisball, zwei Schläger und eine zweite Person."
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "order": 1260,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["brewing", "flavourTasting"],
+  "categories": ["food"],
+  "fit": "flavour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 5,
+  "usual": 20,
+  "ongoing": 1,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Coffee",
+      "name": "Coffee brewing",
+      "description": "Try different beans and brewing methods, from French press to pour-over, and compare the aroma, strength and aftertaste.",
+      "step": "Make your usual coffee and split it between two cups. Add a splash of hot water to one. When both are cool enough to sip, see how the extra water changes the strength and bitterness.",
+      "kit": "Coffee (instant works), hot water, two cups"
+    },
+    "ru": {
+      "sessionCostNote": "Кофе",
+      "name": "Приготовление кофе",
+      "description": "Пробуй разные зёрна и способы заваривания, от френч-пресса до пуровера. Сравнивай аромат, крепость и послевкусие.",
+      "step": "Приготовь кофе как обычно и разлей по двум чашкам. В одну добавь немного горячей воды. Когда оба напитка немного остынут, попробуй их и сравни крепость и горечь.",
+      "kit": "Кофе (подойдёт и растворимый), горячая вода, две чашки"
+    },
+    "zh": {
+      "sessionCostNote": "咖啡",
+      "name": "咖啡冲泡",
+      "description": "试试不同的咖啡豆和冲泡方法，例如法压壶冲泡和手冲，对比香气、浓淡和余味。",
+      "step": "按平时的方式冲一份咖啡，分到两个杯子里。往其中一杯加一点热水。等两杯都不烫了，各尝一口，比较两杯的浓淡和苦味。",
+      "kit": "咖啡（速溶咖啡也可以）、热水、两个杯子"
+    },
+    "ja": {
+      "sessionCostNote": "コーヒー",
+      "name": "コーヒーの淹れ方",
+      "description": "豆を変えたり、フレンチプレスやハンドドリップで淹れたりして、香りや濃さ、後味を比べます。",
+      "step": "いつもどおりにコーヒーを淹れ、2つのカップに分けます。片方に少しお湯を足し、両方が飲める温度になったら、濃さや苦みがどう違うか飲み比べます。",
+      "kit": "コーヒー（インスタントでも可）、お湯、カップ2つ"
+    },
+    "es": {
+      "sessionCostNote": "Café",
+      "name": "Preparación de café",
+      "description": "Prueba distintos granos y métodos de preparación, de la prensa francesa al filtro manual, y compara el aroma, la intensidad y el sabor que queda después de beber.",
+      "step": "Prepara el café como de costumbre y repártelo en dos tazas. Añade un chorrito de agua caliente a una. Cuando ambas se hayan enfriado lo suficiente, prueba las dos y compara la intensidad y el amargor.",
+      "kit": "Café (puede ser soluble), agua caliente y dos tazas"
+    },
+    "fr": {
+      "sessionCostNote": "Café",
+      "name": "Préparation du café",
+      "description": "Essayez différents grains et modes de préparation, de la cafetière à piston au filtre manuel. Comparez les arômes, l’intensité et le goût qui reste en bouche.",
+      "step": "Préparez votre café comme d’habitude et répartissez-le dans deux tasses. Ajoutez un peu d’eau chaude dans l’une. Quand les deux cafés ont assez tiédi, goûtez-les et comparez leur intensité et leur amertume.",
+      "kit": "Café (soluble si vous en avez), eau chaude, deux tasses"
+    },
+    "de": {
+      "sessionCostNote": "Kaffee",
+      "name": "Kaffee aufbrühen",
+      "description": "Probiere verschiedene Bohnen und Brühmethoden aus, von der French Press bis zum Handfilter. Vergleiche Aroma, Stärke und Nachgeschmack.",
+      "step": "Mach dir wie gewohnt Kaffee und verteile ihn auf zwei Tassen. Gib in eine Tasse einen Schuss heißes Wasser. Sobald du beide probieren kannst, vergleiche, wie kräftig und bitter sie schmecken.",
+      "kit": "Kaffee (auch Instantkaffee), heißes Wasser, zwei Tassen"
+    }
+  }
+}

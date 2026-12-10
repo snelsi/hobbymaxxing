@@ -1,0 +1,68 @@
+{
+  "order": 2580,
+  "kind": "hobby",
+  "formats": ["solo", "guided"],
+  "tags": ["balance", "footwork", "coordination"],
+  "categories": ["sports"],
+  "fit": "movement",
+  "difficulty": "careful",
+  "competition": true,
+  "budget": 60,
+  "usual": 45,
+  "ongoing": 0,
+  "energy": "activePace",
+  "places": ["outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Skateboarding",
+      "description": "Learn to balance, roll and stop on flat ground before trying a skatepark ramp.",
+      "step": "Stand on a line of tape and shift your weight slowly from one foot to the other. At a lesson on flat ground, start with getting onto the board and stepping off under control.",
+      "kit": "Tape and clear floor to start. On the board, wear flat shoes, a skate helmet and wrist, knee and elbow pads."
+    },
+    "ru": {
+      "name": "Скейтбординг",
+      "description": "Научись держать равновесие, катиться и останавливаться на ровной площадке, прежде чем пробовать рампы.",
+      "step": "Встань на полоску ленты и медленно переноси вес с одной ноги на другую. На занятии на ровной площадке начни с того, как вставать на доску и спокойно сходить с неё.",
+      "kit": "Для начала лента и свободный пол. Для катания нужны скейтборд, обувь с плоской подошвой, шлем и защита запястий, коленей и локтей."
+    },
+    "zh": {
+      "name": "滑板",
+      "description": "先在平地练平衡、滑行和停下，再尝试滑板场的坡道。",
+      "step": "站在一条胶带上，慢慢把重心从一只脚移到另一只。上平地入门课时，先学稳稳地上板和下板。",
+      "kit": "入门用胶带和空地。滑行需要滑板、平底鞋、滑板头盔以及护腕、护膝和护肘。"
+    },
+    "ja": {
+      "name": "スケートボード",
+      "description": "平らな場所でバランス、滑り出し、止まり方を覚えてからパークの斜面を試します。",
+      "step": "テープの線に立ち、片足からもう片足へゆっくり体重を移します。平地での体験レッスンでは、板への乗り降りを落ち着いて練習するところから始めます。",
+      "kit": "はじめはテープと空いた床。滑るときは板、平らな靴、ヘルメット、手首・ひざ・ひじのプロテクターを使います。"
+    },
+    "es": {
+      "name": "Monopatín",
+      "description": "Aprende a equilibrarte, rodar y frenar en llano antes de probar una rampa.",
+      "step": "Ponte sobre una línea de cinta y pasa el peso despacio de un pie al otro. En una clase en llano, empieza por subir y bajar de la tabla con control.",
+      "kit": "Cinta y espacio despejado para empezar. Para rodar, tabla, calzado plano, casco de skate, muñequeras, rodilleras y coderas."
+    },
+    "fr": {
+      "name": "Skateboard",
+      "description": "Apprenez à garder l’équilibre, à rouler et à vous arrêter sur le plat avant d’essayer une rampe.",
+      "step": "Placez-vous sur une ligne de ruban adhésif et transférez doucement le poids d’un pied à l’autre. En cours sur terrain plat, commencez par monter sur la planche et en descendre en gardant le contrôle.",
+      "kit": "Du ruban et un sol dégagé pour commencer. Pour rouler, une planche, des chaussures plates, un casque et des protections pour poignets, genoux et coudes."
+    },
+    "de": {
+      "name": "Skateboardfahren",
+      "description": "Lerne auf ebener Fläche Balance zu halten, zu rollen und anzuhalten, bevor du eine Rampe ausprobierst.",
+      "step": "Stell dich auf eine Klebebandlinie und verlagere dein Gewicht langsam von einem Fuß auf den anderen. Übe in einem Kurs auf ebener Fläche zuerst, kontrolliert aufs Brett zu steigen und wieder abzusteigen.",
+      "kit": "Klebeband und freie Fläche zum Einstieg. Zum Fahren brauchst du ein Skateboard, flache Schuhe, Helm und Schoner für Handgelenke, Knie und Ellbogen."
+    }
+  }
+}

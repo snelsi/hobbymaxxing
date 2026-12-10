@@ -1,0 +1,68 @@
+{
+  "order": 1130,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["fieldListening", "soundscapes", "audioRecording"],
+  "categories": ["music", "tech"],
+  "fit": "rhythm",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home", "outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Field recording",
+      "description": "Listen for the layers in one place, from a nearby rustle to a distant call. Record a short clip and play it back to hear details that escaped your ear the first time.",
+      "step": "Record thirty seconds of rain, a kettle or leaves without speech. Label the clip with place and time.",
+      "kit": "Phone recorder, headphones"
+    },
+    "ru": {
+      "name": "Полевые записи",
+      "description": "Запись окружающих звуков дома и на улице.",
+      "step": "Запиши полминуты одного звука. Прослушай в наушниках и подпиши запись по месту и времени.",
+      "kit": "Телефон с диктофоном, наушники."
+    },
+    "zh": {
+      "name": "现场录音",
+      "description": "分辨身边的沙沙声和远处的鸣叫。录下一小段再回放，找找第一次听时忽略的声音。",
+      "step": "记录三十秒的雨、水壶或没有说话的树叶。用地点和时间标记剪辑。",
+      "kit": "手机录音应用和耳机。"
+    },
+    "ja": {
+      "name": "フィールドレコーディング",
+      "description": "近くの葉音から遠くの鳴き声まで、その場の音の重なりに耳を澄ませます。短く録って聴き返すと、最初は気づかなかった音も見つかります。",
+      "step": "30 秒間の雨、やかん、葉を無言で記録します。クリップに場所と時間をラベル付けします。",
+      "kit": "スマホの録音アプリとイヤホン。"
+    },
+    "es": {
+      "name": "Grabación de campo",
+      "description": "Distingue los sonidos cercanos de los lejanos, desde un crujido hasta un canto. Graba un fragmento y vuelve a escucharlo para descubrir detalles que se te escaparon.",
+      "step": "Graba treinta segundos de lluvia, de una tetera o del roce de unas hojas. Intenta que no se oigan voces. Escribe el lugar y la hora en el nombre del archivo.",
+      "kit": "Grabadora de teléfono, auriculares."
+    },
+    "fr": {
+      "name": "Enregistrement sur le terrain",
+      "description": "Distinguez le bruissement tout proche de l’appel qui vient de loin. Enregistrez un court extrait puis réécoutez-le pour relever ce qui vous avait échappé.",
+      "step": "Enregistrez trente secondes de pluie, une bouilloire ou des feuilles sans parole. Étiquetez le clip avec le lieu et l’heure.",
+      "kit": "Enregistreur téléphonique, écouteurs"
+    },
+    "de": {
+      "name": "Feldaufzeichnung",
+      "description": "Achte an einem Ort auf ein nahes Rascheln und einen fernen Ruf. Nimm einen kurzen Ausschnitt auf und entdecke beim Abspielen Geräusche, die dir zuerst entgangen sind.",
+      "step": "Nimm 30 Sekunden Regen, einen Wasserkocher oder Blätter ohne Sprache auf. Beschrifte den Clip mit Ort und Zeit.",
+      "kit": "Telefonrekorder, Kopfhörer"
+    }
+  }
+}

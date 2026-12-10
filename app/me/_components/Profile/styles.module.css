@@ -1,0 +1,71 @@
+@reference "../../../styles.css";
+
+.interestGroups {
+  @apply mb-6 grid gap-4 pt-1 md:grid-cols-2 md:gap-6;
+}
+
+.interestGroups > :only-child {
+  @apply col-span-full;
+}
+
+.interestSubtitle {
+  @apply mb-2.5;
+  font-size: var(--text-body);
+}
+
+.interestTag,
+.interestToggle {
+  @apply inline-flex min-h-8 max-w-full items-center rounded-full px-3 py-1 text-sm transition-colors;
+  overflow-wrap: anywhere;
+}
+
+.interestTag {
+  @apply bg-soft text-forest hover:bg-leaf-hover;
+}
+
+[data-tone="disliked"] .interestTag {
+  @apply border border-line bg-transparent text-muted hover:bg-soft;
+}
+
+.interestToggle {
+  @apply border border-line bg-transparent font-semibold text-forest hover:bg-soft;
+}
+
+.tabs {
+  @apply flex flex-wrap gap-x-6 border-b border-b-line mb-6;
+}
+
+.tabs button {
+  @apply min-h-11 border-b-2 border-b-transparent text-muted;
+  @apply transition-colors ease-out;
+  font-size: var(--text-body);
+}
+
+.tabs button[aria-selected="true"] {
+  @apply border-forest text-forest font-semibold;
+}
+
+.tabs span {
+  @apply ml-1 tabular-nums;
+  font-size: var(--text-caption);
+}
+
+@media (width < theme(--breakpoint-md)) {
+  .recommendations {
+    /* Keep absolutely positioned screen-reader text inside the scroll area. */
+    @apply relative -mx-1.5 -mt-1.5 grid-flow-col grid-cols-none overflow-x-auto px-1.5 pt-1.5;
+    grid-template-rows: repeat(4, auto);
+    grid-auto-columns: min(72vw, 16rem);
+    scrollbar-width: thin;
+  }
+}
+
+@media (width < theme(--breakpoint-sm)) {
+  .tabs {
+    @apply gap-3;
+  }
+
+  .tabs button {
+    font-size: var(--text-sm);
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "order": 320,
+  "kind": "oneOff",
+  "formats": ["solo"],
+  "tags": ["plantCare", "assemblage"],
+  "categories": ["craft", "nature"],
+  "fit": "texture",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 18,
+  "usual": 45,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Air plants display",
+      "description": "Arrange an air plant on a support so its curling leaves take centre stage.",
+      "step": "Set one nursery-grown air plant on a removable cork cradle and place it in bright indirect light.",
+      "kit": "Air plant, cork bark, shallow dish"
+    },
+    "ru": {
+      "name": "Композиции из тилландсий",
+      "description": "Уход за тилландсиями, которые растут без грунта, и подбор подставок для них.",
+      "step": "Положи тилландсию на кусок коры в светлом месте без прямого солнца. Оставь её свободно лежать на подставке, чтобы снимать для полива.",
+      "kit": "Тилландсия, пробковая кора или другая подставка."
+    },
+    "zh": {
+      "name": "空气凤梨摆设",
+      "description": "把空气凤梨摆在架子上，让卷曲的叶子露出来。",
+      "step": "把一株空气凤梨放在软木上，摆到光线明亮但晒不到太阳的地方。别把它固定住，浇水时就能拿下来。",
+      "kit": "空气植物、软木树皮、浅盘"
+    },
+    "ja": {
+      "name": "エアプランツを飾る",
+      "description": "葉のカールがよく見えるように、エアプランツを台に飾ります。",
+      "step": "エアプランツをコルクの上に置き、直射日光の当たらない明るい場所に飾ります。水やりのときに外せるよう、固定せずに置きます。",
+      "kit": "エアープランツ、コルク樹皮、浅皿"
+    },
+    "es": {
+      "name": "Decorar con tillandsias",
+      "description": "Coloca una tillandsia sobre un soporte para que se vean bien sus hojas curvas.",
+      "step": "Apoya una tillandsia sobre un trozo de corcho en un lugar con luz indirecta. Déjala suelta para poder retirarla al regar.",
+      "kit": "Planta aérea, corteza de corcho, plato llano"
+    },
+    "fr": {
+      "name": "Décoration avec des tillandsias",
+      "description": "Posez une tillandsia sur un support qui laisse bien voir ses feuilles recourbées.",
+      "step": "Posez une tillandsia sur un morceau de liège, à un endroit lumineux à l’abri du soleil direct. Laissez-la libre pour pouvoir la retirer au moment de l’arrosage.",
+      "kit": "Plante aérienne, écorce de liège, plat peu profond"
+    },
+    "de": {
+      "name": "Tillandsien dekorativ aufstellen",
+      "description": "Setze eine Tillandsie auf einen Halter, auf dem ihre gebogenen Blätter gut zur Geltung kommen.",
+      "step": "Lege eine Tillandsie auf ein Stück Kork und stelle sie hell ohne direkte Sonne auf. Lass sie lose aufliegen, damit du sie zum Wässern abnehmen kannst.",
+      "kit": "Luftpflanze, Korkrinde, flache Schale"
+    }
+  }
+}

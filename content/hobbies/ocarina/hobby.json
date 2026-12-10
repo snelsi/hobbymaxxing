@@ -1,0 +1,68 @@
+{
+  "order": 1160,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["windInstrument", "melody"],
+  "categories": ["music"],
+  "fit": "rhythm",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 20,
+  "usual": 40,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Ocarina",
+      "description": "Sound an enclosed clay flute with gentle breath and finger changes.",
+      "step": "Use the chart for your instrument to play three neighbouring notes. Make a short call and answer.",
+      "kit": "Ocarina, matching fingering chart"
+    },
+    "ru": {
+      "name": "Окарина",
+      "description": "Игра мелодий на небольшом духовом инструменте с отверстиями.",
+      "step": "Найди схему постановки пальцев для своей окарины. По ней сыграй три соседние ноты, затем поменяй две из них местами.",
+      "kit": "Окарина и схема постановки пальцев для этой модели."
+    },
+    "zh": {
+      "name": "陶笛",
+      "description": "用轻柔的呼吸和手指的变化来吹奏封闭的陶笛。",
+      "step": "照指法表吹三个相邻的音。先吹一小句，再换一下音的顺序，吹一句来回应它。",
+      "kit": "陶笛，配套指法图"
+    },
+    "ja": {
+      "name": "オカリナ",
+      "description": "穏やかな息と指の変化で密閉された土笛を鳴らします。",
+      "step": "オカリナの運指表を見ながら、隣り合う3つの音を吹きます。その音で短いフレーズを吹き、順番を変えて応えるように吹きましょう。",
+      "kit": "オカリナ、対応運指表"
+    },
+    "es": {
+      "name": "Ocarina",
+      "description": "Cubre y destapa los orificios de la ocarina mientras soplas con suavidad para cambiar de nota.",
+      "step": "Busca tres notas vecinas en la tabla de digitación de tu ocarina. Toca una frase corta y respóndela con las mismas notas en otro orden.",
+      "kit": "Ocarina, tabla de digitación coincidente"
+    },
+    "fr": {
+      "name": "Ocarina",
+      "description": "Faites sonner une flûte d'argile fermée avec une respiration douce et des changements de doigts.",
+      "step": "Utilisez la grille de votre instrument pour jouer trois notes voisines. Passez un bref appel et répondez.",
+      "kit": "Ocarina, tableau de doigtés assorti"
+    },
+    "de": {
+      "name": "Okarina",
+      "description": "Lasse eine geschlossene Tonflöte mit sanftem Atem und Fingerwechseln erklingen.",
+      "step": "Suche in der Grifftabelle deiner Okarina drei benachbarte Töne. Spiele eine kurze Folge und antworte darauf mit denselben Tönen in anderer Reihenfolge.",
+      "kit": "Okarina, passende Grifftabelle"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "order": 170,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["silhouettes", "paperCraft", "cutting"],
+  "categories": ["craft"],
+  "fit": "texture",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 4,
+  "usual": 60,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Paper cutting",
+      "description": "Cut spaces out of paper so light becomes part of the picture.",
+      "step": "Fold a strip like an accordion. Draw half a tree touching each edge, cut the outline and unfold the garland.",
+      "kit": "Paper, pencil, scissors"
+    },
+    "ru": {
+      "name": "Вырезание из бумаги",
+      "description": "Вырезание фигур и узоров из бумаги.",
+      "step": "Сложи полосу бумаги гармошкой. Нарисуй простую фигуру так, чтобы её края доходили до сгибов с обеих сторон. Вырежи по контуру, оставив эти места соединёнными, и разверни.",
+      "kit": "Бумага, карандаш, ножницы."
+    },
+    "zh": {
+      "name": "剪纸",
+      "description": "在纸上剪出镂空的形状，让透过来的光也成为画面的一部分。",
+      "step": "像手风琴一样折叠一条带子。画半棵树，接触每个边缘，剪下轮廓并展开花环。",
+      "kit": "纸、铅笔、剪刀"
+    },
+    "ja": {
+      "name": "切り絵",
+      "description": "紙を切り抜き、穴から透ける光も絵の一部にします。",
+      "step": "ストリップをアコーディオンのように折ります。各端に触れるよう半分の木を描き、輪郭を切り、花輪を広げます。",
+      "kit": "紙、鉛筆、はさみ"
+    },
+    "es": {
+      "name": "Recorte de papel",
+      "description": "Recorta espacios en papel para que la luz forme parte de la imagen.",
+      "step": "Dobla una tira como un acordeón. Dibuja medio árbol tocando cada borde, corta el contorno y desdobla la guirnalda.",
+      "kit": "Papel, lápiz, tijeras"
+    },
+    "fr": {
+      "name": "Papier découpé",
+      "description": "Découpez des espaces dans le papier pour que la lumière fasse partie de l'image.",
+      "step": "Pliez une bande en accordéon. Dessinez un demi-arbre touchant chaque bord, découpez le contour et dépliez la guirlande.",
+      "kit": "Papier, crayon, ciseaux"
+    },
+    "de": {
+      "name": "Scherenschnitt",
+      "description": "Schneide Formen aus Papier aus und lass Licht durch die Öffnungen fallen.",
+      "step": "Falte einen Streifen wie eine Ziehharmonika. Zeichne einen halben Baum, der jede Kante berührt, schneide den Umriss aus und entfalte die Girlande.",
+      "kit": "Papier, Bleistift, Schere"
+    }
+  }
+}

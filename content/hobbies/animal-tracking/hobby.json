@@ -1,0 +1,68 @@
+{
+  "order": 2170,
+  "kind": "hobby",
+  "formats": ["solo", "group"],
+  "tags": ["wildlife", "speciesID", "fieldNotes"],
+  "categories": ["nature"],
+  "fit": "observe",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 45,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Animal tracking",
+      "description": "Read footprints and other signs to learn which animals use a path or a patch of ground.",
+      "step": "Start with a footprint you already know. Press a shoe into damp soil and photograph the mark beside a ruler. On your next walk, try the same with a track you find from the trail.",
+      "kit": "Phone or notebook, a ruler and an outdoor path"
+    },
+    "ru": {
+      "name": "Изучение следов животных",
+      "description": "Поиск отпечатков лап и копыт, по которым можно узнать, кто проходил по тропе.",
+      "step": "Начни со знакомого следа. Прижми подошву к влажной земле и сфотографируй отпечаток рядом с линейкой. На прогулке так же сними след, который заметишь с тропы.",
+      "kit": "Телефон или блокнот, линейка и тропа для прогулки."
+    },
+    "zh": {
+      "name": "辨认动物足迹",
+      "description": "观察脚印和其他痕迹，了解哪些动物经过了这片地方。",
+      "step": "先看一种你认识的脚印。用鞋底在湿土上踩出印子，把尺子放在旁边拍照。下次散步，在步道边发现动物脚印时也这样拍。",
+      "kit": "手机或笔记本、尺子和一条户外步道"
+    },
+    "ja": {
+      "name": "動物の足跡観察",
+      "description": "足跡などの痕跡を調べ、そこを通った動物を見分ける。",
+      "step": "まず見慣れた跡から。湿った土に靴底の跡をつけ、定規を横に置いて撮影する。次の散歩で道沿いに足跡を見つけたら、同じ方法で記録する。",
+      "kit": "スマートフォンかノート、定規、散歩道"
+    },
+    "es": {
+      "name": "Rastreo de animales",
+      "description": "Observa huellas y otros rastros para averiguar qué animales han pasado por un lugar.",
+      "step": "Empieza con una huella conocida. Pisa tierra húmeda y fotografía la marca de tu zapato junto a una regla. En tu próximo paseo, haz lo mismo con una huella que veas desde el sendero.",
+      "kit": "Teléfono o cuaderno, regla y un sendero"
+    },
+    "fr": {
+      "name": "Observation des traces animales",
+      "description": "Repérez des empreintes et d’autres indices pour savoir quels animaux sont passés par là.",
+      "step": "Commencez par une empreinte que vous connaissez, comme celle d’une chaussure. Repérez-la dans de la terre meuble et photographiez-la avec un objet à côté pour montrer sa taille.",
+      "kit": "Téléphone ou carnet, règle et un chemin de promenade"
+    },
+    "de": {
+      "name": "Tierspuren lesen",
+      "description": "Untersuche Abdrücke und andere Spuren, um herauszufinden, welche Tiere hier vorbeikommen.",
+      "step": "Beginne mit einer vertrauten Spur. Drücke deine Schuhsohle in feuchte Erde und fotografiere den Abdruck neben einem Lineal. Halte es beim nächsten Spaziergang genauso mit einem Abdruck, den du vom Weg aus entdeckst.",
+      "kit": "Handy oder Notizbuch, Lineal und ein Spazierweg"
+    }
+  }
+}

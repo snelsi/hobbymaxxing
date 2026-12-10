@@ -1,0 +1,144 @@
+{
+  "order": 60,
+  "kind": "hobby",
+  "family": "embroidery",
+  "formats": ["solo"],
+  "tags": ["stitching", "textilePatterns", "grids", "loops", "yarn"],
+  "categories": ["craft"],
+  "fit": "texture",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 12,
+  "usual": 60,
+  "ongoing": 2,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    },
+    {
+      "id": "cross-stitch",
+      "type": "image",
+      "file": "cross-stitch.webp",
+      "origin": "generated"
+    },
+    {
+      "id": "punch-needle",
+      "type": "image",
+      "file": "punch-needle.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Fabric and embroidery floss",
+      "name": "Embroidery",
+      "description": "Draw with thread on fabric, from freehand outlines to cross stitch on a grid.",
+      "step": "Draw a small leaf on scrap cotton and follow its outline with short stitches. For cross-stitch, draw a tiny heart on graph paper, then sew one X per filled square on Aida cloth. For punch needle embroidery, use a punch needle to make a short row of yarn loops in stretched monk’s cloth.",
+      "kit": "Hoop, needle and embroidery floss. Use cotton and a pencil for the leaf, or Aida cloth, a blunt needle and graph paper for the heart. For punch needle, add the tool, monk’s cloth and yarn.",
+      "media": {
+        "cross-stitch": {
+          "alt": "A cross-stitched fox in a hoop beside its chart."
+        },
+        "punch-needle": {
+          "alt": "A flower made of yarn loops in a wooden hoop."
+        }
+      }
+    },
+    "ru": {
+      "sessionCostNote": "Ткань и мулине",
+      "name": "Вышивка",
+      "description": "Рисуй нитками по ткани или вышивай крестом по клеткам. Ковровая вышивка добавляет узору объёмные петли.",
+      "step": "Нарисуй небольшой лист на лоскуте хлопка и пройдись по контуру короткими стежками. Для вышивки крестом нарисуй маленькое сердце на бумаге в клетку и сделай по крестику на канве за каждую закрашенную клетку. Для ковровой вышивки сделай ряд петель из пряжи пробивной иглой на туго натянутой ткани.",
+      "kit": "Пяльцы, игла и мулине. Для листа возьми хлопковую ткань и карандаш, для сердца — канву «Аида», тупую иглу и бумагу в клетку. Для ковровой вышивки пригодятся пробивная игла, ткань для тафтинга и пряжа.",
+      "media": {
+        "cross-stitch": {
+          "alt": "Лиса, вышитая крестом на пяльцах, рядом со схемой."
+        },
+        "punch-needle": {
+          "alt": "Цветок из петель пряжи на деревянных пяльцах."
+        }
+      }
+    },
+    "zh": {
+      "sessionCostNote": "布料和绣线",
+      "name": "刺绣",
+      "description": "用绣线在布上画图案，也可以数着格子做十字绣。",
+      "step": "在一块棉布上画一片小叶子，沿轮廓绣一圈短针。想试十字绣，就在方格纸上画一颗小爱心，再在十字绣布上为每个涂满的格子绣一个叉。想试戳戳绣，就把戳绣布绷紧，用戳针和毛线戳出一小排线圈。",
+      "kit": "绣绷、绣针和绣线。绣叶子用棉布和铅笔，绣爱心用十字绣布、钝头针和方格纸。戳戳绣还需要戳针、戳绣布和毛线。",
+      "media": {
+        "cross-stitch": {
+          "alt": "绣绷上的十字绣狐狸，旁边放着图纸。"
+        },
+        "punch-needle": {
+          "alt": "木绣绷里用毛线圈绣出的花。"
+        }
+      }
+    },
+    "ja": {
+      "sessionCostNote": "布と刺繍糸",
+      "name": "刺繍",
+      "description": "布に描いた線を糸でなぞったり、マス目に沿ってクロスステッチをしたりします。",
+      "step": "綿のはぎれに小さな葉を描き、短い針目で輪郭をなぞります。クロスステッチなら、方眼紙に小さなハートを描き、塗ったマス一つにつき一つずつ、アイーダ布に×を刺します。パンチニードル刺繍なら、専用の布を枠に張り、毛糸で短い一列のループを作ります。",
+      "kit": "刺繍枠、刺繍針、刺繍糸。葉には綿布と鉛筆、ハートにはアイーダ布、先の丸い針、方眼紙を使います。パンチニードルには専用針、専用布、毛糸も使います。",
+      "media": {
+        "cross-stitch": {
+          "alt": "刺繍枠に張ったキツネのクロスステッチと、その図案。"
+        },
+        "punch-needle": {
+          "alt": "木枠に張った布に、毛糸のループで作った花。"
+        }
+      }
+    },
+    "es": {
+      "sessionCostNote": "Tela e hilo de bordar",
+      "name": "Bordado",
+      "description": "Dibuja con hilo sobre tela, siguiendo un contorno a mano alzada o una cuadrícula de punto de cruz.",
+      "step": "Dibuja una hoja pequeña en un retal de algodón y sigue el contorno con puntadas cortas. Para probar el punto de cruz, dibuja un corazón en papel cuadriculado. Borda una X sobre la tela Aida por cada casilla pintada. Para probar el bordado con aguja mágica, haz una fila corta de bucles de lana sobre tela de monje bien tensa.",
+      "kit": "Bastidor, aguja e hilo de bordar. Para la hoja, algodón y lápiz. Para el corazón, tela Aida, aguja de punta roma y papel cuadriculado. Para la aguja mágica, añade la herramienta, tela de monje y lana.",
+      "media": {
+        "cross-stitch": {
+          "alt": "Un zorro bordado a punto de cruz en un bastidor, junto a su patrón."
+        },
+        "punch-needle": {
+          "alt": "Una flor de bucles de lana en un bastidor de madera."
+        }
+      }
+    },
+    "fr": {
+      "sessionCostNote": "Tissu et fil à broder",
+      "name": "Broderie",
+      "description": "Dessinez avec du fil sur du tissu, en suivant un contour ou une grille de point de croix.",
+      "step": "Dessinez une petite feuille sur une chute de coton et suivez le contour à petits points. Pour essayer le point de croix, dessinez un petit cœur sur du papier quadrillé. Brodez un X sur la toile Aïda pour chaque case coloriée. Pour essayer la broderie au poinçon, formez une courte rangée de boucles de laine sur une toile de moine bien tendue.",
+      "kit": "Tambour, aiguille et fil à broder. Pour la feuille, du coton et un crayon. Pour le cœur, de la toile Aïda, une aiguille à bout rond et du papier quadrillé. Pour la broderie au poinçon, ajoutez l’outil, de la toile de moine et de la laine.",
+      "media": {
+        "cross-stitch": {
+          "alt": "Un renard brodé au point de croix dans un tambour, à côté de sa grille."
+        },
+        "punch-needle": {
+          "alt": "Une fleur en boucles de laine dans un tambour en bois."
+        }
+      }
+    },
+    "de": {
+      "sessionCostNote": "Stoff und Stickgarn",
+      "name": "Stickerei",
+      "description": "Zeichne mit Garn auf Stoff, indem du einer Kontur folgst oder Kreuzstiche auf einem Raster setzt.",
+      "step": "Zeichne ein kleines Blatt auf einen Baumwollrest und sticke die Kontur mit kurzen Stichen nach. Für den Kreuzstich zeichnest du ein kleines Herz auf kariertes Papier. Sticke für jedes ausgemalte Kästchen ein X auf den Aida-Stoff. Stich für Punchneedle-Stickerei eine kurze Reihe Garnschlaufen in straff gespannten Mönchsstoff.",
+      "kit": "Stickrahmen, Nadel und Stickgarn. Für das Blatt brauchst du Baumwollstoff und Bleistift, für das Herz Aida-Stoff, eine stumpfe Nadel und kariertes Papier. Dafür brauchst du zusätzlich eine Punchneedle, Mönchsstoff und Garn.",
+      "media": {
+        "cross-stitch": {
+          "alt": "Ein im Kreuzstich gestickter Fuchs im Stickrahmen neben seiner Vorlage."
+        },
+        "punch-needle": {
+          "alt": "Eine Blume aus Garnschlaufen in einem Holzrahmen."
+        }
+      }
+    }
+  }
+}

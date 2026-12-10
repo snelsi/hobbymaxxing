@@ -1,0 +1,203 @@
+@reference "../../app/styles.css";
+
+.hobbyCard {
+  @apply min-w-0 grid grid-rows-subgrid row-span-4 mb-6 pb-2;
+}
+
+.cardImg {
+  @apply relative aspect-hobby overflow-hidden rounded-xl bg-soft;
+}
+
+.picture {
+  @apply relative block size-full;
+}
+
+.picture:focus-visible {
+  @apply -outline-offset-4;
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .picture img {
+    @apply transition-transform duration-300 ease-out;
+  }
+
+  .picture:is(:hover, :focus-visible) img {
+    @apply scale-102;
+  }
+}
+
+.mark {
+  @apply grid place-items-center size-11 rounded-full border border-line text-yellow-600 bg-white/96 absolute top-2 right-2;
+  @apply transition-[opacity,background-color,scale] ease-out motion-safe:active:scale-95;
+  --mark-pressed-background: var(--color-yellow-50);
+}
+
+.mark[data-mark="like"] {
+  @apply text-rating-interested-ink;
+  --mark-pressed-background: var(--color-rating-interested-selected);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  [data-bookmark-card] .mark[aria-pressed="false"] {
+    @apply pointer-events-none opacity-0;
+  }
+
+  [data-bookmark-card]:is(:focus-within, :hover) .mark {
+    @apply pointer-events-auto opacity-100;
+  }
+}
+
+.mark:hover {
+  @apply bg-soft;
+}
+
+.mark[aria-pressed="true"] {
+  background-color: var(--mark-pressed-background);
+}
+
+.category {
+  @apply text-muted font-medium wrap-anywhere;
+  font-size: var(--text-caption);
+}
+
+.hobbyCard .category {
+  font-size: var(--text-xs);
+}
+
+.cardTitle {
+  @apply self-start justify-self-start mt-0.5 font-semibold leading-tight tracking-tight wrap-anywhere;
+  font-size: var(--text-card);
+}
+
+.cardTitle:is(:hover, :focus-visible) {
+  @apply underline decoration-1 underline-offset-4;
+}
+
+.cardBody:has(> .reason) {
+  @apply flex flex-col;
+}
+
+.description {
+  @apply mt-1 line-clamp-2 text-sm leading-normal wrap-anywhere;
+}
+
+.meta {
+  @apply flex flex-wrap items-start gap-x-3 gap-y-1 text-muted leading-normal tabular-nums wrap-anywhere;
+  font-size: var(--text-caption);
+}
+
+.metaNumbers,
+.metaSetting {
+  @apply contents;
+}
+
+.metaSeparator,
+.hobbyCard .budgetIcon {
+  @apply hidden;
+}
+
+.metaItem {
+  @apply inline-flex min-w-0 items-start gap-1;
+}
+
+.metaItem > svg {
+  @apply size-3.5 shrink-0;
+  margin-block-start: calc((1lh - --spacing(3.5)) / 2);
+}
+
+.hobbyCard .meta {
+  @apply grid gap-0.5 pt-2;
+}
+
+.hobbyCard .metaNumbers {
+  @apply flex flex-wrap items-start gap-x-1;
+}
+
+.hobbyCard .metaSetting {
+  @apply flex flex-wrap items-start gap-x-1 gap-y-0.5;
+}
+
+.hobbyCard .metaSeparator {
+  @apply inline;
+}
+
+.cardBody > .meta:has(+ .reason) {
+  @apply mb-3;
+}
+
+.reason {
+  @apply box-content mt-auto pt-2 border-t border-t-line text-muted leading-normal;
+  font-size: var(--text-caption);
+  min-block-size: 2lh;
+}
+
+.ratingTag {
+  @apply absolute bottom-2 left-2 inline-flex items-center gap-1 px-2 py-0.75 rounded-sm text-ink bg-white font-semibold pointer-events-none;
+  max-width: calc(100% - --spacing(4));
+  font-size: var(--text-xs);
+}
+
+.ratingTag[data-rating="-1"] {
+  @apply bg-red-100 text-red-800;
+}
+
+.ratingTag[data-rating="0"] {
+  @apply bg-amber-100 text-amber-900;
+}
+
+.ratingTag[data-rating="1"] {
+  @apply bg-rating-interested-selected text-rating-interested-ink;
+}
+
+.ratingTag[data-rating="1"] svg {
+  fill: currentColor;
+}
+
+.cardTitle:lang(ja),
+.cardTitle:lang(zh) {
+  @apply tracking-normal leading-snug;
+}
+
+@media (width < theme(--breakpoint-md)) {
+  .hobbyCard {
+    @apply mb-4;
+  }
+
+  .description {
+    @apply line-clamp-3;
+    font-size: var(--text-caption);
+  }
+}
+
+@media (width < theme(--breakpoint-sm)) {
+  .cardImg {
+    @apply aspect-hobby-mobile rounded-lg;
+  }
+
+  .mark {
+    @apply top-1 right-1;
+  }
+
+  .cardImg .mark {
+    @apply size-11 border-0 bg-transparent isolate;
+  }
+
+  .cardImg .mark::before {
+    @apply absolute inset-1 -z-1 rounded-full border border-line bg-white/96;
+    @apply transition-colors ease-out;
+    content: "";
+  }
+
+  .cardImg .mark[aria-pressed="true"]::before {
+    background-color: var(--mark-pressed-background);
+  }
+
+  .cardTitle {
+    font-size: var(--text-lg);
+  }
+
+  .meta,
+  .category {
+    font-size: var(--text-xs);
+  }
+}

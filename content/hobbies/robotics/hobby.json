@@ -1,0 +1,68 @@
+{
+  "order": 1720,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["programming", "electronics", "simulation"],
+  "categories": ["tech"],
+  "fit": "puzzle",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 90,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Robotics",
+      "description": "Give a small virtual robot instructions and watch it respond.",
+      "step": "Use a free grid robot simulator. Program a square route using forward moves and right turns, then run it.",
+      "kit": "Computer, educational robot simulator"
+    },
+    "ru": {
+      "name": "Робототехника",
+      "description": "Сборка и программирование роботов. Начать можно в симуляторе.",
+      "step": "Открой учебный симулятор. Составь команды движения вперёд и поворота направо так, чтобы робот проехал по квадрату. Запусти программу и проверь, вернулся ли он на старт.",
+      "kit": "Компьютер, учебный симулятор робота."
+    },
+    "zh": {
+      "name": "机器人技术",
+      "description": "向小型虚拟机器人发出指令并观察其响应。",
+      "step": "使用免费的网格机器人模拟器。使用向前移动和右转来规划一条方形路线，然后运行它。",
+      "kit": "计算机、教育机器人模拟器"
+    },
+    "ja": {
+      "name": "ロボット工学",
+      "description": "小さな仮想ロボットに指示を与え、ロボットが応答するのを観察します。",
+      "step": "無料のグリッド ロボット シミュレーターを使用します。前進と右折を使用して四角いルートをプログラムし、それを実行します。",
+      "kit": "コンピュータ、教育用ロボットシミュレータ"
+    },
+    "es": {
+      "name": "Robótica",
+      "description": "Dale instrucciones a un pequeño robot virtual y observa cómo responde.",
+      "step": "Abre un simulador gratuito de robots que se muevan en una cuadrícula. Programa una ruta cuadrada con avances y giros a la derecha y ponla a prueba.",
+      "kit": "Computadora, simulador de robot educativo."
+    },
+    "fr": {
+      "name": "Robotique",
+      "description": "Donnez des instructions à un petit robot virtuel et regardez-le répondre.",
+      "step": "Utilisez un simulateur de robot à grille gratuit. Programmez un itinéraire carré en utilisant des mouvements vers l'avant et des virages à droite, puis exécutez-le.",
+      "kit": "Ordinateur, simulateur de robot éducatif"
+    },
+    "de": {
+      "name": "Robotik",
+      "description": "Gib einem kleinen virtuellen Roboter Anweisungen und beobachte, wie er reagiert.",
+      "step": "Verwende einen kostenlosen Grid-Robotersimulator. Programmiere eine quadratische Route mit Vorwärtsbewegungen und Rechtskurven und führe sie dann aus.",
+      "kit": "Computer, pädagogischer Robotersimulator"
+    }
+  }
+}

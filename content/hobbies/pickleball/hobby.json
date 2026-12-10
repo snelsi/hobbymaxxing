@@ -1,0 +1,75 @@
+{
+  "order": 2460,
+  "kind": "hobby",
+  "formats": ["group", "guided"],
+  "tags": ["racketSports", "ballGames", "coordination"],
+  "categories": ["sports"],
+  "fit": "movement",
+  "difficulty": "easy",
+  "competition": true,
+  "budget": 20,
+  "usual": 45,
+  "ongoing": 8,
+  "energy": "activePace",
+  "places": ["outdoors", "studio"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Pickleball",
+      "description": "Use a solid paddle and a perforated ball to play singles or doubles on a small court.",
+      "step": "At home, drop a light ball, let it bounce once and catch it low. On court, borrow a paddle and try short rallies where you both let the ball bounce before returning it.",
+      "kit": "A light ball for practice. For play, a pickleball court, paddles, a perforated ball and at least one other player.",
+      "sessionCostNote": "Share of court hire where charged"
+    },
+    "ru": {
+      "name": "Пиклбол",
+      "description": "В пиклбол играют один на один или парами. На небольшом корте игроки перебивают мяч с отверстиями через сетку сплошными ракетками.",
+      "step": "Дома отпусти лёгкий мяч, дай ему отскочить один раз и поймай пониже. На корте одолжи ракетку и попробуй короткий розыгрыш, в котором вы оба дожидаетесь отскока перед ударом.",
+      "kit": "Лёгкий мяч для упражнения. Для игры нужны корт, ракетки для пиклбола, мяч с отверстиями и хотя бы один партнёр.",
+      "sessionCostNote": "Доля аренды корта, если он платный"
+    },
+    "zh": {
+      "name": "匹克球",
+      "description": "在小球场上用实心球拍打带孔的球，可以单打也可以双打。",
+      "step": "在家松开一个轻球，让它弹一下，在低处接住。到了球场，借一把球拍，和对方练短回合，两人都等球弹地再回击。",
+      "kit": "练习用轻球。打球需要匹克球场、球拍、带孔的球和至少一名对手。",
+      "sessionCostNote": "收费球场的分摊费用"
+    },
+    "ja": {
+      "name": "ピックルボール",
+      "description": "穴の空いたボールを板状のパドルで打ち、小さなコートでシングルスやダブルスをします。",
+      "step": "家で軽いボールを落とし、一度弾んだところを低い位置で受けます。コートではパドルを借り、互いに一度弾ませてから返す短いラリーを試します。",
+      "kit": "練習には軽いボール。プレーには専用コート、パドル、穴の空いたボール、少なくとももう一人が必要です。",
+      "sessionCostNote": "有料コートを使う場合の利用料の分担"
+    },
+    "es": {
+      "name": "Pickleball",
+      "description": "Usa una pala sólida y una pelota perforada para jugar en individual o en dobles en una pista pequeña.",
+      "step": "En casa, deja caer una pelota ligera y recógela a poca altura tras un bote. En pista, pide una pala prestada y prueba intercambios cortos en los que ambos dejéis botar la pelota antes de devolverla.",
+      "kit": "Una pelota ligera para practicar. Para jugar, pista de pickleball, palas, pelota perforada y al menos otra persona.",
+      "sessionCostNote": "Parte del alquiler si la pista es de pago"
+    },
+    "fr": {
+      "name": "Pickleball",
+      "description": "Jouez en simple ou en double sur un petit court, avec une raquette pleine et une balle perforée.",
+      "step": "Chez vous, lâchez une balle légère, laissez-la rebondir et rattrapez-la assez bas. Sur le court, empruntez une raquette et faites des échanges courts en laissant chacun rebondir la balle avant de la renvoyer.",
+      "kit": "Une balle légère pour l’exercice. Pour jouer, un court de pickleball, des raquettes, une balle perforée et au moins un partenaire.",
+      "sessionCostNote": "Part de la location si le court est payant"
+    },
+    "de": {
+      "name": "Pickleball",
+      "description": "Spiele Einzel oder Doppel auf einem kleinen Platz, mit einem festen Schläger und einem gelochten Ball.",
+      "step": "Lass zu Hause einen leichten Ball fallen und fang ihn nach einem Bodenkontakt tief ab. Leih dir auf dem Platz einen Schläger und übe kurze Ballwechsel. Lass den Ball dabei wie dein Gegenüber vor jedem Schlag aufspringen.",
+      "kit": "Ein leichter Ball zum Üben. Zum Spielen brauchst du einen Pickleballplatz, Schläger, einen gelochten Ball und mindestens ein Gegenüber.",
+      "sessionCostNote": "Anteil an der Platzmiete, falls der Platz etwas kostet"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "order": 1880,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["archives", "storytelling", "pageDesign"],
+  "categories": ["collect", "art"],
+  "fit": "observe",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 5,
+  "usual": 75,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Album curation",
+      "description": "Give scattered photographs an order that tells a small story.",
+      "step": "Choose six photos from one walk. Sequence them from wide view to detail and add a short caption to each.",
+      "kit": "Own photos, album or digital layout tool"
+    },
+    "ru": {
+      "name": "Тематические фотоальбомы",
+      "description": "Подбор фотографий для альбома о поездке, событии или месте.",
+      "step": "Выбери три снимка с одной прогулки и собери их в отдельный альбом на телефоне.",
+      "kit": "Фотографии и приложение для просмотра снимков."
+    },
+    "zh": {
+      "name": "制作主题相册",
+      "description": "把零散的照片排一排，让它们连起来讲一个小故事。",
+      "step": "从同一次散步拍的照片里挑三张，在手机上建一个相册。试着把远景放在前面，细节放在后面。",
+      "kit": "自己的照片、相册或数字布局工具"
+    },
+    "ja": {
+      "name": "写真アルバム作り",
+      "description": "ばらばらの写真を並べ替えて、順番に見ると小さな物語が伝わるアルバムを作ります。",
+      "step": "散歩で撮った写真を3枚選んで、スマホでアルバムにまとめます。全体が分かる写真を先に置き、あとから細部を見せる順番にしてみましょう。",
+      "kit": "自分の写真、アルバム、またはデジタル レイアウト ツール"
+    },
+    "es": {
+      "name": "Creación de álbumes de fotos",
+      "description": "Ordena las fotos de modo que, al verlas seguidas, cuenten una pequeña historia.",
+      "step": "Elige tres fotos de un mismo paseo. Júntalas en un álbum del móvil y prueba a poner primero una vista general y luego los detalles.",
+      "kit": "Fotos propias, álbum o herramienta de maquetación digital."
+    },
+    "fr": {
+      "name": "Création d’albums photo",
+      "description": "Disposez vos photos dans un ordre qui raconte une petite histoire.",
+      "step": "Choisissez trois photos d’une même balade et réunissez-les dans un album sur votre téléphone. Essayez de commencer par une vue d’ensemble et de finir par un détail.",
+      "kit": "Posséder des photos, un album ou un outil de mise en page numérique"
+    },
+    "de": {
+      "name": "Fotoalben gestalten",
+      "description": "Ordne einzelne Fotos so an, dass sie zusammen eine kleine Geschichte erzählen.",
+      "step": "Such drei Fotos von einem Spaziergang aus und lege dafür ein Album auf deinem Handy an. Setze eine Übersicht an den Anfang und lass die Details folgen.",
+      "kit": "Eigene Fotos, Album oder digitales Layout-Tool"
+    }
+  }
+}

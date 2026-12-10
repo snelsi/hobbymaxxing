@@ -1,0 +1,68 @@
+{
+  "order": 140,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["paperFolding", "paperCraft"],
+  "categories": ["craft"],
+  "fit": "texture",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 2,
+  "usual": 30,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Origami",
+      "description": "Let a handful of precise creases give a flat sheet volume.",
+      "step": "Fold a square diagonally, fold the side corners down for ears and turn the bottom tip up to make a dog face.",
+      "kit": "Square sheet of paper, pencil"
+    },
+    "ru": {
+      "name": "Оригами",
+      "description": "Складывание фигур из бумаги по схеме.",
+      "step": "Сложи квадрат по диагонали. Положи треугольник длинной стороной вверх. Отогни боковые уголки вниз, чтобы получились уши, а нижний угол вверх. Дорисуй глаза и нос.",
+      "kit": "Квадрат бумаги, карандаш."
+    },
+    "zh": {
+      "name": "折纸",
+      "description": "把一张纸沿折痕折好，让它变成一个立体的形状。",
+      "step": "对角折叠一个正方形，将侧角向下折叠作为耳朵，然后将底部尖端向上折叠以形成狗脸。",
+      "kit": "正方形纸、铅笔"
+    },
+    "ja": {
+      "name": "折り紙",
+      "description": "紙に折り目をつけながら、一枚の紙から形を作ります。",
+      "step": "正方形を斜めに折り、辺の角を耳になるように折り、下の先端を上に向けて犬の顔を作ります。",
+      "kit": "正方形の紙、鉛筆"
+    },
+    "es": {
+      "name": "Origami",
+      "description": "Dobla una hoja de papel y dale forma con unos pliegues precisos.",
+      "step": "Dobla un cuadrado en diagonal, dobla las esquinas laterales hacia abajo para hacer las orejas y gira la punta inferior hacia arriba para hacer una cara de perro.",
+      "kit": "Hoja de papel cuadrada, lápiz."
+    },
+    "fr": {
+      "name": "Origami",
+      "description": "Pliez une feuille de papier avec soin pour faire apparaître une forme.",
+      "step": "Pliez un carré en diagonale, rabattez les coins latéraux vers le bas pour les oreilles et tournez la pointe inférieure vers le haut pour former une tête de chien.",
+      "kit": "Feuille de papier carrée, crayon"
+    },
+    "de": {
+      "name": "Origami",
+      "description": "Falte aus einem flachen Blatt Papier eine Figur.",
+      "step": "Falte ein Quadrat diagonal, falte die Seitenecken nach unten, um Ohren zu erhalten, und drehe die untere Spitze nach oben, um ein Hundegesicht zu erhalten.",
+      "kit": "Quadratisches Blatt Papier, Bleistift"
+    }
+  }
+}

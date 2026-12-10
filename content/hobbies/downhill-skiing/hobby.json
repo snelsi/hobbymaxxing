@@ -1,0 +1,75 @@
+{
+  "order": 2600,
+  "kind": "hobby",
+  "formats": ["guided"],
+  "tags": ["balance", "footwork", "coordination"],
+  "categories": ["sports"],
+  "fit": "movement",
+  "difficulty": "guided",
+  "competition": true,
+  "budget": 90,
+  "usual": 120,
+  "ongoing": 75,
+  "energy": "activePace",
+  "places": ["outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Downhill skiing",
+      "description": "Learn to glide, turn and stop on a groomed beginner slope.",
+      "step": "Watch the start of a first-lesson video and notice how little slope the class uses. Ask a ski school for a beginner group and check what the price includes: rentals, helmet and beginner-area access.",
+      "kit": "A video to get familiar. For class, skis, ski boots, helmet, warm layers and an instructor.",
+      "sessionCostNote": "Group lesson, rentals and beginner-area access"
+    },
+    "ru": {
+      "name": "Горные лыжи",
+      "description": "Начни скользить, поворачивать и останавливаться на подготовленном учебном склоне.",
+      "step": "Посмотри начало вводного урока и обрати внимание, насколько пологий склон у группы. Спроси в лыжной школе о группе для новичков и уточни, входят ли в стоимость прокат, шлем и доступ на учебный склон.",
+      "kit": "Для знакомства хватит видео. Для занятия нужны лыжи, лыжные ботинки, шлем, тёплая одежда и инструктор.",
+      "sessionCostNote": "Групповой урок, прокат и доступ на учебный склон"
+    },
+    "zh": {
+      "name": "高山滑雪",
+      "description": "在平整的新手雪道上学滑行、转弯和停下。",
+      "step": "看一段入门课开头，留意练习坡有多平缓。向滑雪学校咨询双板入门班，问清费用是否包含装备租赁、头盔和新手区通行。",
+      "kit": "入门看视频。上课需要双板、雪靴、头盔、保暖衣物和教练。",
+      "sessionCostNote": "集体课、装备租赁和新手区通行费"
+    },
+    "ja": {
+      "name": "アルペンスキー",
+      "description": "整備された初心者用の斜面で、滑る、曲がる、止まる動きを学びます。",
+      "step": "初回レッスンの動画を見て、使っている斜面がどのくらい緩いか観察します。スキースクールで初心者のグループ教室を探し、レンタル、ヘルメット、初心者エリアの利用料が含まれるか確認します。",
+      "kit": "予習には動画。教室にはスキー板、ブーツ、ヘルメット、防寒着、インストラクターが必要です。",
+      "sessionCostNote": "グループレッスン、用具レンタル、初心者エリア利用料"
+    },
+    "es": {
+      "name": "Esquí alpino",
+      "description": "Aprende a deslizarte, girar y frenar en una pista de iniciación preparada.",
+      "step": "Mira el comienzo de una primera clase y fíjate en lo suave que es la pendiente. Pregunta en una escuela por un grupo de iniciación y comprueba si el precio incluye alquiler, casco y acceso a la zona de debutantes.",
+      "kit": "Un vídeo para familiarizarte. Para la clase, esquís, botas, casco, ropa de abrigo e instructor.",
+      "sessionCostNote": "Clase en grupo, alquiler y acceso a la zona de iniciación"
+    },
+    "fr": {
+      "name": "Ski alpin",
+      "description": "Apprenez à glisser, tourner et vous arrêter sur une piste débutante damée.",
+      "step": "Regardez le début d’un premier cours et remarquez à quel point la pente est douce. Demandez à une école un cours collectif débutant et vérifiez si la location, le casque et l’accès à l’espace débutant sont inclus.",
+      "kit": "Une vidéo pour commencer. Pour le cours, des skis, des chaussures de ski, un casque, des vêtements chauds et un moniteur.",
+      "sessionCostNote": "Cours collectif, location et accès à l’espace débutant"
+    },
+    "de": {
+      "name": "Alpinski",
+      "description": "Lerne auf einer präparierten Anfängerpiste zu gleiten, zu drehen und anzuhalten.",
+      "step": "Schau den Anfang eines Einsteigervideos und achte darauf, wie flach der Übungshang ist. Frag eine Skischule nach einem Gruppenkurs und danach, ob Ausrüstung, Helm und Zugang zum Anfängerbereich im Preis sind.",
+      "kit": "Ein Video zum Einstieg. Für den Kurs Ski, Skischuhe, Helm, warme Kleidung und einen Skilehrer.",
+      "sessionCostNote": "Gruppenkurs, Leihausrüstung und Zugang zum Anfängerbereich"
+    }
+  }
+}

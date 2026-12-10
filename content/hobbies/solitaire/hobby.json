@@ -1,0 +1,68 @@
+{
+  "order": 1480,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["cards", "strategy"],
+  "categories": ["games"],
+  "fit": "puzzle",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 4,
+  "usual": 40,
+  "ongoing": 0,
+  "energy": "focused",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Solitaire",
+      "description": "Sort and reveal cards while balancing short moves with future options.",
+      "step": "Deal a single-suit practice layout or a game of Klondike. Play to the end and note one move you would change.",
+      "kit": "Deck of cards, clear table"
+    },
+    "ru": {
+      "name": "Пасьянсы",
+      "description": "Карточные игры для одного человека, в которых карты раскладывают по правилам.",
+      "step": "Открой пасьянс «Косынка» с подсказками. Сделай один ход, который позволяет перевернуть закрытую карту.",
+      "kit": "Колода и правила или приложение с пасьянсом."
+    },
+    "zh": {
+      "name": "单人纸牌",
+      "description": "排序并揭示牌，同时平衡短期行动与未来的选择。",
+      "step": "打开一局带提示的经典单人纸牌。找一步能让你翻开一张扣着的牌的走法。",
+      "kit": "一副纸牌和玩法说明，或者单人纸牌应用。"
+    },
+    "ja": {
+      "name": "ソリティア",
+      "description": "短い動きと将来のオプションのバランスをとりながら、カードを並べ替えて公開します。",
+      "step": "ヒントつきのクロンダイクを開きます。裏向きのカードを1枚めくれる手を探しましょう。",
+      "kit": "トランプとルール、またはソリティアのアプリ。"
+    },
+    "es": {
+      "name": "Solitario",
+      "description": "Clasifica y revela cartas mientras equilibras movimientos cortos con opciones futuras.",
+      "step": "Abre una partida de solitario clásico con pistas. Busca un movimiento que te permita dar la vuelta a una carta boca abajo.",
+      "kit": "Una baraja con las reglas o una aplicación de solitario."
+    },
+    "fr": {
+      "name": "Solitaire",
+      "description": "Triez et révélez les cartes tout en équilibrant les mouvements courts avec les options futures.",
+      "step": "Ouvrez une partie de solitaire classique avec des indices. Cherchez un coup qui vous permettra de retourner une carte cachée.",
+      "kit": "Un jeu de cartes avec les règles ou une application de solitaire."
+    },
+    "de": {
+      "name": "Solitär",
+      "description": "Decke Karten auf und sortiere sie. Überlege bei jedem Zug, welche Möglichkeiten er dir für später lässt.",
+      "step": "Öffne eine Partie Klondike mit Tipps. Suche einen Zug, mit dem du eine verdeckte Karte aufdecken kannst.",
+      "kit": "Ein Kartenspiel mit Anleitung oder eine Solitär-App."
+    }
+  }
+}

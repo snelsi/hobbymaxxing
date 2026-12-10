@@ -1,0 +1,110 @@
+{
+  "order": 660,
+  "kind": "hobby",
+  "family": "trail-walks",
+  "formats": ["solo", "group"],
+  "tags": ["trailRoutes", "walking"],
+  "categories": ["nature", "move"],
+  "fit": "observe",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 0,
+  "usual": 90,
+  "ongoing": 0,
+  "energy": "activePace",
+  "places": ["outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    },
+    {
+      "id": "trail-walking",
+      "type": "image",
+      "file": "trail-walking.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Day hiking",
+      "description": "Go trail walking on a short marked loop or follow a longer route for a day hike.",
+      "step": "Choose a short signed loop with a clear return. Mark the start on your map and walk to the first viewpoint.",
+      "kit": "Walking shoes, water, map, suitable layers",
+      "media": {
+        "trail-walking": {
+          "alt": "A walker follows a dirt path through the woods."
+        }
+      }
+    },
+    "ru": {
+      "name": "Пешие прогулки",
+      "description": "Начни с короткой прогулки по тропам с указателями или выбери более длинный маршрут для похода на день.",
+      "step": "Выбери короткий размеченный маршрут и заранее отметь место, где повернёшь назад. Сохрани карту, возьми воду и одежду по погоде.",
+      "kit": "Удобная обувь, вода, карта и одежда по погоде.",
+      "media": {
+        "trail-walking": {
+          "alt": "Человек идёт по земляной тропе в лесу."
+        }
+      }
+    },
+    "zh": {
+      "name": "一日徒步",
+      "description": "沿有路标的林间步道徒步，可以走一小圈，也可以选一条长一些的一日路线。",
+      "step": "选一条有路标、能绕回起点的短步道。在地图上标出起点，先走到第一个观景点。",
+      "kit": "步行鞋、水、地图和适合天气的衣物",
+      "media": {
+        "trail-walking": {
+          "alt": "一名行人沿着林中的土路行走。"
+        }
+      }
+    },
+    "ja": {
+      "name": "日帰りハイキング",
+      "description": "トレイルウォーキングなら、道標のある短い周回路から。日帰りハイキングには、少し長めのコースを選びます。",
+      "step": "道標があり、出発点に戻れる短い周回コースを選びます。地図に出発点を記し、最初の展望スポットまで歩いてみましょう。",
+      "kit": "歩きやすい靴、水、地図、天候に合った重ね着",
+      "media": {
+        "trail-walking": {
+          "alt": "森の土の道を歩く人。"
+        }
+      }
+    },
+    "es": {
+      "name": "Caminata de un día",
+      "description": "Haz una caminata corta por senderos señalizados o elige una ruta más larga para pasar el día andando.",
+      "step": "Elige una ruta circular corta y señalizada. Marca la salida en tu mapa y camina hasta el primer mirador.",
+      "kit": "Zapatos para caminar, agua, mapa, capas adecuadas.",
+      "media": {
+        "trail-walking": {
+          "alt": "Una persona camina por un sendero de tierra en el bosque."
+        }
+      }
+    },
+    "fr": {
+      "name": "Randonnée à la journée",
+      "description": "Essayez la marche sur sentier avec une courte boucle balisée, ou choisissez un itinéraire plus long pour une randonnée à la journée.",
+      "step": "Choisissez un petit circuit balisé qui revient au point de départ. Repérez ce point sur la carte et marchez jusqu’au premier point de vue.",
+      "kit": "Chaussures de marche, eau, carte et vêtements adaptés à la météo",
+      "media": {
+        "trail-walking": {
+          "alt": "Une personne marche sur un sentier de terre en forêt."
+        }
+      }
+    },
+    "de": {
+      "name": "Tageswandern",
+      "description": "Beginne mit einer kurzen markierten Runde zum Waldwandern oder wähle für eine Tageswanderung eine längere Strecke.",
+      "step": "Such einen kurzen, ausgeschilderten Rundweg. Markiere den Start auf deiner Karte und geh bis zum ersten Aussichtspunkt.",
+      "kit": "Wanderschuhe, Wasser, Karte, geeignete Kleidung",
+      "media": {
+        "trail-walking": {
+          "alt": "Eine Person geht auf einem Erdpfad durch den Wald."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "order": 2430,
+  "kind": "hobby",
+  "formats": ["group", "guided"],
+  "tags": ["gliding", "teamPlay", "coordination"],
+  "categories": ["sports"],
+  "fit": "movement",
+  "difficulty": "guided",
+  "competition": true,
+  "budget": 30,
+  "usual": 60,
+  "ongoing": 25,
+  "energy": "activePace",
+  "places": ["studio"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Ice hockey",
+      "description": "Skate with a team and pass a puck across the rink.",
+      "step": "Watch a short sequence and follow the players without the puck. Notice where a teammate moves to receive a pass. Ask your rink about a learn-to-skate class or beginner hockey session and what equipment you can borrow.",
+      "kit": "A clip to start. On ice, ask the rink for its equipment list, including skates, helmet with full face protection, pads and a stick.",
+      "sessionCostNote": "Rink session and equipment rental"
+    },
+    "ru": {
+      "name": "Хоккей с шайбой",
+      "description": "В хоккее на льду нужно кататься на коньках, вести шайбу и отдавать передачи партнёрам.",
+      "step": "Посмотри короткий фрагмент игры и следи за игроками без шайбы. Заметь, куда партнёр смещается, чтобы принять передачу. Спроси на катке о занятиях по катанию или хоккею для новичков и о прокате экипировки.",
+      "kit": "Для знакомства хватит видео. Для выхода на лёд узнай список экипировки катка: коньки, шлем с полной защитой лица, щитки и клюшка.",
+      "sessionCostNote": "Занятие на катке и прокат экипировки"
+    },
+    "zh": {
+      "name": "冰球",
+      "description": "和队友一起滑行，在冰场上传递冰球。",
+      "step": "看一小段比赛，留意没拿球的球员，看看队友怎么移动来接传球。问问冰场有没有滑冰入门课或冰球新手课，以及哪些装备可以借。",
+      "kit": "入门先看视频。上冰前向冰场索取装备清单，包括冰鞋、带全面罩的头盔、护具和球杆。",
+      "sessionCostNote": "冰场课程和装备租赁"
+    },
+    "ja": {
+      "name": "アイスホッケー",
+      "description": "チームで氷上を滑り、パックを味方につなぎます。",
+      "step": "短い試合映像でパックを持っていない選手を追い、味方がパスを受けるためにどこへ動くか見ます。リンクにスケート教室やホッケー入門クラスがあるか、用具を借りられるか聞きましょう。",
+      "kit": "予習には動画。氷上ではスケート靴、フルフェイスガード付きヘルメット、防具、スティックなど、リンクの指定を確認してください。",
+      "sessionCostNote": "リンクでのレッスンと用具レンタル"
+    },
+    "es": {
+      "name": "Hockey sobre hielo",
+      "description": "Patina en equipo y pasa el disco por la pista.",
+      "step": "Mira una jugada corta siguiendo a quienes no llevan el disco. Fíjate en adónde se mueve un compañero para recibir un pase. Pregunta en la pista por clases de patinaje o de hockey para principiantes y por el material de préstamo.",
+      "kit": "Un vídeo para empezar. Pide a la pista su lista de material, que incluye patines, casco con protección facial completa, protecciones y palo.",
+      "sessionCostNote": "Sesión en la pista y alquiler del equipo"
+    },
+    "fr": {
+      "name": "Hockey sur glace",
+      "description": "Patinez en équipe et faites circuler le palet sur la glace.",
+      "step": "Regardez une courte séquence en suivant les joueurs sans palet. Repérez où un coéquipier se place pour recevoir une passe. Demandez à la patinoire si elle propose des cours de patinage ou de hockey débutant et quel matériel vous pouvez emprunter.",
+      "kit": "Une vidéo pour commencer. Demandez à la patinoire sa liste de matériel, dont les patins, le casque avec protection intégrale du visage, les protections et la crosse.",
+      "sessionCostNote": "Séance à la patinoire et location du matériel"
+    },
+    "de": {
+      "name": "Eishockey",
+      "description": "Lauf mit deinem Team Schlittschuh und pass den Puck über das Eis.",
+      "step": "Schau eine kurze Spielszene an und beobachte die Spieler ohne Puck. Achte darauf, wohin sich ein Mitspieler bewegt, um einen Pass anzunehmen. Frag in der Eishalle nach einem Eislauf- oder Eishockey-Anfängerkurs und nach Leihausrüstung.",
+      "kit": "Zum Einstieg ein Video. Frag die Eishalle nach der Ausrüstungsliste mit Schlittschuhen, Helm mit Vollgesichtsschutz, Schonern und Schläger.",
+      "sessionCostNote": "Kurs in der Eishalle und Leihausrüstung"
+    }
+  }
+}

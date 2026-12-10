@@ -1,0 +1,68 @@
+{
+  "order": 910,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["footwork", "rhythmicMovement", "endurance"],
+  "categories": ["move"],
+  "fit": "movement",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 8,
+  "usual": 30,
+  "ongoing": 0,
+  "energy": "activePace",
+  "places": ["home", "outdoors"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Jump rope",
+      "description": "Match small hops to the sound of the rope touching the ground.",
+      "step": "Adjust the rope and try three short sets of ten relaxed jumps with a rest between sets.",
+      "kit": "Skipping rope, shoes, flat space"
+    },
+    "ru": {
+      "name": "Скакалка",
+      "description": "Прыжки на месте через вращающуюся скакалку.",
+      "step": "Выбери ровное место. По инструкции к скакалке подстрой длину, если это нужно. Попробуй несколько спокойных прыжков, затем сделай паузу.",
+      "kit": "Скакалка, кроссовки, ровная площадка."
+    },
+    "zh": {
+      "name": "跳绳",
+      "description": "听着绳子碰地的声音，让小跳跟上节奏。",
+      "step": "把绳子调到适合自己的长度。放松地跳十下，停一会儿，再试两组。",
+      "kit": "跳绳、鞋子、平坦的空间"
+    },
+    "ja": {
+      "name": "縄跳び",
+      "description": "縄が地面に当たる音に合わせ、小さく跳びます。",
+      "step": "ロープを調整し、セット間に休憩を挟みながら、リラックスしたジャンプを 10 回行う短いセットを 3 セット試してください。",
+      "kit": "縄跳び、シューズ、平らなスペース"
+    },
+    "es": {
+      "name": "Saltar la cuerda",
+      "description": "Coordina los saltos con el sonido de la cuerda al tocar el suelo.",
+      "step": "Ajusta la cuerda y prueba tres series cortas de diez saltos relajados con un descanso entre series.",
+      "kit": "Saltar la cuerda, zapatos, espacio plano."
+    },
+    "fr": {
+      "name": "Corde à sauter",
+      "description": "Calez vos petits sauts sur le bruit de la corde qui touche le sol.",
+      "step": "Ajustez la corde et essayez trois séries courtes de dix sauts détendus avec un repos entre les séries.",
+      "kit": "Corde à sauter, chaussures, espace plat"
+    },
+    "de": {
+      "name": "Springseil",
+      "description": "Stimme deine kleinen Sprünge auf das Geräusch ab, wenn das Seil den Boden berührt.",
+      "step": "Passe das Seil an und versuche drei kurze Sätze mit jeweils zehn entspannten Sprüngen mit einer Pause zwischen den Sätzen.",
+      "kit": "Springseil, Schuhe, ebene Fläche"
+    }
+  }
+}

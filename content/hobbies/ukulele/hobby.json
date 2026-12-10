@@ -1,0 +1,68 @@
+{
+  "order": 1050,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["strings", "chords", "pluckedNotes", "melody"],
+  "categories": ["music"],
+  "fit": "rhythm",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 45,
+  "usual": 45,
+  "ongoing": 0,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "name": "Ukulele",
+      "description": "One hand holds a chord while the other brushes the four strings. The same two chords can sound like a different song when you change the strumming pattern.",
+      "step": "Tune a borrowed or starter ukulele, place one finger for C major and strum four slow bars.",
+      "kit": "Ukulele, tuner, chord chart"
+    },
+    "ru": {
+      "name": "Укулеле",
+      "description": "Игра аккордов и мелодий на небольшом четырёхструнном инструменте.",
+      "step": "Настрой укулеле по тюнеру. Посмотри схему аккорда до мажор, зажми указанную струну и проведи по всем струнам.",
+      "kit": "Укулеле, тюнер или приложение, схема аккордов."
+    },
+    "zh": {
+      "name": "尤克里里",
+      "description": "一只手按住和弦，另一只手扫过四根琴弦。试着改变扫弦节奏，听听相同的两个和弦会有什么变化。",
+      "step": "为借来的或入门尤克里里调音，将一根手指放在 C 大调上，然后弹奏四个慢小节。",
+      "kit": "尤克里里琴、调音器、和弦图"
+    },
+    "ja": {
+      "name": "ウクレレ",
+      "description": "片手でコードを押さえ、もう片方で4本の弦を鳴らします。同じ二つのコードでも、弾くリズムを変えると曲の表情が変わります。",
+      "step": "借りたウクレレまたはスターター ウクレレをチューニングし、指を 1 本ハ長調に置き、遅い小節を 4 つかき鳴らします。",
+      "kit": "ウクレレ、チューナー、コード表"
+    },
+    "es": {
+      "name": "Ukelele",
+      "description": "Una mano forma el acorde y la otra rasguea las cuatro cuerdas. Cambia el patrón de rasgueo para oír cómo se transforman los mismos dos acordes.",
+      "step": "Afina un ukelele prestado o principiante, coloca un dedo en do mayor y rasguea cuatro compases lentos.",
+      "kit": "Ukelele, afinador, tabla de acordes."
+    },
+    "fr": {
+      "name": "Ukulélé",
+      "description": "Une main forme l’accord, l’autre gratte les quatre cordes. Changez le rythme de la main droite pour entendre les mêmes deux accords sous un autre jour.",
+      "step": "Accordez un ukulélé emprunté ou débutant, placez un doigt en do majeur et grattez quatre mesures lentes.",
+      "kit": "Ukulélé, accordeur, tableau d'accords"
+    },
+    "de": {
+      "name": "Ukulele",
+      "description": "Eine Hand greift den Akkord, die andere streicht über vier Saiten. Mit einem anderen Anschlagmuster klingen dieselben zwei Akkorde plötzlich ganz anders.",
+      "step": "Stimme eine geliehene Ukulele oder eine Anfänger-Ukulele, lege einen Finger auf C-Dur und spiele vier langsame Takte.",
+      "kit": "Ukulele, Stimmgerät, Akkordtabelle"
+    }
+  }
+}

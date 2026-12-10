@@ -1,0 +1,76 @@
+{
+  "order": 200,
+  "kind": "hobby",
+  "family": "bracelet-braiding",
+  "formats": ["solo"],
+  "tags": ["knotting", "cords", "jewellery"],
+  "categories": ["craft"],
+  "fit": "texture",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 4,
+  "usual": 45,
+  "ongoing": 1,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Floss for one bracelet",
+      "name": "Friendship bracelets",
+      "description": "Knot coloured threads into stripes that wrap around a wrist.",
+      "step": "Tape four strands to a table and knot a diagonal stripe in each colour. Tie the ends together when it fits.",
+      "kit": "Embroidery floss, tape, scissors"
+    },
+    "ru": {
+      "sessionCostNote": "Мулине на один браслет",
+      "name": "Фенечки",
+      "description": "Плетение браслетов из цветных ниток.",
+      "step": "Закрепи концы четырёх ниток клейкой лентой. По схеме завяжи крайней нитью узлы на трёх соседних. Получится первый ряд браслета.",
+      "kit": "Мулине четырёх цветов, клейкая лента, ножницы, схема плетения."
+    },
+    "zh": {
+      "sessionCostNote": "编一条手链用的绣线",
+      "name": "友谊手链",
+      "description": "将彩色线结成条纹，缠绕在手腕上。",
+      "step": "将四股线粘在桌子上，并用每种颜色打一个对角条纹。合适时将两端系在一起。",
+      "kit": "绣花线、胶带、剪刀"
+    },
+    "ja": {
+      "sessionCostNote": "ブレスレット1本分の刺繍糸",
+      "name": "友情のブレスレット",
+      "description": "色糸をストライプ状に結び、手首に巻き付けます。",
+      "step": "4 本のストランドをテーブルにテープで貼り付け、各色の斜めのストライプを結びます。ぴったりになったら端を結びます。",
+      "kit": "刺繍糸、テープ、ハサミ"
+    },
+    "es": {
+      "sessionCostNote": "Hilo para una pulsera",
+      "name": "Pulseras de la amistad",
+      "description": "Anuda hilos de colores en rayas que se envuelven alrededor de la muñeca.",
+      "step": "Fija cuatro hilos a la mesa con cinta. Haz una franja diagonal de nudos con cada color. Cuando la pulsera te rodee la muñeca, ata los extremos.",
+      "kit": "Hilo de bordar, cinta adhesiva, tijeras."
+    },
+    "fr": {
+      "sessionCostNote": "Fil pour un bracelet",
+      "name": "Bracelets d'amitié",
+      "description": "Nouez les fils colorés en bandes qui s'enroulent autour d'un poignet.",
+      "step": "Collez quatre brins sur une table et nouez une bande diagonale de chaque couleur. Attachez les extrémités ensemble quand cela s'ajuste.",
+      "kit": "Fil à broder, ruban adhésif, ciseaux"
+    },
+    "de": {
+      "sessionCostNote": "Stickgarn für ein Armband",
+      "name": "Freundschaftsarmbänder",
+      "description": "Verknote farbige Fäden zu Streifen, die sich um ein Handgelenk legen.",
+      "step": "Klebe vier Stränge auf einen Tisch und knote in jeder Farbe einen diagonalen Streifen. Binde die Enden zusammen, wenn es passt.",
+      "kit": "Stickgarn, Klebeband, Schere"
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "order": 1270,
+  "kind": "hobby",
+  "formats": ["solo"],
+  "tags": ["brewing", "flavourTasting"],
+  "categories": ["food"],
+  "fit": "flavour",
+  "difficulty": "easy",
+  "competition": false,
+  "budget": 6,
+  "usual": 15,
+  "ongoing": 1,
+  "energy": "gentle",
+  "places": ["home"],
+  "cover": "cover",
+  "media": [
+    {
+      "id": "cover",
+      "type": "image",
+      "file": "cover.webp",
+      "origin": "generated"
+    }
+  ],
+  "locales": {
+    "en": {
+      "sessionCostNote": "Tea",
+      "name": "Tea brewing",
+      "description": "Try different teas, such as black and green tea, and see how water temperature and steeping time change the flavour and aroma.",
+      "step": "Use two bags of the same tea to brew two small cups at the same time. Take one bag out at the time on the packet and leave the other in for one minute longer. Once both are cool enough to sip, see which tastes stronger or more bitter.",
+      "kit": "Two bags of the same tea, hot water, two cups, timer"
+    },
+    "ru": {
+      "sessionCostNote": "Чай",
+      "name": "Заваривание чая",
+      "description": "Попробуй разные виды чая, например чёрный и зелёный. Сравни, как температура воды и время заваривания влияют на вкус и аромат.",
+      "step": "Одновременно завари две небольшие чашки одного и того же чая. Из одной достань пакетик в указанное на упаковке время, а из другой — на минуту позже. Когда чай немного остынет, попробуй его из обеих чашек и сравни, в какой он крепче или горче.",
+      "kit": "Два пакетика одного чая, горячая вода, две чашки, таймер"
+    },
+    "zh": {
+      "sessionCostNote": "茶",
+      "name": "茶叶冲泡",
+      "description": "试试红茶、绿茶等不同种类的茶，看看水温和浸泡时间会怎样影响味道和香气。",
+      "step": "用两个相同的茶包同时泡两小杯茶。一杯按包装上写的时间取出茶包，另一杯多泡一分钟再取出。等两杯茶都不烫了，各尝一口，看看哪杯更浓或更苦。",
+      "kit": "两个相同的茶包、热水、两个杯子、计时器"
+    },
+    "ja": {
+      "sessionCostNote": "お茶",
+      "name": "お茶の淹れ方",
+      "description": "紅茶や緑茶などを淹れて、湯の温度や蒸らす時間で風味や香りがどう変わるか試します。",
+      "step": "同じお茶のティーバッグを2つ使い、少量ずつ同時に淹れます。片方は袋の表示どおりの時間にティーバッグを取り出し、もう片方は1分長く蒸らします。飲める温度になったら、どちらが濃いか、苦みが強いか比べます。",
+      "kit": "同じお茶のティーバッグ2つ、お湯、カップ2つ、タイマー"
+    },
+    "es": {
+      "sessionCostNote": "Té",
+      "name": "Preparación de té",
+      "description": "Prueba distintos tipos de té, como el negro y el verde, y fíjate en cómo cambian el sabor y el aroma según la temperatura del agua y el tiempo de infusión.",
+      "step": "Prepara a la vez dos tazas pequeñas del mismo té. Saca una bolsita cuando se cumpla el tiempo indicado en el envase y deja la otra un minuto más. Cuando el té se haya enfriado lo suficiente, prueba las dos tazas y fíjate en cuál tiene un sabor más intenso o amargo.",
+      "kit": "Dos bolsitas del mismo té, agua caliente, dos tazas y temporizador"
+    },
+    "fr": {
+      "sessionCostNote": "Thé",
+      "name": "Préparation du thé",
+      "description": "Essayez différents thés, comme le noir et le vert, et voyez comment la température de l’eau et le temps d’infusion changent le goût et les arômes.",
+      "step": "Préparez en même temps deux petites tasses du même thé. Retirez un sachet au bout du temps indiqué sur l’emballage et laissez infuser l’autre une minute de plus. Quand le thé a assez tiédi, goûtez les deux tasses pour voir laquelle est plus forte ou plus amère.",
+      "kit": "Deux sachets du même thé, eau chaude, deux tasses, minuteur"
+    },
+    "de": {
+      "sessionCostNote": "Tee",
+      "name": "Tee aufbrühen",
+      "description": "Probiere verschiedene Tees, etwa schwarzen und grünen Tee. Achte darauf, wie sich Geschmack und Aroma mit der Wassertemperatur und Ziehzeit ändern.",
+      "step": "Brühe gleichzeitig zwei kleine Tassen vom selben Tee auf. Nimm einen Beutel nach der Ziehzeit auf der Packung heraus und lass den anderen eine Minute länger ziehen. Sobald du beide probieren kannst, vergleiche, welcher kräftiger oder bitterer schmeckt.",
+      "kit": "Zwei Beutel vom selben Tee, heißes Wasser, zwei Tassen, Timer"
+    }
+  }
+}
