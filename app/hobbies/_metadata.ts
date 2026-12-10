@@ -17,6 +17,6 @@ export async function generateHobbyMetadata({
     title: hobby.name,
     description: hobby.description,
     locale,
-    preview: { id: hobby.id, alt: hobby.name },
+    preview: { url: `/og/${hobby.id}`, alt: hobby.name },
   });
 }

@@ -15,7 +15,6 @@ export async function generateMetadata() {
     title: t("catalogTitle"),
     description: t("seoCatalogDescription"),
     locale,
-    preview: { id: "linocut", alt: t("seoCatalogImage") },
   });
 }
 

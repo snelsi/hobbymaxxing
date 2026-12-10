@@ -1,5 +1,5 @@
 import { IconChevronDown } from "@tabler/icons-react";
-import { getLocale, getTranslations } from "next-intl/server";
+import { getLocale } from "next-intl/server";
 import { FAQJsonLd } from "next-seo";
 
 import { pageMetadata } from "@/lib/seo";
@@ -10,7 +10,7 @@ import sources from "@/app/faq/_sources.json";
 import styles from "@/app/faq/styles.module.css";
 
 export async function generateMetadata() {
-  const [locale, t] = await Promise.all([getLocale(), getTranslations("ui")]);
+  const locale = await getLocale();
   const copy = content[locale];
 
   return pageMetadata({
@@ -18,7 +18,6 @@ export async function generateMetadata() {
     title: copy.title,
     description: copy.description,
     locale,
-    preview: { id: "wheel-pottery", alt: t("seoHomeImage") },
   });
 }
 

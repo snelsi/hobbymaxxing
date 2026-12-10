@@ -16,7 +16,6 @@ export async function generateMetadata() {
       title,
       description: t("seoHomeDescription"),
       locale,
-      preview: { id: "wheel-pottery", alt: t("seoHomeImage") },
     }),
     title: { absolute: `${title} | ${siteName}` },
   };

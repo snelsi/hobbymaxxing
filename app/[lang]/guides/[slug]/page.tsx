@@ -34,7 +34,7 @@ export async function generateMetadata({
     title: article.title,
     description: article.description,
     locale,
-    preview: { src: article.cover, alt: article.imageAlt },
+    preview: { url: article.cover, alt: article.imageAlt },
     type: "article",
   });
 }

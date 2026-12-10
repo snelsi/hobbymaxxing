@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 
+import messages from "@/data/ui.json";
 import { getPathname } from "@/i18n/navigation";
 import { languageTag, routing } from "@/i18n/routing";
 import type { Locale } from "@/lib/catalog";
@@ -36,12 +37,32 @@ const openGraphLocales: Record<Locale, string> = {
   de: "de_DE",
 };
 
+interface SocialImage {
+  url: string;
+  alt: string;
+}
+
+export function socialPreview(
+  locale: Locale,
+  image: SocialImage = {
+    url: `/social/home-${locale}.jpg`,
+    alt: messages[locale].seoSocialImage,
+  },
+) {
+  const images = [{ ...image, type: "image/jpeg", ...previewSize }];
+
+  return {
+    openGraph: { siteName, locale: openGraphLocales[locale], images },
+    twitter: { card: "summary_large_image", images },
+  } satisfies Metadata;
+}
+
 interface PageMetadata {
   path: string;
   title: string;
   description: string;
   locale: Locale;
-  preview: { alt: string } & ({ id: string } | { src: string });
+  preview?: SocialImage;
   type?: "website" | "article";
 }
 
@@ -53,12 +74,7 @@ export function pageMetadata({
   preview,
   type = "website",
 }: PageMetadata): Metadata {
-  const image = {
-    url: "src" in preview ? preview.src : `/og/${preview.id}`,
-    alt: preview.alt,
-    type: "image/jpeg",
-    ...previewSize,
-  };
+  const { openGraph, twitter } = socialPreview(locale, preview);
   const socialTitle = `${title} | ${siteName}`;
   const canonical = getPathname({ href: path, locale });
 
@@ -67,19 +83,16 @@ export function pageMetadata({
     description,
     alternates: { canonical, languages: languageAlternates(path) },
     openGraph: {
+      ...openGraph,
       type,
       url: canonical,
-      siteName,
-      locale: openGraphLocales[locale],
       title: socialTitle,
       description,
-      images: [image],
     },
     twitter: {
-      card: "summary_large_image",
+      ...twitter,
       title: socialTitle,
       description,
-      images: [image],
     },
   };
 }

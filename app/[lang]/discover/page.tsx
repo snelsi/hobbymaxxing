@@ -16,7 +16,6 @@ export async function generateMetadata() {
     title: t("seoDiscoverTitle"),
     description: t("seoDiscoverDescription"),
     locale,
-    preview: { id: "birdwatching", alt: t("seoDiscoverImage") },
   });
 }
 

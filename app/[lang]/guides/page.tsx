@@ -11,14 +11,12 @@ import styles from "@/app/guides/styles.module.css";
 
 export async function generateMetadata() {
   const [locale, t] = await Promise.all([getLocale(), getTranslations("ui")]);
-  const [{ cover, imageAlt }] = await getGuides(locale);
 
   return pageMetadata({
     path: "/guides",
     title: t("articlesNav"),
     description: t("guidesDescription"),
     locale,
-    preview: { src: cover, alt: imageAlt },
   });
 }
 
