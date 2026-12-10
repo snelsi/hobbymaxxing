@@ -83,6 +83,12 @@
   @apply underline underline-offset-4;
 }
 
+.githubLink {
+  @apply flex size-9 items-center justify-center rounded-full text-ink;
+  @apply hover:text-forest focus-visible:text-forest;
+  @apply motion-safe:transition-colors;
+}
+
 .nav a:hover,
 .lang:hover {
   @apply bg-soft;
