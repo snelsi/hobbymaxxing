@@ -1,16 +1,12 @@
 # Hobby Maxxing
 
-**Find a hobby you can actually try.**
+Hobby Maxxing is a free catalogue of hobbies and ideas for those evenings when you're tired of doomscrolling, put your phone down, and draw a blank about what to do next.
 
-Hobby Maxxing is a free, browsable guide to 250 hobbies and one-off activities. Every card gives you a first step, a short list of supplies, and an idea of how much time and money to set aside. Start with a notebook by the window, a square of scrap paper, or a park bench.
+If ADHD makes choosing where to start feel like a task of its own, open **Discover**. You'll see one idea at a time. Each card tells you what you'll need, how much time and money to set aside, and what to try first.
 
 ![Two people arranging wooden tangram pieces on a table under a warm lamp](content/guides/take-back-your-evening/media/cover.jpg)
 
-## Why it exists
-
-An activity can sound good in a list and still leave you wondering what to do when you sit down. “Try origami” leaves that part open. Folding a dog’s face from one square of paper gives you something you can finish before dinner. From there, you can decide if you’d like to fold another one.
-
-That’s the idea behind Hobby Maxxing. Fit the first try into the time, space, and budget you have today. Some activities are worth coming back to every week. Others make for a good afternoon on their own.
+Got a square of scrap paper nearby? You can try the first step from the origami card right now. Fold the square diagonally, fold the two side corners down for ears, then turn the bottom tip up for a nose. You've made a little paper dog.
 
 ## How to explore
 
@@ -20,8 +16,6 @@ That’s the idea behind Hobby Maxxing. Fit the first try into the time, space, 
 | **Catalog**  | Search by hobby or material. Try combining _At home_, _Solo_, and a 60-minute limit.                   |
 | **My Space** | Find your bookmarks, liked ideas, and related activities. Your ratings and saves stay in your browser. |
 | **How-Tos**  | Read short guides on getting started, making time for a hobby, and picking it up again after a break.  |
-
-The site and its activity cards are available in English, Russian, Simplified Chinese, Japanese, Spanish, French, and German.
 
 ## Run it locally
 
@@ -37,5 +31,4 @@ Open [localhost:3000](http://localhost:3000).
 ## Project docs
 
 - [Development guide](DEVELOPMENT.md) covers the app structure, content workflow, public API, and checks.
-- [Hobby catalog and idea backlog](HOBBIES.md) lists all 250 activity files and 624 ideas for future cards.
 - [Further reading](RESEARCH.md) lists references on leisure, habits, and getting started.
