@@ -1,21 +1,29 @@
 # Hobby Maxxing
 
-Hobby Maxxing is a free catalogue of hobbies and ideas for those evenings when you're tired of doomscrolling, put your phone down, and draw a blank about what to do next.
+[Hobby Maxxing](https://www.hobbymaxxing.space/) is a free catalogue of hobbies and ideas for those evenings when you're tired of doomscrolling, put your phone down, and draw a blank about what to do next.
 
 If ADHD makes choosing where to start feel like a task of its own, open **Discover**. You'll see one idea at a time. Each card tells you what you'll need, how much time and money to set aside, and what to try first.
 
-![Two people arranging wooden tangram pieces on a table under a warm lamp](content/guides/take-back-your-evening/media/cover.jpg)
+![Hobby Maxxing home page showing the interest filters and cards for linocut, birdwatching, sourdough, and watercolor](docs/images/homepage.webp)
 
-Got a square of scrap paper nearby? You can try the first step from the origami card right now. Fold the square diagonally, fold the two side corners down for ears, then turn the bottom tip up for a nose. You've made a little paper dog.
+## What could you try today?
+
+- **Got a square of scrap paper?** Fold it diagonally, fold the two side corners down for ears, then turn the bottom tip up for a nose. You've made a little paper dog. [Try origami](https://www.hobbymaxxing.space/hobbies/origami).
+- **Already out for a walk?** Spend ten minutes at a park bench watching one bird. Jot down its size, colour, and what it does. Those details give you something to look for in a local bird guide. [Try birdwatching](https://www.hobbymaxxing.space/hobbies/birdwatching).
+- **Feel like drawing but can't think of a subject?** Look out of a window and follow the roofline across the page with a pencil. Add one dark doorway. The rest of the street can wait. [Try urban sketching](https://www.hobbymaxxing.space/hobbies/urban-sketching).
 
 ## How to explore
 
-| Where        | What you can do                                                                                        |
-| ------------ | ------------------------------------------------------------------------------------------------------ |
-| **Discover** | Browse one idea at a time. Rate it, skip it, or open the first step. You can undo your last action.    |
-| **Catalog**  | Search by hobby or material. Try combining _At home_, _Solo_, and a 60-minute limit.                   |
-| **My Space** | Find your bookmarks, liked ideas, and related activities. Your ratings and saves stay in your browser. |
-| **How-Tos**  | Read short guides on getting started, making time for a hobby, and picking it up again after a break.  |
+| Where                                                   | What you can do                                                                                                                |
+| ------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| [**Discover**](https://www.hobbymaxxing.space/discover) | Browse one idea at a time. Rate it, skip it, or open the first step. You can undo your last action.                            |
+| [**Catalog**](https://www.hobbymaxxing.space/catalog)   | Search by hobby or material. Try combining _At home_, _Solo_, and a 60-minute limit.                                           |
+| [**My Space**](https://www.hobbymaxxing.space/me)       | Find your bookmarks and likes, along with similar ideas and the interests they share. Your saves stay in the browser you used. |
+| [**How-Tos**](https://www.hobbymaxxing.space/guides)    | Find a short exercise for getting started, making time, or picking a hobby up again after a break.                             |
+
+## When you keep opening the feed
+
+Think of a moment when you usually reach for your phone, like the ten minutes after dinner. What did you want from that break? If it was quiet, leave a pencil and paper by the window. If it was company, ask a friend to join you for a walk. Afterward, notice whether you got the break you wanted. The guide [Take a piece of your evening back from the feed](https://www.hobbymaxxing.space/guides/take-back-your-evening) has an exercise you can try over three evenings.
 
 ## Run it locally
 
