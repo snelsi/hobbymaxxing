@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { NextIntlClientProvider } from "next-intl";
 import { getLocale } from "next-intl/server";
+import { Analytics } from "@vercel/analytics/next";
 
 import { HobbyApp, Footer } from "@/components/HobbyApp";
 import { languageTag } from "@/i18n/routing";
@@ -32,6 +33,7 @@ const Layout = async ({ children, modal }: LayoutProps<"/[lang]">) => {
             {modal}
           </HobbyApp>
         </NextIntlClientProvider>
+        <Analytics />
       </body>
     </html>
   );
