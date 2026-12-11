@@ -23,6 +23,7 @@
     "@mantine/hooks": "^9.9.0",
     "@tabler/icons-react": "^3.56.0",
     "@tanstack/react-query": "^5.108.6",
+    "@vercel/analytics": "^2.0.1",
     "next": "16.5.1",
     "next-intl": "^4.17.1",
     "next-seo": "^7.3.0",
