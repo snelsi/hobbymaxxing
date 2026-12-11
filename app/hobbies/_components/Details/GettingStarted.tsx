@@ -24,7 +24,7 @@ export const GettingStarted = ({ a, modal }: GettingStartedProps) => {
 
   return (
     <>
-      <Category a={a} />
+      <Category a={a} linked />
       <Title>{a.name}</Title>
       <p>{a.description}</p>
       <ul className="mt-3 flex flex-wrap gap-1.5">

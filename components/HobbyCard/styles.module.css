@@ -60,6 +60,11 @@
   font-size: var(--text-caption);
 }
 
+.categoryLink {
+  @apply hover:text-forest;
+  font-size: 0.94em;
+}
+
 .hobbyCard .category {
   font-size: var(--text-xs);
 }

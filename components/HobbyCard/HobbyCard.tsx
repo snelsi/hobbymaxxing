@@ -25,7 +25,7 @@ export const HobbyCard = ({ a, action, imageSizes, note }: HobbyCardProps) => {
     >
       <CardImage a={a} action={action} sizes={imageSizes} />
       <div className="mt-2 leading-snug">
-        <Category a={a} />
+        <Category a={a} linked />
       </div>
       <ActivityLink className={styles.cardTitle} activityId={a.id}>
         {a.name}
