@@ -9,6 +9,10 @@
   grid-template: minmax(0, 1fr) / minmax(0, 1fr);
 }
 
+.feedPage :global(.action-button) {
+  @apply leading-none;
+}
+
 .feedShell {
   width: min(100%, 28rem);
   height: min(100%, 49rem);
@@ -171,7 +175,7 @@
 }
 
 .feedActions button {
-  @apply inset-auto inline-flex min-h-11 min-w-11 items-center justify-center gap-1 rounded-full border-0 bg-transparent px-2.5 text-center text-xs leading-snug font-semibold text-white touch-manipulation;
+  @apply inset-auto inline-flex min-h-11 min-w-11 items-center justify-center gap-1 rounded-full border-0 bg-transparent px-2.5 text-center text-xs leading-none font-semibold text-white touch-manipulation;
   text-shadow: 0 1px 3px rgb(0 0 0 / 90%);
 }
 
@@ -286,7 +290,7 @@
 }
 
 .feedToggle {
-  @apply flex min-h-11 min-w-0 items-center gap-1.5 text-left text-sm leading-snug font-semibold text-white touch-manipulation;
+  @apply flex min-h-11 min-w-0 items-center gap-1.5 text-left text-sm leading-none font-semibold text-white touch-manipulation;
   border-radius: var(--feed-control-radius);
 }
 
@@ -342,7 +346,7 @@
 }
 
 .feedRatings button[data-rating] {
-  @apply min-h-12.5 min-w-12.5 bg-transparent;
+  @apply min-h-12.5 min-w-12.5 bg-transparent leading-none;
 }
 
 .feedRatings [data-rating-icon] > svg {
