@@ -2,7 +2,7 @@
 
 import { createContext, use } from "react";
 
-import { IconHeart, IconQuestionMark, IconX } from "@tabler/icons-react";
+import { IconHeart, IconSlash, IconX } from "@tabler/icons-react";
 import { useTranslations } from "next-intl";
 
 import { ratingLabels } from "@/lib/catalog";
@@ -16,7 +16,7 @@ export const CardRatingsContext = createContext<Preferences["ratings"] | null>(
 
 const ratingIcons = {
   [-1]: IconX,
-  0: IconQuestionMark,
+  0: IconSlash,
   1: IconHeart,
 };
 

@@ -28,6 +28,8 @@
   --color-hero: #233226;
   --color-shade: #19241b;
 
+  --color-rating-uninterested-ink: var(--color-zinc-700);
+  --color-rating-uninterested-selected: var(--color-zinc-200);
   --color-rating-interested-ink: #bd205b;
   --color-rating-interested-selected: rgb(255 231 240 / 95%);
 

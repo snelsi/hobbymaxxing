@@ -23,8 +23,8 @@ p.question {
 }
 
 .ratingBar button[data-rating="-1"] {
-  --rating-accent: var(--color-red-800);
-  --rating-surface: var(--color-red-100);
+  --rating-accent: var(--color-rating-uninterested-ink);
+  --rating-surface: var(--color-rating-uninterested-selected);
 }
 
 .ratingBar button[data-rating="1"] {

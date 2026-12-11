@@ -143,7 +143,7 @@
 }
 
 .ratingTag[data-rating="-1"] {
-  @apply bg-red-100 text-red-800;
+  @apply bg-rating-uninterested-selected text-rating-uninterested-ink;
 }
 
 .ratingTag[data-rating="0"] {

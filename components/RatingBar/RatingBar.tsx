@@ -4,7 +4,7 @@ import { Button } from "@base-ui/react/button";
 import {
   IconHeart,
   IconHeartFilled,
-  IconQuestionMark,
+  IconSlash,
   IconX,
 } from "@tabler/icons-react";
 import { useTranslations } from "next-intl";
@@ -16,7 +16,7 @@ import styles from "./styles.module.css";
 
 const ratings = [
   { rating: -1, Icon: IconX },
-  { rating: 0, Icon: IconQuestionMark },
+  { rating: 0, Icon: IconSlash },
   { rating: 1, Icon: IconHeart },
 ] as const;
 
