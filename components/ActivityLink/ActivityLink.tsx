@@ -5,7 +5,7 @@ import { createContext, useContext, type ComponentProps } from "react";
 import { Link } from "@/i18n/navigation";
 import { hobbyHref, type ActivityId } from "@/lib/catalog";
 
-type DeferActivityLink = (id: ActivityId) => void;
+type DeferActivityLink = (id: ActivityId) => boolean;
 
 export const ActivityNavigation = createContext<DeferActivityLink | undefined>(
   undefined,
@@ -28,10 +28,7 @@ export const ActivityLink = ({ activityId, ...props }: ActivityLinkProps) => {
       scroll={false}
       prefetch={false}
       onNavigate={(event) => {
-        if (deferNavigation) {
-          event.preventDefault();
-          deferNavigation(activityId);
-        }
+        if (deferNavigation?.(activityId)) event.preventDefault();
       }}
     />
   );

@@ -16,52 +16,44 @@ export const SearchBox = ({ value, onChange }: SearchBoxProps) => {
   const t = useTranslations("ui");
   const input = useRef<HTMLInputElement>(null);
   const composing = useRef(false);
+  const [draft, setDraft] = useState<string>();
+  const text = draft ?? value;
   const restoreInput = useEffectEvent(() => {
-    const text = input.current?.value;
-    if (text !== undefined && text !== value) onChange(text, "immediate");
+    const element = input.current;
+    if (!element) return;
+    if (document.activeElement === element) setDraft(element.value);
+    if (element.value !== value) onChange(element.value);
   });
   // The server-rendered field can receive text before React attaches the input handler.
   useEffect(() => {
     restoreInput();
   }, []);
-  // Browsers can match :focus-visible on text inputs after a pointer click.
-  const [pointerFocus, setPointerFocus] = useState(false);
+
+  function change(text: string, mode?: "immediate" | "composing") {
+    setDraft((draft) => (draft === undefined ? undefined : text));
+    onChange(text, mode);
+  }
 
   return (
-    <div
-      className="relative"
-      onPointerDownCapture={() => setPointerFocus(true)}
-      onPointerCancelCapture={() => setPointerFocus(false)}
-      onKeyDownCapture={(event) => {
-        if (event.key === "Tab") setPointerFocus(false);
-      }}
-      onBlurCapture={(event) => {
-        if (!event.currentTarget.contains(event.relatedTarget))
-          setPointerFocus(false);
-      }}
-    >
-      <label
-        className={styles.searchbox}
-        data-pointer-focus={pointerFocus || undefined}
-      >
+    <div className="relative">
+      <label className={styles.searchbox}>
         <IconSearch aria-hidden="true" />
         <Input
           ref={input}
           aria-label={t("search")}
           placeholder={t("search")}
-          value={value}
+          value={text}
+          onFocus={(event) => setDraft(event.currentTarget.value)}
+          onBlur={() => setDraft(undefined)}
           onChange={(e) =>
-            onChange(
-              e.target.value,
-              composing.current ? "composing" : undefined,
-            )
+            change(e.target.value, composing.current ? "composing" : undefined)
           }
           onCompositionStart={() => {
             composing.current = true;
           }}
           onCompositionEnd={(e) => {
             composing.current = false;
-            onChange(e.currentTarget.value);
+            change(e.currentTarget.value);
           }}
           onKeyDown={(e) => {
             if (
@@ -74,14 +66,15 @@ export const SearchBox = ({ value, onChange }: SearchBoxProps) => {
           }}
         />
       </label>
-      {value && (
+      {text && (
         <Button
           className={styles.clearSearch}
           aria-label={t("clearSearch")}
-          onClick={(event) => {
-            setPointerFocus(event.detail !== 0);
+          tabIndex={value ? undefined : -1}
+          onMouseDown={(event) => event.preventDefault()}
+          onClick={() => {
             input.current?.focus();
-            onChange("", "immediate");
+            change("", "immediate");
           }}
         >
           <IconX size={17} />

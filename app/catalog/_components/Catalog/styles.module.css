@@ -21,7 +21,7 @@
   font-size: var(--text-body);
 }
 
-.searchbox:not([data-pointer-focus]):has(input:focus-visible) {
+.searchbox:has(input:focus-visible) {
   @apply outline-2 outline-forest outline-offset-1;
 }
 

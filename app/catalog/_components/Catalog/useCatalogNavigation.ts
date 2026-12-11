@@ -51,7 +51,6 @@ export function useCatalogNavigation() {
   }, [query]);
 
   const [params, setParams] = useOptimistic<URLSearchParams>(searchParams);
-  const [draft, setDraft] = useState<string>();
   const pendingParams = useRef<URLSearchParams | null>(null);
 
   const queuedLink = useRef<{
@@ -85,15 +84,14 @@ export function useCatalogNavigation() {
     pendingParams.current = href === committedHref ? null : next;
     queuedLink.current = null;
     startTransition(() => {
-      setDraft(undefined);
       setParams(next);
       router.replace(href, { scroll: false });
     });
   }
 
-  function nextSearch(value: string | undefined) {
+  function nextSearch(value: string) {
     const next = new URLSearchParams(pendingParams.current ?? params);
-    if (value !== undefined && value !== (next.get("q") ?? "")) {
+    if (value !== (next.get("q") ?? "")) {
       next.delete("page");
       if (value) next.set("q", value);
       else next.delete("q");
@@ -106,7 +104,6 @@ export function useCatalogNavigation() {
   }, 200);
 
   function setSearch(value: string, mode?: "immediate" | "composing") {
-    setDraft(value);
     if (mode === "composing") submitSearch.cancel();
     else if (!value || mode === "immediate") {
       submitSearch.cancel();
@@ -119,8 +116,8 @@ export function useCatalogNavigation() {
     value?: string,
     ...additionalValues: string[]
   ) {
-    submitSearch.cancel();
-    const next = nextSearch(draft);
+    submitSearch.flush();
+    const next = new URLSearchParams(pendingParams.current ?? params);
     if (key !== "page") next.delete("page");
     if (value) {
       next.set(key, value);
@@ -152,28 +149,21 @@ export function useCatalogNavigation() {
     replaceFilters(new URLSearchParams());
   };
 
-  const searchValue = draft ?? params.get("q") ?? "";
-  const draftPending = draft !== undefined && draft !== (params.get("q") ?? "");
-  const deferNavigation =
-    baseHref !== committedHref || draftPending
-      ? (id: ActivityId) => {
-          if (draftPending) {
-            const next = nextSearch(draft);
-            submitSearch.cancel();
-            replaceFilters(next);
-            queuedLink.current = { id, baseHref: catalogHref(next) };
-          } else {
-            queuedLink.current = { id, baseHref };
-          }
-        }
-      : undefined;
+  function deferNavigation(id: ActivityId) {
+    if (!submitSearch.isPending() && baseHref === committedHref) return false;
+    submitSearch.flush();
+    const href = catalogHref(pendingParams.current ?? params);
+    if (href === committedHref) return false;
+    queuedLink.current = { id, baseHref: href };
+    return true;
+  }
 
   const filterCount = ["category", ...filterNames, "tag"].filter((key) =>
     params.get(key),
   ).length;
   return {
     params,
-    searchValue,
+    searchValue: searchParams.get("q") ?? "",
     setSearch,
     setFilter,
     selectCategory,

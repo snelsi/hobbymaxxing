@@ -41,8 +41,8 @@ async function checkCatalog(page, context, origin, records) {
     searchLabel.evaluate((label) => getComputedStyle(label).outlineStyle);
   await searchLabel.click({ position: { x: 3, y: 3 } });
   await search.and(page.locator(":focus")).waitFor();
-  assert.equal(await searchOutline(), "none");
   await page.keyboard.press("Shift+Tab");
+  assert.equal(await searchOutline(), "none");
   await page.keyboard.press("Tab");
   await search.and(page.locator(":focus-visible")).waitFor();
   assert.notEqual(await searchOutline(), "none");
@@ -109,7 +109,7 @@ async function checkCatalog(page, context, origin, records) {
       await page.locator('article[data-id][data-id="linocut"]').waitFor();
       await page.getByRole("button", { name: "Очистить поиск" }).click();
       assert.equal(await search.inputValue(), "");
-      assert.equal(await searchOutline(), "none");
+      await search.and(page.locator(":focus")).waitFor();
     }
   } finally {
     await cdp.send("Emulation.setCPUThrottlingRate", { rate: 1 });
@@ -412,8 +412,11 @@ async function checkPendingCatalogLink(page, origin) {
     await place.click();
     await page.getByRole("option", { name: "Дома", exact: true }).waitFor();
     await page.keyboard.press("Escape");
-    assert.equal(await page.getByRole("textbox").inputValue(), query);
-    const link = page.locator('[data-id="bookbinding"] a:not([aria-label])');
+    assert.equal(await page.getByRole("textbox").inputValue(), "");
+    const link = page
+      .locator('[data-id="bookbinding"]')
+      .getByRole("link", { name: "Переплёт книг", exact: true })
+      .last();
 
     assert.equal(
       await link.evaluate((a) => a.href),
@@ -433,6 +436,70 @@ async function checkPendingCatalogLink(page, origin) {
   }
   console.log(
     "Activity links · a click during a pending filter request keeps the query after Back",
+  );
+}
+
+async function checkInterruptedSearch(page, origin) {
+  const catalog = origin + "/ru/catalog";
+  const query = "оригам";
+  await page.goto(catalog);
+  await page.locator("[data-testid=bookmark]:enabled").first().waitFor();
+
+  const search = page.getByRole("textbox");
+  const results = page.getByTestId("catalog-results");
+  const gate = Promise.withResolvers();
+  await page.route(
+    (url) =>
+      url.pathname === "/ru/catalog" && url.searchParams.get("q") === query,
+    async (route) => {
+      await gate.promise;
+      const location = new URL(route.request().url());
+      location.searchParams.delete("q");
+      await route.fulfill({
+        status: 307,
+        headers: { location: location.href },
+      });
+    },
+    { times: 1 },
+  );
+  try {
+    await search.fill(query);
+    await results.and(page.locator('[aria-busy="true"]')).waitFor();
+    assert.equal(await search.inputValue(), query);
+  } finally {
+    gate.resolve();
+  }
+  await results.waitFor({ state: "hidden" });
+  assert.equal(page.url(), catalog);
+  assert.equal(await search.inputValue(), query);
+
+  await search.pressSequentially("и");
+  await page.waitForURL((url) => url.searchParams.get("q") === "оригами");
+  await page.locator('article[data-id="origami"]').waitFor();
+  assert.equal(await search.inputValue(), "оригами");
+
+  // Give the browser a newer URL while the focused field still owns its text.
+  await page.evaluate(() => {
+    history.replaceState(null, "", "/ru/catalog");
+  });
+  assert.equal(await search.inputValue(), "оригами");
+  await search.press("Tab");
+  await page.waitForFunction(
+    () => document.querySelector("main input").value === "",
+  );
+  assert.notEqual(
+    await page.evaluate(() => document.activeElement.tagName),
+    "BODY",
+  );
+  await search.focus();
+  assert.equal(await search.inputValue(), "");
+
+  await search.fill("шахматы");
+  await search.blur();
+  await page.waitForURL((url) => url.searchParams.get("q") === "шахматы");
+  assert.equal(await search.inputValue(), "шахматы");
+  console.log(
+    "Search · focused text survives a rollback and blurring restores the URL value",
   );
 }
 
@@ -1715,6 +1782,7 @@ export async function verifyRegressions(browser, origin, records) {
     await checkCategorySelection(page, origin, records);
     await checkTouchCategories(browser, origin);
     await checkCatalog(page, context, origin, records);
+    await checkInterruptedSearch(page, origin);
     await checkTagLinks(page, origin, records);
     await checkKeyboardControls(page, origin);
     await checkActivityLinks(page, origin);
