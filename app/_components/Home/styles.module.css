@@ -51,7 +51,7 @@
 }
 
 .heroActions > a {
-  @apply min-h-12 px-5;
+  @apply min-h-12 px-5 leading-none;
 }
 
 .interests {
