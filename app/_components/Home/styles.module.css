@@ -173,12 +173,18 @@
 }
 
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
-  .textLink svg {
+  .textLink svg,
+  .guideLink svg {
     @apply transition-transform ease-out;
   }
 
-  .textLink:is(:hover, :focus-visible) svg {
+  .textLink:is(:hover, :focus-visible) svg,
+  .guideLink:is(:hover, :focus-visible) svg {
     @apply translate-x-0.5;
+  }
+
+  .guideLink:active svg {
+    @apply translate-x-0 duration-75;
   }
 }
 
