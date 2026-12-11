@@ -224,7 +224,7 @@
 }
 
 .feedContent {
-  @apply pb-2;
+  @apply pb-1.5;
   padding-inline: var(--feed-gutter);
   text-shadow: 0 1px 5px rgb(0 0 0 / 80%);
 }
@@ -282,6 +282,7 @@
   @apply flex items-center justify-between gap-2;
   padding: var(--feed-controls-gutter);
   padding-block-start: var(--feed-gutter);
+  padding-inline-start: var(--feed-gutter);
 }
 
 .feedToggle {
